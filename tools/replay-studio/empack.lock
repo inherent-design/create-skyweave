@@ -10399,16 +10399,12 @@ dependencies:
     content: mod
     files:
     - acquisition:
-        downloads:
-        - >-
-          https://github.com/mannie-exe/skyweave-compat/releases/download/v0.45.0/skyweave-compat-0.45.0-mc1.21.1-neoforge.jar
-        kind: url
+        kind: local
+        path: .local-artifacts/skyweave-compat-0.45.1-flashback-dh-dev.1-2700426278458d93.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 95de216baa0217b24b5511be25ade2f2bea8d3314125c8380541f570677624ff
-          sha512: >-
-            6e43f1fa8ebe87e9d340e05187c353d9766d17b98b591a2c1e33a69cfed909e4fc0904fd32ec8516dea3a6ea812e107d4450c948b6e196e77b212f8d91577999
+          sha256: 2700426278458d93d6faca86b40028839b90ac5eac530cbc1fefabc8b1d2cbe2
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -10419,15 +10415,13 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 95de216baa0217b24b5511be25ade2f2bea8d3314125c8380541f570677624ff
-          sha512: >-
-            6e43f1fa8ebe87e9d340e05187c353d9766d17b98b591a2c1e33a69cfed909e4fc0904fd32ec8516dea3a6ea812e107d4450c948b6e196e77b212f8d91577999
+          sha256: 2700426278458d93d6faca86b40028839b90ac5eac530cbc1fefabc8b1d2cbe2
         location: null
-        source: url-file
+        source: local-file
       slot: primary
     identity:
       key: skyweave-compat
-      kind: url
+      kind: local
     incompatibilities: []
     selection: null
     source-selector: null
@@ -11916,7 +11910,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: cd78ac430a0df3e56dbbf60ebda409ba69c41fa6162ee8e90de4acbb9a1a328c
+intent-revision: 098aa45857ee642c367b1a5eb7037cf823d8888d6ae4cefdd63b7fd77ebb694a
 java-policy:
   historical-minimum: 21
   id: empack-java-1

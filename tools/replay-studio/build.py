@@ -30,6 +30,37 @@ def copy_file(source, destination):
         shutil.copy2(source, destination)
 
 
+def local_override(definition):
+    """Admit an explicitly selected local candidate without changing the parent pin."""
+    source = definition.get('source', {})
+    if source.get('kind') != 'local':
+        raise ValueError('Studio dependency overrides must select a local candidate')
+    relative = Path(source['path'])
+    path = (ROOT / relative).resolve(strict=True)
+    if relative.is_absolute() or not path.is_relative_to(ROOT.resolve()):
+        raise ValueError('Studio candidates must be inside the parent project')
+    content = path.read_bytes()
+    if definition.get('digests', {}).get('sha256') != hashlib.sha256(content).hexdigest():
+        raise ValueError('Studio candidate SHA-256 disagrees with its selection')
+    return path, content
+
+
+def feature_overrides(content, values):
+    lines = content.decode().splitlines()
+    for key, value in values.items():
+        if not isinstance(value, bool) or not key or any(c in key for c in '=\r\n'):
+            raise ValueError('Studio feature overrides require property names and booleans')
+        matches = [i for i, line in enumerate(lines) if line.partition('=')[0].strip() == key]
+        if len(matches) > 1:
+            raise ValueError(f'Duplicate Studio feature property: {key}')
+        line = f'{key}={str(value).lower()}'
+        if matches:
+            lines[matches[0]] = line
+        else:
+            lines.append(line)
+    return ('\n'.join(lines) + '\n').encode()
+
+
 def parent_resource(manifest, release_tag=None):
     expected = identity({'schema': 2, 'pack_id': manifest['pack']['id'],
                          'version': manifest['pack']['version']}, release_tag)
@@ -74,6 +105,9 @@ def prepare(check=False, release_tag=None):
     if excluded - lock['dependencies'].keys():
         raise ValueError(f'Review retired exclusion keys: {sorted(excluded - lock["dependencies"].keys())}')
     selected = lock['dependencies'].keys() - excluded
+    overrides = selection.get('dependencyOverrides', {})
+    if overrides.keys() - selected:
+        raise ValueError('Studio dependency overrides must name retained dependencies')
     for key in selected:
         missing = set(lock['required-edges'].get(key, [])) - selected
         if missing:
@@ -89,20 +123,24 @@ def prepare(check=False, release_tag=None):
     for key, entry in sorted(lock['dependencies'].items()):
         ids, needs = set(), set()
         if entry['content'] == 'mod':
-            for file in entry['files']:
-                a, b = native_metadata(locked_path(ROOT, file).read_bytes())
+            payloads = ([local_override(overrides[key])[1]] if key in overrides else
+                        [locked_path(ROOT, file).read_bytes() for file in entry['files']])
+            for payload in payloads:
+                a, b = native_metadata(payload)
                 ids.update(a)
                 needs.update(b)
         if key not in selected:
             removed[key] = sorted(ids)
             continue
         provided[key], required[key] = ids, needs
-        if key in manifest['dependencies']:
+        if key in overrides:
+            dependency = deepcopy(overrides[key])
+        elif key in manifest['dependencies']:
             dependency = deepcopy(manifest['dependencies'][key])
         else:
             project = entry['selection']['project']
             dependency = {'source': f"{project['provider']}:{project['project']}", 'type': entry['content']}
-        if entry.get('selection'):
+        if entry.get('selection') and key not in overrides:
             dependency['pin'] = entry['selection']['selection']['id']
         source = dependency.get('source')
         if isinstance(source, dict) and source.get('kind') == 'local':
@@ -161,6 +199,8 @@ def prepare(check=False, release_tag=None):
     flashback['exporting'] = {'exportRenderDummyFrames': 0}
     flashback['internalExport']['audioCodec'] = 'AAC'
     files[flashback_path] = (json.dumps(flashback, indent=2) + '\n').encode()
+    features = 'overrides/common/config/skyweave/skyweave_compat-features.properties'
+    files[features] = feature_overrides(files[features], selection.get('featureOverrides', {}))
     if not check and not (STUDIO / 'empack.lock').exists():
         # Start with exact retained provider evidence. Native removal records the deliberate
         # participation change; deleting rows from a copied lock would forge that transition.
@@ -193,6 +233,7 @@ def prepare(check=False, release_tag=None):
             destination.write_bytes(content)
     report = {'source': {p: digest(ROOT / p) for p in ('empack.yml', 'empack.lock', 'empack.bindings.yml')},
               'selected': sorted(selected), 'excluded': selection['excluded'], 'removedModIds': removed,
+              'dependencyOverrides': overrides, 'featureOverrides': selection.get('featureOverrides', {}),
               'requiredNativeModIdsMissing': absent, 'providedModIds': {k: sorted(v) for k, v in provided.items()},
               'derivedFiles': {p: hashlib.sha256(b).hexdigest() for p, b in files.items()},
               'nativeQualification': 'World loading and replay rendering are not established by derivation checks.'}

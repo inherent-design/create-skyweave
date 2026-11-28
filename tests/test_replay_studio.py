@@ -51,6 +51,32 @@ def snapshot(data):
 
 
 class ReplayStudioTests(unittest.TestCase):
+    def test_local_candidate_requires_exact_bytes_and_project_ownership(self):
+        with tempfile.TemporaryDirectory() as directory, patch.object(STUDIO, 'ROOT', Path(directory)):
+            root = Path(directory); candidate = root / 'candidate.jar'; candidate.write_bytes(b'candidate')
+            definition = {'source': {'kind': 'local', 'path': 'candidate.jar'},
+                          'digests': {'sha256': sha256(b'candidate').hexdigest()}}
+            self.assertEqual(STUDIO.local_override(definition), (candidate.resolve(), b'candidate'))
+            candidate.write_bytes(b'changed')
+            with self.assertRaisesRegex(ValueError, 'SHA-256'):
+                STUDIO.local_override(definition)
+            definition['source']['path'] = str(candidate)
+            with self.assertRaisesRegex(ValueError, 'inside the parent'):
+                STUDIO.local_override(definition)
+            with self.assertRaisesRegex(ValueError, 'local candidate'):
+                STUDIO.local_override({'source': {'kind': 'url'}})
+
+    def test_feature_override_preserves_other_choices_and_rejects_ambiguity(self):
+        original = b'# choices\nterrain.preset=false\nflashback.distant_horizons_levels=false\n'
+        changed = STUDIO.feature_overrides(original, {'flashback.distant_horizons_levels': True})
+        self.assertIn(b'terrain.preset=false\n', changed)
+        self.assertEqual(changed.count(b'flashback.distant_horizons_levels=true'), 1)
+        self.assertEqual(STUDIO.feature_overrides(changed, {'flashback.distant_horizons_levels': True}), changed)
+        for values in ({'key': 'true'}, {'bad\nkey': True}):
+            with self.assertRaises(ValueError): STUDIO.feature_overrides(original, values)
+        with self.assertRaisesRegex(ValueError, 'Duplicate'):
+            STUDIO.feature_overrides(b'key=true\nkey=false\n', {'key': True})
+
     def test_parent_must_be_prepared_for_the_selected_identity(self):
         with tempfile.TemporaryDirectory() as directory, patch.object(STUDIO, 'ROOT', Path(directory)):
             with self.assertRaisesRegex(ValueError, 'Prepare the parent pack first'):
