@@ -51,6 +51,18 @@ def snapshot(data):
 
 
 class ReplayStudioTests(unittest.TestCase):
+    def test_declared_fabric_aliases_require_connector_and_survive_nesting(self):
+        api = archive_bytes({'META-INF/neoforge.mods.toml': b'[[mods]]\nmodId="fabric_api"\nprovides=["fabric", "fabric-api"]\n'}, STAMP)
+        self.assertEqual(STUDIO.native_metadata(api)[0], {'fabric_api'})
+        self.assertEqual(STUDIO.native_metadata(api, connector=True)[0], {'fabric_api', 'fabric', 'fabric-api'})
+        plain = archive_bytes({'META-INF/neoforge.mods.toml': b'[[mods]]\nmodId="fabric_api"\n'}, STAMP)
+        self.assertNotIn('fabric', STUDIO.native_metadata(plain, connector=True)[0])
+        outer = archive_bytes({'META-INF/neoforge.mods.toml': b'[[mods]]\nmodId="outer"\n',
+                               'META-INF/jarjar/metadata.json': json.dumps({'jars': [{'path': 'api.jar'}]}).encode(),
+                               'api.jar': api}, STAMP)
+        self.assertEqual(STUDIO.native_metadata(outer)[0], {'outer', 'fabric_api'})
+        self.assertEqual(STUDIO.native_metadata(outer, connector=True)[0], {'outer', 'fabric_api', 'fabric', 'fabric-api'})
+
     def test_local_candidate_requires_exact_bytes_and_project_ownership(self):
         with tempfile.TemporaryDirectory() as directory, patch.object(STUDIO, 'ROOT', Path(directory)):
             root = Path(directory); candidate = root / 'candidate.jar'; candidate.write_bytes(b'candidate')

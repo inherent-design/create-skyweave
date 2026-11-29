@@ -42,6 +42,8 @@ Dynamic FPS 3.11.4's NeoForge renderer can skip Flashback's manually requested e
 
 The content and generation providers retain their root-pack versions. The build checks provider relationships and native required mod IDs, including nested JARs and the established Connector/FFAPI bridge. The removed optimizers do not intentionally remove gameplay content. These checks support expected world compatibility; they do not prove an actual saved-world load. World-load and render qualification are separate from these build checks.
 
+With Connector selected, the native metadata check includes the explicit `provides` aliases in NeoForge descriptors, matching Connector's loader view. The pinned Forgified Fabric API declares `fabric` and `fabric-api`; these satisfy Fabric mods such as FlightSpeed without adding a fabricated provider or changing the parent lock. Plain NeoForge checks keep those Connector-only aliases separate, and universal JARs retain their NeoForge dependency closure.
+
 Use **copies** of existing Skyweave worlds for filming. Keep their per-world configuration and generation identity. Do not use a new pack ID as permission to reset, convert, or regenerate a world. Native C2ME storage is replaced by ordinary chunk handling, but existing-world loading without that implementation still needs a native check. Studio does not copy worlds automatically.
 
 Copy `flashback/replays/` and `flashback/editor_states/` together. The editor-state UUID links a replay to its camera tracks and scene edits. Copy project skins and other referenced custom assets when present; replay ZIPs alone are not complete editing projects. Never copy an active temporary recording or export staging folder as a completed replay.

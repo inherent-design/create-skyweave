@@ -126,7 +126,7 @@ def prepare(check=False, release_tag=None):
             payloads = ([local_override(overrides[key])[1]] if key in overrides else
                         [locked_path(ROOT, file).read_bytes() for file in entry['files']])
             for payload in payloads:
-                a, b = native_metadata(payload)
+                a, b = native_metadata(payload, connector='connector' in selected)
                 ids.update(a)
                 needs.update(b)
         if key not in selected:
@@ -147,16 +147,16 @@ def prepare(check=False, release_tag=None):
             original = (ROOT / source['path']).resolve(strict=True)
             relative = Path('.local-artifacts') / original.name
             dependency['source']['path'] = relative.as_posix()
-            if not check:
+            if not check and original != (STUDIO / relative).resolve():
                 copy_file(original, STUDIO / relative)
         # Keep inherited transitive participation rather than promoting it to unrelated roots.
         if key in manifest['dependencies']:
             recipe['dependencies'][key] = dependency
     available = {'minecraft', 'neoforge', 'forge', 'java'}
     available.update(name for ids in provided.values() for name in ids)
-    # Preserve the already qualified Connector/FFAPI bridge, including its Fabric aliases.
+    # Connector supplies the loader bridge; FFAPI aliases come from its descriptor above.
     if {'connector', 'forgified-fabric-api'} <= selected:
-        available.update(('fabricloader', 'fabric-api'))
+        available.add('fabricloader')
     absent = {k: sorted(v - available) for k, v in required.items() if v - available}
     if absent:
         raise ValueError(f'Native required mod IDs are missing: {absent}')

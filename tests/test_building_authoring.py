@@ -13,7 +13,7 @@ import zipfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from building_authoring.theme import design, read_brief, theme_resources, write_theme
-from building_authoring.environment import native_metadata
+from building_authoring.environment import native_metadata, selection
 from building_authoring.probe import prepare
 from building_authoring.runner import run as run_fixture
 from building_authoring.production import prepare_production
@@ -231,6 +231,34 @@ class BuildingAuthoringTest(unittest.TestCase):
                      'META-INF/jarjar/metadata.json': json.dumps({'jars': [{'path': 'META-INF/jars/embedded.jar'}]}),
                      'META-INF/jars/embedded.jar': nested})
         self.assertEqual(native_metadata(outer)[0], {'embedded', 'outer'})
+
+    def test_connector_alias_dependency_requires_the_selected_bridge(self):
+        with tempfile.TemporaryDirectory() as folder:
+            pack = Path(folder)
+            (pack / 'pack/mods').mkdir(parents=True)
+            archives = {
+                'consumer': jar({'fabric.mod.json': json.dumps({'id': 'consumer', 'depends': {'fabric-api-alias': '*'}})}),
+                'bridge': jar({'META-INF/neoforge.mods.toml': '[[mods]]\nmodId="connector"\n'}),
+                'api': jar({'META-INF/mods.toml': '[[mods]]\nmodId="native_api"\nprovides=["fabric-api-alias"]\n'}),
+            }
+            lock = {'dependencies': {}, 'required-edges': {}}
+            from hashlib import sha256
+            for key, data in archives.items():
+                (pack / f'pack/mods/{key}.jar').write_bytes(data)
+                lock['dependencies'][key] = {'content': 'mod', 'files': [{
+                    'placements': [{'destination': f'mods/{key}.jar', 'layer': 'client'}],
+                    'expected': {'digests': {'sha256': sha256(data).hexdigest()}}}]}
+            manifest = {'dependencies': dict.fromkeys(archives)}
+            spec = {'include': ['consumer'], 'exclude': [], 'prefixes': [], 'resourceTypes': []}
+            # An installed but unselected Connector must not make aliases available.
+            with self.assertRaisesRegex(ValueError, 'fabric-api-alias'):
+                selection(pack, spec, manifest, lock)
+            spec['include'].append('bridge')
+            self.assertEqual(selection(pack, spec, manifest, lock)[0], {'consumer', 'bridge', 'api'})
+            # The same rule applies when a recorded dependency edge brings in Connector.
+            spec['include'].remove('bridge')
+            lock['required-edges']['consumer'] = ['bridge']
+            self.assertEqual(selection(pack, spec, manifest, lock)[0], {'consumer', 'bridge', 'api'})
 
 
 if __name__ == '__main__':

@@ -13,8 +13,8 @@ def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def native_metadata(data):
-    """Return provided IDs and mandatory providers, including nested JARs."""
+def native_metadata(data, *, connector=False):
+    """Return native IDs/dependencies; admit declared Forge aliases only through Connector."""
     ids, required = set(), set()
     with zipfile.ZipFile(io.BytesIO(data)) as archive:
         names = set(archive.namelist())
@@ -23,6 +23,9 @@ def native_metadata(data):
                 continue
             meta = tomllib.loads(archive.read(name).decode())
             ids.update(m['modId'] for m in meta.get('mods', []))
+            if connector:
+                for mod in meta.get('mods', []):
+                    ids.update(mod.get('provides', []))
             for entries in meta.get('dependencies', {}).values():
                 required.update(e['modId'] for e in entries if e.get('type') == 'required' or e.get('mandatory') is True)
         # A universal JAR has separate loader descriptors. NeoForge does not load its Fabric-only nested closure.
@@ -37,7 +40,7 @@ def native_metadata(data):
         if 'META-INF/jarjar/metadata.json' in names:
             nested += [j['path'] for j in json.loads(archive.read('META-INF/jarjar/metadata.json'))['jars']]
         for name in dict.fromkeys(nested):
-            child_ids, child_required = native_metadata(archive.read(name))
+            child_ids, child_required = native_metadata(archive.read(name), connector=connector)
             ids.update(child_ids)
             required.update(child_required)
     return ids, required
@@ -63,25 +66,36 @@ def selection(pack, spec, manifest, lock):
     roots |= {k for k in manifest['dependencies'] if lock['dependencies'][k]['content'] in spec['resourceTypes']}
     if roots - lock['dependencies'].keys():
         raise ValueError(f'Unknown authoring roots: {sorted(roots - lock["dependencies"].keys())}')
-    metadata, providers, paths = {}, {}, {}
+    paths = {}
     # Inspect only locked native providers. Metadata is not proof of loader/API compatibility.
     for key, dependency in lock['dependencies'].items():
         if dependency['content'] != 'mod':
             continue
-        ids, required = set(), set()
         for file in dependency['files']:
-            path = locked_path(pack, file)
-            paths.setdefault(key, []).append(path)
-            a, b = native_metadata(path.read_bytes())
-            ids |= a
-            required |= b
-        metadata[key] = (ids, required)
-        for name in ids:
-            providers.setdefault(name, set()).add(key)
+            paths.setdefault(key, []).append(locked_path(pack, file))
+
+    def inspect(connector=False):
+        metadata, providers = {}, {}
+        for key, files in paths.items():
+            ids, required = set(), set()
+            for path in files:
+                a, b = native_metadata(path.read_bytes(), connector=connector)
+                ids |= a
+                required |= b
+            metadata[key] = (ids, required)
+            for name in ids:
+                providers.setdefault(name, set()).add(key)
+        return metadata, providers
+
+    connector_enabled = False
+    metadata, providers = inspect()
     selected = set(roots)
     native_builtin = {'minecraft', 'neoforge', 'forge', 'java'}
     while True:
         next_set = selected | {c for k in selected for c in lock['required-edges'].get(k, [])}
+        if not connector_enabled and any('connector' in metadata.get(k, (set(), set()))[0] for k in next_set):
+            connector_enabled = True
+            metadata, providers = inspect(connector=True)
         provided = native_builtin | {name for k in next_set for name in metadata.get(k, (set(), set()))[0]}
         # Connector supplies the Fabric loader compatibility surface; it is not a standalone Fabric loader JAR.
         if 'connector' in provided:
