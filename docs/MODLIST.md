@@ -35,6 +35,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Carry On Animation Fix | 1.0.0 | [Exact release](https://github.com/Pelly-the-Crafter/carryon-animation-fix/releases/tag/v1.0.0) |
 | Carry On | 2.2.6.13 | [Exact version](https://modrinth.com/version/PV8oLZ1q) |
 | Chat Heads | 0.15.7 | [Exact version](https://modrinth.com/mod/chat-heads/version/ZPylso9i) |
+| Chalk | 2.0.4 | [Exact version](https://modrinth.com/mod/chalk-mod/version/KaChwzyu) |
 | ChoiceTheorem's Overhauled Village | 3.6.4 | [Exact version](https://modrinth.com/mod/ct-overhaul-village/version/hJfyJvWt) |
 | Clean Tooltips | 1.1 | [Exact version](https://modrinth.com/mod/clean-tooltips/version/F8TicG1p) |
 | Climbable Ropes for Create Aeronautics | 2.2.3 | [Exact version](https://modrinth.com/mod/create-aeronautics-climbable-rope/version/MQNJGin9) |
@@ -151,6 +152,8 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | InvMove | 0.9.3+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/invmove/version/C7ePwvWW) |
 | InvMoveCompats | 0.5.0+1.21.8-neoforge | [Exact version](https://modrinth.com/mod/invmovecompats/version/GjTuFGdp) |
 | Iris Shaders | 1.8.14-beta.1+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/iris/version/KduFYu4t) |
+| Iris & Oculus Search (client only) | 1.8.4-neoforge | [Exact version](https://modrinth.com/mod/irissearch/version/CSSRafns) |
+| Flyspeed (client only, through Connector) | 1.0.3 | [Exact version](https://modrinth.com/mod/flightspeed/version/TMwZ8yFg) |
 | Jade Addons (Neo/Forge) | 6.1.2+neoforge | [Exact version](https://modrinth.com/mod/jade-addons-forge/version/O3F6Dkle) |
 | Jade Sable Compat | 1.3.0 | [Exact version](https://modrinth.com/mod/jade-sable-compat/version/cxUohR7A) |
 | Jade 🔍 | 15.10.6+neoforge | [Exact version](https://modrinth.com/mod/jade/version/eYz2YBGT) |
@@ -188,6 +191,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Ponder | 1.0.87+mc1.21.1 | [Exact artifact](https://maven.createmod.net/net/createmod/ponder/ponder-neoforge/1.0.87+mc1.21.1/ponder-neoforge-1.0.87+mc1.21.1.jar) |
 | Puzzles Lib | 21.1.65 | [Exact version](https://modrinth.com/mod/puzzles-lib/version/kiX1lfse) |
 | Omnidirectional Movement | 1.2-OVERHAUL+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/omnidirectional-movement/version/BnnlX11f) |
+| Offgrid | 1.0.7+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/offgrid/version/LwHREOwC) |
 | Outline Effects | 2.2 (runtime 2.4.0) | [Exact artifact](https://modrinth.com/mod/outline-effects/version/4Scic1zd) |
 | Questlog | 3.5.4-1.21.1-neoforge | [Exact version](https://modrinth.com/mod/questlog/version/McoSDHAk) |
 | RAY's 3D Ladders | 2.5 | [Exact version](https://modrinth.com/version/6ubKzVD3) |

@@ -1,0 +1,19 @@
+{
+  "schema": 2,
+  "records": [
+    {
+      "paths": ["overrides/common/config/offgrid/common.toml"],
+      "review": "reviewed",
+      "reason": "Enable Offgrid's native surface offsets, multipart overlays, blocklogging, snow/carpet layering, and surface-attached frames/paintings. Preserve the native eligibility tags and maximum eight overlays per cell; broader modded-family curation remains separate work.",
+      "reference": "docs/development/construction.md",
+      "family": "pack-rules"
+    },
+    {
+      "paths": ["overrides/common/defaultconfigs/chalk-server.toml"],
+      "review": "reviewed",
+      "reason": "Use Chalk for marking and navigation without its optional edible Strength buff. NeoForge copies the server-config default into newly initialized worlds; existing native world configs retain their own values.",
+      "reference": "docs/development/construction.md",
+      "family": "pack-rules"
+    }
+  ]
+}

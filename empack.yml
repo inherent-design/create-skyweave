@@ -14,6 +14,17 @@ runtime:
   java:
     preferred: 21
 dependencies:
+  # Fabric-only upstream is intentionally loaded through the existing Connector/FFAPI stack.
+  flightspeed:
+    side: client
+    type: mod
+    source:
+      kind: url
+      downloads:
+        - https://cdn.modrinth.com/data/E86423bk/versions/TMwZ8yFg/flyspeed-1.0.3.jar
+    digests:
+      sha256: d9e3e195dde6dc73b7a82a2f0aeb9b8d659293dda45b35efc4164246bc7b2258
+      sha512: 4057fbff4e7e634d0e515505b69e3177084a168b29bbe946993d4a2e635733e02bc885acba866a9783568cf92f20fd74c5627d59a9bcaa422b1bafe8a2e0a86b
   # Fabric upstream is intentional: Connector + Forgified Fabric API provide the client bridge.
   flashback:
     side: client
@@ -1113,6 +1124,16 @@ dependencies:
     environment:
       client: required
       server: unsupported
+  irissearch:
+    pin: CSSRafns
+    side: client
+    source: modrinth:irissearch
+  chalk-mod:
+    pin: KaChwzyu
+    source: modrinth:chalk-mod
+  offgrid:
+    pin: LwHREOwC
+    source: modrinth:offgrid
 
 build:
   default:

@@ -27,6 +27,7 @@ coverage:
   cable-facades: complete
   carry-on: complete
   carryon-animation-fix: unknown
+  chalk-mod: complete
   chat-heads: complete
   clean-tooltips: complete
   cloth-config: complete
@@ -95,6 +96,7 @@ coverage:
   ferrite-core: complete
   flashback: unknown
   flashback-neoforge-fixed: complete
+  flightspeed: unknown
   fluid-foolish: complete
   forgified-fabric-api: complete
   fresh-animations: complete
@@ -121,6 +123,7 @@ coverage:
   invmove: complete
   invmovecompats: complete
   iris: complete
+  irissearch: complete
   jade: complete
   jade-addons-forge: complete
   jade-sable-compat: complete
@@ -160,6 +163,7 @@ coverage:
   moreculling: complete
   mouse-tweaks: complete
   mt-ct-d: complete
+  offgrid: complete
   omnidirectional-movement: complete
   outline-effects: unknown
   owo-lib: complete
@@ -1661,6 +1665,61 @@ dependencies:
     selection: null
     source-selector: null
     title: carryon-animation-fix
+  chalk-mod:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/YWGP4Y1d/versions/KaChwzyu/chalk-neoforge-1.21.1-2.0.4.jar
+        kind: provider
+        pin:
+          project:
+            project: YWGP4Y1d
+            provider: modrinth
+          selection:
+            id: KaChwzyu
+            provider: modrinth
+        slot: chalk-neoforge-1.21.1-2.0.4.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: 4944bcca10de0ff2c75aaed3ab898338f1433ebf
+          sha512: >-
+            3c0041c53f0031c057474631cb8ee30153d5c800f30fae1843a7ffb7bbcb74b18a805be95281e7096a92f1910cc8f7826a16023baa7afbda87c803ca423b7cf4
+        size: 793033
+      placements:
+      - destination: mods/chalk-neoforge-1.21.1-2.0.4.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: 4944bcca10de0ff2c75aaed3ab898338f1433ebf
+          sha512: >-
+            3c0041c53f0031c057474631cb8ee30153d5c800f30fae1843a7ffb7bbcb74b18a805be95281e7096a92f1910cc8f7826a16023baa7afbda87c803ca423b7cf4
+        location: YWGP4Y1d
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: YWGP4Y1d
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: YWGP4Y1d
+        provider: modrinth
+      selection:
+        id: KaChwzyu
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: chalk-mod
+    title: Chalk
   chat-heads:
     content: mod
     files:
@@ -5273,6 +5332,42 @@ dependencies:
       provider: modrinth
       selector: QaOcZcLU
     title: Flashback Neoforge Fixed
+  flightspeed:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - https://cdn.modrinth.com/data/E86423bk/versions/TMwZ8yFg/flyspeed-1.0.3.jar
+        kind: url
+      expected:
+        accepted-observation: null
+        digests:
+          sha256: d9e3e195dde6dc73b7a82a2f0aeb9b8d659293dda45b35efc4164246bc7b2258
+          sha512: >-
+            4057fbff4e7e634d0e515505b69e3177084a168b29bbe946993d4a2e635733e02bc885acba866a9783568cf92f20fd74c5627d59a9bcaa422b1bafe8a2e0a86b
+        size: null
+      placements:
+      - destination: mods/flyspeed-1.0.3.jar
+        environment:
+          client: required
+          server: unsupported
+        layer: client
+      provenance:
+        conversions: []
+        declared-digests:
+          sha256: d9e3e195dde6dc73b7a82a2f0aeb9b8d659293dda45b35efc4164246bc7b2258
+          sha512: >-
+            4057fbff4e7e634d0e515505b69e3177084a168b29bbe946993d4a2e635733e02bc885acba866a9783568cf92f20fd74c5627d59a9bcaa422b1bafe8a2e0a86b
+        location: null
+        source: url-file
+      slot: content
+    identity:
+      key: flightspeed
+      kind: url
+    incompatibilities: []
+    selection: null
+    source-selector: null
+    title: flightspeed
   fluid-foolish:
     content: resource-pack
     files:
@@ -6622,6 +6717,61 @@ dependencies:
       provider: modrinth
       selector: YL57xq9U
     title: Iris Shaders
+  irissearch:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/bkAgg84v/versions/CSSRafns/IrisSearch-1.8.4-neoforge.jar
+        kind: provider
+        pin:
+          project:
+            project: bkAgg84v
+            provider: modrinth
+          selection:
+            id: CSSRafns
+            provider: modrinth
+        slot: IrisSearch-1.8.4-neoforge.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: 9db118b12f4bf1a20221d054b8ed57bd1603993b
+          sha512: >-
+            787f177ede95dfa71b88abee82f03a0181023e3fb5de1e9ed31a21197b78db0e00b902e16d58a3bcca84851c8b2e34915928860e0610f13514c7a5477c8ae977
+        size: 230710
+      placements:
+      - destination: mods/IrisSearch-1.8.4-neoforge.jar
+        environment:
+          client: required
+          server: unsupported
+        layer: client
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: 9db118b12f4bf1a20221d054b8ed57bd1603993b
+          sha512: >-
+            787f177ede95dfa71b88abee82f03a0181023e3fb5de1e9ed31a21197b78db0e00b902e16d58a3bcca84851c8b2e34915928860e0610f13514c7a5477c8ae977
+        location: bkAgg84v
+        source: provider-catalog
+      slot: IrisSearch-1.8.4-neoforge.jar
+    identity:
+      kind: provider
+      project:
+        project: bkAgg84v
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: bkAgg84v
+        provider: modrinth
+      selection:
+        id: CSSRafns
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: irissearch
+    title: Iris & Oculus Search
   jade:
     content: mod
     files:
@@ -8706,6 +8856,61 @@ dependencies:
       provider: modrinth
       selector: mt-ct-d
     title: Midnighttigger's Default Connected Textures
+  offgrid:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/vvgTqF0n/versions/LwHREOwC/offgrid-neoforge-1.0.7%2B1.21.1.jar
+        kind: provider
+        pin:
+          project:
+            project: vvgTqF0n
+            provider: modrinth
+          selection:
+            id: LwHREOwC
+            provider: modrinth
+        slot: offgrid-neoforge-1.0.7+1.21.1.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: 55c0983551ece62334a91a427f5b1c47632b2f55
+          sha512: >-
+            fab95c9bd78eb27512d0d7c92767f2122490d421c4381ca68eca6ba76421fb4970e71d4de3fbcb88c99cdbce823a5e91b3597998a71a69018cc0cde3068426a6
+        size: 853632
+      placements:
+      - destination: mods/offgrid-neoforge-1.0.7+1.21.1.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: 55c0983551ece62334a91a427f5b1c47632b2f55
+          sha512: >-
+            fab95c9bd78eb27512d0d7c92767f2122490d421c4381ca68eca6ba76421fb4970e71d4de3fbcb88c99cdbce823a5e91b3597998a71a69018cc0cde3068426a6
+        location: vvgTqF0n
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: vvgTqF0n
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: vvgTqF0n
+        provider: modrinth
+      selection:
+        id: LwHREOwC
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: offgrid
+    title: Offgrid
   omnidirectional-movement:
     content: mod
     files:
@@ -12476,7 +12681,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: e5c8174af6cf67cbec05e15f00ca750e4f54d5599507f79cbef8fc44dd0f51bd
+intent-revision: 7929b12e09e44bd7b620dd9b00a0508ac326bf565e1638e563d72057510a1c76
 java-policy:
   historical-minimum: 21
   id: empack-java-1
@@ -12596,6 +12801,8 @@ required-edges:
   - invmove
   iris:
   - sodium
+  irissearch:
+  - iris
   jade-addons-forge:
   - jade
   jei:

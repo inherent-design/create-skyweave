@@ -22,6 +22,10 @@ Native checks covered the selected shader stack, Ponder, heated balloons, and ma
 
 The separate `rendering.construct_coverage` adaptation waits for usable terrain between the camera and an already delivered distant ship. Unknown or unmeshed terrain withholds that draw; confirmed void remains valid. The existing opaque-depth guard then decides actual terrain occlusion. Nearby ships retain native behavior. Coverage needs DH, Sable, and SSRD but not Iris; it does not load chunks, increase server tracking limits, or activate dormant ships.
 
+## Finding shader settings
+
+Iris Search adds search fields to the shader-pack list and shader options. Open Iris with **O**, then search for a pack or setting; translated shader labels are searchable when the pack supplies them. Search changes which controls are shown, not the selected shader's generated source or presets. No additional gameplay shortcut is assigned.
+
 ## Colorwheel
 
 Colorwheel enables shader-aware Flywheel rendering with compatible shaders. The generated Complementary/Euphoria/Skyweave selection includes native support. Its Euphoria mod supplies runtime integration. Shader-off rendering keeps Flywheel's ordinary backend. The Mac uses instancing; indirect rendering and Colorwheel OIT are unavailable there. Skyweave: Compatibility Patches releases unused OIT sampler slots on that renderer and supplies material metadata for direct Sable model draws.

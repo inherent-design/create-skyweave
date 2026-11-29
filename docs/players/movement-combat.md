@@ -4,6 +4,10 @@ Better Combat supplies melee combat. Omnidirectional Movement lets you sprint an
 
 Open **Options → Controls → Key Binds** to change controls. Iris keeps K for shader toggling and F8 for reload. G opens Ping; operators use F12 for Wayfinder. Effortless Building keeps Left Alt for its radial and uses F4 for modifier settings; Right Alt groups Create tool menus and Copycat fill. CBC cannon pitch uses Comma, Power Grid editor rotation and the held Simulated tool use Period in their separate contexts. Backpack tool cycling uses = and the spyglass shortcut uses −. Existing installations retain seeded preferences.
 
+## Creative flight speed
+
+Flyspeed provides `/flyspeed <multiplier>` for ordinary creative/spectator flight. Start with `/flyspeed 2`; use `/flyspeed 1` to restore the vanilla base speed. The selected version accepts 0–500, but high values can outrun chunks or be corrected by the server. It does not grant survival flight. The selected JAR has no Ctrl+scroll or P-reset shortcut; use the command. Flashback's enhanced-flight camera and CMDCam paths retain their own speed controls.
+
 ## Combat rules
 
 Better Combat uses weapon profiles for attack range, swing shape, wind-up, and combos. Try successive sword attacks, then repeat with an axe and with a compatible weapon in each hand. Give the wind-up time to finish and watch when the target actually takes damage. Test an offhand shield and a placeable block as ordinary Use controls. [Better Combat features](https://github.com/ZsoltMolnarrr/BetterCombat#features).

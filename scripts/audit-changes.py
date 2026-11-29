@@ -65,7 +65,7 @@ def installation_policies(text):
 
 def source_paths(root):
     paths = set()
-    for folder in ['overrides/common/config', 'overrides/client/config', 'overrides/server/config', 'overrides/client/shaderpacks', 'resource-patches/data']:
+    for folder in ['overrides/common/config', 'overrides/client/config', 'overrides/server/config', 'overrides/common/defaultconfigs', 'overrides/client/defaultconfigs', 'overrides/server/defaultconfigs', 'overrides/client/shaderpacks', 'resource-patches/data']:
         paths.update(p.relative_to(root).as_posix() for p in (root / folder).rglob('*') if p.is_file())
     paths.update(path for path in HOST_TEMPLATES | {'overrides/client/options.txt', 'authoring/villages.json'}
                  if (root / path).is_file())
@@ -98,7 +98,7 @@ def register_records(root):
                 raise ValueError(f'{source.name}: invalid ownership family rationale')
             for rel in paths:
                 candidate = root / rel
-                if not any(rel.startswith(prefix) for prefix in ['overrides/common/config/', 'overrides/client/config/', 'overrides/server/config/', 'overrides/client/shaderpacks/', 'resource-patches/data/']) and rel not in {'overrides/client/options.txt', 'authoring/villages.json'} | HOST_TEMPLATES:
+                if not any(rel.startswith(prefix) for prefix in ['overrides/common/config/', 'overrides/client/config/', 'overrides/server/config/', 'overrides/common/defaultconfigs/', 'overrides/client/defaultconfigs/', 'overrides/server/defaultconfigs/', 'overrides/client/shaderpacks/', 'resource-patches/data/']) and rel not in {'overrides/client/options.txt', 'authoring/villages.json'} | HOST_TEMPLATES:
                     raise ValueError(f'Path outside configuration inventory: {rel}')
                 if rel in seen or Path(rel).is_absolute() or '..' in Path(rel).parts or not candidate.resolve().is_relative_to(root.resolve()) or any(c in rel for c in '*?[\\'):
                     raise ValueError(f'Invalid or duplicate audit path: {rel}')
@@ -121,7 +121,7 @@ def audit(root=ROOT):
         raise ValueError('Describe village rationale at authoring/villages.json, not generated outputs: ' + ', '.join(sorted(overlap)))
     policy_by_path = {}
     for rel in inventory | registered:
-        if re.match(r'overrides/(common|client|server)/config/', rel) or rel in HOST_TEMPLATES:
+        if re.match(r'overrides/(common|client|server)/(config|defaultconfigs)/', rel) or rel in HOST_TEMPLATES:
             destination = Path(rel).name.removesuffix('.template') if rel in HOST_TEMPLATES else rel.split('/', 2)[2]
             if destination not in policies:
                 raise ValueError(f'Missing explicit installation policy: {destination}')

@@ -105,6 +105,16 @@ Cool Rain Reforged 1.0.2 and Sable Cool Rain 1.0.1 are client-only. They add sur
 
 The isolated full client reached the menu, and its exported `LevelRenderer` bytecode contains calls to both bridge hooks, including the material-return adapter. This verifies actual injection despite their optional `require=0` selectors. It does not establish audio balance, shelter behavior or moving-ship sound positioning. Sable already handles plot-coordinate sound distance; do not add a second coordinate conversion based only on source-space positions.
 
+## Shader search and creative flight
+
+The current source adds client-only Iris & Oculus Search **1.8.4-neoforge** and Flyspeed **1.0.3**. These are unreleased additions to the 0.24.2 source, not changes to its published assets. Existing Iris, Sodium, Connector, and Forgified Fabric API selections remain unchanged.
+
+Iris Search adds shader-option and shader-pack filtering to Iris's existing screens. It complements Controlling/Searchables, which serve keybindings and other supported interfaces; it does not replace shader generation, the Compat configuration search, or replay/environment controls. The exact JAR targets Iris menu/list/navigation widgets, preserves search state across screen rebuilds, and clears incompatible preserved state when the shader pack changes. Its inspected option-list constructor and shadow fields match the pinned Iris 1.8.14-beta.1 API. No new gameplay key mapping is registered. Actual filtering, focus, translated labels, resize/reload behavior, and interaction with other screen hooks still need a native client check; source/API inspection is not that check.
+
+Flyspeed is the exact public Fabric artifact loaded through the existing Connector/FFAPI stack, selected by URL and content digests because this pack uses NeoForge. Connector's packaged Fabric Loader version is 0.19.3, satisfying Flyspeed's declared minimum 0.16.14. Do not add the Fabric loader or a second Fabric API. Its client initializer registers only `/flyspeed <multiplier>` with an accepted range of **0–500**, writes `multiplier * 0.05` to the local player's flying-speed ability, and calls the native abilities update. The released JAR has no Ctrl+scroll or P-reset implementation despite the project description; no keyboard remap is needed. `/flyspeed 1` restores the vanilla base value. No persistence or new configuration is implemented in this artifact; reconnects or ability updates may replace the value.
+
+This is a creative/spectator movement utility, not survival flight, wingsuit physics, or a server permission/speed-limit bypass. No matching `/flyspeed` command or vanilla flying-speed writer was found in the reviewed Compat source. Flashback can independently replace replay-camera flight speed through its enhanced-flight settings, and CMDCam paths have their own movement owner. Flyspeed therefore does not replace those camera controls or change keyframed export speed. High multipliers can outrun chunk delivery or trigger server movement corrections. Both artifacts are absent from dedicated-server deliveries. Exact bytes, metadata, source/API inspection, and packaging checks are retained privately; Connector client loading, command execution, movement, and GUI behavior are not yet natively qualified by this addition.
+
 ## Colorwheel
 
 The manifest selects client-only Colorwheel 1.3.2+mc1.21.1 with Compat's optional rendering adaptations. Explicit client placements keep Colorwheel, Iris, Sodium and generated shader content out of server exports. Existing renderer versions remain pinned.
@@ -271,6 +281,8 @@ Hostile Skies automatic raids and departure explosions are disabled; capture is 
 The [patch maintenance guide](patches.md) owns recipe, loot, tag and generation overrides and their update/removal procedures. Almost Unified retains geological ore identity while preferring interchangeable manufactured materials. Questlog mechanics and client integration are owned by [journal definitions](journal.md) and [journal integrations](journal-integrations.md).
 
 ## Resource interactions
+
+The [construction and marking guide](construction.md) owns the selected Offgrid/Chalk defaults, construction-system candidates, and qualification limits.
 
 Skyweave: Visual Patches composes selected models, textures and animation resources above the retained source packs. Skyweave: Resource Patches owns shared data and supporting translations. Runtime renderer and collision fixes belong to Compat. [Patch maintenance](patches.md) owns exact inputs, generators and coupled update checks; [resource authoring](web/models.md) owns browser editing and preview limits. A resource reload or correct browser model alone does not verify in-game collision, block-entity animation, connected textures or shader behavior.
 

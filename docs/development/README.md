@@ -47,6 +47,7 @@ The [registered client extensions and availability](animation-compatibility.md#r
 | [Structures](structures.md) | Sky Villages placement, loot and delivery integration |
 | [Encounters and settlement population](encounters.md) | Illager, guard and biome-variant settings, spawn paths and integration limits |
 | [Building weights](weights.md) | Classification policy, multipart decisions and native verification |
+| [Construction and markings](construction.md) | Offgrid placement, Chalk defaults, candidate overlaps, and integration ownership |
 
 ## Rendering, filming, and runtime
 

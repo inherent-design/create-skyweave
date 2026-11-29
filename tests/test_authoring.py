@@ -59,6 +59,18 @@ class ConfigurationAuditTests(unittest.TestCase):
         path.write_text(json.dumps(data))
         with self.assertRaises(ValueError): audit(self.root)
 
+    def test_world_default_config_requires_registered_installation_policy(self):
+        rel = 'overrides/common/defaultconfigs/chalk-server.toml'
+        destination = self.root / rel
+        destination.parent.mkdir(parents=True)
+        destination.write_text('[chalk]\ncan_eat = false\n')
+        record = next(r for r in audit(self.root)['records'] if r['path'] == rel)
+        self.assertEqual((record['status'], record['policy']), ('present', 'managed'))
+        binding = self.root / 'empack.bindings.yml'
+        binding.write_text(binding.read_text().replace('  defaultconfigs/chalk-server.toml: managed\n', ''))
+        with self.assertRaisesRegex(ValueError, 'Missing explicit installation policy: defaultconfigs/chalk-server.toml'):
+            audit(self.root)
+
     def test_installation_policy_is_derived_only_from_bindings(self):
         path = self.root / 'authoring/changes/client.json'
         data = json.loads(path.read_text())

@@ -16,6 +16,8 @@ The independent IPN text-input protection work owns reproduction and its optiona
 
 ## Interaction index
 
+Offgrid adds no keybinding; placement follows native Use and hit geometry. Chalk also adds no registered global mapping: ordinary Use draws, Sneak+Use opens symbol selection, and its box has an item-local selection screen. These two additions do not resolve CNM's separate Left Alt collision; CNM is not selected. Native drawing and save/reopen checks do not qualify every competing Use owner or focused screen.
+
 The table records cross-mod context and known constraints. Exact IDs, alternative/unassigned keys, constructor defaults, and loaded IPN chord settings are in the generated inventory. Native item/block interactions reuse the ordinary Attack/Use/Sneak controls; this table groups their contracts instead of attempting a separate binding for every block.
 
 | Interaction family | Authored binding or gesture | Eligible owner and constraints |
@@ -56,6 +58,7 @@ The table records cross-mod context and known constraints. Exact IDs, alternativ
 | Ping Wheel | G; settings shortcut unassigned | Keyboard-first pointing communication; mouse-side-button rebinding remains optional. Native target/context rules apply. |
 | Wayfinder | F12 | Operator/editor action with unchanged permission, sight and target/load rules. Existing saved G is not overwritten by a seed update. |
 | Iris / Outline Effects | K toggle, O shader selection, F8 reload / Mod+O Outline settings | Qualified native modifier dispatch must retain Iris plain O, Outline no-screen action, and EMI visibility in its GUI context. |
+| Iris Search / Flyspeed | Shader-screen search fields / `/flyspeed <0–500>`, `/flyspeed 1` restores base speed | Iris Search 1.8.4 and Flyspeed 1.0.3 register no gameplay keys. Flyspeed's advertised Ctrl+scroll and P-reset are absent from the selected JAR; preserve sprint, social interactions, inventory gestures, and camera bindings. Native GUI/command behavior remains unqualified. |
 | Jade / tooltip previews | Backslash config; Mod+Backslash overlay; Mod+[ fluid; Mod+] narrate; Shift+[/] recipes/uses | No keypad required. Retain native tooltip/target conditions, focused-input ownership and normal Shift details/preview. |
 | Interactive Foliage / Artifacts / Exposure | Foliage opt-in settings; Helium Sprint fallback; Shift+H shrinking and Mod+P/K/L/N equipment toggles; Mod+E Exposure controls | Native equipment, item, target, mode and server requirements retain authority; full registered entries remain in the ledger. |
 | TreeChop | N settings overlay; other mappings unassigned | Tool/block and sneak-behavior policy are distinct from the overlay key. |

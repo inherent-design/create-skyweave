@@ -1,5 +1,14 @@
 schema: 1
 bindings:
+  flightspeed:
+    placement:
+      files:
+        content:
+        - destination: mods/flyspeed-1.0.3.jar
+          environment:
+            client: required
+            server: unsupported
+          layer: client
   keybind-atlas:
     placement:
       files:
@@ -391,7 +400,18 @@ bindings:
             client: required
             server: required
           layer: common
+  irissearch:
+    placement:
+      files:
+        IrisSearch-1.8.4-neoforge.jar:
+        - destination: mods/IrisSearch-1.8.4-neoforge.jar
+          environment:
+            client: required
+            server: unsupported
+          layer: client
 policies:
+  defaultconfigs/chalk-server.toml: managed
+  config/offgrid/common.toml: managed
   config/snowrealmagic-common.yaml: managed
   config/snowundertrees-common.toml: managed
   config/simple_snowy_fix_common.json: managed
