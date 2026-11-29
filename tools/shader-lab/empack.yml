@@ -47,9 +47,9 @@ dependencies:
     source:
       kind: url
       downloads:
-        - https://github.com/mannie-exe/skyweave-compat/releases/download/v0.45.0/skyweave-compat-0.45.0-mc1.21.1-neoforge.jar
+        - https://github.com/mannie-exe/skyweave-compat/releases/download/v0.46.0/skyweave-compat-0.46.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: 95de216baa0217b24b5511be25ade2f2bea8d3314125c8380541f570677624ff
-      sha512: 6e43f1fa8ebe87e9d340e05187c353d9766d17b98b591a2c1e33a69cfed909e4fc0904fd32ec8516dea3a6ea812e107d4450c948b6e196e77b212f8d91577999
+      sha256: 1a1236cc9fcfa7d2c774cc492c584dfd60ef1bc6b9b15abaf4b95301f9ecb922
+      sha512: bbfea7ef4c77578d2d9773f0468d2728c9a2bfa954228877ec1604ce2b70c2e5868b743fe5d670b7517ebf6347c0c0d7a93943b473263ad14832ede4098d88eb
     type: other-file
     side: client

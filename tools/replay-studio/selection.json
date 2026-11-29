@@ -24,19 +24,7 @@
     "config/sodium-extra-options.json",
     "config/sodium-extra.properties"
   ],
-  "dependencyOverrides": {
-    "skyweave-compat": {
-      "source": {
-        "kind": "local",
-        "path": ".local-artifacts/skyweave-compat-0.45.1-flashback-dh-dev.1-2700426278458d93.jar"
-      },
-      "digests": {
-        "sha256": "2700426278458d93d6faca86b40028839b90ac5eac530cbc1fefabc8b1d2cbe2"
-      },
-      "type": "mod",
-      "side": "both"
-    }
-  },
+  "dependencyOverrides": {},
   "featureOverrides": {
     "flashback.distant_horizons_levels": true
   }

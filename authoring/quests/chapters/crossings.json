@@ -3,7 +3,7 @@
   "id": "24AA4E54704DA807",
   "order": 2,
   "native": {
-    "icon": "reliable_gliders:glider"
+    "icon": "parachutist:parachute"
   },
   "quests": [
     {
@@ -39,18 +39,17 @@
       "y": 0,
       "dependencies": [],
       "native": {
-        "icon": "reliable_gliders:glider"
+        "icon": "parachutist:parachute"
       },
       "tasks": [
         {
           "type": "item",
-          "item": {
-            "id": "reliable_gliders:glider",
-            "count": 1
-          },
           "count": 1,
           "consume_items": false,
-          "id": "38ED03F29127A33F"
+          "id": "38ED03F29127A33F",
+          "match": {
+            "tag": "create_skyweave:flight_equipment"
+          }
         }
       ],
       "rewards": [

@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [],
+  "remove": [
+    "parachutist:parachute",
+    "parachutist:white_parachute",
+    "parachutist:orange_parachute",
+    "parachutist:magenta_parachute",
+    "parachutist:light_blue_parachute",
+    "parachutist:yellow_parachute",
+    "parachutist:lime_parachute",
+    "parachutist:pink_parachute",
+    "parachutist:gray_parachute",
+    "parachutist:light_gray_parachute",
+    "parachutist:cyan_parachute",
+    "parachutist:purple_parachute",
+    "parachutist:blue_parachute",
+    "parachutist:brown_parachute",
+    "parachutist:green_parachute",
+    "parachutist:red_parachute",
+    "parachutist:black_parachute"
+  ]
+}

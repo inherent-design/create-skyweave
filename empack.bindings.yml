@@ -410,6 +410,10 @@ bindings:
             server: unsupported
           layer: client
 policies:
+  defaultconfigs/parachutist-server.toml: managed
+  config/skyweave/data-packs/canopy-assembly-icons.zip: managed
+  config/skyweave/data-packs/parachutist-red-bull-removal.zip: managed
+  config/skyweave/data-packs/parachutist-equipment.zip: managed
   defaultconfigs/chalk-server.toml: managed
   config/offgrid/common.toml: managed
   config/snowrealmagic-common.yaml: managed
@@ -663,7 +667,6 @@ policies:
   config/questlog/quests/workshop/rotation_recovery.json: managed
   config/questlog/quests/workshop/wheel.json: managed
   config/railways-untold/config.toml: managed
-  config/reliable_gliders.json: managed
   config/remi/remi.json: seed
   config/ritchiesprojectilelib-server.toml: managed
   config/sable-client.toml: seed

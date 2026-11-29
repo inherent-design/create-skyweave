@@ -146,6 +146,9 @@ dependencies:
     digests:
       sha1: 20f3b426c334d69fbc40a1da77bd99fffa86da21
       sha512: 3101b106371c5f349f6e78781677ba0329ba9bcd6a397a3c2de6376526e365bf17aad2b5a877a4e40fce0b0853b7ef9f804558ef35cd7d3b29a79cf8e277ac8b
+  chalk-mod:
+    pin: KaChwzyu
+    source: modrinth:chalk-mod
   chat-heads:
     source: modrinth:chat-heads
     pin: ZPylso9i
@@ -429,6 +432,16 @@ dependencies:
     side: client
     source: modrinth:QaOcZcLU
     pin: Fglj63ER
+  flightspeed:
+    side: client
+    type: mod
+    source:
+      kind: url
+      downloads:
+      - https://cdn.modrinth.com/data/E86423bk/versions/TMwZ8yFg/flyspeed-1.0.3.jar
+    digests:
+      sha256: d9e3e195dde6dc73b7a82a2f0aeb9b8d659293dda45b35efc4164246bc7b2258
+      sha512: 4057fbff4e7e634d0e515505b69e3177084a168b29bbe946993d4a2e635733e02bc885acba866a9783568cf92f20fd74c5627d59a9bcaa422b1bafe8a2e0a86b
   forgified-fabric-api:
     source: modrinth:Aqlf1Shp
     pin: C4eskNuR
@@ -566,6 +579,10 @@ dependencies:
     side: client
     source: modrinth:YL57xq9U
     pin: KduFYu4t
+  irissearch:
+    pin: CSSRafns
+    side: client
+    source: modrinth:irissearch
   jade:
     source: modrinth:nvQzSEkH
     pin: eYz2YBGT
@@ -727,6 +744,9 @@ dependencies:
     environment:
       client: required
       server: unsupported
+  offgrid:
+    pin: LwHREOwC
+    source: modrinth:offgrid
   omnidirectional-movement:
     side: client
     pin: BnnlX11f
@@ -748,6 +768,16 @@ dependencies:
     environment:
       client: required
       server: required
+  parachutist:
+    source:
+      kind: url
+      downloads:
+      - https://edge.forgecdn.net/files/9365/528/parachutist-neoforge-1.21.1-1.1.0.jar
+    digests:
+      sha256: 3b47787eb97cff3b5f3ef92592ff55c19c8fea4af893091a110c5234f4c01cdb
+      sha512: 08f11eb13b5ea677132c3a727c19982e091326fd206ab721c5de40df815b82bf5fc48e8a20778fd699b408cb1081a621367a9186050f138f6763d6ee49789b1e
+    type: mod
+    side: both
   photon-shader:
     pin: BnGklH5y
     side: client
@@ -886,9 +916,6 @@ dependencies:
     pin: XQQ84u5q
     side: client
     source: modrinth:N9WucjHL
-  reliable-gliders:
-    source: modrinth:reliable-gliders
-    pin: rW61WzQF
   respackopts:
     source: modrinth:TiF5QWZY
     pin: zVaOQTh5
@@ -949,10 +976,12 @@ dependencies:
     source: modrinth:sky-villages
   skyweave-compat:
     source:
-      kind: local
-      path: .local-artifacts/skyweave-compat-0.45.1-flashback-dh-dev.1-2700426278458d93.jar
+      kind: url
+      downloads:
+      - https://github.com/mannie-exe/skyweave-compat/releases/download/v0.46.0/skyweave-compat-0.46.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: 2700426278458d93d6faca86b40028839b90ac5eac530cbc1fefabc8b1d2cbe2
+      sha256: 1a1236cc9fcfa7d2c774cc492c584dfd60ef1bc6b9b15abaf4b95301f9ecb922
+      sha512: bbfea7ef4c77578d2d9773f0468d2728c9a2bfa954228877ec1604ce2b70c2e5868b743fe5d670b7517ebf6347c0c0d7a93943b473263ad14832ede4098d88eb
     type: mod
     side: both
   snow-real-magic:

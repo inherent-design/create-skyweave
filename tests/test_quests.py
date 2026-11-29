@@ -1,5 +1,6 @@
 """Source-level invariants for FTB generation; native decoding is a separate check."""
 from copy import deepcopy
+import json
 from pathlib import Path
 import sys
 import tempfile
@@ -15,6 +16,23 @@ class QuestCompilerTests(unittest.TestCase):
     def setUp(self):
         self.documents = read_sources(ROOT / "tests/fixtures/quests")
         self.chapter = self.documents['quests/chapters/workshop.json']
+
+    def test_flight_replacement_preserves_existing_progress_ids_and_reward(self):
+        docs = read_sources(ROOT)
+        quest = next(q for q in docs['quests/chapters/crossings.json']['quests'] if q['key'] == 'glider')
+        self.assertEqual(quest['id'], '1FC99B6CCF4C5F0A')
+        self.assertEqual(quest['tasks'][0]['id'], '38ED03F29127A33F')
+        self.assertEqual(quest['tasks'][0]['match'], {'tag': 'create_skyweave:flight_equipment'})
+        self.assertFalse(quest['tasks'][0]['consume_items'])
+        self.assertEqual(quest['rewards'][0]['id'], '0BEEC050F3AC9AC9')
+        self.assertEqual(quest['rewards'][0]['item'], {'id': 'minecraft:bread', 'count': 1})
+        tag = json.loads((ROOT / 'resource-patches/data/create_skyweave/tags/item/flight_equipment.json').read_text())
+        ids = {entry['id'] for entry in tag['values']}
+        self.assertEqual(len(ids), 18)
+        self.assertIn('skyweave_compat:canopy_upgrade', ids)
+        wingsuits = ids - {'skyweave_compat:canopy_upgrade'}
+        self.assertEqual(len(wingsuits), 17)
+        self.assertTrue(all(item.startswith('parachutist:') and item.endswith('wingsuit') for item in wingsuits))
 
     def test_capability_book_covers_frozen_legacy_subjects_without_duplicate_authority(self):
         docs = read_sources(ROOT)

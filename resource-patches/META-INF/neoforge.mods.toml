@@ -13,13 +13,13 @@ description='''Resource repairs and journal presentation for Create: Skyweave.''
 [[dependencies.skyweave_resource_patches]]
 modId="skyweave_compat"
 type="required"
-versionRange="[0.42.0,)"
+versionRange="[0.46.0,)"
 ordering="AFTER"
 side="BOTH"
 [[dependencies.skyweave_resource_patches]]
-modId="reliable_gliders"
+modId="parachutist"
 type="optional"
-versionRange="[2.1.0,)"
+versionRange="[1.1.0]"
 ordering="AFTER"
 side="BOTH"
 [[dependencies.skyweave_resource_patches]]

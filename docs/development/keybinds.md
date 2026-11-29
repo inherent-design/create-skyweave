@@ -16,6 +16,8 @@ The independent IPN text-input protection work owns reproduction and its optiona
 
 ## Interaction index
 
+The retained registration capture predates Parachutist and still lists Reliable Gliders. Keep it as historical evidence, not the current provider inventory or proof of the new equipment's interactions. The authored canopy/Accessories defaults below follow the selected equipment policy; existing player seeds require their own conflict check.
+
 Offgrid adds no keybinding; placement follows native Use and hit geometry. Chalk also adds no registered global mapping: ordinary Use draws, Sneak+Use opens symbol selection, and its box has an item-local selection screen. These two additions do not resolve CNM's separate Left Alt collision; CNM is not selected. Native drawing and save/reopen checks do not qualify every competing Use owner or focused screen.
 
 The table records cross-mod context and known constraints. Exact IDs, alternative/unassigned keys, constructor defaults, and loaded IPN chord settings are in the generated inventory. Native item/block interactions reuse the ordinary Attack/Use/Sneak controls; this table groups their contracts instead of attempting a separate binding for every block.
@@ -29,7 +31,7 @@ The table records cross-mod context and known constraints. Exact IDs, alternativ
 | Omnidirectional Movement / Better Third Person | Existing directional and sprint inputs; camera motion | No separate traversal action keys in the native capture. Inspect movement/camera ownership when adding movement features. |
 | Skybound base hook | Use to fire/retract, Jump to detach, Crouch plus Forward/Back to climb/lower | Main/offhand hook and active controller required. Unassigned hook mappings fall back to the player's current actions. Airborne input is redirected while grappling. |
 | Skybound upgrades | Attack fallback for ender launch and rocket; Crouch fallback for motor/swing controls | Upgrade-specific. Offhand upgraded hook plus main-hand weapon can have competing Attack consumers; the base-hook check does not qualify these combinations. Separate native bindings are available, but setting them unassigned restores fallback rather than disabling an ability. |
-| Reliable Gliders / Better Climbing | Native item use, movement, jump, crouch; see unassigned glider mapping | Airborne, held/equipped and collision conditions matter. These are not interchangeable with the grappling controller. |
+| Parachutist / Better Climbing | H deploys the eligible rig/backpack canopy; native wingsuit movement, jump, and crouch | Accessories uses authored Y. Sneak+Use canopy deployment is disabled; roll controls remain native. Existing seeded bindings and custom chords need their actual context checked. These are not interchangeable with the grappling controller. |
 | Punchy inspection | I; legacy resource shortcuts explicitly unassigned | Retain general inspection and deliberate opt-in bindings. Unique clip access/persistence remains a review point. |
 | Moves camera | U orbit, Mod+U custom camera, Shift+U editor | Qualified optional Compat admission preserves native contexts and modified/plain priority. Give one camera ownership per shot; camera-controller handoff remains separate. |
 | Moves emotes | J menu; four direct emotes unassigned | Menu access remains. Inspect resource registration, reset/reload and custom-store persistence; no new modifier bank before repair. |

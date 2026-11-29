@@ -35,9 +35,9 @@
 	"quest.0A58C07508240112.quest_desc": ["Earn Aeronautics’ For Every Action advancement. Test the actual drive under the airframe’s load before planning range from an unloaded demonstration."]
 	"quest.0A58C07508240112.quest_subtitle": "Action"
 	"quest.0A58C07508240112.title": "Put thrust to work"
-	"quest.0C26AEA192EB821C.quest_desc": ["Obtain phantom membranes through an available route. Compare mob drops, loot and processing in EMI or the Atlas rather than assuming Nether access.", "Keep enough material for repair or replacement before making a long crossing."]
+	"quest.0C26AEA192EB821C.quest_desc": ["Phantom membranes repair Elytra; they are not a wingsuit or Canopy Assembly ingredient.", "Compare mob drops, loot and processing in EMI or the Atlas rather than assuming Nether access."]
 	"quest.0C26AEA192EB821C.quest_subtitle": "Equipment"
-	"quest.0C26AEA192EB821C.title": "Materials for a glider"
+	"quest.0C26AEA192EB821C.title": "Elytra repair supplies"
 	"quest.0E12F01C1715558A.quest_desc": ["Use Exposure’s camera and earn its native photography advancement. Carry the required film and record a place, machine or encounter worth revisiting."]
 	"quest.0E12F01C1715558A.quest_subtitle": "Action"
 	"quest.0E12F01C1715558A.title": "Record a journey"
@@ -80,9 +80,9 @@
 	"quest.1D50319BD90477AA.quest_desc": ["Prepare an induction rotor and inspect the rest of its generator setup. This task detects the rotor; it does not verify a complete generator or usable output."]
 	"quest.1D50319BD90477AA.quest_subtitle": "Equipment"
 	"quest.1D50319BD90477AA.title": "Electrical generation equipment"
-	"quest.1FC99B6CCF4C5F0A.quest_desc": ["Obtain a glider and test it above safe ground. Losing height is not a return route: plan your landing and a way back up.", "This task checks the glider; it does not detect a successful crossing."]
+	"quest.1FC99B6CCF4C5F0A.quest_desc": ["Choose a Body-slot wingsuit, a wingsuit with an attached canopy, or a canopy upgrade for a worn Traveler’s Backpack. A canopy gives controlled descent; it does not gain height.", "Craft a Dyeable Canopy Assembly from wool, chains, leather and rope couplings. Craft it with a wingsuit or a blank backpack upgrade. Dye the assembly before combining; rig dyeing changes the suit only. Recover the canopy by crafting the rig or removed upgrade alone.", "Deploy or retract with H, or your rebound parachute key. Sneak + Use does not deploy a canopy. Ordinary canopy interactions remain available; wing flight blocks ordinary Use. Wingsuits wear during flight and have no added safe-landing protection.", "Test over safe ground and plan your landing and return. This task checks equipment ownership, not an equipped upgrade, successful flight, landing or crossing."]
 	"quest.1FC99B6CCF4C5F0A.quest_subtitle": "Equipment"
-	"quest.1FC99B6CCF4C5F0A.title": "A controlled descent"
+	"quest.1FC99B6CCF4C5F0A.title": "Prepare for a crossing"
 	"quest.208E21E4A34B7AE3.quest_desc": ["IPN can transfer groups of items and apply equipment profiles. Inspect the current modifiers and profile controls before moving valuable gear; a profile is a deliberate loadout choice, not a quest reward.", "This is optional client help. Check Controls and the mod settings for your current bindings; the server cannot verify these gestures."]
 	"quest.208E21E4A34B7AE3.quest_subtitle": "Reference"
 	"quest.208E21E4A34B7AE3.title": "Bulk transfers and profiles"
@@ -304,7 +304,7 @@
 	"task.3824B39EF5E7295A.title": "Mechanical mixer"
 	"task.384A73F3A96E2111.title": "Millstone"
 	"task.38BB1BB4A26E1F77.title": "Stirling engine"
-	"task.38ED03F29127A33F.title": "Glider"
+	"task.38ED03F29127A33F.title": "Wingsuit or canopy upgrade"
 	"task.397DB5A3CD1F9788.title": "Read and try the feature"
 	"task.3B71F5950567F5A7.title": "Read and try the feature"
 	"task.3BCEB7122C950E42.title": "Redstone converter"

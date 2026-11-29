@@ -4,7 +4,7 @@
 	filename: "crossings"
 	group: ""
 	icon: {
-		id: "reliable_gliders:glider"
+		id: "parachutist:parachute"
 	}
 	id: "24AA4E54704DA807"
 	images: [ ]
@@ -28,7 +28,7 @@
 		}
 		{
 			icon: {
-				id: "reliable_gliders:glider"
+				id: "parachutist:parachute"
 			}
 			id: "1FC99B6CCF4C5F0A"
 			rewards: [{
@@ -45,7 +45,8 @@
 			tasks: [{
 				consume_items: false
 				id: "38ED03F29127A33F"
-				item: { count: 1, id: "reliable_gliders:glider" }
+				item: { components: { "minecraft:custom_data": { "skyweave_compat:quest_items": { schema: 1, tag: "create_skyweave:flight_equipment" } } }, count: 1, id: "minecraft:paper" }
+				match_components: "strict"
 				type: "item"
 			}]
 			x: 3.0d

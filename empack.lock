@@ -167,6 +167,7 @@ coverage:
   omnidirectional-movement: complete
   outline-effects: unknown
   owo-lib: complete
+  parachutist: unknown
   photon-shader: complete
   pick-up-notifier: complete
   ping-wheel: complete
@@ -191,7 +192,6 @@ coverage:
   refined-torches: complete
   reform: unknown
   reliable-emi: complete
-  reliable-gliders: complete
   resourceful-lib: complete
   respackopts: complete
   rpl: complete
@@ -9058,6 +9058,42 @@ dependencies:
       provider: modrinth
       selector: ccKDOlHs
     title: oωo (owo-lib)
+  parachutist:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - https://edge.forgecdn.net/files/9365/528/parachutist-neoforge-1.21.1-1.1.0.jar
+        kind: url
+      expected:
+        accepted-observation: null
+        digests:
+          sha256: 3b47787eb97cff3b5f3ef92592ff55c19c8fea4af893091a110c5234f4c01cdb
+          sha512: >-
+            08f11eb13b5ea677132c3a727c19982e091326fd206ab721c5de40df815b82bf5fc48e8a20778fd699b408cb1081a621367a9186050f138f6763d6ee49789b1e
+        size: null
+      placements:
+      - destination: mods/parachutist-neoforge-1.21.1-1.1.0.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha256: 3b47787eb97cff3b5f3ef92592ff55c19c8fea4af893091a110c5234f4c01cdb
+          sha512: >-
+            08f11eb13b5ea677132c3a727c19982e091326fd206ab721c5de40df815b82bf5fc48e8a20778fd699b408cb1081a621367a9186050f138f6763d6ee49789b1e
+        location: null
+        source: url-file
+      slot: primary
+    identity:
+      key: parachutist
+      kind: url
+    incompatibilities: []
+    selection: null
+    source-selector: null
+    title: parachutist
   photon-shader:
     content: shader-pack
     files:
@@ -10285,61 +10321,6 @@ dependencies:
       provider: modrinth
       selector: N9WucjHL
     title: Reliable EMI (REMI)
-  reliable-gliders:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/pVIWsXir/versions/rW61WzQF/reliable_gliders-2.1.0%2B1.21.1-neoforge.jar
-        kind: provider
-        pin:
-          project:
-            project: pVIWsXir
-            provider: modrinth
-          selection:
-            id: rW61WzQF
-            provider: modrinth
-        slot: reliable_gliders-2.1.0+1.21.1-neoforge.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 1e336e098fcc5f770c84cf02c52724563179b02f
-          sha512: >-
-            e54cac8869b2aa48c32e3b7f0d73e75ae315371ad87a9dd61eaef5efd6c5c19a45bd13d569541837171c77faa23e9309a7dd1c6c4eb06a8ef6e27b853cf6a2e0
-        size: 61751
-      placements:
-      - destination: mods/reliable_gliders-2.1.0+1.21.1-neoforge.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 1e336e098fcc5f770c84cf02c52724563179b02f
-          sha512: >-
-            e54cac8869b2aa48c32e3b7f0d73e75ae315371ad87a9dd61eaef5efd6c5c19a45bd13d569541837171c77faa23e9309a7dd1c6c4eb06a8ef6e27b853cf6a2e0
-        location: pVIWsXir
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: pVIWsXir
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: pVIWsXir
-        provider: modrinth
-      selection:
-        id: rW61WzQF
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: reliable-gliders
-    title: Reliable Gliders
   resourceful-lib:
     content: mod
     files:
@@ -11111,14 +11092,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/mannie-exe/skyweave-compat/releases/download/v0.45.0/skyweave-compat-0.45.0-mc1.21.1-neoforge.jar
+          https://github.com/mannie-exe/skyweave-compat/releases/download/v0.46.0/skyweave-compat-0.46.0-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 95de216baa0217b24b5511be25ade2f2bea8d3314125c8380541f570677624ff
+          sha256: 1a1236cc9fcfa7d2c774cc492c584dfd60ef1bc6b9b15abaf4b95301f9ecb922
           sha512: >-
-            6e43f1fa8ebe87e9d340e05187c353d9766d17b98b591a2c1e33a69cfed909e4fc0904fd32ec8516dea3a6ea812e107d4450c948b6e196e77b212f8d91577999
+            bbfea7ef4c77578d2d9773f0468d2728c9a2bfa954228877ec1604ce2b70c2e5868b743fe5d670b7517ebf6347c0c0d7a93943b473263ad14832ede4098d88eb
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11129,9 +11110,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 95de216baa0217b24b5511be25ade2f2bea8d3314125c8380541f570677624ff
+          sha256: 1a1236cc9fcfa7d2c774cc492c584dfd60ef1bc6b9b15abaf4b95301f9ecb922
           sha512: >-
-            6e43f1fa8ebe87e9d340e05187c353d9766d17b98b591a2c1e33a69cfed909e4fc0904fd32ec8516dea3a6ea812e107d4450c948b6e196e77b212f8d91577999
+            bbfea7ef4c77578d2d9773f0468d2728c9a2bfa954228877ec1604ce2b70c2e5868b743fe5d670b7517ebf6347c0c0d7a93943b473263ad14832ede4098d88eb
         location: null
         source: url-file
       slot: primary
@@ -12681,7 +12662,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 7929b12e09e44bd7b620dd9b00a0508ac326bf565e1638e563d72057510a1c76
+intent-revision: 3c7b114ed5f09a61230371063ab5c0e7de0a49c8cec7ad57b8295152ddea9fe2
 java-policy:
   historical-minimum: 21
   id: empack-java-1

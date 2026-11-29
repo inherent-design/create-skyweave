@@ -8,5 +8,8 @@
   "questlog.objective.in_progress_singular": "Incomplete",
   "questlog.no_quests": "No entries",
   "questlog.info.objectives": "Conditions",
-  "questlog.info.details": "Conditions"
+  "questlog.info.details": "Conditions",
+  "create_skyweave.journal.travel.glider.title": "Prepare for a crossing",
+  "create_skyweave.journal.travel.glider.description": "Choose a Body-slot wingsuit, a wingsuit with an attached canopy, or a canopy upgrade for a worn Traveler’s Backpack. A canopy gives controlled descent; it does not gain height.\n\nCraft a Dyeable Canopy Assembly from wool, chains, leather and rope couplings. Craft it with a wingsuit or a blank backpack upgrade. Dye the assembly before combining; rig dyeing changes the suit only. Recover the canopy by crafting the rig or removed upgrade alone.\n\nDeploy or retract with H, or your rebound parachute key. Sneak + Use does not deploy a canopy. Ordinary canopy interactions remain available; wing flight blocks ordinary Use. Wingsuits wear during flight and have no added safe-landing protection.\n\nTest over safe ground and plan your landing and return. This task checks equipment ownership, not an equipped upgrade, successful flight, landing or crossing.",
+  "create_skyweave.journal.travel.glider.objective.0": "Wingsuit or canopy upgrade"
 }

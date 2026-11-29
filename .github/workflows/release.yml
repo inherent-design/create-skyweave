@@ -60,6 +60,7 @@ jobs:
           echo "$RUNNER_TEMP/skyweave-python/bin" >> "$GITHUB_PATH"
       - name: Build maintained resources
         run: |
+          python3 scripts/build-parachutist-policies.py
           python3 scripts/build-resource-patches.py --release-tag "$GITHUB_REF_NAME"
           python3 tools/shader-lab/build.py
           python3 scripts/build-animation-packs.py

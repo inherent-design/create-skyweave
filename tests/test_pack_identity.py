@@ -52,6 +52,14 @@ class PackIdentityTests(unittest.TestCase):
                 build(Path('/unused'), self.report(), 'v0.17.0')
             run.assert_not_called()
 
+    def test_conditional_equipment_resources_are_generated_before_export(self):
+        with patch('pack_build.subprocess.run') as run, patch('pack_build.verify_export', return_value={}):
+            build(Path('/fixture'), self.report())
+        commands = [call.args[0] for call in run.call_args_list]
+        policy = next(i for i, command in enumerate(commands) if command[-1].endswith('/build-parachutist-policies.py'))
+        export = next(i for i, command in enumerate(commands) if command[:2] == ['empack', 'build'])
+        self.assertLess(policy, export)
+
     def test_spaced_hyphen_display_fallback_keeps_portable_published_names(self):
         source = Path(__file__).resolve().parents[1] / '.github/scripts/empack-ci.py'
         spec = importlib.util.spec_from_file_location('skyweave_release_ci', source)

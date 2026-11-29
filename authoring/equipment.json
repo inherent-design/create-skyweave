@@ -192,7 +192,6 @@
         },
         {
           "namespaces": [
-            "reliable_gliders",
             "grapplemod"
           ]
         },
@@ -213,6 +212,18 @@
             "dev.ryanhcode.offroad.content.items.",
             "com.simibubi.create.content.contraptions.mounted.",
             "com.simibubi.create.content.contraptions.minecart.MinecartCouplingItem"
+          ]
+        },
+        {
+          "types": [
+            "com.diggydwarff.parachutist.WingsuitItem"
+          ]
+        },
+        {
+          "ids": [
+            "parachutist:handheld_altimeter",
+            "parachutist:parachutist_goggles",
+            "skyweave_compat:canopy_upgrade"
           ]
         }
       ]

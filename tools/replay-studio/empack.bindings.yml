@@ -1,5 +1,14 @@
 schema: 1
 bindings:
+  flightspeed:
+    placement:
+      files:
+        content:
+        - destination: mods/flyspeed-1.0.3.jar
+          environment:
+            client: required
+            server: unsupported
+          layer: client
   keybind-atlas:
     placement:
       files:
@@ -372,7 +381,22 @@ bindings:
             client: required
             server: required
           layer: common
+  irissearch:
+    placement:
+      files:
+        IrisSearch-1.8.4-neoforge.jar:
+        - destination: mods/IrisSearch-1.8.4-neoforge.jar
+          environment:
+            client: required
+            server: unsupported
+          layer: client
 policies:
+  defaultconfigs/parachutist-server.toml: managed
+  config/skyweave/data-packs/canopy-assembly-icons.zip: managed
+  config/skyweave/data-packs/parachutist-red-bull-removal.zip: managed
+  config/skyweave/data-packs/parachutist-equipment.zip: managed
+  defaultconfigs/chalk-server.toml: managed
+  config/offgrid/common.toml: managed
   config/snowrealmagic-common.yaml: managed
   config/snowundertrees-common.toml: managed
   config/simple_snowy_fix_common.json: managed
@@ -612,7 +636,6 @@ policies:
   config/questlog/quests/workshop/rotation_recovery.json: managed
   config/questlog/quests/workshop/wheel.json: managed
   config/railways-untold/config.toml: managed
-  config/reliable_gliders.json: managed
   config/remi/remi.json: seed
   config/ritchiesprojectilelib-server.toml: managed
   config/sable-client.toml: seed

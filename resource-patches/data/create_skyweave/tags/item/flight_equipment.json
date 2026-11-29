@@ -1,0 +1,77 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "parachutist:black_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:blue_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:brown_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:cyan_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:gray_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:green_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:light_blue_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:light_gray_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:lime_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:magenta_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:orange_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:pink_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:purple_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:red_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:white_wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:wingsuit",
+      "required": false
+    },
+    {
+      "id": "parachutist:yellow_wingsuit",
+      "required": false
+    },
+    {
+      "id": "skyweave_compat:canopy_upgrade",
+      "required": false
+    }
+  ]
+}

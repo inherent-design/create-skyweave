@@ -131,7 +131,7 @@ key_iris.keybind.wireframe:key.keyboard.unknown
 key_simulated.keyinfo.rotate_mode:key.keyboard.period
 key_simulated.keyinfo.scroll_up:key.keyboard.unknown
 key_simulated.keyinfo.scroll_down:key.keyboard.unknown
-key_accessories.key.open_accessories_screen:key.keyboard.h
+key_accessories.key.open_accessories_screen:key.keyboard.y
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
 key_key.effortlessbuilding.open_radial_menu:key.keyboard.left.alt
@@ -318,7 +318,6 @@ key_key.punchy_moves.emote.cool_emote:key.keyboard.unknown
 key_key.punchy_moves.emote.hello:key.keyboard.unknown
 key_key.punchy_moves.emote.hello_b:key.keyboard.unknown
 key_key.punchy_moves.emote.shuuba_dance:key.keyboard.unknown
-key_key.reliable_gliders.deploy:key.keyboard.unknown
 key_key.rocket.desc:key.keyboard.unknown
 key_key.skyweave_compat.wayfinder:key.keyboard.f12
 key_key.slow.desc:key.keyboard.unknown

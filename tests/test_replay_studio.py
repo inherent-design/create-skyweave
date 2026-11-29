@@ -51,6 +51,23 @@ def snapshot(data):
 
 
 class ReplayStudioTests(unittest.TestCase):
+    def test_provider_files_do_not_become_duplicate_authored_inputs(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            entries = {'overrides/client/mods/remote.jar': b'provider-owned',
+                       'overrides/common/mods/resource-patches.jar': b'authored resources',
+                       'overrides/client/config/preference.json': b'{}',
+                       'templates/client/instance.cfg.template': b'launcher',
+                       'overrides/client/.DS_Store': b'not a pack input'}
+            for name, payload in entries.items():
+                path = root / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(payload)
+            files = STUDIO.projection_sources(root, {'overrides/client/mods/remote.jar'})
+            self.assertEqual({name: path.read_bytes() for name, path in files.items()}, {
+                name: payload for name, payload in entries.items()
+                if name not in ('overrides/client/mods/remote.jar', 'overrides/client/.DS_Store')})
+
     def test_declared_fabric_aliases_require_connector_and_survive_nesting(self):
         api = archive_bytes({'META-INF/neoforge.mods.toml': b'[[mods]]\nmodId="fabric_api"\nprovides=["fabric", "fabric-api"]\n'}, STAMP)
         self.assertEqual(STUDIO.native_metadata(api)[0], {'fabric_api'})

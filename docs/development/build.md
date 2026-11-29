@@ -60,6 +60,7 @@ After editing dependency intent, synchronize and materialize the selected files,
 
 ```sh
 python3 tools/shader-lab/build.py
+python3 scripts/build-parachutist-policies.py
 python3 -m unittest discover -s tests -v
 python3 scripts/generate-quests.py --check
 python3 scripts/audit-changes.py

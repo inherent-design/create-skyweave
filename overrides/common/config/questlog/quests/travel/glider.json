@@ -7,13 +7,13 @@
   "chapter": "questlog:travel",
   "sort_order": 10,
   "icon": {
-    "item": "reliable_gliders:glider"
+    "item": "parachutist:parachute"
   },
   "requirements": [],
   "objectives": [
     {
       "type": "questlog:item_obtain",
-      "item": "reliable_gliders:glider",
+      "item": "#create_skyweave:flight_equipment",
       "required_amount": 1,
       "name": "create_skyweave.journal.travel.glider.objective.0",
       "translatable": true

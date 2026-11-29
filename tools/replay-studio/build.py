@@ -93,6 +93,15 @@ def verify_snapshot(path, version, resource):
             raise ValueError('Replay Studio Resource Patches payload differs from its parent')
 
 
+def projection_sources(root, dependency_paths):
+    """Leave provider placements to empack; project only authored inputs."""
+    return {path.relative_to(root).as_posix(): path
+            for folder in ('overrides', 'templates')
+            for path in sorted((root / folder).rglob('*'))
+            if path.is_file() and path.name != '.DS_Store'
+            and path.relative_to(root).as_posix() not in dependency_paths}
+
+
 def prepare(check=False, release_tag=None):
     import yaml
 
@@ -168,18 +177,18 @@ def prepare(check=False, release_tag=None):
         k: deepcopy(v) for k, v in bindings['bindings'].items() if k in selected}, 'policies': policies}
     generated = {'empack.yml': yaml.safe_dump(recipe, sort_keys=False, allow_unicode=True),
                  'empack.bindings.yml': yaml.safe_dump(authored_bindings, sort_keys=False, allow_unicode=True)}
+    dependency_paths = {f'overrides/{p["layer"]}/{p["destination"]}'
+                        for entry in lock['dependencies'].values() for file in entry['files']
+                        for p in file['placements']}
     files = {}
-    for layer in ('common', 'client'):
-        for source in sorted((ROOT / 'overrides' / layer).rglob('*')):
-            if not source.is_file() or source.name == '.DS_Store':
-                continue
-            relative = source.relative_to(ROOT / 'overrides' / layer).as_posix()
+    for path, source in projection_sources(ROOT, dependency_paths).items():
+        if path.startswith(('overrides/common/', 'overrides/client/')):
+            relative = path.split('/', 2)[2]
             if relative in omitted or relative.startswith('config/bluemap/'):
                 continue
-            files[f'overrides/{layer}/{relative}'] = source.read_bytes()
-    for source in sorted((ROOT / 'templates/client').rglob('*')):
-        if source.is_file() and source.name != '.DS_Store':
-            files[source.relative_to(ROOT).as_posix()] = source.read_bytes()
+            files[path] = source.read_bytes()
+        elif path.startswith('templates/client/'):
+            files[path] = source.read_bytes()
     template = 'templates/client/instance.cfg.template'
     files[template] = files[template].decode().replace('name=Create: Skyweave', 'name=Create: Skyweave Replay Studio').encode()
     sodium_path = 'overrides/common/config/sodium-options.json'
@@ -216,8 +225,7 @@ def prepare(check=False, release_tag=None):
         else:
             (STUDIO / name).write_text(text)
     expected = set(files)
-    existing = {p.relative_to(STUDIO).as_posix() for folder in ('overrides', 'templates')
-                for p in (STUDIO / folder).rglob('*') if p.is_file()}
+    existing = set(projection_sources(STUDIO, dependency_paths))
     if check and existing != expected:
         raise ValueError(f'Derived file list changed: {sorted(existing ^ expected)}')
     if not check:

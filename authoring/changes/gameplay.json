@@ -176,27 +176,6 @@
     },
     {
       "paths": [
-        "overrides/common/config/reliable_gliders.json"
-      ],
-      "review": "reviewed",
-      "reason": "Preserve survival flight tuning and updraft availability in all dimensions; prevent glider deployment during creative building and review.",
-      "reference": "docs/development/progression.md",
-      "family": "pack-rules"
-    },
-    {
-      "paths": [
-        "resource-patches/data/create_skyweave/curios/slots/glider.json",
-        "resource-patches/data/create_skyweave/curios/entities/player_glider.json",
-        "resource-patches/data/curios/tags/item/glider.json",
-        "resource-patches/data/curios/tags/item/back.json"
-      ],
-      "review": "reviewed",
-      "reason": "Give players one dedicated glider slot and move Reliable Gliders out of the back tag without replacing other back equipment. Preserve native Curios drop policy and existing flight/item-use behavior; backpack coexistence uses independent slots.",
-      "reference": "docs/development/equipment.md",
-      "family": "pack-rules"
-    },
-    {
-      "paths": [
         "overrides/common/config/transition.json"
       ],
       "review": "inherited",
@@ -482,6 +461,27 @@
       "review": "reviewed",
       "reason": "Keep native Satiated Shield enabled with its current nine common settings for gameplay review; these are managed pack combat policy, not player preferences. Other Cookery effects remain native.",
       "reference": "docs/development/culinary.md",
+      "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "overrides/common/defaultconfigs/parachutist-server.toml"
+      ],
+      "review": "reviewed",
+      "reason": "Open eligible canopies immediately through native deploymentTicks=0. Other native flight, durability, cooldown, collision, and fall rules remain unchanged; this template initializes new world server configs.",
+      "reference": "docs/development/equipment.md#parachutist-wingsuits-and-canopies",
+      "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "overrides/common/config/skyweave/data-packs/parachutist-equipment.zip",
+        "overrides/common/config/skyweave/data-packs/parachutist-red-bull-removal.zip",
+        "overrides/client/config/skyweave/data-packs/canopy-assembly-icons.zip",
+        "resource-patches/data/create_skyweave/tags/item/flight_equipment.json"
+      ],
+      "review": "reviewed",
+      "reason": "Build the three exact Compat 0.46.0-admitted bundles through build-parachutist-policies.py: conditional assembly/equipment recipes and native Back eligibility, separate Red Bull removal, and client-only white/dyed assembly icons. Explicit feature false restores upstream admission; no unconditional duplicate data overrides. The optional-entry flight-equipment tag supplies the shared acquisition target covering seventeen wingsuit variants and the backpack canopy module without changing quest progress IDs or rewards.",
+      "reference": "docs/development/equipment.md#parachutist-wingsuits-and-canopies",
       "family": "pack-rules"
     }
   ]

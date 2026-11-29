@@ -83,7 +83,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Punchy! | 3.2b | [Exact version](https://modrinth.com/mod/punchy-fpa/version/aVZEe0j8) |
 | Punchy! Moves | 1.0.9b | [Exact version](https://modrinth.com/mod/punchymoves/version/8dHgPPh6) |
 | re:form | 0.4.0 | [Published settings library](https://github.com/mannie-exe/reform/releases/tag/v0.4.0) |
-| Skyweave: Compatibility Patches | 0.44.0 | [Published release](https://github.com/mannie-exe/skyweave-compat/releases/tag/v0.44.0) |
+| Skyweave: Compatibility Patches | 0.46.0 | [Published release](https://github.com/mannie-exe/skyweave-compat/releases/tag/v0.46.0) |
 | Create Accessories Compat | 1.0 | [Exact version](https://modrinth.com/mod/create-accessories-compat/version/2r7hvkCQ) |
 | Create Aeronautics | 1.3.3+mc1.21.1 | [Exact version](https://modrinth.com/mod/create-aeronautics/version/demX2roU) |
 | Create Aeronautics: Transmission & Linkage | 0.2.9 | [Exact version](https://modrinth.com/mod/create-aeronautics-transmission-linkage/version/WoUjC6d4) |
@@ -201,7 +201,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Redden's Stone Lanterns | 1.0.4 | [Exact version](https://modrinth.com/mod/reddens-stone-lanterns/version/uehlsDrT) |
 | Redstone Tweaks | 2.4.5 | [Exact version](https://modrinth.com/resourcepack/redstone-tweaks/version/acYT0fGm) |
 | Reliable EMI (REMI) | 4.9.0-1.21.1-neoforge | [Exact version](https://modrinth.com/mod/reliable-emi/version/XQQ84u5q) |
-| Reliable Gliders | 2.1.0+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/reliable-gliders/version/rW61WzQF) |
+| Parachutist | 1.1.0 | [Exact artifact](https://edge.forgecdn.net/files/9365/528/parachutist-neoforge-1.21.1-1.1.0.jar) |
 | Resourceful Lib | 3.0.12 | [Exact version](https://modrinth.com/mod/resourceful-lib/version/x99nCLTm) |
 | Ritchie's Projectile Library | 2.1.2 | [Exact version](https://modrinth.com/mod/rpl/version/hZ6B2Z0x) |
 | Sable | 2.0.6+mc1.21.1 | [Exact version](https://modrinth.com/mod/sable/version/fg9dTRz9) |
