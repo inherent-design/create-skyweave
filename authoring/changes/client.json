@@ -193,7 +193,7 @@
         "overrides/client/config/subtle_effects/items.toml"
       ],
       "review": "reviewed",
-      "reason": "Retain existing visual preferences in the five current native Subtle Effects configs; no obsolete biomes file. Keep reviewed splash/container opt-outs, remove duplicate culling entries/absent-mod IDs, and retain native waterfall distance culling. Other retained values remain inherited preferences; full-stack visuals are not yet qualified.",
+      "reason": "Seed heartbeat repeats at 10 seconds (5 at critical health) and hunger growling at 30 seconds using native validated limits; retain activation thresholds and volume. Keep existing visual preferences, splash/container opt-outs and native waterfall distance culling in the five current configs, without obsolete biome files, duplicate culling entries or absent-mod IDs. Existing players own later preferences; full-stack visuals are not yet qualified.",
       "reference": "docs/development/patches.md#client-effect-defaults",
       "family": "client-preferences"
     },

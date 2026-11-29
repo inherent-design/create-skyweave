@@ -79,10 +79,10 @@ additionalBiomes = [  ]
 enableBreathingEffectsInCreative = true
 stomachGrowlingThreshold = 6
 stomachGrowlingVolume = 1.0
-stomachGrowlingWaitTime = 15
+stomachGrowlingWaitTime = 30
 heartBeatingThreshold = 6
 heartbeatVolume = 1.0
-heartBeatingWaitTime = 3
+heartBeatingWaitTime = 10
 
 [dustClouds]
 scale = 2.0

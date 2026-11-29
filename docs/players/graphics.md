@@ -76,6 +76,8 @@ Interactive Foliage reacts to nearby entities through SWAY. Its supplied default
 
 Subtle Effects supplies block, entity and environmental particles. Its five configuration files live in `config/subtle_effects/`. Particle culling is enabled at five chunks, and waterfall effects retain distance checks. Entity water-entry splashes and underwater container bubbles remain disabled in the initial defaults. The existing Cool Rain/Sable Cool Rain stack still owns weather rendering.
 
+Subtle Effects also supplies incidental sounds. New defaults repeat the low-health heartbeat every 10 seconds at three hearts or below, increasing to every 5 seconds at 1½ hearts or below. Hunger growling repeats every 30 seconds at three hunger icons or below. Both volume multipliers remain 1.0. Adjust `heartBeatingWaitTime` and `stomachGrowlingWaitTime` under `[humanoids.player]` in `config/subtle_effects/entities.toml`; this version accepts 2–10 and 5–30 seconds respectively. These are client preferences, so an update preserves existing values unless deliberately reconciled.
+
 These files are player-owned seeds: changed pack defaults do not overwrite existing preferences. The native render combinations, custom plant models and moving ships need visual comparison before treating every effect as qualified. See [effect maintenance](../development/patches.md#client-effect-defaults).
 
 ## Visual checks
@@ -90,7 +92,7 @@ Shaders are off by default. Select a pack through Iris's shader settings:
 
 | Pack | Included version | Notes |
 | --- | --- | --- |
-| Complementary + Euphoria + Skyweave | r5.10 + 1.11.1 + 0.4.1 | Generated shader with window and island-environment corrections |
+| Complementary + Euphoria + Skyweave | r5.10 + 1.11.2 + 0.4.2 | Generated shader with window and island-environment corrections |
 | BSL + Colorwheel + Skyweave | 10.1.8 + 1.0.5 + 0.3.1 | Generated alternative with the supplied BSL settings |
 | Photon + Skyweave | 1.4 + 0.3.1 | Generated wrapper retaining native Colorwheel; supported GPUs only |
 
