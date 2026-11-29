@@ -2,6 +2,22 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.25.0 · 2026-11-29
+
+### Features
+
+- Test Flashback DH candidate in Replay Studio ([6dfa59e](https://github.com/mannie-exe/create-skyweave/commit/6dfa59e2b8e0a2da3edb53ffbe80ce99d2608a79))
+
+- Add construction and client utilities ([1d3b2c6](https://github.com/mannie-exe/create-skyweave/commit/1d3b2c60c803dc8629363ad4b5543b29330d54de))
+
+- Replace gliders with canopy equipment ([e84d3fc](https://github.com/mannie-exe/create-skyweave/commit/e84d3fccf2f2a6c685d4657b6c8c55e9b852d467))
+
+### Fixes
+
+- **authoring:** Honor selected Connector aliases ([9657d9d](https://github.com/mannie-exe/create-skyweave/commit/9657d9df5f1ca84dd39eac5a9e2598c37961dfa8))
+
+- **audio:** Reduce heartbeat and hunger repetition ([af8cd40](https://github.com/mannie-exe/create-skyweave/commit/af8cd40ed16c70c00b5a476c9ce709c2cf5f3067))
+
 ## v0.24.2 · 2026-11-27
 
 ### Fixes

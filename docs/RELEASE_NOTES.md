@@ -24,10 +24,9 @@
 ## Updating existing worlds and settings
 
 - Stop the client and server before updating, and preserve the old installation and a world backup. Reliable Gliders items must be recovered or removed before loading a save without their provider. This release does not automatically convert every saved glider, container, grave, or other nested item store.
-- For the owner's local server, a separately recorded migration replaces only equipped Reliable Gliders items for the two players with Canopy Assemblies in ordinary inventory. This is a local operation, not a universal release migration.
 - Preserve worlds, generation identity, LODs, host settings, access lists, and explicit feature opt-outs. No world reset is required. Existing sound and keybinding preferences are seeds; new defaults do not silently overwrite them.
 
 ## Verification boundaries
 
-- Compat's public 0.46.0 handoff retains its exact equipment, recipe, quest, input, model, and lifecycle qualification. Current pack checks additionally cover generated resources, selected dependencies, clean shipping-source tests, and distribution identities.
+- Compat's public 0.46.0 handoff retains its exact equipment, recipe, quest, input, model, and lifecycle qualification. Current pack checks pass all 334 clean shipping-source tests, generated resources, selected dependencies, and distribution identities. Two current-cohort native dedicated runs verify Chalk use/mark storage and Offgrid overlay placement/serialization across a saved-world reopen, with both JVMs exiting normally.
 - The broader animation audit, FWA/Amendments/Supplementaries compatibility proposals, and experimental VFX remain separate work. No complete renderer, gameplay, or performance qualification is implied.
