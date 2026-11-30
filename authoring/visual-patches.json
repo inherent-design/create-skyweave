@@ -26,10 +26,10 @@
       "url": "https://cdn.modrinth.com/data/23O9JVMV/versions/AIGgXNdl/FA%2BObjects-v2.1.2.zip"
     },
     "entity-model-features": {
-      "version": "197m3VoU",
-      "path": "pack/mods/entity_model_features-3.3.12-1.21-neoforge.jar",
-      "sha512": "b18bde755c6719c62579d65c96e6e768c99b25fba9f987dc843b2a64ce4d713ba2f8151da4a98efe76d854550f40356ac4fdfa952568cf1fb11771353dfc70e8",
-      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/197m3VoU/entity_model_features-3.3.12-1.21-neoforge.jar"
+      "version": "x3RJQhU6",
+      "path": "pack/mods/entity_model_features-3.3.15-1.21-neoforge.jar",
+      "sha512": "4701c1d5d94a766a649991f4563784567d2879b097c4373c0251af3e4aafaa9712ff7b25870385103216624094035f2de5f4b39455732af11fa0d138f510ceb3",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/x3RJQhU6/entity_model_features-3.3.15-1.21-neoforge.jar"
     },
     "lootr": {
       "version": "SPOrIzX8",
@@ -151,10 +151,11 @@
       "url": "https://cdn.modrinth.com/data/j6Zt3N7W/versions/OA9Dvj5m/create_factory-0.7b-1.21.1.jar"
     },
     "create-propulsion-simulated": {
-      "version": "H13U56dc",
-      "path": "pack/mods/createpropulsion-1.1.5.jar",
-      "sha512": "6096c9c5cb220219a0b58b56f9fefd63f8b79a0967d326727b4206d62df1813da73956aeae2fa5b839160a1bb5af8e099726d12d2d93f10e5f157beb85bb9c52",
-      "url": "https://cdn.modrinth.com/data/ApkoHNO9/versions/H13U56dc/createpropulsion-1.1.5.jar"
+      "provider": "url",
+      "version": "2.0",
+      "path": "pack/mods/createpropulsion-2.0.jar",
+      "sha512": "dfdd3e4a86698de0901f87dfbad9cdc4b25b5825b15d8d77b96cff387b19600d40c198c426a4e537400d380c8cf2f4cb5f40f6012ac2a198274632bbcce63dec",
+      "url": "https://cdn.modrinth.com/data/ApkoHNO9/versions/im6InMNC/createpropulsion-2.0.jar"
     },
     "create-confectionery": {
       "version": "ndnETBEN",

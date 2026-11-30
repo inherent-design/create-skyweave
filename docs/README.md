@@ -8,6 +8,7 @@ Player guides explain installation and operation. Development documents describe
 | --- | --- |
 | [Getting started](players/getting-started.md) | Installation, world creation and updates |
 | [Movement and combat](players/movement-combat.md) | Movement controls and authored defaults |
+| [Propulsion](players/propulsion.md) | Native 2.0 trial behavior and breaking upgrade notes |
 | [Inventory controls](players/inventory.md) | Gestures, sorting, refill and known screen issues |
 | [Journal](players/journal.md) | Local quest conditions and controls |
 | [Graphics](players/graphics.md) | DH rendering, shader choices and missing LODs |

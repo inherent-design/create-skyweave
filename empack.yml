@@ -46,7 +46,7 @@ dependencies:
   creativecore:
     side: client
     source: modrinth:OsZiaDHq
-    pin: aoWQBRG8
+    pin: addF5vig
   carryon-animation-fix:
     side: client
     source:
@@ -209,7 +209,7 @@ dependencies:
     pin: ndnETBEN
   create-connected:
     source: modrinth:Vg5TIO6d
-    pin: Xe7EqzfQ
+    pin: nu0SRAzo
   create-deco:
     source: modrinth:sMvUb4Rb
     pin: qrcMVoBD
@@ -223,7 +223,7 @@ dependencies:
     source: modrinth:wPQ6GgFE
     pin: 3Y4r0ItR
   create-radars:
-    pin: 2wQXuyCI
+    pin: ayKJWhGv
     source: modrinth:BLu2Yqfq
   create-transmission:
     source: modrinth:QFCkBuIh
@@ -347,7 +347,7 @@ dependencies:
     pin: cxUohR7A
   jei:
     source: modrinth:u6dRKJwZ
-    pin: kmb7KviL
+    pin: Eynzc0hl
   kotlin-for-forge:
     source: modrinth:ordsPcFz
     pin: 9ZlVvei8
@@ -396,7 +396,7 @@ dependencies:
       sha512: 20c40e4bd4104069b65455065cbb9beac829efa314b6e9e960b269725727f0d4f9bed6946815e8b573223cd4a76feddd1e5fbfb17c7293fa6a25545299e1afbc
   modernfix:
     source: modrinth:nmDcB62a
-    pin: ZDZENbHH
+    pin: bxqTIGhS
   moreculling:
     side: client
     source: modrinth:51shyZVL
@@ -526,8 +526,14 @@ dependencies:
     pin: GBzcF6Il
     source: modrinth:aeronautics-delivery-quests
   create-propulsion-simulated:
-    pin: H13U56dc
-    source: modrinth:create-propulsion-simulated
+    source:
+      kind: url
+      downloads:
+        - https://cdn.modrinth.com/data/ApkoHNO9/versions/im6InMNC/createpropulsion-2.0.jar
+    digests:
+      sha256: 881fa6d74baf6e3309eeeff911a5dac54b279462a43a793f1aebfac57ed81f1f
+      sha512: dfdd3e4a86698de0901f87dfbad9cdc4b25b5825b15d8d77b96cff387b19600d40c198c426a4e537400d380c8cf2f4cb5f40f6012ac2a198274632bbcce63dec
+    type: mod
   questlog:
     pin: McoSDHAk
     source: modrinth:questlog
@@ -560,7 +566,7 @@ dependencies:
       server: unsupported
   controlling:
     source: modrinth:controlling
-    pin: FaNppCJJ
+    pin: oxEkNE0l
     environment:
       client: required
       server: unsupported
@@ -581,13 +587,13 @@ dependencies:
     environment:
       client: required
       server: unsupported
-    pin: 197m3VoU
+    pin: x3RJQhU6
   entitytexturefeatures:
     source: modrinth:entitytexturefeatures
     environment:
       client: required
       server: unsupported
-    pin: 1DVPB3a4
+    pin: POS2TzMU
   inventory-totem:
     source: modrinth:inventory-totem
     pin: lgjs8TXC
@@ -701,7 +707,7 @@ dependencies:
     environment:
       client: required
       server: unsupported
-    pin: tKWH9VdI
+    pin: 1kzNAKfd
   fresh-flower-pots:
     source: modrinth:fresh-flower-pots
     pin: YEM2pUsf

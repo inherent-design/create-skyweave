@@ -78,16 +78,15 @@
         "resource-patches/data/createpropulsion/recipe/crushing/raw_platinum_block.json"
       ],
       "review": "reviewed",
-      "reason": "Use the existing Create platinum crushing family consistently; suppress overlapping Propulsion inputs with conflicting metal/XP yields.",
+      "reason": "Keep Create shared platinum yields and XP; suppress overlapping Propulsion2.0 ore/raw-block alternatives. Restore the native Create recipe IDs separately because Propulsion2.0 replaces them.",
       "reference": "docs/development/progression.md"
     },
     {
       "paths": [
-        "resource-patches/data/createpropulsion/recipe/crushing/spruce_log.json",
-        "resource-patches/data/createpropulsion/recipe/cutting/copycat_wing.json"
+        "resource-patches/data/createpropulsion/recipe/crushing/spruce_log.json"
       ],
       "review": "reviewed",
-      "reason": "Use the Create 6 processing_time field so the shipped recipe duration is recognized; retain ingredients and outputs.",
+      "reason": "Use the Create6 processing_time field for native spruce crushing; preserve the150-work duration and60% resin yield. Retired wing cutting is replaced by native2.0 zinc stonecutting.",
       "reference": "docs/development/progression.md"
     },
     {
@@ -297,6 +296,16 @@
       "review": "reviewed",
       "reason": "Retire Cookery animal milling from fresh-survival acquisition: disable station crafting, all 85 original processing recipes and millstone discovery/milestone; keep noodle stretching parented to Cookery root. Migrate only seed-tag to one oil item and rice panicle to three rice into Create milling at 150 work units each. Preserve Create wheat yields and all other valid Create processing. Creative/existing mills retain native Create fallback; no runtime prohibition or migration.",
       "reference": "docs/development/culinary.md#milling-decisions"
+    },
+    {
+      "paths": [
+        "resource-patches/data/create/recipe/crushing/platinum_ore.json",
+        "resource-patches/data/create/recipe/crushing/raw_platinum.json",
+        "resource-patches/data/create/recipe/crushing/raw_platinum_block.json"
+      ],
+      "review": "reviewed",
+      "reason": "Restore Create6 generic tag-based platinum crushing after Propulsion2.0 disables ore/raw-block routes and changes raw-item output. Preserve exact Create ingredients, metal/XP yields and400-work duration, including when Propulsion is absent.",
+      "reference": "docs/development/progression.md"
     }
   ]
 }

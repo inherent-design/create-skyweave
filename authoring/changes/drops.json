@@ -3,17 +3,6 @@
   "records": [
     {
       "paths": [
-        "resource-patches/data/createpropulsion/loot_table/blocks/copycat_wing.json",
-        "resource-patches/data/createpropulsion/loot_table/blocks/copycat_wing_12.json",
-        "resource-patches/data/createpropulsion/loot_table/blocks/copycat_wing_8.json",
-        "resource-patches/data/createpropulsion/loot_table/blocks/platinum_casing.json"
-      ],
-      "review": "reviewed",
-      "reason": "Maintained resource correction; inspect the resource and progression reference for the affected recipe, tag or drop.",
-      "reference": "docs/development/progression.md"
-    },
-    {
-      "paths": [
         "overrides/common/config/yigd.json"
       ],
       "review": "reviewed",

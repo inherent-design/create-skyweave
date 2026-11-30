@@ -108,3 +108,10 @@ type="optional"
 versionRange="[0,)"
 ordering="AFTER"
 side="BOTH"
+
+[[dependencies.skyweave_resource_patches]]
+modId="createpropulsion"
+type="optional"
+versionRange="[2.0]"
+ordering="AFTER"
+side="BOTH"

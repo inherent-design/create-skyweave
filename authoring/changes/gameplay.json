@@ -161,7 +161,7 @@
         "overrides/common/config/createpropulsion-common.toml"
       ],
       "review": "reviewed",
-      "reason": "Retained survival tuning; see progression constraints and deferred playtests.",
+      "reason": "Use Propulsion2.0 native configuration defaults for the alpha trial, including fuel-free RCS and optional hydrazine; retire the old1.x schema and533.333333333 thrust tuning rather than carrying obsolete balance assumptions.",
       "reference": "docs/development/progression.md",
       "family": "pack-rules"
     },
