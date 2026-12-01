@@ -101,7 +101,9 @@ Inventory Totem allows a totem in the main inventory to satisfy an ordinary tote
 
 The reviewed update adds Anvil and Stonecutter Upgrades. Each native recipe uses the corresponding workstation, a blank upgrade, and a wooden chest. They provide portable manual processing through the backpack's upgrade system; they do not introduce a new pack tier or replace Create's bulk-processing routes.
 
-The portable anvil implements its own result and cost calculation rather than using Easy Anvils' enhanced menu. Its source includes a separate refusal path for costs of 40 or more. Do not assume that the enhanced menu's cap, prior-work, book, or renaming policies apply to this upgrade. Retain native portable behavior for the alpha trial; actual XP/material debit, refusal, transfer, and component custody need their own menu qualification before admission. The portable stonecutter also owns its result-selection and transfer path, so recipe availability alone does not establish a safe transaction. This is an update review, not a claim that either new menu has been playtested or publicly released in the pack.
+The portable anvil implements its own result and cost calculation rather than using Easy Anvils' enhanced menu. It has a separate refusal path for costs of 40 or more. Do not assume that the enhanced menu's cap, prior-work, book, or renaming policies apply to this upgrade. Retain native portable behavior for the alpha trial. The portable stonecutter also owns its result-selection and transfer path.
+
+Native server-menu checks on the updated server cohort cover a one-level rename, a three-ingot/three-level pickaxe repair, insufficient-XP refusal, invalid and expensive inputs, and stonecutter pickup plus quick transfer of two stone into four slabs. They preserve custom item data, unrelated cargo, native stack codecs, and menu-user retirement. These use constructed survival players with mock outbound connections. Connected client screens/input, multiplayer transport, disk reopen, and broader upgrade policies still need qualification; this is not a public-release or whole-migration claim.
 
 ## Propulsion 2.0 alpha trial
 
