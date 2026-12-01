@@ -64,6 +64,12 @@ Cookery includes Sable seat-retention and destruction tags. Tavern 1.2.0 does no
 
 Both native seat entities validate the block at their current position and suppress ordinary movement, so adding a tag alone is not qualification of moving-seat lifecycle or rider frames. Review current Sable/Aeronautics/Simulated/Beyond ownership before adding a competing seat adapter. Land seating remains distinct from translation, rotation, tilt, disassembly, and reopening.
 
+## Cookery 1.7 candidate review
+
+The 1.7.0 resource comparison against the held 1.6.0 baseline finds 51 added recipes, no removed recipe IDs, and two changed recipes. The additions are 45 syrup-stockpot recipes, five raw-skewer recipes, and the kitchen shelf. Apple, chorus-fruit, glow-berry, and sweet-berry skewers each use two fruits and one stick; the caterpillar skewer uses one caterpillar and one stick. The shelf uses four barrels around one dispenser. Keep these native costs while qualifying the candidate.
+
+Both fixed and flexible dough-drop soup recipes change their flour ingredient from `c:flour` to `c:flours/wheat`; their other ingredients and outputs are unchanged. This agrees with the authored ordinary-flour family and does not replace the selected milling or dough policies above. Recipe resources alone do not establish registry continuity, serving, container returns, rendering, or saved-item compatibility. Stockpot, shelf, and food controls retain their separate evidence scopes; the larger Cookery migration remains under qualification.
+
 ## Updating and verification
 
 On updates, compare the exact recipes and discovery resources, common tag graph, native food/container registration, dropped-item action, Create fallback/event API, custom drink-data loader, tap behaviors, seat entities, and fluid registrations. Resource Patches declares optional ordering after Create, Cookery, Tavern, Factory, and Power Grid so its recipe/effect replacements win consistently. Reconcile each override against the selected upstream resource; retire native-equivalent repairs instead of keeping duplicate owners. Keep the exact Tavern source pin and bucket catalogue aligned with the selected dependency and rebuild through the existing visual generator.
