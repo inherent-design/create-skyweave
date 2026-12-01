@@ -48,7 +48,9 @@ Resource Patches guards 273 reviewed block self-drop tables with NeoForge's nati
 
 `authoring/conditional-block-loot.json` owns the exact item families. The resource builder independently generates their original self-drop payloads, preserving rolls, explosion conditions, and random-sequence IDs, and adds only the registration gate. It refuses to replace a separately authored table. Resource Patches loads after the affected providers so its conditions win. Reconcile this catalogue with exact upstream resources when those providers change; do not extend it to unrelated loot failures.
 
-Matched native dedicated controls on Design n' Decor 2.2b, Create Connected 1.3.4, and Analog Audio 0.1.5-hotfix.1 reproduce all 273 missing-item errors without the guards and zero target errors with the guarded resource slice. Both retain the native registered-stone condition control and empty missing-item result. This qualifies the absent-item path and condition codec. The complete Resource archive, complete playing cohort, Dye Depot-present content, and physical mining remain separate checks.
+Matched native dedicated controls on Design n' Decor 2.2b, Create Connected 1.3.4, and Analog Audio 0.1.5-hotfix.1 reproduce all 273 missing-item errors without the guards and zero target errors with the guarded resource slice. Both retain the native registered-stone condition control and empty missing-item result.
+
+The complete Resource archive also passes a matched dedicated-server comparison with 141 selected provider JARs and their unchanged configuration. Both runs load the same 229 mod IDs and 9,661 recipes and exit normally after the first native tick. All 273 repaired tables resolve to Resource Patches, target loot errors fall from 273 to zero, and the existing native platinum and Cookery milling selection checks pass in both controls. Seven unrelated error diagnostics remain unchanged in both runs. This qualifies the absent-item path, condition codec, complete archive loading, and those recipe selections; the complete playing cohort, Dye Depot-present content, physical mining, and other runtime diagnostics remain separate checks.
 
 ## Carry On machinery
 
