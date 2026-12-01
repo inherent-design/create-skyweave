@@ -42,6 +42,14 @@ YiGD 2.0.13 owns recoverable inventory and XP, including the Accessories-equippe
 
 Compat's optional Sable/YiGD adapter stores construct-placement metadata in the same YiGD record. It places graves in real plots, projects tracking into world coordinates and uses bounded local fallback without duplicating contents. Temporary unloading differs from construct removal. Spawn protection and the adapter's cancellable placement event are checked; compatibility with every external claims mod is not established. See the maintained [recovery contract](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/recovery.md) and [audio boundary](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/audio.md) before upgrading their dependencies.
 
+## Conditional block drops
+
+Resource Patches guards 273 reviewed block self-drop tables with NeoForge's native `item_exists` condition: 256 Design n' Decor Dye Depot palette tables, 16 Create Connected Dye Depot catalysts, and Analog Audio's stale `speaker` table. The selected artifacts ship these tables even when their referenced items are unregistered. Missing items now skip table decoding; no new item, block, dependency, drop, or saved-data conversion is introduced.
+
+`authoring/conditional-block-loot.json` owns the exact item families. The resource builder independently generates their original self-drop payloads, preserving rolls, explosion conditions, and random-sequence IDs, and adds only the registration gate. It refuses to replace a separately authored table. Resource Patches loads after the affected providers so its conditions win. Reconcile this catalogue with exact upstream resources when those providers change; do not extend it to unrelated loot failures.
+
+Matched native dedicated controls on Design n' Decor 2.2b, Create Connected 1.3.4, and Analog Audio 0.1.5-hotfix.1 reproduce all 273 missing-item errors without the guards and zero target errors with the guarded resource slice. Both retain the native registered-stone condition control and empty missing-item result. This qualifies the absent-item path and condition codec. The complete Resource archive, complete playing cohort, Dye Depot-present content, and physical mining remain separate checks.
+
 ## Carry On machinery
 
 Carry On 2.2.6.13 handles empty-hand pickup before native block use. A successful pickup removes the block entity and block; it does not run Sable's assembly-move callbacks. Coordinate-bearing links and native sneak interactions therefore need separate review from ordinary inventories.

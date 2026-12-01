@@ -115,3 +115,17 @@ type="optional"
 versionRange="[2.0]"
 ordering="AFTER"
 side="BOTH"
+
+[[dependencies.skyweave_resource_patches]]
+modId="dndecor"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.skyweave_resource_patches]]
+modId="analogaudio"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"

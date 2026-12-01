@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "colors": [
+    "amber",
+    "aqua",
+    "beige",
+    "coral",
+    "forest",
+    "ginger",
+    "indigo",
+    "maroon",
+    "mint",
+    "navy",
+    "olive",
+    "rose",
+    "slate",
+    "tan",
+    "teal",
+    "verdant"
+  ],
+  "groups": [
+    {
+      "namespace": "dndecor",
+      "item_patterns": [
+        "solid_{color}_container",
+        "{color}_cogwheel",
+        "{color}_container",
+        "{color}_dark_metal_block",
+        "{color}_dark_metal_plating",
+        "{color}_display_board",
+        "{color}_flywheel",
+        "{color}_industrial_cogwheel",
+        "{color}_large_cogwheel",
+        "{color}_large_fan",
+        "{color}_large_industrial_cogwheel",
+        "{color}_large_metal_girder",
+        "{color}_sheet_metal",
+        "{color}_small_deepslate_tiles",
+        "{color}_stone_metal",
+        "{color}_velvet_block"
+      ],
+      "explosion_condition": true,
+      "random_sequence": true
+    },
+    {
+      "namespace": "create_connected",
+      "item_patterns": ["dye_depot_{color}_fan_dyeing_catalyst"],
+      "explosion_condition": true,
+      "random_sequence": true
+    },
+    {
+      "namespace": "analogaudio",
+      "items": ["speaker"],
+      "explosion_condition": false,
+      "random_sequence": false
+    }
+  ]
+}

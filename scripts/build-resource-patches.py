@@ -1,10 +1,12 @@
 """Build Skyweave: Resource Patches; does not touch instances or worlds."""
 from pathlib import Path
 import argparse
+import json
 import subprocess
 import sys
 from archive_output import archive_bytes, publish
 from pack_identity import METADATA, explanation, identity, render_metadata
+from conditional_block_loot import add_to as add_conditional_block_loot
 
 
 def resource_entries(root):
@@ -32,6 +34,7 @@ def main():
     subprocess.run([sys.executable, str(root / 'scripts/generate-villages.py')] + (['--check'] if args.check else []), check=True)
     output = root / 'overrides/common/mods/skyweave-resource-patches-0.1.0.jar'
     entries = resource_entries(root / 'resource-patches')
+    add_conditional_block_loot(entries, json.loads((root / 'authoring/conditional-block-loot.json').read_text()))
     for notice in ('LICENSE', 'NOTICE'):
         data = (root / notice).read_bytes()
         entries[notice] = data

@@ -67,7 +67,7 @@ def source_paths(root):
     paths = set()
     for folder in ['overrides/common/config', 'overrides/client/config', 'overrides/server/config', 'overrides/common/defaultconfigs', 'overrides/client/defaultconfigs', 'overrides/server/defaultconfigs', 'overrides/client/shaderpacks', 'resource-patches/data']:
         paths.update(p.relative_to(root).as_posix() for p in (root / folder).rglob('*') if p.is_file())
-    paths.update(path for path in HOST_TEMPLATES | {'overrides/client/options.txt', 'authoring/villages.json'}
+    paths.update(path for path in HOST_TEMPLATES | {'overrides/client/options.txt', 'authoring/villages.json', 'authoring/conditional-block-loot.json'}
                  if (root / path).is_file())
     # Quest definitions have their own source/generation check. Legacy Questlog
     # definitions remain frozen during the runtime coexistence period.
@@ -98,7 +98,7 @@ def register_records(root):
                 raise ValueError(f'{source.name}: invalid ownership family rationale')
             for rel in paths:
                 candidate = root / rel
-                if not any(rel.startswith(prefix) for prefix in ['overrides/common/config/', 'overrides/client/config/', 'overrides/server/config/', 'overrides/common/defaultconfigs/', 'overrides/client/defaultconfigs/', 'overrides/server/defaultconfigs/', 'overrides/client/shaderpacks/', 'resource-patches/data/']) and rel not in {'overrides/client/options.txt', 'authoring/villages.json'} | HOST_TEMPLATES:
+                if not any(rel.startswith(prefix) for prefix in ['overrides/common/config/', 'overrides/client/config/', 'overrides/server/config/', 'overrides/common/defaultconfigs/', 'overrides/client/defaultconfigs/', 'overrides/server/defaultconfigs/', 'overrides/client/shaderpacks/', 'resource-patches/data/']) and rel not in {'overrides/client/options.txt', 'authoring/villages.json', 'authoring/conditional-block-loot.json'} | HOST_TEMPLATES:
                     raise ValueError(f'Path outside configuration inventory: {rel}')
                 if rel in seen or Path(rel).is_absolute() or '..' in Path(rel).parts or not candidate.resolve().is_relative_to(root.resolve()) or any(c in rel for c in '*?[\\'):
                     raise ValueError(f'Invalid or duplicate audit path: {rel}')
