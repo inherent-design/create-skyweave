@@ -91,11 +91,17 @@ Linear Bearing supplies passive guides with powered brakes, short-range magnetic
 
 ## Equipment maintenance
 
-Easy Anvils retains repair-material and XP costs, but removes the 40-level cap, ignores prior-work penalties for repairs/renames and limits penalty growth when adding enchantments. Book application costs are halved. Renaming is free; repair materials restore 25% durability per unit. Iron blocks repair anvil damage, with dispenser support. These defaults support keeping useful equipment instead of replacing it solely because accumulated penalties make repairs impractical.
+Easy Anvils' enhanced anvil menu retains repair-material and XP costs, but removes the 40-level cap, ignores prior-work penalties for repairs/renames and limits penalty growth when adding enchantments. Book application costs are halved. Renaming is free; repair materials restore 25% durability per unit. Iron blocks repair anvil damage, with dispenser support. These defaults support keeping useful equipment instead of replacing it solely because accumulated penalties make repairs impractical.
 
 Easy Magic retains 15 bookshelves for maximum power. A reroll costs one lapis and five XP points, not five levels. All offered enchantments are visible; rerolls remain paid. Bookshelves behind non-full collision blocks still count, and facing chiseled bookshelves supply power from stored books. Existing vanilla workstations remain usable; new placements and generated replacements use the enhanced blocks.
 
 Inventory Totem allows a totem in the main inventory to satisfy an ordinary totem save. It consumes the totem and does not create a rescue item, teleport route or return journey. Repair, enchanting and totem acquisition still depend on existing resources. No new mandatory journal step or crafting gate was added.
+
+## Traveler's Backpack 10.1.42 alpha trial
+
+The reviewed update adds Anvil and Stonecutter Upgrades. Each native recipe uses the corresponding workstation, a blank upgrade, and a wooden chest. They provide portable manual processing through the backpack's upgrade system; they do not introduce a new pack tier or replace Create's bulk-processing routes.
+
+The portable anvil implements its own result and cost calculation rather than using Easy Anvils' enhanced menu. Its source includes a separate refusal path for costs of 40 or more. Do not assume that the enhanced menu's cap, prior-work, book, or renaming policies apply to this upgrade. Retain native portable behavior for the alpha trial; actual XP/material debit, refusal, transfer, and component custody need their own menu qualification before admission. The portable stonecutter also owns its result-selection and transfer path, so recipe availability alone does not establish a safe transaction. This is an update review, not a claim that either new menu has been playtested or publicly released in the pack.
 
 ## Propulsion 2.0 alpha trial
 
