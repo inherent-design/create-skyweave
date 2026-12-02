@@ -158,6 +158,7 @@ coverage:
   mc2-interactive-foliage: complete
   mcqoy: unknown
   mezzconfig: complete
+  mezzconfiggui: complete
   modefite-item-definition-backport: complete
   modernfix: complete
   moreculling: complete
@@ -8563,6 +8564,61 @@ dependencies:
       provider: modrinth
       selector: 7tEfOcA7
     title: MezzConfig
+  mezzconfiggui:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/BOHUKqOz/versions/w3KJAJXs/mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar
+        kind: provider
+        pin:
+          project:
+            project: BOHUKqOz
+            provider: modrinth
+          selection:
+            id: w3KJAJXs
+            provider: modrinth
+        slot: mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: 4e830d13e6d605629e63a01f8ae1d8880796cba1
+          sha512: >-
+            f8b6825dadd82355efdaf2a4c2a04259a7b7bba8a258c5f48f36987a3016d31061638e4b127770be686d60a2a34fcff4b9d2d0bf8351c246a4099b0eb8beb9dc
+        size: 852635
+      placements:
+      - destination: mods/mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar
+        environment:
+          client: required
+          server: unsupported
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: 4e830d13e6d605629e63a01f8ae1d8880796cba1
+          sha512: >-
+            f8b6825dadd82355efdaf2a4c2a04259a7b7bba8a258c5f48f36987a3016d31061638e4b127770be686d60a2a34fcff4b9d2d0bf8351c246a4099b0eb8beb9dc
+        location: BOHUKqOz
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: BOHUKqOz
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: BOHUKqOz
+        provider: modrinth
+      selection:
+        id: w3KJAJXs
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: mezzconfiggui
+    title: MezzConfigGUI
   modefite-item-definition-backport:
     content: mod
     files:
@@ -12644,7 +12700,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 30fa53c8a335da09db311298e95b26cc892cdad6a6d0419a8e7ef9349116bd7d
+intent-revision: c04a47042538f09a8abf1c649d5c32328c8fd60095a6b6663b3d46270c0dedb4
 java-policy:
   historical-minimum: 21
   id: empack-java-1
@@ -12782,6 +12838,8 @@ required-edges:
   - sable
   mc2-interactive-foliage:
   - sway
+  mezzconfiggui:
+  - mezzconfig
   moreculling:
   - cloth-config
   mt-ct-d:

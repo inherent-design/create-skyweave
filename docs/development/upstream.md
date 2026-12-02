@@ -103,7 +103,9 @@ One isolated resource-fixture launch stopped at texture stitching with Ponder 1.
 
 ## Fzzy Config fix1 packaging
 
-The Modrinth NeoForge artifact `bp6Aw3FM` (`0.7.7+fix1+1.21+neoforge`) contains literal `version = "${version}"` in `META-INF/neoforge.mods.toml`. An isolated NeoForge 21.1.264 / Java 21.0.13 server rejected it with `InvalidModFileException: Illegal version number specified version`; EMI Loot then reported its missing Fzzy dependency. The previous `uG7oHgw6` artifact contains a concrete version. Keep that selection until a corrected artifact passes native loading. This was reproduced locally on 2026-10-25; no upstream issue was filed.
+The Modrinth NeoForge artifact `bp6Aw3FM` (`0.7.7+fix1+1.21+neoforge`) contains literal `version = "${version}"` in `META-INF/neoforge.mods.toml`. An isolated NeoForge 21.1.264 / Java 21.0.13 server rejected it with `InvalidModFileException: Illegal version number specified version`; EMI Loot then reported its missing Fzzy dependency. The earlier fallback was held for that concrete packaging failure. This was reproduced locally on 2026-10-25; no upstream issue was filed.
+
+The current corrected artifact declares the concrete version and loads in the qualified playing cohort. Normal provider resolution selects it, so the old version-ID override is removed. The lockfile still identifies the exact accepted bytes. Recheck the actual metadata rather than assuming artifacts with the same visible version label are interchangeable.
 
 [Rejected artifact](https://modrinth.com/mod/fzzy-config/version/bp6Aw3FM).
 

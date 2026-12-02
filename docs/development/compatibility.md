@@ -42,6 +42,12 @@ YiGD 2.0.13 owns recoverable inventory and XP, including the Accessories-equippe
 
 Compat's optional Sable/YiGD adapter stores construct-placement metadata in the same YiGD record. It places graves in real plots, projects tracking into world coordinates and uses bounded local fallback without duplicating contents. Temporary unloading differs from construct removal. Spawn protection and the adapter's cancellable placement event are checked; compatibility with every external claims mod is not established. See the maintained [recovery contract](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/recovery.md) and [audio boundary](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/audio.md) before upgrading their dependencies.
 
+## Recipe-viewer configuration
+
+JEI 19.76.1.484 uses MezzConfig for its settings and the separate MezzConfig GUI for its configuration screen. The core library's standalone JAR does not contain that screen. Keep the GUI as an explicit client dependency: otherwise recipe pages can work while JEI has no configuration entry. The GUI's optional provider metadata does not establish that the desired settings interface is present.
+
+The selected GUI 0.7.1 restores the native JEI configuration factory. A combined JEI/EMI client opens usage and recipe pages, scrolls the settings screen, returns to the same recipe owner, and transfers an ordinary crafting recipe through EMI's native handler. The original server crafting action preserves the expected input, output, and unrelated cargo. Dependency selection remains automatic; the lockfile records the exact qualified bytes. Compat's [verification record](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/verification.md) owns the native scope and limits.
+
 ## Conditional block drops
 
 Resource Patches guards 273 reviewed block self-drop tables with NeoForge's native `item_exists` condition: 256 Design n' Decor Dye Depot palette tables, 16 Create Connected Dye Depot catalysts, and Analog Audio's stale `speaker` table. The selected artifacts ship these tables even when their referenced items are unregistered. Missing items now skip table decoding; no new item, block, dependency, drop, or saved-data conversion is introduced.

@@ -2,6 +2,43 @@
 
 Update coupled components together, then verify the behavior the patch protects. The manifest and lock own exact selections. Use [new-content triage](content-triage.md) to identify affected owners and checks before selecting an addition or update. This guide owns update procedures; [compatibility](compatibility.md), [structures](structures.md) and [progression](progression.md) own behavior and measured limits.
 
+## Dependency selection
+
+Use automatic provider resolution unless a documented compatibility or provider-metadata problem requires an override. `empack.lock` retains the exact selected files and digests; removing an author pin does not upgrade or replace those files. Preview changes with `empack update --all` and qualify affected integrations before applying an upgrade.
+
+The following provider pins remain deliberate exceptions while the pack uses public Compat 0.46.0. The newer playtest adapters and their native checks are not a public Compat release. Remove each exception when its compatible public tuple and required migration are ready, rather than carrying the pin into later releases without review.
+
+| Dependency | Held version | Blocking issue and clearing event |
+| --- | --- | --- |
+| Curios | 9.6.0 | 9.6.1 removes an API used by the public equipment adapter. Adopt the qualified replacement adapter through Compat publication. |
+| Traveler's Backpack | 10.1.41 | The public canopy adapter admits this API. Adopt 10.1.42 with its qualified upgrade/menu/component migration and compatible Compat publication. |
+| Kaleidoscope Cookery | 1.6.0 | 1.7 changes inventory and filled-steamer behavior; the public adapters do not include the qualified repairs. Publish and adopt the corresponding Compat tuple first. |
+| Questlog | 3.5.4 | The public menu/reward adapters do not admit 3.5.5. Adopt the qualified replacement with compatible Compat publication. |
+| Snow! Real Magic! | 12.2.7 | The public climate adapter does not admit 12.2.8. Adopt its qualified successor with compatible Compat publication. |
+| Flashback NeoForge Fixed | 1.0.19 | Later bridge history formats and concrete codecs require the corresponding Compat/replay migration. Preserve the fallback until those owners qualify and publish the accepted tuple. |
+| Dynamic Waters | 13.1.0 | The 14.1 API and saved-world identity migration belong to the world-runtime owner. Clear that migration and compatible Compat publication before adoption. |
+
+Sodium and Sodium Extra use normal stable-release preference; do not retain opaque version pins merely to express that preference. Their beta migration still requires the coupled Veil route described in [compatibility](compatibility.md). MezzConfig GUI also resolves normally; its exact tested selection belongs in the lockfile, with client-only placement retained in the manifest.
+
+### Direct-source exceptions
+
+Direct download URLs also fix an artifact selection. Keep their reasons visible rather than using a URL to conceal an unnecessary provider pin. The existing direct sources have the following constraints:
+
+| Sources | Reason for retaining the direct source |
+| --- | --- |
+| Flyspeed and core Flashback | These are intentionally Fabric artifacts in the qualified Connector/FFAPI route; ordinary NeoForge provider filtering excludes them. |
+| Analog Audio | The selected catalog record was removed while its original CDN bytes remain available. See [acquisition](#analog-audio-acquisition). |
+| Propulsion | Provider metadata requires a Fabric Sable artifact instead of the selected NeoForge tuple. See [acquisition](#propulsion-acquisition). |
+| Hostile Skies and Aeronautics/Rechiseled compatibility | Automatic lookup encounters required Sable or Rechiseled files that do not match the requested Minecraft/loader. Do not install those incompatible dependencies to satisfy the catalog edge. |
+| Hoofprint and Surveyor | Catalog requirements name Fabric API files that ordinary NeoForge resolution cannot satisfy; the existing native tuple uses the reviewed cross-platform integration. |
+| Throwable Rope Connector, Vibrant Vaults, McQoy, and Refined Create Buckets | Catalog requirements force older exact Aeronautics, Create, YACL, or Refined Buckets files instead of the current qualified tuple. Their direct inputs remain separately checked. |
+| LambDynamicLights and Outline Effects | Normal automatic lookup currently reports no file satisfying the runtime/release policy. Retain the checked input while that resolution fails; do not infer the cause solely from a loader label. |
+| Rechiseled, Rechiseled Create, and SSRD | Standalone provider discovery succeeds, but conversion of the existing URL roots is refused because retained dependency participation needs an explicit change. Preserve the current roots and content until the ownership transition is supported; do not clear the lock or waive retention checks. |
+| Carry On Animation Fix, Copycat Bar Extrusion, DH Polygon Fix, Lootr Styled, Compat, re:form, and Ponder | These are publisher-owned GitHub/Maven release inputs acquired by exact URL and digest. The URL source has no automatic release catalog. Follow the publisher's compatible release handoff; do not manufacture a provider version ID. |
+| Parachutist, Absolute Kinematics, FTB Library/Teams/Quests, and Touch'n Motion | These are retained publisher-file inputs. FTB Library provider discovery succeeds, but replacing its current URL root produces duplicate destination placements. Do not silently change the publisher/dependency graph or discard retained content to force conversion. Review a coherent provider transition before replacing these inputs. |
+
+Retest a failed automatic route when its metadata or resolver support changes, and remove the exception when that route selects and acquires the intended supported artifact. A URL, pin, successful download, or unchanged lock does not establish native compatibility.
+
 ## Analog Audio acquisition
 
 Analog Audio 0.1.5-hotfix.1 retains its original public Modrinth CDN JAR through a URL and exact SHA-256/SHA-512 pin. The retired catalog version record `BshMjyFt` no longer resolves, which prevented cold reference exports even though cached builds passed. An anonymous download matches the prior locked size, SHA-1, and SHA-512; this changes acquisition identity, not installed audio code, filename, or side. Before changing this pin, inspect a real replacement's metadata, audio lifecycle, and Compat callers. Do not restore the missing catalog record as a source or upgrade the runtime merely to repair its download reference.
