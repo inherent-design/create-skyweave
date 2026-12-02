@@ -32,7 +32,7 @@ empack --workdir /absolute/work/authoring-project check
 
 The derivation checks recorded file digests and follows required provider relationships and native metadata, including nested JARs. Universal JARs use their NeoForge descriptor; their Fabric-only nested contents are not additional NeoForge dependencies. Connector's Fabric loader surface is treated as such only when Connector is selected. Static metadata closure does not prove API compatibility; load the actual derived runtime.
 
-The derived project's `authoring-environment.json` records parent manifest, lock, bindings, and selector identities, selected and omitted content, and pending checks. A changed parent requires a fresh derivation. Preserve provider pins and local artifact digests when reviewing that change.
+The derived project's `authoring-environment.json` records parent manifest, lock, bindings, and selector identities, selected and omitted content, and pending checks. A changed parent requires a fresh derivation. Inherit documented parent selection exceptions and local artifact digests when reviewing that change. Do not add blanket provider pins from the parent lock; resolve the derived intent normally, inspect any changed artifacts, and qualify the resulting runtime.
 
 ```sh
 python scripts/building-authoring.py prepare-api-proof \

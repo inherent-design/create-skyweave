@@ -136,8 +136,6 @@ def derive(pack, spec_path, output):
             dependency = {'source': f"{project['provider']}:{project['project']}"}
         else:
             raise ValueError(f'No reproducible authoring intent for dependency {key}')
-        if entry.get('selection'):
-            dependency['pin'] = entry['selection']['selection']['id']
         source = dependency.get('source')
         if isinstance(source, dict) and source.get('kind') == 'local':
             original = (pack / source['path']).resolve(strict=True)

@@ -20,6 +20,8 @@ The following provider pins remain deliberate exceptions while the pack uses pub
 
 Sodium and Sodium Extra use normal stable-release preference; do not retain opaque version pins merely to express that preference. Their beta migration still requires the coupled Veil route described in [compatibility](compatibility.md). MezzConfig GUI also resolves normally; its exact tested selection belongs in the lockfile, with client-only placement retained in the manifest.
 
+The shader lab and derived editing environments follow the same selection policy. Their retained locks preserve qualified artifacts; generated manifests must not turn every locked selection into an author pin. The shader builder compares shared locked artifact identities and digests before and after materialization, so an unpinned manifest remains valid while changed inputs still require review. Removing the lab's six redundant pins and Studio's 182 redundant pins preserves all eight and 226 locked dependency records respectively. This policy cleanup does not launch, regenerate, or qualify an editing session. Studio retains the applicable documented compatibility exceptions above.
+
 ### Direct-source exceptions
 
 Direct download URLs also fix an artifact selection. Keep their reasons visible rather than using a URL to conceal an unnecessary provider pin. The existing direct sources have the following constraints:

@@ -13,7 +13,7 @@ import zipfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from building_authoring.theme import design, read_brief, theme_resources, write_theme
-from building_authoring.environment import native_metadata, selection
+from building_authoring.environment import derive, native_metadata, selection
 from building_authoring.probe import prepare
 from building_authoring.runner import run as run_fixture
 from building_authoring.production import prepare_production
@@ -32,6 +32,35 @@ def jar(entries):
 
 
 class BuildingAuthoringTest(unittest.TestCase):
+    def test_derived_intent_inherits_exceptions_without_pinning_automatic_dependencies(self):
+        import yaml
+        from hashlib import sha256
+        with tempfile.TemporaryDirectory() as folder:
+            pack = Path(folder) / 'pack'
+            (pack / 'pack/mods').mkdir(parents=True)
+            manifest = {'schema': 6, 'pack': {}, 'runtime': {}, 'dependencies': {
+                'automatic': {'source': 'modrinth:automatic'},
+                'held': {'source': 'modrinth:held', 'pin': 'documented-exception'}},
+                'build': {'profiles': {'prism': {'target': 'prism'}}}}
+            lock = {'dependencies': {}, 'required-edges': {}}
+            for name in manifest['dependencies']:
+                data = jar({'META-INF/neoforge.mods.toml': f'[[mods]]\nmodId="{name}"\n'})
+                (pack / f'pack/mods/{name}.jar').write_bytes(data)
+                lock['dependencies'][name] = {'content': 'mod', 'selection': {'selection': {'id': 'locked-version'}},
+                    'files': [{'placements': [{'destination': f'mods/{name}.jar', 'layer': 'common'}],
+                               'expected': {'digests': {'sha256': sha256(data).hexdigest()}}}]}
+            for name, value in [('empack.yml', manifest), ('empack.lock', lock),
+                                ('empack.bindings.yml', {'schema': 6, 'bindings': {}})]:
+                (pack / name).write_text(yaml.safe_dump(value))
+            selector = pack / 'selector.json'
+            selector.write_text(json.dumps({'include': ['automatic', 'held'], 'exclude': [], 'prefixes': [],
+                                           'resourceTypes': [], 'mighty': {'version': 'fixture', 'source': 'modrinth:mighty'}}))
+            output = Path(folder) / 'derived'
+            derive(pack, selector, output)
+            dependencies = yaml.safe_load((output / 'empack.yml').read_text())['dependencies']
+            self.assertNotIn('pin', dependencies['automatic'])
+            self.assertEqual(dependencies['held']['pin'], 'documented-exception')
+
     def test_template_consumer_excludes_project_tool_but_workshop_keeps_it(self):
         from hashlib import sha256
         with tempfile.TemporaryDirectory() as folder:

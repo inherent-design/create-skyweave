@@ -12102,7 +12102,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 2b9688b6a603169bacd9a3292d342499b48ea54e46a3c509400b4f4ee7e48424
+intent-revision: db2e4bf8c8dc909b12c6c1c415762bf27a0806beec4091836cc3f21edc0cc9cf
 java-policy:
   historical-minimum: 21
   id: empack-java-1

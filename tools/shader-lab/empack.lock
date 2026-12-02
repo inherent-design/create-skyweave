@@ -407,7 +407,7 @@ dependencies:
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: 5e080179e70dd9921f8bfc620cc5ffbf57f5dc19d1b1a5b44d919e6d4dce2fae
+intent-revision: 3ab0ad0c0a84b96bfce37710c577fee745b61ac94f10209bed5720c94c501078
 java-policy:
   historical-minimum: 21
   id: empack-java-1

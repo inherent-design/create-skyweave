@@ -15,28 +15,22 @@ dependencies:
   bsl-shaders:
     source: modrinth:Q1vvjJYV
     type: shader-pack
-    pin: Y68yiql9
     side: client
   colorwheel-patcher:
     source: modrinth:colorwheel-patcher
-    pin: dQqV3sci
     side: client
   complementary-unbound:
     source: modrinth:R6NEzAwj
     type: shader-pack
-    pin: QJiYQisE
     side: client
   euphoria-patches:
     source: modrinth:4H6sumDB
-    pin: fqKNZqvM
     side: client
   create:
     source: modrinth:LNytGWDc
-    pin: UjX6dr61
   photon-shader:
     source: modrinth:photon-shader
     type: shader-pack
-    pin: BnGklH5y
     side: client
   shader-json:
     url: https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar

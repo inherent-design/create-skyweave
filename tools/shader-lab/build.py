@@ -10,6 +10,7 @@ import shutil
 import subprocess
 import sys
 import zipfile
+import yaml
 
 LAB = Path(__file__).resolve().parent
 ROOT = LAB.parents[1]
@@ -27,19 +28,22 @@ def verify_released_runner(runner, manifest):
         raise ValueError("Align shader-runner with the playable Compat pin; cached outputs do not qualify another runner")
 
 
+def verify_locked_inputs(root, lab):
+    locks = [yaml.safe_load((path / "empack.lock").read_text())["dependencies"] for path in (root, lab)]
+    for name in ("create", "bsl-shaders", "colorwheel-patcher", "complementary-unbound",
+                 "euphoria-patches", "photon-shader"):
+        inputs = []
+        for lock in locks:
+            entry = lock[name]
+            inputs.append({"selection": entry["selection"], "files": [file["expected"] for file in entry["files"]]})
+        if inputs[0] != inputs[1]:
+            raise ValueError(f"Align {name} locked artifacts in the pack and shader lab before generating")
+
+
 def build(empack, check=False, runner=None):
-    for name in ("create", "complementary-unbound", "euphoria-patches", "photon-shader"):
-        pins = []
-        for manifest in (ROOT / "empack.yml", LAB / "empack.yml"):
-            text = manifest.read_text()
-            block = re.search(rf"^  {name}:\n(.*?)(?=^  [a-z0-9_-]+:|\Z)", text, re.M | re.S)
-            pin = re.search(r"^    pin: (\S+)$", block[1], re.M) if block else None
-            if pin is None:
-                raise ValueError(f"Review {name} pin representation in {manifest}")
-            pins.append(pin[1])
-        if pins[0] != pins[1]:
-            raise ValueError(f"Align {name} pins in the pack and shader lab before generating")
+    verify_locked_inputs(ROOT, LAB)
     subprocess.run([empack, "--workdir", str(LAB), "--yes", "sync", "--materialize"], check=True)
+    verify_locked_inputs(ROOT, LAB)
     candidate = runner is not None
     runner = Path(runner) if candidate else LAB / "pack/shader-tools/runner.jar"
     if not runner.is_file():
