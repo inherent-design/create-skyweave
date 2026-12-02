@@ -48,6 +48,8 @@ JEI 19.76.1.484 uses MezzConfig for its settings and the separate MezzConfig GUI
 
 The selected GUI 0.7.1 restores the native JEI configuration factory. A combined JEI/EMI client opens usage and recipe pages, scrolls the settings screen, returns to the same recipe owner, and transfers an ordinary crafting recipe through EMI's native handler. The original server crafting action preserves the expected input, output, and unrelated cargo. Dependency selection remains automatic; the lockfile records the exact qualified bytes. Compat's [verification record](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/verification.md) owns the native scope and limits.
 
+Create Radars 5.1.3's original connected-sublevel consumers pass a joined/removed bearing-child check with a 1,025-block parent in the selected Sodium/Iris client. The native RWR chain, chaff bounds, and drawable silhouette membership update after removal; the larger joined body renders. This supports the selected upstream migration without a parallel Compat implementation. The native scope and retained limits are recorded in Compat's verification record.
+
 ## Conditional block drops
 
 Resource Patches guards 273 reviewed block self-drop tables with NeoForge's native `item_exists` condition: 256 Design n' Decor Dye Depot palette tables, 16 Create Connected Dye Depot catalysts, and Analog Audio's stale `speaker` table. The selected artifacts ship these tables even when their referenced items are unregistered. Missing items now skip table decoding; no new item, block, dependency, drop, or saved-data conversion is introduced.
