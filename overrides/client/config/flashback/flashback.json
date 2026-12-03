@@ -27,5 +27,8 @@
     "noGui": true,
     "recordAudio": true,
     "stereoAudio": true
+  },
+  "internal": {
+    "showTipOfTheDay": false
   }
 }
