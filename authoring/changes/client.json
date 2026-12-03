@@ -14,7 +14,7 @@
         "overrides/client/config/cmdcam-client.json"
       ],
       "review": "reviewed",
-      "reason": "Seed personal filming preferences on clients only. Flashback recording starts manually, finishes on disconnect with Quicksave enabled (save using default values instead of opening Save Replay), records the local player at 20 updates per second and leaves voice capture and synchronized ticking off. Seed 1080p/30 H.264 export with game audio and no supersampling without forcing later user choices. CMDCam starts with a ten-second Hermite path, outside camera and smooth entry; legacy Minema synchronization is off. Native editors rewrite these preference files; recordings, export paths, camera scenes and cache state remain installation-local.",
+      "reason": "Seed personal filming preferences on clients only. Disable Flashback tip-of-the-day popups for consistent player and test-client startup. Flashback recording starts manually, finishes on disconnect with Quicksave enabled (save using default values instead of opening Save Replay), records the local player at 20 updates per second and leaves voice capture and synchronized ticking off. Seed 1080p/30 H.264 export with game audio and no supersampling without forcing later user choices. CMDCam starts with a ten-second Hermite path, outside camera and smooth entry; legacy Minema synchronization is off. Native editors rewrite these preference files; recordings, export paths, camera scenes and cache state remain installation-local.",
       "reference": "docs/players/filming.md",
       "family": "client-preferences"
     },

@@ -15,6 +15,9 @@
     "synchronizeTicking": false,
     "ignoredCustomPayloads": ""
   },
+  "internal": {
+    "showTipOfTheDay": false
+  },
   "internalExport": {
     "resolution": [1920, 1080],
     "framerate": [30.0],

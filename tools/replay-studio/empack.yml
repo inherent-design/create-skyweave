@@ -59,10 +59,10 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://cdn.modrinth.com/data/iMAVG2nH/versions/BshMjyFt/Analog-Audio-0.1.5-hotfix.1.jar
+      - https://cdn.modrinth.com/data/iMAVG2nH/versions/DSp3lee6/Analog-Audio-0.1.6.jar
     digests:
-      sha256: effc623ad0b3e332bb29252f5c41f767cb194a47ce5ae195d186f442124807a3
-      sha512: b53d0d09d0c6bb864b4ff5426599a029184583ebc8117d5c50fedbd54e949434970e8bf448ce492820f60adab2116effd1a46c7a082b82f53cf7dc3fbba6b909
+      sha256: 5972ec6c2aa8bafc2119dc19adaab5a36c52aa8fbeb73674a4a2584985cf0020
+      sha512: 990d8124afb5beb8b6542919d53c78ffb1e6f6fd966ece575621eaa0ea5632b7f6df4ded69f4d7635011cbcc881d5dcbf6bef5ffa7b2f92ac9a8ad5d89a894c0
     type: mod
     side: both
   appleskin:
@@ -142,10 +142,17 @@ dependencies:
     side: client
     source: modrinth:hZw3uqi3
   colorwheel:
-    source: modrinth:colorwheel
+    source:
+      kind: url
+      downloads:
+      - https://cdn.modrinth.com/data/BzHgFoGz/versions/lV874ox8/colorwheel-neoforge-1.3.2%2Bmc1.21.1.jar
     environment:
       client: required
       server: unsupported
+    digests:
+      sha1: d4d5681fb5f5b1d95a843b7e752ad746a56c4093
+      sha512: 235137566db5f245b27f6db73153d1dac3f40286dc353e2dc7541c5c080ba08e6bb2b94cf0f71248e5b7c182efb84366a23d55e4dc7af90c076473dce60a005f
+    type: mod
   colorwheel-patcher:
     source: modrinth:colorwheel-patcher
     side: client
@@ -235,7 +242,14 @@ dependencies:
   create-power-loader:
     source: modrinth:wPQ6GgFE
   create-propulsion-simulated:
-    source: modrinth:create-propulsion-simulated
+    source:
+      kind: url
+      downloads:
+      - https://cdn.modrinth.com/data/ApkoHNO9/versions/im6InMNC/createpropulsion-2.0.jar
+    digests:
+      sha256: 881fa6d74baf6e3309eeeff911a5dac54b279462a43a793f1aebfac57ed81f1f
+      sha512: dfdd3e4a86698de0901f87dfbad9cdc4b25b5825b15d8d77b96cff387b19600d40c198c426a4e537400d380c8cf2f4cb5f40f6012ac2a198274632bbcce63dec
+    type: mod
   create-radars:
     source: modrinth:BLu2Yqfq
   create-redstone-additions:
@@ -276,7 +290,6 @@ dependencies:
       server: unsupported
   curios:
     source: modrinth:vvuO3ImH
-    pin: KJsZIQrT
     environment:
       client: required
       server: required
@@ -355,7 +368,7 @@ dependencies:
   flashback-neoforge-fixed:
     side: client
     source: modrinth:QaOcZcLU
-    pin: Fglj63ER
+    pin: riCakw9a
   flightspeed:
     side: client
     type: mod
@@ -458,6 +471,9 @@ dependencies:
       sha512: 68afc8c41407f2a421bf322e9b7bd71cf69285fa871f2dfd91a996f4822bac35ee20215d12d39ac91ddd6ab4d5e3a9ce6c735fd171b06edd71a817ed8bec5e17
   illager-invasion:
     source: modrinth:illager-invasion
+  imguimc:
+    source: modrinth:imguimc
+    side: client
   interiors:
     source: modrinth:r4Knci2k
   inventory-profiles-next:
@@ -482,10 +498,24 @@ dependencies:
       server: unsupported
   iris:
     side: client
-    source: modrinth:YL57xq9U
+    source:
+      kind: url
+      downloads:
+      - https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar
+    digests:
+      sha1: 1bd129cf7bce65d6b1c0543045f0620c98a0f885
+      sha512: 33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5
+    type: mod
   irissearch:
     side: client
-    source: modrinth:irissearch
+    source:
+      kind: url
+      downloads:
+      - https://cdn.modrinth.com/data/bkAgg84v/versions/CSSRafns/IrisSearch-1.8.4-neoforge.jar
+    digests:
+      sha1: 9db118b12f4bf1a20221d054b8ed57bd1603993b
+      sha512: 787f177ede95dfa71b88abee82f03a0181023e3fb5de1e9ed31a21197b78db0e00b902e16d58a3bcca84851c8b2e34915928860e0610f13514c7a5477c8ae977
+    type: mod
   jade:
     source: modrinth:nvQzSEkH
   jade-addons-forge:
@@ -504,7 +534,6 @@ dependencies:
       client: required
       server: unsupported
   kaleidoscope-cookery:
-    pin: g8w0b2ly
     source: modrinth:kaleidoscope-cookery
   kaleidoscopetavern:
     source: modrinth:kaleidoscopetavern
@@ -551,10 +580,10 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/mannie-exe/lootr-styled/releases/download/v0.2.0/lootr-styled-1.21.1-neoforge-0.2.0.jar
+      - https://github.com/mannie-exe/lootr-styled/releases/download/v0.3.0/lootr-styled-1.21.1-neoforge-0.3.0.jar
     digests:
-      sha256: 150fd4cb44b7388153762e37efb8b504ae343698465be0f0bb91383aabbf2888
-      sha512: eb569a378170d675f0f37ddeab8c8aea399cb24774cbbe0fd9b15c805ea3d39bbc975446f431175190ab05d71c0d038190b5dc8ad63a6532e97f54b16038b706
+      sha256: 83bf5f2bf73b5e07763558509872fb1b0e594d00487a2edda142be6b7533991d
+      sha512: f44d8263a2c41513a8078c774bfefe2fcb5624a2e6484d749edeeaf4cede7a08ff9310bed41ac21f0e147fc8d329d4cb5274fac86b00a83ea6882f5b32a069ca
     type: mod
     side: client
   low-on-fire:
@@ -575,6 +604,8 @@ dependencies:
     environment:
       client: required
       server: unsupported
+  macaws-bridges:
+    source: modrinth:macaws-bridges
   macaws-doors:
     source: modrinth:kNxa8z3e
   macaws-fences-and-walls:
@@ -601,6 +632,9 @@ dependencies:
       sha512: 20c40e4bd4104069b65455065cbb9beac829efa314b6e9e960b269725727f0d4f9bed6946815e8b573223cd4a76feddd1e5fbfb17c7293fa6a25545299e1afbc
   mezzconfig:
     source: modrinth:7tEfOcA7
+  mezzconfiggui:
+    source: modrinth:mezzconfiggui
+    side: client
   modefite-item-definition-backport:
     source: modrinth:qjlkcVfy
     environment:
@@ -688,7 +722,6 @@ dependencies:
     side: client
     source: modrinth:punchymoves
   questlog:
-    pin: McoSDHAk
     source: modrinth:questlog
   rays-3d-ladders:
     source: modrinth:rays-3d-ladders
@@ -760,10 +793,10 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/mannie-exe/reform/releases/download/v0.4.0/reform-0.4.0-mc1.21.1-neoforge.jar
+      - https://github.com/mannie-exe/reform/releases/download/v0.5.0/reform-0.5.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: 179dbbc9caf062a13435d71f128626ccc65340bf60000e93490a6eedea449d4e
-      sha512: c7d54d189d07f4a3efe868edf8b547dc7c8da182019b6b1e6afefae7b94b2be8dda64e3006f60f52b82e68f98ef9d043b12aa6da34f9c9a2d1d331fa6a670233
+      sha256: 156678e22ceaa525457a3e3881831d2396b2a09cd169e6ccc347914f7e864293
+      sha512: 42404fcd9ce7549759e2f827d985d533bbd92b8efa669aa27bc7f110a13c180a81e1e248e3dad73d07d4a18a881ca3d5bc95076c6d518a6f724df5bafddb8653
     type: mod
     side: both
   reliable-emi:
@@ -818,20 +851,20 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/mannie-exe/skyweave-compat/releases/download/v0.46.0/skyweave-compat-0.46.0-mc1.21.1-neoforge.jar
+      - https://github.com/mannie-exe/skyweave-compat/releases/download/v0.47.0/skyweave-compat-0.47.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: 1a1236cc9fcfa7d2c774cc492c584dfd60ef1bc6b9b15abaf4b95301f9ecb922
-      sha512: bbfea7ef4c77578d2d9773f0468d2728c9a2bfa954228877ec1604ce2b70c2e5868b743fe5d670b7517ebf6347c0c0d7a93943b473263ad14832ede4098d88eb
+      sha256: 38712f5b144e78e38dedac509925988bbf17373af5ddbc4a7d25effe25ba91c0
+      sha512: 5c0608a8d62a1bb45f69ad9275bd91c04628671c1810cd84f5123f437fe9afcbf0c0fc66e3a0d5fe0f75debe0f7cabfc3f96bb18e58cc544cf110b35bdfe9adb
     type: mod
     side: both
   snow-real-magic:
-    pin: gLnAisfF
     source: modrinth:snow-real-magic
   snow-under-trees:
     source: modrinth:snow-under-trees
   sodium:
     side: client
     source: modrinth:AANobbMI
+    releases: any
   soft-weather:
     source: modrinth:soft-weather
     type: resource-pack
@@ -887,7 +920,6 @@ dependencies:
     source: modrinth:towns-and-towers
   travelersbackpack:
     source: modrinth:rlloIFEV
-    pin: JrOhWsXk
   treechop:
     source: modrinth:gHoB7SHO
   txnilib:
@@ -897,6 +929,10 @@ dependencies:
       server: required
   variants-and-ventures:
     source: modrinth:variants-and-ventures
+  veil:
+    source: modrinth:veil
+    pin: 4NIx84Dr
+    side: client
   visual-workbench:
     source: modrinth:visual-workbench
   yacl:

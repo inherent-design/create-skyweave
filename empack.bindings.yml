@@ -313,6 +313,13 @@ bindings:
         client: required
         server: required
       layer: common
+  lootr-styled:
+    placement:
+    - destination: mods/lootr-styled-1.21.1-neoforge-0.3.0.jar
+      environment:
+        client: required
+        server: unsupported
+      layer: common
   reform:
     placement:
     - destination: mods/reform.jar

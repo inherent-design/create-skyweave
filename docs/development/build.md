@@ -56,6 +56,8 @@ With Minecraft stopped, run preparation through the installed bootstrap recipe a
 
 ## Local builds
 
+After dependency filename changes, inspect the materialized `pack/mods/` inputs for obsolete JARs outside the current lock. Retire verified superseded downloads before exporting; empack preserves untracked authored files and cannot infer that an old copy is disposable. Preserve deliberately authored resource-only JARs and recovery evidence.
+
 After editing dependency intent, synchronize and materialize the selected files, then rebuild maintained resources and build all supported exports:
 
 ```sh
@@ -128,7 +130,7 @@ Skyweave: Compatibility Patches optionally adapts the BlueMap 5.7 browser viewer
 
 ## Dependency updates
 
-Use [dependency and patch maintenance](patches.md) for coupled versions, URL pins, resource overrides and required update checks. `empack update --all --json` previews provider candidates without applying them; it does not validate gameplay or replace exact-artifact review. For pinned provider updates, unpin only the reviewed keys, run `update` with their retained required dependents, then pin the resulting selections and materialize. Review the selected release policy: `prefer-stable` can choose an older stable release on a previously selected beta line. Confirm exact version IDs afterward.
+Use [dependency and patch maintenance](patches.md) for coupled versions, URL pins, resource overrides and required update checks. `empack update --all --json` previews provider candidates without applying them; it does not validate gameplay or replace exact-artifact review. For provider updates, remove only compatibility holds that the new supported tuple clears, and run `update` with its retained required dependents. Keep automatic selection; add a version override only for a documented metadata, resolution, compatibility, or acquisition failure, then materialize through empack. Review the selected release policy: `prefer-stable` can choose an older stable release on a previously selected beta line. Confirm exact version IDs afterward.
 
 Ponder's explicit upstream Maven URL is valid in the referenced archives, but Modrinth hosting does not allow that download domain. GitHub distributions remain the publication target; review hosting eligibility before any Modrinth upload.
 

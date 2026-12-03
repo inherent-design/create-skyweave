@@ -1,3 +1,33 @@
+// Compare declarations with recorded evidence; this does not resolve a dependency.
+function intentMatches(dependency, resolved, file) {
+  if (!resolved || !file) return false
+  const version = resolved.selection?.selection?.id
+  if (dependency.pin != null) return dependency.pin === version
+  if (typeof dependency.source === 'string') {
+    const selector = resolved['source-selector']
+    return (
+      !!version &&
+      !!selector &&
+      dependency.source === `${selector.provider}:${selector.selector}`
+    )
+  }
+  if (dependency.source?.kind === 'url') {
+    const downloads = dependency.source.downloads
+    return (
+      file.acquisition?.kind === 'url' &&
+      Array.isArray(downloads) &&
+      downloads.length === file.acquisition.downloads.length &&
+      downloads.every(
+        (url, index) => url === file.acquisition.downloads[index],
+      ) &&
+      Object.entries(dependency.digests ?? {}).every(
+        ([algorithm, digest]) => file.expected.digests[algorithm] === digest,
+      )
+    )
+  }
+  return false
+}
+
 // Manifest intent, locked files and default client selection are separate facts.
 export function resourceStack(
   manifest,
@@ -38,7 +68,7 @@ export function resourceStack(
       order: key ? selected.indexOf(key) : -1,
       filename: destination?.split('/').at(-1),
       version: resolved?.selection?.selection?.id,
-      intentMatches: dependency.pin === resolved?.selection?.selection?.id,
+      intentMatches: intentMatches(dependency, resolved, file),
       inspectionMatches:
         !!file &&
         inspections[id]?.inspection?.sha512 === file.expected.digests.sha512,

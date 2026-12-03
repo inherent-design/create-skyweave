@@ -164,3 +164,78 @@ test('selection distinguishes disabled files, missing artifacts and shared resou
     false,
   )
 })
+
+test('automatic selection requires matching provider evidence and honors explicit pins', () => {
+  const dependency = { type: 'resource-pack', source: 'modrinth:example' }
+  const recorded = {
+    'source-selector': { provider: 'modrinth', selector: 'example' },
+    selection: { selection: { id: 'v1' } },
+    files: [
+      {
+        placements: [{ destination: 'resourcepacks/example.zip' }],
+        expected: { digests: {} },
+      },
+    ],
+  }
+  const matches = (definition, entry) =>
+    resourceStack(
+      { dependencies: { example: definition } },
+      { dependencies: { example: entry } },
+      'resourcePacks:[]',
+      {},
+    ).stack.example.intentMatches
+  assert.equal(matches(dependency, recorded), true)
+  assert.equal(
+    matches({ ...dependency, source: 'modrinth:other' }, recorded),
+    false,
+  )
+  assert.equal(
+    matches(dependency, { ...recorded, 'source-selector': undefined }),
+    false,
+  )
+  assert.equal(
+    matches(dependency, { ...recorded, selection: undefined }),
+    false,
+  )
+  assert.equal(matches(dependency, undefined), false)
+  assert.equal(matches({ ...dependency, pin: 'v1' }, recorded), true)
+  assert.equal(matches({ ...dependency, pin: 'v2' }, recorded), false)
+})
+
+test('URL declarations compare actual downloads and declared digests', () => {
+  const url = 'https://example.com/pack.zip'
+  const dependency = {
+    type: 'resource-pack',
+    source: { kind: 'url', downloads: [url] },
+    digests: { sha512: 'reviewed' },
+  }
+  const entry = {
+    files: [
+      {
+        acquisition: { kind: 'url', downloads: [url] },
+        placements: [{ destination: 'resourcepacks/example.zip' }],
+        expected: { digests: { sha512: 'reviewed' } },
+      },
+    ],
+  }
+  const matches = (definition, recorded) =>
+    resourceStack(
+      { dependencies: { example: definition } },
+      { dependencies: { example: recorded } },
+      'resourcePacks:[]',
+      {},
+    ).stack.example.intentMatches
+  assert.equal(matches(dependency, entry), true)
+  assert.equal(
+    matches(
+      { ...dependency, source: { kind: 'url', downloads: [url + '?changed'] } },
+      entry,
+    ),
+    false,
+  )
+  assert.equal(
+    matches({ ...dependency, digests: { sha512: 'changed' } }, entry),
+    false,
+  )
+  assert.equal(matches(dependency, { ...entry, files: [] }), false)
+})

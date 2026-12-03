@@ -376,14 +376,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/mannie-exe/skyweave-compat/releases/download/v0.46.0/skyweave-compat-0.46.0-mc1.21.1-neoforge.jar
+          https://github.com/mannie-exe/skyweave-compat/releases/download/v0.47.0/skyweave-compat-0.47.0-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 1a1236cc9fcfa7d2c774cc492c584dfd60ef1bc6b9b15abaf4b95301f9ecb922
+          sha256: 38712f5b144e78e38dedac509925988bbf17373af5ddbc4a7d25effe25ba91c0
           sha512: >-
-            bbfea7ef4c77578d2d9773f0468d2728c9a2bfa954228877ec1604ce2b70c2e5868b743fe5d670b7517ebf6347c0c0d7a93943b473263ad14832ede4098d88eb
+            5c0608a8d62a1bb45f69ad9275bd91c04628671c1810cd84f5123f437fe9afcbf0c0fc66e3a0d5fe0f75debe0f7cabfc3f96bb18e58cc544cf110b35bdfe9adb
         size: null
       placements:
       - destination: shader-tools/runner.jar
@@ -394,9 +394,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 1a1236cc9fcfa7d2c774cc492c584dfd60ef1bc6b9b15abaf4b95301f9ecb922
+          sha256: 38712f5b144e78e38dedac509925988bbf17373af5ddbc4a7d25effe25ba91c0
           sha512: >-
-            bbfea7ef4c77578d2d9773f0468d2728c9a2bfa954228877ec1604ce2b70c2e5868b743fe5d670b7517ebf6347c0c0d7a93943b473263ad14832ede4098d88eb
+            5c0608a8d62a1bb45f69ad9275bd91c04628671c1810cd84f5123f437fe9afcbf0c0fc66e3a0d5fe0f75debe0f7cabfc3f96bb18e58cc544cf110b35bdfe9adb
         location: null
         source: url-file
       slot: content
@@ -407,7 +407,7 @@ dependencies:
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: 3ab0ad0c0a84b96bfce37710c577fee745b61ac94f10209bed5720c94c501078
+intent-revision: b5624811d521b394686850fafb8b7c52f7835e165c9cdaf64d37060392645a68
 java-policy:
   historical-minimum: 21
   id: empack-java-1

@@ -19,10 +19,11 @@ Use these dispositions per subject, action, and view, rather than assigning one 
 
 The source pass at pack `v0.24.1` inspected 230 materialized root archives and their declared nested JARs, yielding 596 archive occurrences, 10,989 item-model/definition declarations, and 351 animation JSON resources. Occurrences can include the same nested provider in multiple parents; these are not unique runtime mod, registered item, or supported-action counts. All selected file-based resource packs were available. Native built-in pack order, conditional resources, resource filtering, item inheritance, runtime registration, and visual qualification are not established by this pass. Older native evidence retains its original cohort and scope.
 
-Regenerate the declaration inventory from the repository root after materializing the locked inputs:
+Regenerate the declaration inventory from the repository root after materializing the locked inputs. Set `AUDIT_CAPTURE_DIR` to the selected audit's writable capture directory in Moment, following [work and evidence](../../AGENTS.md#work-and-evidence). This tool writes JSON to the supplied path; it does not allocate or enroll a Moment capture. If Moment is unavailable, use the documented task-owned fallback outside `.git` and retain its reconciliation path. Existing audit evidence keeps its original location.
 
 ```sh
-python3 scripts/audit-animation-resources.py --output .git/captures/animation-audit/resource-declarations.json
+: "${AUDIT_CAPTURE_DIR:?Set the selected audit capture directory}"
+python3 scripts/audit-animation-resources.py --output "$AUDIT_CAPTURE_DIR/resource-declarations.json"
 python3 -m unittest discover -s tests -p test_animation_resource_audit.py
 ```
 
@@ -63,7 +64,8 @@ The matched control retains every mod and original resource archive. Six initial
 Use [the isolated native observer](../../tools/animation-audit/AnimationAudit.java) for the runtime half. Its marker prevents accidental installation as a normal mod. A title-screen capture is insufficient: the initial control lacked item tags, left sword/axe groups empty, and Exposure's projector refused a config-dependent query before server configuration loaded. The joined-world counterpart resolved those conditions without a product/configuration repair. Join the owned world and confirm server ticks and tag-bound item classification before accepting the result.
 
 ```sh
-python3 scripts/audit-animation-resources.py --native-capture /path/to/owned-fixture/animation-native.json --native-basis /path/to/reviewed-source-basis.json --output .git/captures/animation-audit/current-inventory.json
+: "${AUDIT_CAPTURE_DIR:?Set the selected audit capture directory}"
+python3 scripts/audit-animation-resources.py --native-capture /path/to/owned-fixture/animation-native.json --native-basis /path/to/reviewed-source-basis.json --output "$AUDIT_CAPTURE_DIR/current-inventory.json"
 ```
 
 The optional native input records the original capture identity, registered subjects, class/use-method ownership, named item resource providers, queried Moves bindings, Punchy kind queries where captured, default-state Touch block-use predicates, and entity-renderer hierarchies. The consumer requires a reviewed receipt binding the capture hash to the source-basis hashes and rejects drift, title-only, incomplete, duplicate-ID, or inspection-error captures. The receipt records actual staging evidence; creating a matching receipt is not itself native qualification. An empty Moves group is not automatically a defect: most ordinary block items use general presentation. Conversely, a successful group match does not establish that a replacement handle or custom action looks correct.
