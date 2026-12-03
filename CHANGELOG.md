@@ -2,6 +2,50 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.26.0 · 2026-12-03
+
+### Features
+
+- **pack:** Adopt public settings and renderer cohort ([6f952bd](https://github.com/mannie-exe/create-skyweave/commit/6f952bd3b3db56f7283bedf204c4928bd9e25740))
+
+### Fixes
+
+- Select the updated RAY rail resource pack ([e335e2f](https://github.com/mannie-exe/create-skyweave/commit/e335e2f6f1392678671c9c3b7dfb4b83b8cac022))
+
+- **jei:** Retire obsolete search configuration ([160f31b](https://github.com/mannie-exe/create-skyweave/commit/160f31b43af6a9bf9ef16cb8fe97eddacc9417a2))
+
+- **resources:** Condition absent block loot items ([89ca496](https://github.com/mannie-exe/create-skyweave/commit/89ca496f23a37b3cfad5e8220734f61937f44971))
+
+- Prefer automatic dependency selection ([20e5af7](https://github.com/mannie-exe/create-skyweave/commit/20e5af752fc258820a5abc893ac4972cbcef53d2))
+
+- Preserve automatic selection in build tools ([743c795](https://github.com/mannie-exe/create-skyweave/commit/743c7955b1988e732ca7cd0366029c3607590036))
+
+### Documentation
+
+- **cookery:** Record 1.7 recipe review ([cd36d22](https://github.com/mannie-exe/create-skyweave/commit/cd36d222e6542f706f6f919aae6c3bf563044044))
+
+- **propulsion:** Record native drop checks ([7ec03da](https://github.com/mannie-exe/create-skyweave/commit/7ec03dae325e29e73c6b71ac7bcd403e126a37d7))
+
+- **backpack:** Distinguish portable workstations ([4f3f061](https://github.com/mannie-exe/create-skyweave/commit/4f3f061e9df91ac8c330215deb0e8aeda9dd2c81))
+
+- Record portable workstation qualification ([8218872](https://github.com/mannie-exe/create-skyweave/commit/821887273420c0e92d7c4a50d859733ab4505647))
+
+- **backpack:** Record cold storage qualification ([c3632cb](https://github.com/mannie-exe/create-skyweave/commit/c3632cb60ad7bfb8526b5011f3a213f1c611e081))
+
+- Note Cookery stove and oil-tool changes ([f1d6085](https://github.com/mannie-exe/create-skyweave/commit/f1d6085ce53ae89a74651b5233f6b06e998d0eb3))
+
+- Describe native candied-skewer interactions ([8d7535c](https://github.com/mannie-exe/create-skyweave/commit/8d7535c25e78912a8a70497015fdf47ccea838b7))
+
+- Record complete loot archive checks ([14146c2](https://github.com/mannie-exe/create-skyweave/commit/14146c2abaef3f0cf376b837638baed03af686ea))
+
+- Prefer automatic dependency resolution ([11844ed](https://github.com/mannie-exe/create-skyweave/commit/11844ed155f38e9c027e5f6bd919adf023d27edc))
+
+- Record Radars assembly migration check ([43903df](https://github.com/mannie-exe/create-skyweave/commit/43903dffc6b4f996d1e0f422bbad3b3bd1669c93))
+
+### Maintenance
+
+- **pack:** Preserve reviewed update trial ([d81d470](https://github.com/mannie-exe/create-skyweave/commit/d81d470557d86f105fd2391bc39c2936b84ef724))
+
 ## v0.25.0 · 2026-11-29
 
 ### Features
