@@ -270,6 +270,14 @@ Skyweave: Compatibility Patches’ [adapter reference](https://github.com/inhere
 
 ## Visual patch boundaries
 
+### Cookery table neighbor faces
+
+Resource Patches adds the eleven regular Cookery table IDs to MoreCulling’s supported `moreculling:dont_cull` block tag. Each entry is optional, and `replace:false` retains other tag authors. The separate Eight Immortals table and unrelated blocks remain excluded. No Compat runtime hook, collision change, selection-box change, or global MoreCulling disable is required.
+
+The inspected Cookery 1.7.0/MoreCulling 1.0.11 tuple already gives the table `noOcclusion`, but MoreCulling’s independent cache falls back to its full selection shape. The native control rejects the present stone block’s upper face; the tag-enabled control accepts and visibly restores it with the same camera, model winners, selection shape, and collision shape. All eleven regular registry entries use `TableBlock` and all 352 native states receive the tag. The rendered comparison covers the dry, single oak table, rather than every connected, waterlogged, carpet, or shader variant. Continue affected resource/tag reload and combined-cohort checks before release qualification; existing furniture-use results retain their original scope.
+
+When either provider changes, recheck its real table classes, effective occlusion model, supported tag consumer, and native neighbor-face control. Remove the exception only after the unpatched selected tuple restores the correct faces; do not infer repair from a version label. Keep [animation and interaction qualification](animation-compatibility.md#native-furniture-and-workstation-actions) separate from this culling correction.
+
 [Visual resource maintenance](visual-resources.md) owns generated model selections, source repairs, resource options, licenses, and update checks. Use that guide for a resource change; runtime dependency acquisition remains here.
 
 ### Workstation models and resource options

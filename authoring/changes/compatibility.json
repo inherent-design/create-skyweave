@@ -27,6 +27,15 @@
       "reason": "Generate only the two vanilla lantern grip profiles and native model references from authoring/lantern-grip.json. Compat admits the exact matching client bundle only with its lantern feature and required providers; explicit opt-out retains upstream resources. Do not place this bundle in the ordinary selectable resource-pack directory. No animation tracks, textures, or upstream meshes are copied.",
       "reference": "docs/developers/patches.md#player-animation-ownership",
       "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "resource-patches/data/moreculling/tags/block/dont_cull.json"
+      ],
+      "review": "reviewed",
+      "reason": "Retain neighboring block faces beside the eleven regular Cookery tables through MoreCulling’s supported dont_cull tag. Native table noOcclusion remains unchanged; the independent full-cube cull-shape fallback otherwise hides the stone face below. Optional exact IDs preserve Cookery absence, merge existing tag entries, and exclude the distinct Eight Immortals table. Selection, collision, table storage, and other culling stay native.",
+      "reference": "docs/development/patches.md#cookery-table-neighbor-faces",
+      "family": "pack-rules"
     }
   ]
 }
