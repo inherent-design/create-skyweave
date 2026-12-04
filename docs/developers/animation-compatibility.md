@@ -41,13 +41,21 @@ The [historical audit basis](verification/animation.md#audit-basis) records the 
 
 [Patch maintenance](patches.md#player-animation-ownership) owns exact dependency and resource admission, independent startup switches, explicit opt-outs, and retirement checks. The runtime adapters do not change attack damage, item custody, or other gameplay rules. [The evidence reference](verification/animation.md) records original controls and their tested cohorts; broad animation compatibility remains incomplete.
 
+## Continuing interaction review
+
+Create: Skyweave 0.24.2 with Compat 0.45.0 delivered the full-axis Better Combat upward-pitch correction, canonical Moves arm/item bone parsing, vanilla lantern and soul-lantern fitting, and native first-person handoffs for Exposure aged photographs, Tavern's shaker, and Cookery's ham. These are scoped shipped components, not full acceptance of every related action, third-person pose, model, or provider combination. Historical prototypes and failed controls below retain their original inputs; use the production [patch contracts](patches.md#player-animation-ownership) for current implementations.
+
+Continue with a source and implementation inventory, grouped user A/B(/C) comparison, and full qualification of selected batched changes. Preview images and user preference do not close native action, lifetime, geometry, shader, remote, replay, or cost checks. The [comparison docket](verification/animation.md#candidate-comparison-boundary) retains selected directions and unresolved cases.
+
+The private Amendments/FWA cauldron and jukebox adapters, Touch cauldron bridge, Subtle Effects particle bridge, and Redstone Tweaks water-model correction remain experimental and default off. Their [observations](verification/animation.md#fwa-and-amendments-model-and-presentation-ownership) retain exact original cohorts; this source rebase does not qualify them on the updated pack. [Cookery table neighbor faces](patches.md#cookery-table-neighbor-faces) is a separate resource correction.
+
 ## Renderer ownership
 
 | Concern | Current owner | Qualification boundary |
 | --- | --- | --- |
 | First-person hands and held-item animation | Punchy! and selected item resource profiles | Grip, item mesh, arm transforms, custom model parts and action handoff |
 | Third-person player animation | Punchy! Moves and Fluid & Foolish | Player rig, item attachments, armor, cape, camera and observer presentation |
-| Cape/body-contact behavior | Touch’n Motion through the optional Compat bridge | Native pose-copy and render order; retain one cape authority |
+| Cape/body-contact behavior | Moves torso attachment, Touch’n Motion interaction/body-follow, and Compat's optional API and cape-attachment bridges | Current Compat supplies `punchy_moves.cape_attachment` for one native torso carry, gated by the API bridge and exact providers. Preserve the cape owner's qualified scopes; further renderer/cohort acceptance belongs to the playtest-repair workstream. |
 | Fresh mob geometry and animation expressions | Fresh Animations/Details interpreted by EMF | Effective entity model, named parts, expressions and actual mob states |
 | Entity textures and variants | ETF plus selected textures/properties | Variant selection, blinking, emissive layers and shader behavior |
 | Lootr chest/barrel presentation | Lootr: Styled with native Lootr materials/state and supported effective vanilla/Fresh inputs | Independent model/artwork profiles, resource reload and native opening/closing playback |
