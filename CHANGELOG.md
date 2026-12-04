@@ -2,6 +2,20 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.27.0 · 2026-12-04
+
+### Features
+
+- **pack:** Prepare public settings and harvesting update ([b2a6ef2](https://github.com/mannie-exe/create-skyweave/commit/b2a6ef2af15f380b3749a9f0281ec8a054a07415))
+
+### Documentation
+
+- Align guides and project metadata ([e8925f9](https://github.com/mannie-exe/create-skyweave/commit/e8925f9fefeb260956a615ceddfc36713b91e18c))
+
+### Build and verification
+
+- **atlas:** Bound filesystem fixture concurrency ([4992f90](https://github.com/mannie-exe/create-skyweave/commit/4992f909b22d57175514bff322a848d6ef6951c7))
+
 ## v0.26.0 · 2026-12-03
 
 ### Features

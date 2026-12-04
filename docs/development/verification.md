@@ -8,6 +8,8 @@ The complete Main update includes the public settings/cookbook cohort, managed h
 
 Parallel Atlas test runs hit filesystem-watcher observation timeouts, including under the pinned Node environment; the initial run also used an unsupported host Node. An isolated unchanged watcher scenario passes with native events observed. The complete 199-case suite passes with one test file at a time and a two-minute per-file limit, retaining the original assertions, observation deadlines, and internal concurrency controls. That bounded runner is now the maintained test command; no application watcher logic or timeout was changed.
 
+Atlas formatting, unused-code analysis, and type checks pass. Its Python suite passes 40 cases with one native-prerequisite skip. A clean tracked-source shell build passes against `4992f90`, reusing the installed dependency tree without private/generated snapshots. The existing local snapshot refuses an unadmitted public projection; that failure and the private data remain intact rather than weakening publication checks or deleting saved authoring work.
+
 ## Public settings and cookbook source intake
 
 The uncommitted Main assembly based on `6a3690c8` selects public re:form 0.6.0, Compat 0.48.0 (prerelease), Styled 0.4.0, and Stock-Aid 0.1.0. Anonymous runtime downloads match published checksums and the qualified producer handoffs. The selected consumers admit stable re:form from 0.6.0 to below 0.7.0 without private exceptions. Diegesis beta.21 remains selected; later admitted numeric betas are attempts rather than qualified combinations.
