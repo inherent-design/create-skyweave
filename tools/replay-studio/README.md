@@ -6,13 +6,13 @@ The modpack release includes a separate Replay Studio Prism ZIP and its checksum
 
 ## Build a snapshot
 
-From the repository root, with empack, Python, and PyYAML available:
+From the repository root, use the [pack build environment](../../docs/development/build.md#python-environment), including empack, Python, and PyYAML:
 
 ```sh
 empack sync --materialize --yes
 python3 scripts/build-pack.py --profile prism
-uv run --with PyYAML==6.0.3 python tools/replay-studio/build.py
-uv run --with PyYAML==6.0.3 python tools/replay-studio/build.py --check
+python3 tools/replay-studio/build.py
+python3 tools/replay-studio/build.py --check
 empack --workdir tools/replay-studio check
 ```
 
@@ -24,7 +24,7 @@ An explicitly selected development candidate can override a retained dependency 
 
 Studio inherits the root Compat selection and explicitly enables `flashback.distant_horizons_levels` for its replacement replay-level lifecycle adapter. Source derivation and artifact checks do not establish correct LOD rendering in a particular replay; that remains an in-game check.
 
-On first preparation, the builder copies the root authoring baseline and asks empack to remove the excluded providers. This retains exact provider evidence and records the participation change through empack. Native descriptor checks precede the removal; empack's separate warning about unknown provider relationships remains visible. empack owns subsequent reconciliation and materialization; do not hand-edit its lock. Dependency-owned files in parent overrides remain empack placements rather than becoming duplicate authored inputs in Studio. The source baseline inherits the selected re:form, Lootr: Styled, and Skyweave: Compatibility Patches inputs from the root manifest, including explicitly selected local candidates. Materialize and verify the derived lock separately; a Studio snapshot does not publish local inputs or establish an editing-session qualification.
+On first preparation, the builder copies the root authoring baseline and asks empack to remove the excluded providers. This retains exact provider evidence and records the participation change through empack. Native descriptor checks precede the removal; empack's separate warning about unknown provider relationships remains visible. empack owns subsequent reconciliation and materialization; do not hand-edit its lock. Dependency-owned files in parent overrides remain empack placements rather than becoming duplicate authored inputs in Studio. The source baseline inherits the selected re:form, Lootr: Styled, Skyweave: Compatibility Patches, and Cookery: Stock-Aid inputs from the root manifest, including explicitly selected local candidates. Materialize and verify the derived lock separately; a Studio snapshot does not publish local inputs or establish an editing-session qualification.
 
 The Prism export uses reference delivery and snapshot updates. Import the whole ZIP into a new Prism instance, or preserve the entire exported launcher layout before using empack's `instance install` with `--layout prism` and the embedded release's verified SHA-256. Keep **both** `.empack-tools/` and `.minecraft/.empack-consumer/` in the instance: its pre-launch command needs the consumer release and assets even after game files are installed. Copying only the game files, `instance.cfg`, and launcher helpers leaves an incomplete bootstrap. Verify the actual pre-launch command as well as `instance check`. Do not merge it over a playing instance.
 

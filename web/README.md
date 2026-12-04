@@ -24,4 +24,4 @@ Open <http://127.0.0.1:4321>. An existing local snapshot loads immediately; a fr
 
 Astro serves a static page and browser code. A local development plugin provides the shared workspace service, WebSocket updates and named authoring jobs. React graph views provide interactive recipe nodes, pan/zoom, a minimap and viewport culling alongside the item grid. Minecraft runtime exports, JAR resources and authored domains compile into scoped, ignored artifact generations. The CLI and app share publication; static builds materialize the admitted public projections. Static builds support browsing; editing requires the local development server.
 
-This is a private workspace. No distribution license is selected. Extracted game assets retain their upstream licenses and are excluded from version control.
+The Atlas is an internal workspace. Original project code and documentation use the repository’s [Apache-2.0 license](../LICENSE); [NOTICE](../NOTICE) preserves third-party exclusions. Extracted game assets retain their upstream licenses and are excluded from version control.

@@ -30,7 +30,7 @@ Nine headless resource-catalog browser cases pass selection/default-source check
 
 ## Configurable model projection — 2026-11-17
 
-Visual Patches' checked default-resource manifest now projects the same shipped option choices into authoring previews. Unit cases cover pack-local enum fallbacks, disabled roots revealing lower packs, conflicting ownership, missing resources and refused external paths. Both visual-option producer modules participate in the model build revision. The complete pack Python suite passes 125 cases; `pnpm verify` passes 191 application tests, formatting, unused-code analysis, Astro checks and the production build. These checks do not interpret personal RespackOpts preferences. Actual menu, reload and workstation checks are recorded in [native visual compatibility](../compatibility.md#configurable-models--2026-11-17).
+Visual Patches' checked default-resource manifest now projects the same shipped option choices into authoring previews. Unit cases cover pack-local enum fallbacks, disabled roots revealing lower packs, conflicting ownership, missing resources and refused external paths. Both visual-option producer modules participate in the model build revision. The complete pack Python suite passes 125 cases; `pnpm verify` passes 191 application tests, formatting, unused-code analysis, Astro checks and the production build. These checks do not interpret personal RespackOpts preferences. Actual menu, reload and workstation checks are recorded in [native visual compatibility](../compatibility.md#configurable-models).
 
 ## Authoring consistency — 2026-11-16
 

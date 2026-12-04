@@ -1,6 +1,6 @@
 # Development documentation
 
-This index groups the maintained technical guides by responsibility. Player and server instructions remain in the [documentation home](../README.md); implementation details, audit coverage, proposals, and verification limits belong here. Exact dependency pins remain in `empack.yml` and `empack.lock`.
+This index groups the maintained technical guides by responsibility. Player and server instructions remain in the [documentation home](../README.md); implementation details, audit coverage, proposals, and verification limits belong here. Dependency intent remains in `empack.yml`; `empack.lock` owns exact resolved content and digests.
 
 For content additions, start with [new-content triage](content-triage.md), then follow the relevant domain owner. The [animation and model guide](animation-compatibility.md#audit-coverage-and-status) owns the animation audit and its gaps; resource declarations, native matching, and visually correct fallbacks are separate findings.
 

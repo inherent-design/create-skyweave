@@ -1,6 +1,6 @@
 # Included content
 
-Selections from `empack.yml` and `empack.lock`. Minecraft is 1.21.1 and NeoForge is 21.1.265. The manifest/lock are authoritative; this list excludes libraries bundled inside mods. Shader inputs are assembled on clients through the [shared shader engine](../tools/shader-lab/README.md). See [release notes](RELEASE_NOTES.md) for the published version.
+Selections from `empack.yml` and `empack.lock`. Minecraft is 1.21.1 and NeoForge is 21.1.265. The manifest/lock are authoritative; this list excludes libraries bundled inside mods. Shader inputs are assembled on clients through the [shared shader engine](../tools/shader-lab/README.md). This inventory describes the selected source, which may be ahead of the latest [published pack notes](RELEASE_NOTES.md). Locked version IDs here identify content; they are not extra author pins.
 
 The [terrain and structure guide](development/worldgen-candidates.md) records selected content, exclusions and integration limits.
 
@@ -82,8 +82,12 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Punched Backpacks! | 2.1 | [Exact version](https://modrinth.com/resourcepack/punched-backpacks/version/prexQWb0) |
 | Punchy! | 3.2b | [Exact version](https://modrinth.com/mod/punchy-fpa/version/aVZEe0j8) |
 | Punchy! Moves | 1.0.9b | [Exact version](https://modrinth.com/mod/punchymoves/version/8dHgPPh6) |
-| re:form | 0.5.0 | [Published release](https://github.com/mannie-exe/reform/releases/tag/v0.5.0) |
-| Skyweave: Compatibility Patches | 0.47.0 | [Public beta release](https://github.com/mannie-exe/skyweave-compat/releases/tag/v0.47.0) |
+| re:form | 0.6.0 | [Published release](https://github.com/mannie-exe/reform/releases/tag/v0.6.0) |
+| Skyweave: Compatibility Patches | 0.48.0 | [Public prerelease](https://github.com/mannie-exe/skyweave-compat/releases/tag/v0.48.0) |
+| Cookery: Stock-Aid | 0.1.0 | [Published release](https://github.com/mannie-exe/cookery-stock-aid/releases/tag/v0.1.0); requires Cookery, Diegesis, and re:form |
+| Diegesis | 1.0.0-beta.21 | [Exact version](https://modrinth.com/mod/diegesis-api/version/BmVVo8me) |
+| JamLib | 1.3.6+1.21.1 | [Exact version](https://modrinth.com/mod/jamlib/version/n6UM6TcS) |
+| RightClickHarvest | 4.7.2-1.21.1 | [Exact version](https://modrinth.com/mod/rightclickharvest/version/HyE2GtVg) |
 | Create Accessories Compat | 1.0 | [Exact version](https://modrinth.com/mod/create-accessories-compat/version/2r7hvkCQ) |
 | Create Aeronautics | 1.3.3+mc1.21.1 | [Exact version](https://modrinth.com/mod/create-aeronautics/version/demX2roU) |
 | Create Aeronautics: Transmission & Linkage | 0.2.9 | [Exact version](https://modrinth.com/mod/create-aeronautics-transmission-linkage/version/WoUjC6d4) |
@@ -93,7 +97,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Create Big Cannons | 5.11.7 | [Exact version](https://modrinth.com/mod/create-big-cannons/version/bOiDu0LS) |
 | Create Confectionery | 1.1.3.b | [Exact version](https://modrinth.com/mod/create-confectionery/version/ndnETBEN) |
 | Create Deco | 2.1.3 | [Exact version](https://modrinth.com/mod/create-deco/version/qrcMVoBD) |
-| Create Propulsion: Simulated | 1.1.5 | [Exact version](https://modrinth.com/mod/create-propulsion-simulated/version/H13U56dc) |
+| Create Propulsion: Simulated | 2.0 | [Original publisher JAR](https://cdn.modrinth.com/data/ApkoHNO9/versions/im6InMNC/createpropulsion-2.0.jar); documented provider-metadata exception |
 | Skyweave: Visual Patches | Generated from pinned inputs | [Recipe and generator](development/patches.md#visual-patch-boundaries) |
 | Skyweave: Resource Patches | 0.1.0 (local) | [Maintained sources](../resource-patches/) |
 | Create Touch-Ups | 1.0 | [Exact version](https://modrinth.com/version/aoJf3Iu6) |
@@ -169,7 +173,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Linear Bearings Fix | 1.0.3 | [Exact version](https://modrinth.com/mod/linear-bearings-fix/version/MQ6XuOMQ) |
 | Lithium | mc1.21.1-0.15.4-neoforge | [Exact version](https://modrinth.com/mod/lithium/version/DDUrRVCA) |
 | Lootr | 1.21.1-1.11.38.127 | [Exact version](https://modrinth.com/version/SPOrIzX8) |
-| Lootr: Styled | 0.3.0 | [Published release](https://github.com/mannie-exe/lootr-styled/releases/tag/v0.3.0); requires re:form 0.5.0 |
+| Lootr: Styled | 0.4.0 | [Published release](https://github.com/mannie-exe/lootr-styled/releases/tag/v0.4.0); admits stable re:form >=0.6.0 and <0.7.0 |
 | Low On Fire | 26.3 | [Exact version](https://modrinth.com/version/yQdcUfnr) |
 | Low Shield | 3.0.0 | [Exact version](https://modrinth.com/version/AV6Mwfm5) |
 | Macaw’s Bridges | 3.1.2 | [Exact version](https://modrinth.com/mod/macaws-bridges/version/aQ7rY7ng) |
@@ -198,7 +202,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Outline Effects | 2.2 (runtime 2.4.0) | [Exact artifact](https://modrinth.com/mod/outline-effects/version/4Scic1zd) |
 | Questlog | 3.5.5-1.21.1-neoforge | [Exact version](https://modrinth.com/mod/questlog/version/HvbaPAjq) |
 | RAY's 3D Ladders | 2.5 | [Exact version](https://modrinth.com/version/6ubKzVD3) |
-| RAY's 3D Rails | 3.7 | [Exact version](https://modrinth.com/version/tKWH9VdI) |
+| RAY's 3D Rails | 3.8 | [Exact version](https://modrinth.com/version/1kzNAKfd) |
 | Rechiseled | 1.2.6-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/rechiseled/version/6muGRqvu) |
 | Rechiseled: Create | 1.1.1-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/rechiseled-create/version/VnOezhJR) |
 | Redden's Stone Lanterns | 1.0.4 | [Exact version](https://modrinth.com/mod/reddens-stone-lanterns/version/uehlsDrT) |

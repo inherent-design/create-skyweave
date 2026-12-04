@@ -34,7 +34,7 @@ The journal introduces copper scraping and acquiring signal components without c
 
 ## Audio and death recovery
 
-Analog Audio's server-owned radio and speaker ranges are 128 blocks. Existing volume, filtering, spatial modes and attenuation remain unchanged; this extends the quieter tail rather than adding a new falloff. Compat's independently gated client timeline adaptation joins the current media position after loading and reconciles standby resumes. It uses AnalogLib 0.1.0 bundled in the selected Analog Audio release, independently of the existing Create registration repair.
+Analog Audio's server-owned radio and speaker ranges are 128 blocks. Existing volume, filtering, spatial modes and attenuation remain unchanged; this extends the quieter tail rather than adding a new falloff. Compat's independently gated client timeline adaptation joins the current media position after loading and reconciles standby resumes. It uses the AnalogLib bundled in the selected Analog Audio release, independently of the existing Create registration repair. [Audio acquisition](patches.md#analog-audio-acquisition) owns the exact tuple and update conditions.
 
 YiGD 2.0.13 owns recoverable inventory and XP, including the Accessories-equipped Traveler's Backpack and nested contents. Owner-only recovery has no random item loss, key/cost requirement, expiry or teleport feature. XP uses `VANILLA`, with no kept percentage. The Overworld minimum is -127, leaving support space above the pack's -128 build floor; other dimension minima retain their native defaults. Global last-ground placement stays disabled so ordinary airborne deaths are not silently relocated to an old landing point.
 
@@ -125,7 +125,7 @@ The isolated full client reached the menu, and its exported `LevelRenderer` byte
 
 ## Shader search and creative flight
 
-The current source adds client-only Iris & Oculus Search **1.8.4-neoforge** and Flyspeed **1.0.3**. These are unreleased additions to the 0.24.2 source, not changes to its published assets. Existing Iris, Sodium, Connector, and Forgified Fabric API selections remain unchanged.
+The client includes Iris & Oculus Search and Flyspeed. The [content inventory](../MODLIST.md) records selected versions; their resource and input responsibilities remain separate.
 
 Iris Search adds shader-option and shader-pack filtering to Iris's existing screens. It complements Controlling/Searchables, which serve keybindings and other supported interfaces; it does not replace shader generation, the Compat configuration search, or replay/environment controls. The exact JAR targets Iris menu/list/navigation widgets, preserves search state across screen rebuilds, and clears incompatible preserved state when the shader pack changes. Its inspected option-list constructor and shadow fields match the pinned Iris 1.8.14-beta.1 API. No new gameplay key mapping is registered. Actual filtering, focus, translated labels, resize/reload behavior, and interaction with other screen hooks still need a native client check; source/API inspection is not that check.
 
@@ -135,7 +135,7 @@ This is a creative/spectator movement utility, not survival flight, wingsuit phy
 
 ## Colorwheel
 
-The manifest selects client-only Colorwheel 1.3.2+mc1.21.1 with Compat's optional rendering adaptations. Explicit client placements keep Colorwheel, Iris, Sodium and generated shader content out of server exports. The renderer uses Sodium 0.8.14-beta.3, Sodium Extra 0.9.6-beta.2, standalone Veil 4.4.0, and ImGuiMC 2.0.5 with Compat 0.47.0. Iris, Colorwheel, and IrisSearch retain their original JAR bytes through the documented direct-source exception; see [dependency selection](patches.md#dependency-selection).
+The client selects Colorwheel with Compat's optional rendering adaptations. Explicit placements keep Colorwheel, Iris, Sodium, and generated shader content out of server exports. [Dependency selection](patches.md#dependency-selection) owns the beta renderer tuple, standalone Veil/ImGuiMC constraints, and Iris/Colorwheel/IrisSearch direct-source exception; the [content inventory](../MODLIST.md) records exact selections.
 
 Compat supplies terrain/emission metadata on Sable's direct non-AO model path and releases unused OIT sampler slots when Colorwheel's own renderer guard disables OIT. On the tested Apple driver, the unadapted embedded translucent program failed at `shadowtex0`; the adapted selection renders with the current Complementary/Euphoria configuration unchanged. Do not replace supported OIT allocation or disable shaders to mask that failure.
 

@@ -8,14 +8,15 @@ Player guides explain installation and operation. Development documents describe
 | --- | --- |
 | [Getting started](players/getting-started.md) | Installation, world creation and updates |
 | [Movement and combat](players/movement-combat.md) | Movement controls and authored defaults |
-| [Propulsion](players/propulsion.md) | Native 2.0 trial behavior and breaking upgrade notes |
+| [Propulsion](players/propulsion.md) | Flight machinery and breaking upgrade notes |
+| [Harvesting and the cookbook](players/cooking.md) | Crop harvesting, hoe footprints, and ingredient planning |
 | [Inventory controls](players/inventory.md) | Gestures, sorting, refill and known screen issues |
 | [Journal](players/journal.md) | Local quest conditions and controls |
 | [Graphics](players/graphics.md) | DH rendering, shader choices and missing LODs |
 | [Filming](players/filming.md) | Replay recording, camera paths, export and local project files |
 | [Servers](players/server.md) | Hosting, world preservation and DH generation |
 | [Included content](MODLIST.md) | Exact mods, resource packs and shaders in current source |
-| [Release notes](RELEASE_NOTES.md) | Current release notes and links to earlier versions |
+| [Release notes](RELEASE_NOTES.md) | Latest authored release summary and earlier releases |
 
 ## Development and maintenance
 
@@ -25,6 +26,6 @@ Start with [new-content triage](development/content-triage.md) for additions, [a
 
 ## Source and releases
 
-Current defaults live in `overrides/` and `templates/`. Building source does not update a downloaded release or an installed instance. Archived release notes describe their named version; the unreleased notes describe the working tree.
+Current defaults live in `overrides/` and `templates/`. Building source does not update a downloaded release or an installed instance. Release notes describe their named release, even when Main contains later uncommitted work. The manifest, lock, and source diff identify that work; they do not update published assets or an installed instance.
 
 [Archived release notes](releases/) retain version-specific changes and verification. The [changelog](../CHANGELOG.md) records repository history.

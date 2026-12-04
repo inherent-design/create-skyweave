@@ -8,7 +8,7 @@ displayName="Skyweave: Resource Patches"
 authors="inherent.design contributors"
 logoFile="pack.png"
 logoBlur=false
-description='''Resource repairs and journal presentation for Create: Skyweave.'''
+description='''Gameplay data, resource repairs, and journal assets for Create: Skyweave. Runtime adaptations belong to Skyweave: Compatibility Patches.'''
 "skyweave:owned-village-band"=1
 [[dependencies.skyweave_resource_patches]]
 modId="skyweave_compat"

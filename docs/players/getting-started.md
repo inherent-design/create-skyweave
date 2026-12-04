@@ -12,6 +12,14 @@ If preparation fails before the game starts, check the selected Java executable,
 
 Use [graphics settings](graphics.md) to enable shaders or configure distant terrain. The server archive is for [hosting](server.md), not client installation.
 
+## Mod settings
+
+Open the Skyweave: Compatibility Patches config button from the Mods menu to enter its workspace Home. Navigation stays available on Home and settings pages. Local settings and **This world** are different editing contexts: world settings require a running world and the appropriate permission. Unavailable destinations explain why they cannot open.
+
+Editing a field changes a draft. Save writes it; the entry’s application requirement explains whether it needs a reload, reopen, restart, or another owner action. A successful save alone does not prove the running behavior changed. Existing player preferences remain installation-local where their file policy preserves them.
+
+See [harvesting and the cookbook](cooking.md) for the crop controls and Stock-Aid settings.
+
 ## Memory requirements
 
 At least 12 GiB of system memory is required. New Prism exports set a 12 GiB (12288 MiB) maximum heap. Leave additional host memory for the operating system, native rendering, distant-terrain buffers and other applications. Running a client and server together requires headroom beyond both heaps.

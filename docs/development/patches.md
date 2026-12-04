@@ -6,7 +6,7 @@ Update coupled components together, then verify the behavior the patch protects.
 
 Use automatic provider resolution unless a documented compatibility or provider-metadata problem requires an override. `empack.lock` retains the exact selected files and digests; removing an author pin does not upgrade or replace those files. Preview changes with `empack update --all` and qualify affected integrations before applying an upgrade.
 
-The selected Compat update clears the old Cookery, Curios, Backpack, Questlog, and Snow holds. Their supported successors resolve automatically. Keep these remaining compatibility exceptions until their own clearing events are met:
+Keep these compatibility exceptions until their own clearing events are met:
 
 | Dependency | Held version | Blocking issue and clearing event |
 | --- | --- | --- |
@@ -14,11 +14,11 @@ The selected Compat update clears the old Cookery, Curios, Backpack, Questlog, a
 | Dynamic Waters | 13.1.0 | The 14.1 API and saved-world identity migration remain with the world-runtime owner and are excluded from this public Compat slice. Clear that migration and compatible publication before adoption. |
 | Veil | 4.4.0 | Automatic selection offers 4.5.2, outside Compat's admitted renderer tuple. Clear the hold only when the successor's Sodium, fluid, framebuffer, and Sable integrations are qualified and admitted. |
 
-Sodium 0.8.14-beta.3 and Sodium Extra 0.9.6-beta.2 use automatic selection with prereleases allowed. The client also selects standalone Veil 4.4.0 and ImGuiMC 2.0.5. Keep Veil at 4.4.0 because newer automatic selections are outside Compat's admitted tuple. Sable 2.0.6 and its original nested JARs remain untouched; normal loader resolution selects the newer standalone Veil. Compat 0.47.0 retains the Veil fluid-normal and Grassrise Sodium-backend adaptations; installing a newer Veil alone does not repair those Sodium API changes. MezzConfig GUI resolves normally and remains client-only.
+Sodium 0.8.14-beta.3 and Sodium Extra 0.9.6-beta.2 use automatic selection with prereleases allowed. The client also selects standalone Veil 4.4.0 and ImGuiMC 2.0.5. Keep Veil at 4.4.0 because newer automatic selections are outside Compat's admitted tuple. Sable 2.0.6 and its original nested JARs remain untouched; normal loader resolution selects the newer standalone Veil. Compat retains the Veil fluid-normal and Grassrise Sodium-backend adaptations; installing a newer Veil alone does not repair those Sodium API changes. MezzConfig GUI resolves normally and remains client-only.
 
 The shader lab and derived editing environments follow the same selection policy. Studio inherits parent author intent, including only its documented compatibility exceptions; its generator does not turn locked selections into extra author pins. A retained Studio lock can lag behind the parent, so reconcile its selections through empack rather than assuming source generation upgrades it. The shader builder compares shared locked artifact identities and digests before and after materialization. Changed inputs still require review, and source derivation does not qualify an editing session.
 
-The pack selects public re:form 0.5.0, Lootr: Styled 0.3.0, and Skyweave: Compatibility Patches 0.47.0. Compat is published as a beta and accepts re:form 0.5.x; Styled requires exactly 0.5.0. The old Styled 0.2.1 requires 0.4.1 and cannot join this cohort. Shader Lab uses the same public Compat artifact, and Replay Studio derives the selected cohort from the root manifest. Provider qualification does not establish full-pack gameplay or renderer performance.
+The [content inventory](../MODLIST.md) records the public re:form, Compatibility Patches, Lootr: Styled, and Cookery: Stock-Aid selections, including prerelease status. The consumers admit stable re:form versions from 0.6.0 up to, but excluding, 0.7.0, with no private exceptions. Diegesis resolves automatically to the retained beta.21 build; later numeric 1.0.0-beta.N versions are admitted runtime attempts, not qualified combinations, and final/RC/other families remain outside Stock-Aid admission. Shader Lab uses the same public Compat runner, and Replay Studio derives this selection from the parent manifest. Source admission and artifact checks do not establish full-pack gameplay or every admitted future patch.
 
 ### Direct-source exceptions
 

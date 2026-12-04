@@ -1,6 +1,19 @@
 # Build and release maintenance
 
-Use empack **0.8.8-beta** and Java **21** from the repository root. Author manifests use schema 6 with `runtime.java.preferred: 21`; locks use schema 3 and retain the resolved `java-policy`. Bindings remain schema 1. Regenerate metadata with the native engine and review exact selected files, placement and policies; do not translate old locks by changing their schema number. Builds use the recorded lock and explicit distribution profiles. They do not update installed clients or servers.
+Work from the repository root with Java **21**, Python **3.11 or newer**, PyYAML, and the empack engine selected by `EMPACK_VERSION` in `.github/workflows/validate.yml` and `.github/workflows/release.yml`. Keep those workflow pins aligned; the embedded recipient bootstrap binds the exporting engine independently. Author manifests use schema 6 with `runtime.java.preferred: 21`; locks use schema 3 and retain the resolved `java-policy`. Bindings remain schema 1. Regenerate metadata with the native engine and review exact selected files, placement and policies; do not translate old locks by changing their schema number. Builds use the recorded lock and explicit distribution profiles. They do not update installed clients or servers.
+
+## Python environment
+
+Use an environment with PyYAML available before running the pack and Studio builders:
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install PyYAML
+python3 -c "import yaml; print(yaml.__version__)"
+```
+
+On Windows, activate with `.venv\Scripts\Activate.ps1` in PowerShell. CI owns its exact Python dependency pin; the Atlas has a separate environment described in its [setup guide](web/setup.md). A system Python without PyYAML cannot run the YAML-based builders.
 
 ## Source layout
 
@@ -17,7 +30,7 @@ Use empack **0.8.8-beta** and Java **21** from the repository root. Author manif
 | `web/` | Internal map and journal editor; excluded from pack payloads |
 | `tools/shader-lab/` | Pinned shader inputs and shared-engine author builds |
 | `docs/players/` | Player and server-owner instructions |
-| `docs/development/` | Maintainer procedures and dated evidence |
+| `docs/development/` | Maintainer contracts and procedures; verification guides retain dated evidence |
 | `docs/RELEASE_NOTES.md` | Notes consumed by release CI |
 
 Generated JARs and archives are ignored by Git. Resource builders accept `--check` and preserve existing output timestamps when the bytes are unchanged. Keep worlds, credentials, server lists, raw logs and machine-specific paths out of distributed overrides.
@@ -61,22 +74,21 @@ After dependency filename changes, inspect the materialized `pack/mods/` inputs 
 After editing dependency intent, synchronize and materialize the selected files, then rebuild maintained resources and build all supported exports:
 
 ```sh
+empack status
+empack sync --materialize --yes
 python3 tools/shader-lab/build.py
 python3 scripts/build-parachutist-policies.py
 python3 -m unittest discover -s tests -v
 python3 scripts/generate-quests.py --check
 python3 scripts/audit-changes.py
-python3 scripts/build-resource-patches.py
-empack status
-empack sync --materialize --yes
 python3 scripts/build-pack.py --profile prism --profile modrinth --profile server
 ```
 
 The [shader lab](../../tools/shader-lab/README.md) qualifies all three recipes through Compat's shared Java engine. Authoring/CI builds materialize exact inputs and produce complete review ZIPs; exports reference original shader/payload inputs in `shader-inputs/` and include the managed recipes. The client generates its finished ZIPs before Iris opens them. Complete merged shaders are not published as pack assets or simultaneously managed by empack. Euphoria and Colorwheel retain their runtime roles. The lab owns recipe and input update procedures.
 
-The defaults build reference Modrinth, Prism and server archives under `dist/`. Prism and server references include a Java bootstrap that acquires and verifies the exact empack 0.8.8-beta engine before preparation and launch; recipients need Java, not a global empack installation or Python. Modrinth-compatible launchers handle the `.mrpack` downloads. Authored files remain included, and empack includes prepared server-runtime assets. Check content sources and installation as well as archive integrity.
+The defaults build reference Modrinth, Prism and server archives under `dist/`. Prism and server references include a Java bootstrap that acquires and verifies the exact exporting empack engine before preparation and launch; recipients need Java, not a global empack installation or Python. Modrinth-compatible launchers handle the `.mrpack` downloads. Authored files remain included, and empack includes prepared server-runtime assets. Check content sources and installation as well as archive integrity.
 
-The release workflow also builds the separate [Replay Studio](../../tools/replay-studio/README.md) Prism snapshot after preparing the playable profiles. Its shared orchestration first materializes the exact root lock through empack: a reference build alone may omit bytes that Studio needs to inspect, including optional files. Its independent consumer identity retains the exact parent Resource Patches identity and payload. CI installs PyYAML 6.0.3 for this source derivation, checks the generated Studio inputs, and stages all four distributions under one checksum manifest. Missing Studio output, changed parent resources, unsafe output paths, and normalized filename collisions refuse publication. The ordinary validation workflow builds Studio too; neither workflow updates an installed personal instance.
+The release workflow also builds the separate [Replay Studio](../../tools/replay-studio/README.md) Prism snapshot after preparing the playable profiles. Its shared orchestration first materializes the exact root lock through empack: a reference build alone may omit bytes that Studio needs to inspect, including optional files. Its independent consumer identity retains the exact parent Resource Patches identity and payload. CI installs its pinned PyYAML dependency for this source derivation, checks the generated Studio inputs, and stages all four distributions under one checksum manifest. Missing Studio output, changed parent resources, unsafe output paths, and normalized filename collisions refuse publication. The ordinary validation workflow builds Studio too; neither workflow updates an installed personal instance.
 
 The shared resource builder excludes Finder/AppleDouble and Windows desktop metadata while retaining authored assets. Archives use stable ordering and publication avoids rewriting unchanged output. Verify generated archives before release; source-directory cleanliness alone does not prove archive cleanliness.
 
@@ -98,7 +110,7 @@ Follow the [world-runtime candidate gates](world-runtime.md#candidate-and-releas
 
 [Skyweave: Compatibility Patches](https://github.com/mannie-exe/skyweave-compat) owns optional terrain, gameplay, and rendering adapters and belongs on both pack sides. It incorporates the former Veil Iris Fix; do not include that standalone JAR or Sky Village Neighbors in any payload. Runtime code does not belong in the resource-only `skyweave-resource-patches` JAR.
 
-Publish and verify Skyweave: Compatibility Patches before updating its URL and digest pins in `empack.yml`. Use empack to regenerate bindings and the lock; inspect exports for duplicate or obsolete JARs. `overrides/common/config/skyweave/skyweave_compat-features.properties` explicitly selects the pack's adaptations. Unknown feature keys fail startup, so review this file whenever removing or renaming upstreamed adapters. The local configuration sidebar edits this same file for next startup; existing keys and omitted defaults remain authoritative. Review Skyweave: Compatibility Patches’ [editor maintenance](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/configuration.md) when updating its configuration facilities.
+Publish and verify Skyweave: Compatibility Patches before updating its URL and digest pins in `empack.yml`. Use empack to regenerate bindings and the lock; inspect exports for duplicate or obsolete JARs. Update the [content inventory](../MODLIST.md) from those selections, including newly resolved libraries and side restrictions. `overrides/common/config/skyweave/skyweave_compat-features.properties` explicitly selects the pack's adaptations. Unknown feature keys fail startup, so review this file whenever removing or renaming upstreamed adapters. The local configuration workspace edits this same startup file; each document retains its own application timing. Existing keys and omitted defaults remain authoritative. Review Skyweave: Compatibility Patches’ [editor maintenance](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/configuration.md) when updating its configuration facilities.
 
 For dependencies with filename-specific bindings, update the explicit source pin and filename binding together, then use native `empack sync` to reconcile and review the lock. `empack update` requires the existing author intent and lock to agree; changing the binding first makes that preview refuse the unresolved author revision. Do not hand-edit the resolved lock or retain two placement owners to work around that check.
 
@@ -136,19 +148,19 @@ Ponder's explicit upstream Maven URL is valid in the referenced archives, but Mo
 
 ## Release procedure
 
-1. Review the unreleased notes and required checks in [patch maintenance](patches.md). Update `pack.version` in `empack.yml` and write `docs/RELEASE_NOTES.md` for that version; archive the previous published notes under `docs/releases/`. Keep unreleased behavior distinct from published behavior in guides.
-2. Synchronize and build all three profiles. Inspect client/server mod placement, shader presets, configuration and archive integrity. Run the relevant runtime checks from [verification](compatibility.md#verification-scope).
+1. Review changes since the latest published tag and required checks in [patch maintenance](patches.md). Update `pack.version` in `empack.yml` and write `docs/RELEASE_NOTES.md` for that version; archive the previous published notes under `docs/releases/`. Keep unreleased behavior distinct from published behavior in guides.
+2. Synchronize and build the three playable profiles and the derived Replay Studio snapshot. Inspect client/server mod placement, shader presets, configuration, and archive integrity. Run the relevant runtime checks from [verification](compatibility.md#verification-scope).
 3. Record checks, tested versions and limitations in the relevant verification guide. Update [decisions](decisions.md) only when policy changes. Commit and push the reviewed source.
-4. After content commits, run `git-cliff --tag v<version> --output CHANGELOG.md` with git-cliff 2.14.2. Review the generated history, then commit it with the version and notes as `chore(release): <version>`. Push the matching `v<version>` tag to trigger publication.
+4. After content commits, run `git-cliff --tag v<version> --output CHANGELOG.md` with the git-cliff tool selected in `.github/workflows/release.yml`. Review the generated history, then commit it with the version and notes as `chore(release): <version>`. Push the matching `v<version>` tag to trigger publication.
 5. Wait for validation and release jobs. Download the published assets, verify `SHA256SUMS`, and check the critical payloads before announcing the release.
 
 Publishing is a separate action from editing or building. Tag only when the release is prepared and publication is authorized.
 
 ## CI maintenance
 
-The pack validation and release workflows select `modrinth`, `prism` and `server`, use empack `v0.8.8-beta` and Temurin 21, and pin GitHub Actions to commits. `.github/scripts/empack-ci.py` retains the reviewed empack scaffold with project-specific pack-identity verification, release notes, title and filename normalization. Its build-explanation check expects schema 2.
+The pack validation and release workflows select `modrinth`, `prism` and `server`, use the workflow-selected empack engine and Temurin 21, and pin GitHub Actions to commits. `.github/scripts/empack-ci.py` retains the reviewed empack scaffold with project-specific pack-identity verification, release notes, title and filename normalization. Its build-explanation check expects schema 2.
 
-The helper verifies the downloaded empack binary against GitHub's asset digest, rejects stale locks and tag/version mismatches, and stages only the outputs named by `build --explain --json`. It normalizes filenames before hashing and publishes a draft only after uploads succeed. Published names use hyphens for spaces, such as `Create-Sky-0.1.7-prism-references.zip`.
+The helper verifies the downloaded empack binary against GitHub's asset digest, rejects stale locks and tag/version mismatches, and stages only the outputs named by `build --explain --json`. It normalizes filenames before hashing and publishes a draft only after uploads succeed. Published names use hyphens for spaces, such as `Create-Skyweave-<version>-prism-references.zip`.
 
 Both pack workflows rebuild maintained resources before packaging. The separate web workflows run from `web/`; [web setup](web/setup.md) describes their checks and deployment dry run. Pack profiles assemble `pack/`, `overrides/` and `templates/`, so the app and its local generated assets are outside their inputs.
 
@@ -166,6 +178,12 @@ Retain these choices when refreshing the scaffold:
 empack 0.8.8-beta and its matching bootstrap support the authored NeoForge JVM Seed. Keep `user_jvm_args.txt: seed` explicit in `empack.bindings.yml` and define the destination in templates or selected game content, never both. A changed seed applies only to a missing file or fresh installation. When updating empack, verify the actual export, fresh native installation and operator-byte preservation through repair and update; inspect generated scripts and bootstrap engine pins together. [Upstream server contract](https://github.com/inherent-design/empack/blob/v0.8.8-beta/docs/servers.md).
 
 Windows server launchers support `EMPACK_NO_PAUSE=1` for unattended tests. A successful build verifies packaging; it does not establish gameplay or GPU compatibility.
+
+## Project metadata
+
+The manifest owns pack ID, release version, authors, description, and runtime. The lock owns resolved dependency identities and digests, while bindings own placement and installation policy. Resource Patches and Visual Patches own their descriptors under `resource-patches/` and `authoring/visual-patches/`; generators stamp exported identity without renaming their saved IDs. The Atlas owns its package metadata in `web/package.json`. `LICENSE` and `NOTICE` describe original-work licensing and third-party exclusions.
+
+Keep display names aligned with the [naming policy](../../AGENTS.md#naming-and-artifact-identity), preserve machine identities, and update the appropriate source before regenerating affected outputs. README and documentation indexes introduce these owners. The content inventory records locked selections; release notes and changelogs retain their named historical scope. A metadata edit is not a dependency upgrade, publication, or installed-instance update.
 
 ## Maintained resources
 

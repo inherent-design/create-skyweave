@@ -1,6 +1,6 @@
 # Create: Skyweave
 
-A Minecraft modpack about sky islands, airships and engineering, built around Create, Create Aeronautics, Sable and Sky Archipelago. An inherent.design project by inherent.design contributors, including **mannie.exe** and **TimdoesLive**. Survival progression and ship interactions are still being tested.
+A Minecraft modpack about sky islands, airships, and engineering, built around Create, Create Aeronautics, Sable, and Sky Archipelago. An inherent.design project by inherent.design contributors, including **mannie.exe** and **TimdoesLive**. Survival progression and ship interactions are still being tested.
 
 Minecraft **1.21.1** · NeoForge **21.1.265** · Java **21**
 
@@ -14,13 +14,14 @@ New worlds default to Skyweave Islands. Shaders are optional; Skyweave Glass ada
 
 - [Installation, worlds and updates](docs/players/getting-started.md)
 - [Distant Horizons, shaders and missing terrain](docs/players/graphics.md)
+- [Harvesting and the cookbook](docs/players/cooking.md)
 - [Server setup and maintenance](docs/players/server.md)
 - [Included mods and shaders](docs/MODLIST.md)
 - [Release notes](docs/RELEASE_NOTES.md)
 
 ## Development
 
-Builds use empack **0.8.8-beta**. Start with the [build and release guide](docs/development/build.md). The [local web map and authoring app](web/README.md) lives in `web/`. Its [setup guide](docs/development/web/setup.md) covers installation and game data. The [documentation index](docs/README.md) separates player instructions from maintainer references and historical test evidence.
+Start with the [build and release guide](docs/development/build.md) for prerequisites and the CI-selected empack engine. The [local web map and authoring app](web/README.md) lives in `web/`. Its [setup guide](docs/development/web/setup.md) covers installation and game data. The [documentation index](docs/README.md) separates player instructions from maintainer references and historical test evidence.
 
 Mod and shader authors retain their respective licenses; this repository does not relicense their work. User worlds, accounts and server lists are not distributed.
 

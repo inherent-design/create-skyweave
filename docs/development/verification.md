@@ -1,5 +1,15 @@
 # Pack verification
 
+Each section records its tested source or release and its limits. Historical pass counts and dependency versions do not describe every later working tree. Procedures live in [build and release](build.md), behavior in the domain guides, and exact selected content in the [inventory](../MODLIST.md).
+
+## Public settings and cookbook source intake
+
+The uncommitted Main assembly based on `6a3690c8` selects public re:form 0.6.0, Compat 0.48.0 (prerelease), Styled 0.4.0, and Stock-Aid 0.1.0. Anonymous runtime downloads match published checksums and the qualified producer handoffs. The selected consumers admit stable re:form from 0.6.0 to below 0.7.0 without private exceptions. Diegesis beta.21 remains selected; later admitted numeric betas are attempts rather than qualified combinations.
+
+The Prism source build, configuration audit, derived Studio source/lock check, and archive integrity/side checks pass for that intake. Shader Lab uses the same public Compat runner and passes its headless recipe build. The managed harvesting policy and other accumulated source changes remain uncommitted. These are source/export checks, not a new full-pack gameplay, remote cookbook, physics, or shader-performance qualification. No installed client/server files were updated by this intake, and no modpack release was published.
+
+Producer verification covers Stock-Aid settings save/fresh-reader persistence, book custody, and a dedicated-server writer/reconnect control on its exact released product. Those results do not establish every recipe, station, lifecycle, localization, or accessibility case in this pack. [Culinary integration](culinary.md#stock-aid-cookbook-integration) owns the ongoing integration boundary.
+
 ## Public settings and filming distributions 0.24.0
 
 The pack selects public re:form 0.4.0, Lootr: Styled 0.2.0, and Skyweave: Compatibility Patches 0.44.0 together. Anonymous selected downloads match both published checksum manifests, actual loader metadata, and the qualified producer artifacts. Styled requires exactly re:form 0.4.0; its settings format, defaults, profile IDs, assets, and saved choices are preserved. JEI 19.71.0.470, MezzConfig 0.7.1, and EMI 1.1.24 remain selected. The public Compat compiler bridge differs from the locally qualified binary in one class, matching the previously published 0.43.3 class exactly; its other 1,097 runtime classes and source JAR agree. The actual hosted binary passes minimum dedicated startup.
@@ -175,6 +185,8 @@ Published Compat 0.29.1 matches its SHA-256/SHA-512 manifests and passes the Lin
 All 73 pack Python tests, the 383-file configuration audit and 88 unchanged journal outputs pass. The Prism, server and Modrinth reference exports build and pass CRC checks; both applicable sides contain the three FTB dependencies and the server excludes the client inventory additions. The Unix server wrapper is applied and checked. FTB Quests ships without authored chapters. Registry export and Atlas checks are recorded in [web verification](web/verification.md#pack-0100-questteam-trial-refresh).
 
 ## Documentation and tooling maintenance
+
+This retained section describes the earlier maintenance snapshot; its counts and local artifact availability are not current checks.
 
 The maintenance checkout is based on pack `d4add5c` / Compat `30717ff`, with uncommitted documentation/tooling edits. Node 24.22.0, pnpm 12.16.1 and Python 3.15.0 were used. All 74 pack Python tests pass, including a real archive check for excluded desktop metadata and retained authored assets. The Resource Patches rebuild removes only `.DS_Store` and `assets/.DS_Store`; every authored entry is unchanged. Its subsequent `--check` passes. The 383-file configuration audit and 88 journal outputs remain unchanged.
 
