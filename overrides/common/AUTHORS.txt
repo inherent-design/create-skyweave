@@ -5,4 +5,4 @@ Contributors include mannie.exe and TimdoesLive.
 Original project work: Apache-2.0; see LICENSE and NOTICE.
 
 Included mods, shaders and other third-party content belong to their respective authors.
-https://github.com/mannie-exe/create-skyweave
+https://github.com/inherent-design/create-skyweave

@@ -10,7 +10,7 @@ Prism exports use a 512 MiB initial and 12 GiB maximum heap. For a Modrinth impo
 
 ## Client installation
 
-1. Download a [published release](https://github.com/mannie-exe/create-skyweave/releases).
+1. Download a [published release](https://github.com/inherent-design/create-skyweave/releases).
 2. Import the archive ending in `-prism-references.zip` into Prism Launcher, or the `.mrpack` into a compatible launcher.
 3. Select Java 21 and launch. The reference bootstrap downloads and verifies its exact engine and pack files; first preparation needs network access. Keep `.empack-tools/` and the generated preparation/wrapper commands. A global empack installation is unnecessary.
 

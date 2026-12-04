@@ -6,7 +6,7 @@ Create: Skyweave is a Minecraft modpack about exploring sky islands, building Cr
 
 Use Minecraft **1.21.1**, the selected **NeoForge** release, and **Java 21**. Plan for the default 12 GiB game heap plus memory for the operating system, rendering, and other applications. [Launch requirements](docs/players/getting-started.md#memory-requirements) explain the client and server defaults.
 
-Download a [published release](https://github.com/mannie-exe/create-skyweave/releases), then import its Prism reference ZIP into Prism Launcher or its `.mrpack` into a compatible launcher. Reference distributions download and verify their required files on first preparation; keep the complete launcher layout. [Installation and updates](docs/players/getting-started.md) covers setup, existing worlds, settings, and recovery.
+Download a [published release](https://github.com/inherent-design/create-skyweave/releases), then import its Prism reference ZIP into Prism Launcher or its `.mrpack` into a compatible launcher. Reference distributions download and verify their required files on first preparation; keep the complete launcher layout. [Installation and updates](docs/players/getting-started.md) covers setup, existing worlds, settings, and recovery.
 
 New worlds use Skyweave Islands. Distant Horizons displays distant terrain, and shaders are optional. [Graphics](docs/players/graphics.md) explains the supported shader choices and missing-terrain checks. Use the matching [server distribution](docs/players/server.md) for multiplayer.
 

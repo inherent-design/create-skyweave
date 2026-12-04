@@ -199,7 +199,7 @@ def build(archives, recipes, config, selections=None, nautilus_license=None, tex
     if selections is not None:
         require(isinstance(nautilus_license, bytes), 'Missing Nautilus license text')
         encoded['SOURCES.json'] = json.dumps({
-            'builder': 'https://github.com/mannie-exe/create-skyweave/tree/main/scripts',
+            'builder': 'https://github.com/inherent-design/create-skyweave/tree/main/scripts',
             'selections': selections,
             'textures': textures,
             'held_items': held_items,

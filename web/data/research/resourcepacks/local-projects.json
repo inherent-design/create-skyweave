@@ -9,7 +9,7 @@
       },
       {
         "label": "Patch sources",
-        "url": "https://github.com/mannie-exe/create-skyweave/blob/main/authoring/visual-patches.json"
+        "url": "https://github.com/inherent-design/create-skyweave/blob/main/authoring/visual-patches.json"
       }
     ],
     "gallery": [],
@@ -33,7 +33,7 @@
       },
       {
         "label": "Resource-only mod sources",
-        "url": "https://github.com/mannie-exe/create-skyweave/tree/main/resource-patches"
+        "url": "https://github.com/inherent-design/create-skyweave/tree/main/resource-patches"
       }
     ],
     "gallery": [],

@@ -169,7 +169,7 @@ def repair(key, archive, source):
             entries[name] = (json.dumps(model, ensure_ascii=False, indent=2) + '\n').encode()
             changes.append({'replace': name, 'element': index, 'rotation': replacement})
     entries[NOTICE] = (json.dumps({
-        'builder': 'https://github.com/mannie-exe/create-skyweave/tree/main/scripts',
+        'builder': 'https://github.com/inherent-design/create-skyweave/tree/main/scripts',
         'upstream': source, 'repairs': changes,
         'notice': ('Only the listed model-format repairs are by Create: Skyweave. '
                    if key == 'luminous-lanterns' else
