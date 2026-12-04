@@ -2,21 +2,22 @@
 
 Player guides explain installation and operation. Development documents describe pack authoring, compatibility constraints and verification. Historical decisions record what was tested at the time; they do not define current defaults.
 
-## Players and server owners
+## Play or operate a server
 
-| Guide | Contents |
+| I want to… | Start here |
 | --- | --- |
-| [Getting started](players/getting-started.md) | Installation, world creation and updates |
-| [Movement and combat](players/movement-combat.md) | Movement controls and authored defaults |
-| [Propulsion](players/propulsion.md) | Flight machinery and breaking upgrade notes |
-| [Harvesting and the cookbook](players/cooking.md) | Crop harvesting, hoe footprints, and ingredient planning |
-| [Inventory controls](players/inventory.md) | Gestures, sorting, refill and known screen issues |
-| [Journal](players/journal.md) | Local quest conditions and controls |
-| [Graphics](players/graphics.md) | DH rendering, shader choices and missing LODs |
-| [Filming](players/filming.md) | Replay recording, camera paths, export and local project files |
-| [Servers](players/server.md) | Hosting, world preservation and DH generation |
-| [Included content](MODLIST.md) | Exact mods, resource packs and shaders in current source |
-| [Release notes](RELEASE_NOTES.md) | Latest authored release summary and earlier releases |
+| Install the client, make a world, or update safely | [Client setup](players/getting-started.md) |
+| Host, back up, update, or pregenerate a server | [Server maintenance](players/server.md) |
+| Find islands/structures or use operator travel | [Operator tools](players/operator-tools.md) |
+| Change graphics, shaders, or distant terrain | [Graphics](players/graphics.md) |
+| Learn movement, combat, and equipment controls | [Movement and combat](players/movement-combat.md) |
+| Sort, transfer, refill, or inspect inventory | [Inventory controls](players/inventory.md) |
+| Harvest crops or plan Cookery ingredients | [Harvesting and the cookbook](players/cooking.md) |
+| Follow quests and claim rewards | [Quests and legacy journal](players/journal.md) |
+| Use flight machinery | [Propulsion](players/propulsion.md) |
+| Record gameplay, edit cameras, or export footage | [Filming](players/filming.md) |
+
+[Included content](MODLIST.md) identifies source selections. [Release notes](RELEASE_NOTES.md) describe their named release; neither page proves which files an existing installation is running.
 
 ## Development and maintenance
 

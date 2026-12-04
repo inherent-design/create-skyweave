@@ -38,7 +38,7 @@ The table records cross-mod context and known constraints. Exact IDs, alternativ
 | Moves camera | U orbit, Mod+U custom camera, Shift+U editor | Qualified optional Compat admission preserves native contexts and modified/plain priority. Give one camera ownership per shot; camera-controller handoff remains separate. |
 | Moves emotes | J menu; four direct emotes unassigned | Menu access remains. Inspect resource registration, reset/reload and custom-store persistence; no new modifier bank before repair. |
 | Punchy settings | F9 | Settings/menu action. Editing or binding capture owns its own keys. |
-| Accessories and backpack | H and B | Open their respective inventory screens. `Open Backpack` in authored options is an absent legacy ID, not a second registered B action. |
+| Accessories and backpack | Y and B | Open their respective inventory screens. `Open Backpack` in authored options is an absent legacy ID, not a second registered B action. |
 | Backpack tool cycle | = | Native equipped/tool-slot state and queued click consumer. Mod+= belongs to CMDCam; qualify native precedence and screen transitions. |
 | Spyglass Improvements / Radar binoculars | − / Mod+V; Radar fire uses Attack | Held optical equipment and target state remain authoritative; test both hands and competing action admission. |
 | Effortless Building | Left Alt radial; F4 modifiers; Mod+Z/Y undo/redo | History uses explicit native CONTROL modifiers. The qualified radial repair retains fresh hold/release ownership across native screen resets; unmodified history bindings retain the upstream physical-Control fallback. |
@@ -72,26 +72,13 @@ The table records cross-mod context and known constraints. Exact IDs, alternativ
 
 ## Baseline findings and disposition
 
-These describe the original audit. The complete ledger records subsequent authored remedies; source changes do not establish all runtime outcomes.
-
-| Finding | Evidence and disposition |
-| --- | --- |
-| H/J/K/L quick emotes share existing actions | Native registration plus Moves no-screen consumer inspection. Strong candidate conflicts; dispatch outcomes were not exercised. Propose unassigning the four quick emotes and retaining deliberate menu selection. |
-| G/J resource-loaded sword inspections share Wayfinder/emote menu | Native registrations and trigger-state inspection. Item-qualified, not universally active. Propose unassigning these legacy shortcuts, retaining I and reviewing any unique clip access before adoption. |
-| O opens two settings systems | Native registration and Outline's delivered consumer. Propose leaving Iris on O and unassigning Outline's shortcut; retain Mods configuration. |
-| Z appears three times | Native spyglass/backpack/building mappings; building handler requires Control. Do not report a plain-Z triple action. Qualify Ctrl+Z against the other consumers before changing it. |
-| Many Left Alt owners | Mixed world, held-tool, inventory and camera contexts. Keep the owner's Effortless Building radial preference; investigate native contextual admission before moving every modifier. A single menu/key change is not a full interaction fix. |
-| IPN action while typing | Existing exact source/bytecode findings and owner report. Separate active Compat intent owns native reproduction and repair. Do not hide the bug by removing all shortcuts. |
-| Skybound Attack fallbacks with weapon/offhand upgrades | Exact base-mod input design and current Better Combat ownership. Source-level conflict candidate; native upgraded-hook actions remain unqualified. |
-| `Open Backpack` option | Absent from current registration. Candidate cleanup only; the valid `key.travelersbackpack.inventory` B binding remains. |
-| Numeric keypad, Mouse 5 and punctuation dependencies | Present in native/configured mappings. Real accessibility/layout limitation; ergonomic alternatives are part of the proposed scheme. |
-| Native duplicate counts | Includes shared mouse buttons, JEI bridge entries and screen-local FTB actions. Retain the full evidence; do not equate the count with defects or clear it through blanket unbinding. |
+[The original findings](verification/inputs.md#baseline-findings-and-disposition) distinguish registration overlaps, inspected consumers, and proposed remedies. Some initial proposals were superseded: Outline settings uses Mod+O, and later canopy deployment moved Accessories to Y. Use the interaction table above for current source choices.
 
 ## Authored remap and review ledger
 
-The [complete remap](input-remap.md) records the post-fix decisions for all 224 native mappings, 61 IPN definitions, 25 EMI definitions, and configured Fzzy screen shortcuts. Core controls stay familiar; filming/editing receive a usable key group. Existing seeded player choices stay unchanged until deliberate reconciliation.
+The [authored control guide](input-remap.md) describes current workflow groups and links the historical ledger of 224 native mappings, 61 IPN definitions, 25 EMI definitions, and configured Fzzy screen shortcuts. Core controls stay familiar; filming/editing receive a usable key group. Existing seeded player choices stay unchanged until deliberate reconciliation.
 
-The source map gives Moves only plain keys, separates Left Alt building from Right Alt Create tools, moves Ping/Wayfinder to G/F12, relocates spyglass/backpack cycling off undo keys, and supplies non-keypad Jade controls. Native-state consumers use their own modifier registration; actual action/lifecycle qualification remains separate. The ledger states every retained, moved, optional and fallback action.
+The source map uses Moves’ plain and modified U controls through the selected native modifier repair, separates Left Alt building from Right Alt Create tools, moves Ping/Wayfinder to G/F12, relocates spyglass/backpack cycling off undo keys, and supplies non-keypad Jade controls. Native-state consumers use their own modifier registration; actual action/lifecycle qualification remains separate. The ledger states every retained, moved, optional and fallback action.
 
 The selected public Compat repair owns Moves event/observer, Effortless radial/undo and Power Grid dispatch fixes. This map uses only its qualified capabilities; startup flags and exact runtime artifacts belong to the source-bound audit basis. Saved DEV CMDCam G/H/J controls are a separate seeded-preference conflict, not a Moves defect or proof of an automatic world-entry overwrite.
 

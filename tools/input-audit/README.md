@@ -20,7 +20,7 @@ Use a new owned directory materialized from the exact Prism reference recipe and
 
 Acquire re:desktop immediately before the visible client launch and release it after the process exits. Use one bounded 4 GiB title-only client, shaders off, no account/server connection, and a verified clean Connector input when the named development bootstrap needs one. Do not point the game directory at a personal instance. A native failure or incomplete custom capture must not be used to refresh the index.
 
-Record an artifact map whose keys are staged JAR basenames and whose values are their SHA-256 digests. Then run:
+Record an artifact map whose keys are staged JAR basenames and whose values are their SHA-256 digests. From the pack repository root, run the following commands, replacing both `/path/to` placeholders with those existing files:
 
 ```sh
 python3 scripts/audit-keybinds.py --capture /path/to/input-capture.json --artifacts /path/to/artifacts.json

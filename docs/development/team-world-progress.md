@@ -41,7 +41,7 @@ Candidate capability chapters, with final names/content left open:
 
 Use actual capability dependencies and alternatives. A chapter boundary is not a compulsory recipe lock, and possession of flight hardware is not proof of successful flight. Native action evidence and survival testing remain separate from a completed content conversion.
 
-Keep one authored content owner in `authoring/quests/`. The existing generation/ localization pipeline targets FTB SNBT, stable IDs and native locale files; maintain Atlas authoring and validation with that contract. Do not independently maintain GUI-edited output and generated definitions. Retain useful existing advancement triggers. Questlog UI adapters can remain optional/absent-target-safe until the trial is accepted.
+Keep one authored content owner in `authoring/quests/`. The existing generation/localization pipeline targets FTB SNBT, stable IDs and native locale files; maintain Atlas authoring and validation with that contract. Do not independently maintain GUI-edited output and generated definitions. Retain useful existing advancement triggers. Questlog UI adapters can remain optional/absent-target-safe until the trial is accepted.
 
 Skyweave island-combination discoveries need an authoritative adapter or server advancement: validate the player's actual location and winning terrain owner against the saved generation profile. Running a locator or approaching a planned center is not a discovery. Avoid cold hydrology work on every player tick.
 
@@ -63,7 +63,7 @@ Available/potential, blocked and unclassified sources remain distinct. Closed Ne
 
 Common-material checks cover logs, stone/cobble, sand/gravel, andesite, iron, zinc and quartz. Quartz can use Create washing after documented Overworld soul-sand salvage; this is potential acquisition, not a measured travel or resource budget. Blaze/netherite branches can remain blocked. No replacement recipes or economy changes are implied by the environment model.
 
-Planned scoring still orders opportunities, unknown outcomes, randomness and depth; earliest scoring orders depth. Neither measures mining effort, biome travel, density or quantities. Definition checks and default-route witnesses do not replace survival testing. Revisit heat, brewing, End access and intentionally unavailable content before claiming the whole progression is playable.
+The implemented Planned first access policy orders opportunistic-source occurrences, unknown-chance occurrences, chance-bearing occurrences, and depth; Earliest possible access compares depth. Neither measures mining effort, biome travel, density or quantities. Definition checks and default-route witnesses do not replace survival testing. Revisit heat, brewing, End access and intentionally unavailable content before claiming the whole progression is playable.
 
 ## Source and verification boundaries
 
@@ -74,6 +74,6 @@ Source review, not runtime qualification:
 - FTB Team Islands `main` at [be238ac](https://github.com/FTBTeam/FTB-Team-Islands/tree/be238acb6f2400959c35ba56090be316f75cc4eb): Minecraft 1.18.1 properties and template-placement README.
 - Exact local NeoForge 21.1.265/Minecraft sources: PlayerRespawnPositionEvent, PlayerSetSpawnEvent, PortalSpawnEvent, EntityTravelToDimensionEvent, MinecraftServer, DedicatedServer, Entity, ServerPlayer and WorldDimensions.
 
-The selected NeoForge JAR metadata confirms Minecraft 1.21.1, the existing Architectury 13.0.11, FTB Library >=2101.1.39 for Quests and >=2101.1.37 for Teams. FTB XMod Compat is optional and is not installed. Exact official CDN URLs and digests are recorded in empack after a cross-provider required-dependency preview duplicated the existing Modrinth Architectury. Do not change or duplicate that shared JAR merely to normalize provider labels. Revisit provider pins when the resolver can retain one cross-provider identity safely.
+The selected NeoForge JAR metadata confirms Minecraft 1.21.1, the selected Architectury 13.0.12, FTB Library >=2101.1.39 for Quests and >=2101.1.37 for Teams. FTB XMod Compat is optional and is not installed. Exact official CDN URLs and digests are recorded in empack after a cross-provider required-dependency preview duplicated the existing Modrinth Architectury. Do not change or duplicate that shared JAR merely to normalize provider labels. Revisit provider pins when the resolver can retain one cross-provider identity safely.
 
-Earlier source metadata is retained under `.git/captures/team-world-progress/`. Current native and browser qualification is recorded in Compat’s `.git/captures/misc-changes/` and the [Atlas verification guide](web/verification.md). Source, runtime definitions, native server behavior, client UI and survival evidence are separate; none substitutes for the others.
+Historical source metadata was recorded under `.git/captures/team-world-progress/`; native and browser results were recorded in Compat’s `.git/captures/misc-changes/` and the [Atlas verification guide](web/verification.md). These are original evidence locators, not a new check that all raw payloads remain available. Source, runtime definitions, native server behavior, client UI and survival evidence are separate; none substitutes for the others.

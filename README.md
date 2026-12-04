@@ -1,30 +1,28 @@
 # Create: Skyweave
 
-A Minecraft modpack about sky islands, airships, and engineering, built around Create, Create Aeronautics, Sable, and Sky Archipelago. An inherent.design project by inherent.design contributors, including **mannie.exe** and **TimdoesLive**. Survival progression and ship interactions are still being tested.
+Create: Skyweave is a Minecraft modpack about exploring sky islands, building Create machinery, and transporting cargo by airship. Create Aeronautics, Sable, and Sky Archipelago provide its flight and island systems. Survival progression and ship interactions remain under playtest.
 
-Minecraft **1.21.1** · NeoForge **21.1.265** · Java **21**
+## Install and play
 
-## Installation
+Use Minecraft **1.21.1**, the selected **NeoForge** release, and **Java 21**. Plan for the default 12 GiB game heap plus memory for the operating system, rendering, and other applications. [Launch requirements](docs/players/getting-started.md#memory-requirements) explain the client and server defaults.
 
-Download a [release](https://github.com/mannie-exe/create-skyweave/releases). Import the `prism-references.zip` into Prism Launcher, or the `.mrpack` into a compatible launcher. Prism and server reference packs include a Java bootstrap that downloads and verifies their exact empack engine before preparing released files. The Modrinth pack uses its launcher for downloads. Select Java 21 for the instance. The client and server default to a 12 GiB maximum Java heap. At least 12 GiB of system memory is required; leave additional memory for the operating system, native rendering and other processes. See the [launch requirements](docs/players/getting-started.md#memory-requirements) before running a client and server together.
+Download a [published release](https://github.com/mannie-exe/create-skyweave/releases), then import its Prism reference ZIP into Prism Launcher or its `.mrpack` into a compatible launcher. Reference distributions download and verify their required files on first preparation; keep the complete launcher layout. [Installation and updates](docs/players/getting-started.md) covers setup, existing worlds, settings, and recovery.
 
-New worlds default to Skyweave Islands. Shaders are optional; Skyweave Glass adapts [Complementary](https://www.complementary.dev/) and [Euphoria Patches](https://www.euphoriapatches.com/). BSL is assembled with Colorwheel support from pinned inputs. Distant Horizons rendering is enabled by default.
+New worlds use Skyweave Islands. Distant Horizons displays distant terrain, and shaders are optional. [Graphics](docs/players/graphics.md) explains the supported shader choices and missing-terrain checks. Use the matching [server distribution](docs/players/server.md) for multiplayer.
 
-## Player and server guides
+## Find a guide
 
-- [Installation, worlds and updates](docs/players/getting-started.md)
-- [Distant Horizons, shaders and missing terrain](docs/players/graphics.md)
-- [Harvesting and the cookbook](docs/players/cooking.md)
-- [Server setup and maintenance](docs/players/server.md)
-- [Included mods and shaders](docs/MODLIST.md)
-- [Release notes](docs/RELEASE_NOTES.md)
+- [Movement and combat](docs/players/movement-combat.md), [inventory controls](docs/players/inventory.md), and [quests](docs/players/journal.md).
+- [Harvesting and the cookbook](docs/players/cooking.md), [propulsion](docs/players/propulsion.md), and [filming](docs/players/filming.md).
+- [Included content](docs/MODLIST.md), [release notes](docs/RELEASE_NOTES.md), and the [documentation home](docs/README.md).
+- [Report a problem](docs/players/getting-started.md#issue-reports) with the installed pack version and relevant logs.
 
-## Development
+Source documentation can describe work beyond a published release. Use that release's notes and checksums to identify downloaded content.
 
-Start with the [build and release guide](docs/development/build.md) for prerequisites and the CI-selected empack engine. The [local web map and authoring app](web/README.md) lives in `web/`. Its [setup guide](docs/development/web/setup.md) covers installation and game data. The [documentation index](docs/README.md) separates player instructions from maintainer references and historical test evidence.
+## Build or author the pack
 
-Mod and shader authors retain their respective licenses; this repository does not relicense their work. User worlds, accounts and server lists are not distributed.
+Start with [building from source](docs/development/build.md), then use [dependency maintenance](docs/development/patches.md) for an integration change or [release preparation](docs/development/releasing.md) for distribution. The [Atlas](web/README.md) provides local recipe, progression, and resource authoring. [Developer documentation](docs/development/README.md) links to the relevant contracts and evidence.
 
-## License
+## Credits and license
 
-Original project work is licensed under [Apache-2.0](LICENSE). Third-party mods, shaders, artwork, and adapted resources retain their own terms; see [NOTICE](NOTICE) and the source-specific notices.
+Create: Skyweave is an inherent.design project by its contributors, including **mannie.exe** and **TimdoesLive**. Original project work uses [Apache-2.0](LICENSE). Third-party mods, shaders, artwork, and adaptations retain their own terms and credits in [NOTICE](NOTICE) and their source-specific notices. Personal worlds, accounts, and server lists are excluded from pack distributions.

@@ -1,6 +1,6 @@
 # Island generation reference
 
-This is the source-backed compatibility and tuning inventory for **Skyweave Islands**, `skyweave_compat:islands_v1`. [World generation](worldgen.md) owns operating policy, geology, climate and saved-world constraints; this page owns the descriptor axes and their combinations. It describes current code and authored defaults, not a new tuning decision or a measured biome-frequency survey.
+This is the source-backed compatibility and tuning inventory for **Skyweave Islands**, `skyweave_compat:islands_v1`. [World generation](worldgen.md) owns operating policy, geology, climate and saved-world constraints; this page owns the descriptor axes and their combinations. It separates source-described capabilities, authored settings, and the dated native capture below. It is not a new tuning decision or a measured biome-frequency survey.
 
 ## Scope and notation
 
@@ -10,7 +10,7 @@ Reviewed for Create: Skyweave 0.14.0: Minecraft 1.21.1, NeoForge 21.1.265, Sky A
 - `X`: that selection route is excluded. It does not mean an adjacent biome can never cross the island's footprint.
 - `B/S`: baseline Sky Archipelago 1.4 / the marked Skyweave preset.
 - `*`: Skyweave/Compat addition or changed behavior. `G*` identifies a Geophilic replacement of a vanilla biome definition, rather than a new biome ID.
-- `†`: supported, but disabled by today's pack weight/chance. Re-enabling requires normal fresh-world generation-identity handling; support is not a fresh runtime qualification of every combination.
+- `†`: supported, but disabled by the authored pack weight/chance. Re-enabling requires normal fresh-world generation-identity handling; support is not a fresh runtime qualification of every combination.
 
 For baseline comparisons, use the native 1.4 selection code and new-world defaults, not the modpack's retained ordinary `eee` preset. That preset has its own river and spacing settings. Native new-world rivers are enabled; Skyweave's native rivers and lakes are disabled in favor of Dynamic Waters. Feature opt-outs, custom tags, other presets and saved settings can change these tables.
 
@@ -33,7 +33,7 @@ The eight names above are the native archetype enum. **NOISE/HOLLOW are interior
 
 ## Biomes and anchor selection
 
-All IDs below have the `minecraft:` namespace. The retained Atlas native export contains 64 vanilla registry IDs and lists exactly these 53 as possible biomes of the marked Overworld preset. The export is from 2026-11-12 UTC; all 124 selected server mod JARs, the shared Resource Patches JAR and the current lockfile match its recorded hashes. Its extra exporter JAR is instrumentation. The Compat JAR is the published 0.33.0 artifact, SHA-256 `d170f8b4e603a173326d8cc0ff725355864acf370f6728db7dfbc5dabc953a70`. Current biome resources confirm Geophilic replaces 29 vanilla definitions without adding biome IDs. The preset still selects `minecraft:multi_noise` / `minecraft:overworld`. Structure biome tags from CTOV, T&T or YUNG's do not add climate-source biomes. A newly installed biome provider must be audited before extending this list.
+All IDs below have the `minecraft:` namespace. The retained Atlas native export contains 64 vanilla registry IDs and lists exactly these 53 as possible biomes of the marked Overworld preset. The export is from 2026-11-12 UTC; its 124 server mod JARs, shared Resource Patches JAR, and then-selected lockfile were checked against the recorded hashes. Those identities do not describe every later pack revision. Its extra exporter JAR is instrumentation. The Compat JAR is the published 0.33.0 artifact, SHA-256 `d170f8b4e603a173326d8cc0ff725355864acf370f6728db7dfbc5dabc953a70`. The inspected biome resources confirm Geophilic replaces 29 vanilla definitions without adding biome IDs. The preset still selects `minecraft:multi_noise` / `minecraft:overworld`. Structure biome tags from CTOV, T&T or YUNG's do not add climate-source biomes. A newly installed biome provider must be audited before extending this list.
 
 The matrix is **host-selector eligibility**, not a one-biome-per-island painting promise. Host sampling uses native climate; Skyweave samples the displaced anchor at center Y plus its plateau height*. Other coordinates can cross climate boundaries. A biome's name does not import vanilla terrain geometry into this generator.
 
@@ -247,7 +247,7 @@ FRACTURED needs one of the four configured host biome IDs. DEEP_DARK needs the p
 | DEAD_OCEAN_SHELF† | O | O* | O* | O* | O* |
 | BROKEN_OCEAN_REEF | O | O* | O* | O* | O* |
 
-Interior selection requires descriptor cliff depth ≥4×shell thickness (48 at current defaults). There is no blanket water- or spire-family exclusion in that selector. Local thin fractured remnants fall back to BASELINE; added fringe columns always do. Wet seals and accepted river beds survive cavity subtraction. A skylight still needs an eligible actual cavity/clearance: O does not promise a hole through protected water. BASELINE means no Compat cavity subtraction, not absence of native carvers. NOISE skylights are supported but default off.
+Interior selection requires descriptor cliff depth ≥4×shell thickness (48 at current defaults). There is no blanket water- or spire-family exclusion in that selector. Thin local NOISE remnants can fall back to BASELINE. Fractured HOLLOW bodies retain the parent chamber/frame instead of acquiring a new cell lining; added fringe columns always use BASELINE. Wet seals and accepted river beds survive cavity subtraction. A skylight still needs an eligible actual cavity/clearance: O does not promise a hole through protected water. BASELINE means no Compat cavity subtraction, not absence of native carvers. NOISE skylights are supported but default off.
 
 ### Shoreline treatment
 
@@ -322,7 +322,7 @@ Sky Archipelago does select mountain biomes and an ALPINE terrain profile. That 
 
 The preferred experiment is an independent, bounded **surface-relief provider**: reuse qualified vanilla/Tectonic ridge/valley signals in island-local coordinates, scale wavelengths to useful island size and reserve their vertical range before placement. Keep horizontal silhouette, underside, interiors and ecology separate. Update actual density, base columns, material surfaces, hydrology, climate/geology, structure fitting and locator views together. Adding a post-surface hill or raising `terrain_relief_scale` outside Compat's envelope would bypass those contracts.
 
-[Tectonic](https://github.com/Apollounknowndev/tectonic) is a possible relief/data provider, not a replacement village assembler. Its large continental wavelengths need explicit local composition; its global sea/fluid/height/climate hooks must not take ownership accidentally. A native NoiseBasedChunkGenerator-based island pipeline can reuse more Minecraft stages, but must still implement island support, local water and relative-world assumptions. It does not automatically solve every mod integration. The immediate shared support/realization repair and a deferred native pipeline are separate goals. No new mountains or generation defaults have been approved or implemented by this reference.
+[Tectonic](https://github.com/Apollounknowndev/tectonic) is a possible relief/data provider, not a replacement village assembler. Its large continental wavelengths need explicit local composition; its global sea/fluid/height/climate hooks must not take ownership accidentally. A native NoiseBasedChunkGenerator-based island pipeline can reuse more Minecraft stages, but must still implement island support, local water and relative-world assumptions. It does not automatically solve every mod integration. A support/realization correction and a deferred native pipeline are separate engineering problems. No new mountains or generation defaults have been approved or implemented by this reference.
 
 ## Source owners and update checks
 
@@ -337,6 +337,6 @@ Rebuild this audit when generation providers, source biome set/tags, embedded pr
 | Geometry/layout* | Compat `GenerationProfile`, `IslandGeometry`, `ClusterPlacementMixin`, `ClusterLayout` |
 | Modifiers* | `ShapeProfile`, `IslandStyles`, `IslandComponents`, `FragmentFringes`, `IslandInteriors`, `OceanProfile`, `OceanIslands`, `OceanPerimeter` |
 | Water* | `IslandWaterTerrain`, `IslandWaterColumns`, `RiverConfiguration`; Dynamic Waters configuration and bridge |
-| Runtime evidence limit | Atlas registry/environment export dated 2026-11-12 UTC, checked against the complete selected server artifact hashes and lockfile; current archive/data inspection. No all-seed/combination terrain survey. |
+| Runtime evidence limit | Atlas registry/environment export dated 2026-11-12 UTC, checked against its then-selected server artifact hashes and lockfile; source/configuration inspection is separate. No all-seed/combination terrain survey. |
 
 Detailed implementation ownership remains in Compat's [terrain](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/terrain.md), [terrain variation](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/terrain-variation.md) and configuration docs. [Patch maintenance](patches.md) owns dependency qualification; [terrain candidates](worldgen-candidates.md) owns content adoption, including deferred Tectonic work. Retain compact source/check evidence privately; do not commit third-party JARs or decompiled sources with this reference.

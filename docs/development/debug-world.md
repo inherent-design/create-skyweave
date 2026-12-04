@@ -33,7 +33,7 @@ JAVA=/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin/java
 SERVER="$HOME/Minecraft/create-skyweave-server/game"
 REGISTRY=.cache/debug-world/runtime/debug_registry.json
 
-# Creates an isolated exporter runtime; does not read the playing server world.
+# Copies configuration into an isolated exporter; never mounts playing-world chunks.
 $PY web/scripts/runtime.py --output .cache/debug-world/runtime --work .cache/debug-world/capture
 $PY scripts/debug-world.py plan --registry "$REGISTRY" --profile create_skyweave
 $PY scripts/debug-world.py compile --registry "$REGISTRY" --profile create_skyweave --output .cache/debug-world/compiled
@@ -96,7 +96,7 @@ The earlier `modpack-testing/projects/create-sky-resources/fixture.py` layout an
 
 ## Coverage
 
-The curated Create: Skyweave profile has 1,059 comparison cases in 65 groups across 17 districts. A case may contain a connected wall, several labeled states or a working circuit rather than one block. Coverage is curated from current registered content, selected resource subjects, maintained fixes and useful native comparisons.
+The recorded Create: Skyweave profile contains 1,059 comparison cases in 65 groups across 17 districts. The generated manifest owns the exact cases for a particular registry/source revision; this table is not a fresh census after every dependency change. A case may contain a connected wall, several labeled states or a working circuit rather than one block. Coverage is curated from current registered content, selected resource subjects, maintained fixes and useful native comparisons.
 
 | District | Cases | Purpose |
 | --- | --: | --- |

@@ -1,4 +1,12 @@
-# Verification
+# Atlas verification
+
+Each record applies to its named source, inputs, and exercised behavior. [Setup](setup.md) owns commands, [data](data.md) owns evidence meaning, and [the workspace reference](workspace.md) owns service and delivery contracts. Historical counts below are not a current application or game compatibility matrix.
+
+## Latest recorded source checks
+
+[The 0.27.0 preparation](../verification.md#release-preparation-0270) records 199 Node cases under the maintained serial file runner, the 40-case Python suite with one native-prerequisite skip, formatting/unused-code/type checks, and a clean tracked-source shell build. It preserves the original watcher failures and the separate private-projection admission refusal. No application watcher logic changed to obtain those results.
+
+Those are the latest recorded baseline checks, not tests rerun for the documentation rewrite. The shell build does not refresh Minecraft evidence or qualify a native renderer, world, browser interaction, or user installation. The dated records below retain their original inputs and limits.
 
 ## Dependency release candidate 0.21.0
 

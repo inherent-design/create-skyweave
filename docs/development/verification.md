@@ -2,6 +2,17 @@
 
 Each section records its tested source or release and its limits. Historical pass counts and dependency versions do not describe every later working tree. Procedures live in [build and release](build.md), behavior in the domain guides, and exact selected content in the [inventory](../MODLIST.md).
 
+## Find evidence by task
+
+| Evidence | Scope |
+| --- | --- |
+| [Integration observations](verification/integrations.md) | Exact older renderer, terrain, machinery, and migration controls |
+| [Animation and action investigations](verification/animation.md) | Original source queries, failures, prototypes, and production comparisons |
+| [Input review](verification/inputs.md) | Dated registration findings and remap decisions |
+| [Atlas checks](web/verification.md) | Application, data, editor, and browser results |
+
+Use the selected dependency’s producer record and the test’s stated inputs before extending a result to a later pack. Historical evidence is not a complete current compatibility matrix.
+
 ## Release preparation 0.27.0
 
 The complete Main update includes the public settings/cookbook cohort, managed harvesting policy and resources, responsive canopy behavior, and the retained prison design notes. All 338 pack unit tests pass. The three release-mode playable exports and derived Studio export pass CRC, unique-entry, exact public-dependency, side-placement, and shared Resource Patches identity/content checks. Shader Lab and Studio checks pass with the same public Compat runner and selected parent inputs. No client, server, world, or gameplay run is part of this preparation.
@@ -12,9 +23,9 @@ Atlas formatting, unused-code analysis, and type checks pass. Its Python suite p
 
 ## Public settings and cookbook source intake
 
-The uncommitted Main assembly based on `6a3690c8` selects public re:form 0.6.0, Compat 0.48.0 (prerelease), Styled 0.4.0, and Stock-Aid 0.1.0. Anonymous runtime downloads match published checksums and the qualified producer handoffs. The selected consumers admit stable re:form from 0.6.0 to below 0.7.0 without private exceptions. Diegesis beta.21 remains selected; later admitted numeric betas are attempts rather than qualified combinations.
+The source intake, then uncommitted and based on `6a3690c8`, selected public re:form 0.6.0, Compat 0.48.0 (prerelease), Styled 0.4.0, and Stock-Aid 0.1.0. Anonymous runtime downloads match published checksums and the qualified producer handoffs. The selected consumers admit stable re:form from 0.6.0 to below 0.7.0 without private exceptions. Diegesis beta.21 remains selected; later admitted numeric betas are attempts rather than qualified combinations.
 
-The Prism source build, configuration audit, derived Studio source/lock check, and archive integrity/side checks pass for that intake. Shader Lab uses the same public Compat runner and passes its headless recipe build. The managed harvesting policy and other accumulated source changes remain uncommitted. These are source/export checks, not a new full-pack gameplay, remote cookbook, physics, or shader-performance qualification. No installed client/server files were updated by this intake, and no modpack release was published.
+The Prism source build, configuration audit, derived Studio source/lock check, and archive integrity/side checks pass for that intake. Shader Lab uses the same public Compat runner and passes its headless recipe build. The managed harvesting policy and accumulated source changes were uncommitted at that intake; the later 0.27.0 preparation above records their combined source/export checks. These are source/export checks, not a new full-pack gameplay, remote cookbook, physics, or shader-performance qualification. No installed client/server files were updated by this intake, and no modpack release was published.
 
 Producer verification covers Stock-Aid settings save/fresh-reader persistence, book custody, and a dedicated-server writer/reconnect control on its exact released product. Those results do not establish every recipe, station, lifecycle, localization, or accessibility case in this pack. [Culinary integration](culinary.md#stock-aid-cookbook-integration) owns the ongoing integration boundary.
 
@@ -36,7 +47,7 @@ The isolated release tree passes 271 unit checks, the configuration ownership au
 
 The host CLI and validation/release workflows select public empack 0.8.8-beta. The default macOS archive matches the public asset SHA-256 `54c054c71f35c6102994fee968e7a0abbdf58def31c7b0ab768458c1da5c592b`; the installed executable is `99dabfeac357d25c9ec68f05c4d09b3154dbdcd905baf516c28a866e847d447f`. All three release-mode exports pass integrity and pack-identity checks. Prism and server preparation/launch records select 0.8.8-beta and include the public bootstrap JAR, SHA-256 `b5c6ebad53cbc1c80cd2bcfaf41dcecc6718f6e114de951d15b4dca1b35e4b45`. The lock changes only its intent revision; dependency selections remain equal to 0.22.1.
 
-The real NeoForge server export contains exactly one required server-only `user_jvm_args.txt` Seed with the authored bytes. A fresh installation through its archived Java bootstrap receives `-Xmx12G`; Java 21 reports a 12884901888-byte maximum heap and native G1. Re-preparation and native repair preserve exact fixture operator bytes, including CRLF line endings. An exact-release upgrade from the checksum-verified public 0.22.1 server to 0.22.2 also preserves those bytes and passes the installed-content check. Repairing a missing JVM file restores the authored seed. These controls prepare disposable installations; they do not start a game server or exercise publisher-channel updates. [JVM ownership and update procedure](build.md#ci-maintenance).
+The real NeoForge server export contains exactly one required server-only `user_jvm_args.txt` Seed with the authored bytes. A fresh installation through its archived Java bootstrap receives `-Xmx12G`; Java 21 reports a 12884901888-byte maximum heap and native G1. Re-preparation and native repair preserve exact fixture operator bytes, including CRLF line endings. An exact-release upgrade from the checksum-verified public 0.22.1 server to 0.22.2 also preserves those bytes and passes the installed-content check. Repairing a missing JVM file restores the authored seed. These controls prepare disposable installations; they do not start a game server or exercise publisher-channel updates. [JVM ownership and update procedure](releasing.md#maintain-release-automation).
 
 All 157 pack tests pass. Ownership covers 335 sources with no missing or unregistered files; the 14 quest outputs and 165 generated village resources remain current. The public Compat runner builds all three shader recipes. Local-content checks verify 218 files and required recorded relationships; complete dependency metadata remains unverified for 25 roots. The build wrapper now generates Visual Patches before exporting, preventing clean local exports from omitting the ZIP. Both final client exports include the exact generated visual pack; the final server recipe is byte-identical to the seed-tested recipe. Existing gameplay, village and renderer qualifications remain those of 0.22.1 and its referenced releases.
 
@@ -56,7 +67,7 @@ Empack applies 18 reviewed version changes and retains the dependency closure, i
 
 The pack and shader lab pin published Compat 0.40.0, SHA-256 `8baa3aa4fec367e4f3ac169b1aaf4e7daaac908dc0b11d0e52379e1658ddbbff`. Linux, Windows and macOS CI pass, both checksum manifests verify, and all 1,170 source archive files match the tag. The release JAR has two compiler-generated class differences from the native-tested local build. Both match the previous public release byte for byte. The published JAR passes the Curios direct/tag binding, reload and reopen fixtures, and verifies all three shader recipes. [Compat release checks](https://github.com/mannie-exe/skyweave-compat/actions/runs/44647530586).
 
-The 133 pack tests, ownership audit of 334 sources, 14 quest outputs, and 79 village outputs pass. The runtime checks use generation 17 and watershed revision 7. All three release-mode exports pass archive integrity and carry the same versioned Resource Patches JAR. Prism keeps its 12288/512 MiB heap values and generational ZGC flags. With published empack 0.8.7-beta, the archived server bootstrap installs one server-only NeoForge JVM seed and preserves a fixture operator's edited bytes through re-preparation. The authored heap template is deferred until a published engine supports it. [Build and release maintenance](build.md#ci-maintenance).
+The 133 pack tests, ownership audit of 334 sources, 14 quest outputs, and 79 village outputs pass. The runtime checks use generation 17 and watershed revision 7. All three release-mode exports pass archive integrity and carry the same versioned Resource Patches JAR. Prism keeps its 12288/512 MiB heap values and generational ZGC flags. With published empack 0.8.7-beta, the archived server bootstrap installs one server-only NeoForge JVM seed and preserves a fixture operator's edited bytes through re-preparation. The authored heap template is deferred until a published engine supports it. [Build and release maintenance](releasing.md#maintain-release-automation).
 
 ## Empack 0.8.7 and independent review — 2026-11-19
 

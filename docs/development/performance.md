@@ -12,28 +12,6 @@ Do not equate process memory with Java heap. Also track RSS, host memory pressur
 
 Separate fresh generated data, saved/reopened data, JIT warmup and operating-system cache warmth. State which condition was tested. Do not purge host caches just to label a run cold. Perform one bounded diagnostic run; use three comparable repetitions for a claimed improvement and retain individual results rather than only the best. Change one cause at a time.
 
-## Client culling
-
-MoreCulling uses `CHECK` for leaves, an item-frame LOD distance of 256 blocks and a three-face culling distance of 16 blocks. Enclosed leaf geometry may be omitted while detailed framed items retain their side geometry nearby. These are seeded client preferences; changing the authored defaults does not replace an existing player's selection. Compare canopy edges, custom framed models and shader shadows before claiming visual equivalence or a performance improvement.
-
-EntityCulling performs terrain-occlusion tests within its tracing range; it does not hide every entity beyond that distance. Native Minecraft/Sodium frustum visibility is separate. Its client tick optimization also considers whether an entity was rendered, so an entity outside the camera view can receive reduced client ticks without being behind terrain. The server continues its ordinary simulation.
-
-Review the selected implementation before adding exceptions. NeoForge EntityCulling 1.12.2 obtains block-entity bounds from the registered renderer and bypasses renderers whose `shouldRenderOffScreen` returns true. Create and Simulated use these contracts for many extended machines and connections. Large geometry alone does not establish a missing exception. Client ticks for block entities are not governed by the entity tick-culling list.
-
-That bypass is not a master switch for rendering cost. Native NeoForge still checks renderer bounds against its frustum, while Sodium has separate visible-section and global block-entity lists; global entries do not inherit ordinary section-visibility filtering. Renderer-specific distance admission, explicit item-frustum checks and Flywheel's separate batched/instanced path remain relevant. Record the actual selected Flywheel/Colorwheel backend rather than inferring GPU culling capabilities from `backend = "DEFAULT"`.
-
-Prefer tick-only exceptions when hidden hook attachments, projectile flight/sound or short-lived attack animation clocks must continue. Use visibility exceptions when the renderer draws beyond the tested bounds; correcting those bounds can retain more useful culling than exempting the whole type. Ordinary mobs, player attachments and resource-pack model replacements do not justify blanket exemptions. Compare turning away/back, hiding the origin while exposing extended geometry and moving/rotated Sable frames; retain the original control and distinguish source findings from native observations. Keep EntityCulling exception lists with their existing native configuration owner.
-
-The authored exceptions preserve client ticks for `grapplemod:grapplehook`, `illagerinvasion:invoker_fangs` and the 14 CBC shot/shell/autocannon projectile types. `simulated:launched_plunger` is exempt from visibility culling, which also preserves its client ticks. CBC bursts, smoke/gas emitters, ordinary mobs and workstation renderers retain their existing settings. These choices follow the selected native implementations; in-game presentation and cost remain separate checks.
-
-## Combined runtime workloads
-
-Individual-mod profiling, native setting sweeps and focused implementation tests are valid ways to identify and improve a local cost. Record their tested scope and useful outputs. Keep the actual modpack as the primary acceptance environment for changes spanning terrain, DH, water, Sable, rendering and interactions. Use one owned fixture lineage with deterministic scenes and phase markers rather than a full matrix of separately copied mod installations. Focused absence, opt-out and physical-side checks remain necessary when an optional boundary changes. An in-stack switch or controlled workload can isolate a timing question without removing the interactions being qualified.
-
-Measure useful completed work beside foreground tick/frame/operation tails, queue age, completion bursts, memory retention and cleanup. Follow induced dependencies: a ray may initiate chunk promotion; a terrain update can enqueue DH meshing/upload; a close can wait on those callbacks. Record the real loading, generation, ticking and physics states separately. A lower CPU reading with starved output or reduced reach, visibility, fidelity or simulation is not an equivalent optimization. Discuss capability trade-offs explicitly.
-
-Separate unchanged-capability comparisons from the cost of newly enabled features or a changed generator. Repeat comparable pairs or interleaved runs at least three times before claiming an improvement, retaining variance and actual output checks. Reuse existing JFR/capture helpers after refreshing their artifact paths, effective settings and event coverage. Keep compact metrics for each run and only the raw traces needed for causal evidence, failures and representative comparisons; do not copy old recordings into each new task. Qualify long-session plateau/release and useful save/reopen data separately from a successful title boot or normal exit.
-
 ## Choose the endpoint
 
 | Question | Workload and measured endpoint | Useful distinctions |
@@ -49,11 +27,19 @@ Separate unchanged-capability comparisons from the cost of newly enabled feature
 
 Use monotonic time within a process for intervals. For cross-process events, preserve timestamps, timezone and synchronization limits. Log timestamps alone cannot establish sub-millisecond latency. Minecraft's periodic average tick-time events are not an individual-tick histogram; do not derive p95/p99 tick latency from averages.
 
+## Combined runtime workloads
+
+Individual-mod profiling, native setting sweeps and focused implementation tests are valid ways to identify and improve a local cost. Record their tested scope and useful outputs. Keep the actual modpack as the primary acceptance environment for changes spanning terrain, DH, water, Sable, rendering and interactions. Use one owned fixture lineage with deterministic scenes and phase markers rather than a full matrix of separately copied mod installations. Focused absence, opt-out and physical-side checks remain necessary when an optional boundary changes. An in-stack switch or controlled workload can isolate a timing question without removing the interactions being qualified.
+
+Measure useful completed work beside foreground tick/frame/operation tails, queue age, completion bursts, memory retention and cleanup. Follow induced dependencies: a ray may initiate chunk promotion; a terrain update can enqueue DH meshing/upload; a close can wait on those callbacks. Record the real loading, generation, ticking and physics states separately. A lower CPU reading with starved output or reduced reach, visibility, fidelity or simulation is not an equivalent optimization. Discuss capability trade-offs explicitly.
+
+Separate unchanged-capability comparisons from the cost of newly enabled features or a changed generator. Repeat comparable pairs or interleaved runs at least three times before claiming an improvement, retaining variance and actual output checks. Reuse existing JFR/capture helpers after refreshing their artifact paths, effective settings and event coverage. Keep compact metrics for each run and only the raw traces needed for causal evidence, failures and representative comparisons; do not copy old recordings into each new task. Qualify long-session plateau/release and useful save/reopen data separately from a successful title boot or normal exit.
+
 ## Recording tools
 
 Java Flight Recorder and the JDK's `jcmd`/`jfr` commands are the first tools. Minecraft also exposes `jfr start`, `jfr stop` and `--jfrProfile`; [Mojang's introduction](https://feedback.minecraft.net/hc/en-us/articles/4415128577293-Minecraft-Java-Edition-1-18) describes its CPU, allocation, tick and chunk-generation events. Verify command support and event names against the installed version. A generic `jcmd` recording does not necessarily activate Minecraft's own profiling callbacks, so missing custom events must be reported rather than treated as zero work.
 
-For a bounded running-JVM recording, using the matching JDK and a PID verified by executable and working directory:
+For a bounded running-JVM recording, use the matching JDK and a fixture PID verified by executable and working directory. Replace `/absolute/...` and `12345` below with the actual writable output paths and that one PID; these are placeholders, not a process-selection command:
 
 ```sh
 PROFILE_JDK=/absolute/path/to/jdk
@@ -84,7 +70,7 @@ Inspect recording metadata before retaining or sharing it. The profile preset ca
 
 ## Heap and collector decisions
 
-Keep the documented [server collector baseline](../players/server.md#garbage-collection). Begin with measured heap use after representative collections, allocation rate, longest pauses, allocation stalls and host memory pressure. `used` heap before collection is not the retained live set, and one short capture is not a cache-leak diagnosis.
+Keep the documented [server collector baseline](../players/server.md#set-memory-and-measure-stalls). Begin with measured heap use after representative collections, allocation rate, longest pauses, allocation stalls and host memory pressure. `used` heap before collection is not the retained live set, and one short capture is not a cache-leak diagnosis.
 
 Compare a small explicit set of heap limits on the same workload only if memory pressure or GC cost is implicated. More `-Xmx` can reduce collection frequency but consume host headroom; raising `-Xms` can change startup/commit behavior and is not a universal stutter fix. Record effective JVM values, not just launcher intentions. Do not force full GC between gameplay samples or use heap dumps in a routine timing run.
 
@@ -100,9 +86,7 @@ The current launch policy retains these settings. Changes take effect on the nex
 | Dedicated-server collector | Java 21 default G1 | No measured basis for a collector replacement or generic tuning bundle. The client's ZGC arguments do not apply here. |
 | CPU, pre-touch and diagnostic flags | No added distribution flags | Fixture worker limits, processor counts, JFR, GC logging and error paths are diagnostic inputs only. |
 
-The tested client has transient allocation stalls during resource loading, with a longest observed single-thread wait of 283 ms, then no allocation stalls after the world-ready endpoint. Aggregate waits on different threads overlap; do not add them into a single player-visible delay. This does not qualify arbitrary factories, fleets, prolonged exploration, multiplayer or every cache size. Keep the exact workload, collector and individual observations in verification rather than promising that JVM defaults remove all stutter.
-
-The reopened eight-GiB dedicated diagnostic records one `System.gc()` full collection, with a longest pause of 506 ms. That is separate from concurrent G1 cycles and does not establish capacity thrashing. Preserve explicit-GC semantics until its actual caller and cleanup contract are qualified; do not add `DisableExplicitGC` merely to shorten this measurement.
+[The earlier JVM observations](verification/integrations.md#jvm-diagnostic-observations) record startup allocation waits and an explicit full collection. They support only those workloads; they are not new measurements of the current heap policy.
 
 ## Terrain and lookup procedure
 
@@ -125,6 +109,20 @@ For shutdown, identify the exact awaited pool, active/queued/completed work and 
 Keep fatal JVM diagnostics outside a disposable runtime with an explicit `-XX:ErrorFile=/absolute/capture/path/hs_err_pid%p.log`. Retain the collector, flags and native frame before cleanup. A crash during loading cannot qualify a later shutdown intervention. Likewise, a parent observer timeout does not establish a game deadlock: record the exact owned PID and command, check its actual terminal state, and collect a bounded owned-process stack only when needed. A wrapper's zero exit code must be accompanied by the requested native completion receipt.
 
 Save/reopen claims require nonempty useful data and its identities or quantities after reopening. An empty database passing an integrity check proves neither work preservation nor world equivalence. Keep an in-memory result, graceful stop, second-JVM readback and real network dispatch as separate evidence boundaries.
+
+## Client culling
+
+MoreCulling uses `CHECK` for leaves, an item-frame LOD distance of 256 blocks and a three-face culling distance of 16 blocks. Enclosed leaf geometry may be omitted while detailed framed items retain their side geometry nearby. These are seeded client preferences; changing the authored defaults does not replace an existing player's selection. Compare canopy edges, custom framed models and shader shadows before claiming visual equivalence or a performance improvement.
+
+EntityCulling performs terrain-occlusion tests within its tracing range; it does not hide every entity beyond that distance. Native Minecraft/Sodium frustum visibility is separate. Its client tick optimization also considers whether an entity was rendered, so an entity outside the camera view can receive reduced client ticks without being behind terrain. The server continues its ordinary simulation.
+
+Review the selected implementation before adding exceptions. NeoForge EntityCulling 1.12.2 obtains block-entity bounds from the registered renderer and bypasses renderers whose `shouldRenderOffScreen` returns true. Create and Simulated use these contracts for many extended machines and connections. Large geometry alone does not establish a missing exception. Client ticks for block entities are not governed by the entity tick-culling list.
+
+That bypass is not a master switch for rendering cost. Native NeoForge still checks renderer bounds against its frustum, while Sodium has separate visible-section and global block-entity lists; global entries do not inherit ordinary section-visibility filtering. Renderer-specific distance admission, explicit item-frustum checks and Flywheel's separate batched/instanced path remain relevant. Record the actual selected Flywheel/Colorwheel backend rather than inferring GPU culling capabilities from `backend = "DEFAULT"`.
+
+Prefer tick-only exceptions when hidden hook attachments, projectile flight/sound or short-lived attack animation clocks must continue. Use visibility exceptions when the renderer draws beyond the tested bounds; correcting those bounds can retain more useful culling than exempting the whole type. Ordinary mobs, player attachments and resource-pack model replacements do not justify blanket exemptions. Compare turning away/back, hiding the origin while exposing extended geometry and moving/rotated Sable frames; retain the original control and distinguish source findings from native observations. Keep EntityCulling exception lists with their existing native configuration owner.
+
+The authored exceptions preserve client ticks for `grapplemod:grapplehook`, `illagerinvasion:invoker_fangs` and the 14 CBC shot/shell/autocannon projectile types. `simulated:launched_plunger` is exempt from visibility culling, which also preserves its client ticks. CBC bursts, smoke/gas emitters, ordinary mobs and workstation renderers retain their existing settings. These choices follow the selected native implementations; in-game presentation and cost remain separate checks.
 
 ## Concise result contract
 

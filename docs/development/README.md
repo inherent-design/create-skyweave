@@ -2,18 +2,18 @@
 
 This index groups the maintained technical guides by responsibility. Player and server instructions remain in the [documentation home](../README.md); implementation details, audit coverage, proposals, and verification limits belong here. Dependency intent remains in `empack.yml`; `empack.lock` owns exact resolved content and digests.
 
-For content additions, start with [new-content triage](content-triage.md), then follow the relevant domain owner. The [animation and model guide](animation-compatibility.md#audit-coverage-and-status) owns the animation audit and its gaps; resource declarations, native matching, and visually correct fallbacks are separate findings.
-
-Use its [item action families](animation-compatibility.md#item-action-families) to inspect captured item classes and inherited method owners, then follow the scoped native reviews. Class grouping does not qualify untested items or variants.
-
-The [registered client extensions and availability](animation-compatibility.md#registered-client-extensions-and-availability) distinguish global pose/render registrations and disabled items from missing animation support.
+Choose the task below. Start with [new-content triage](content-triage.md) when changing an integration; use the owning reference and its evidence rather than treating an index entry as qualification.
 
 ## Build, inputs, and compatibility
 
 | Guide | Responsibility |
 | --- | --- |
-| [Build and release](build.md) | Source layout, empack commands and CI |
+| [Build from source](build.md) | Prepare tools and export local snapshots |
+| [Packaging reference](packaging.md) | Source/output owners, identity, metadata, and bootstrap contracts |
+| [Maintain an installation](installations.md) | Preserve local state and update reference/candidate installations |
+| [Prepare a release](releasing.md) | Release-mode builds, notes, automation, and authorized publication |
 | [Dependency and patch maintenance](patches.md) | Coupled updates, patch ownership, checks and removal criteria |
+| [Visual resource maintenance](visual-resources.md) | Generated model/texture recipes, source repairs, options, and local profiles |
 | [New-content triage](content-triage.md) | Review mod/resource additions and changes across rendering, animation, inputs, recipes, and moving machinery |
 | [Compatibility constraints](compatibility.md) | Dependency interactions and supported boundaries |
 | [Animation and model compatibility](animation-compatibility.md) | Renderer ownership, item fitting and native comparison requirements |
@@ -47,7 +47,8 @@ The [registered client extensions and availability](animation-compatibility.md#r
 | [Structures](structures.md) | Sky Villages placement, loot and delivery integration |
 | [Encounters and settlement population](encounters.md) | Illager, guard and biome-variant settings, spawn paths and integration limits |
 | [Building weights](weights.md) | Classification policy, multipart decisions and native verification |
-| [Construction and markings](construction.md) | Offgrid placement, Chalk defaults, candidate overlaps, and integration ownership |
+| [Construction and markings](construction.md) | Selected Offgrid placement, Chalk defaults, and integration ownership |
+| [Construction candidates](construction-candidates.md) | Amendments, Supplementaries, and FWA feature overlap and proposed trials |
 
 ## Rendering, filming, and runtime
 

@@ -2,6 +2,12 @@
 
 Mouse Tweaks owns drag and wheel gestures. Inventory Profiles Next (IPN) adds manual sorting, transfers, slot locking and refill. Neither replaces the game's ordinary Shift-click transfer or crafting behavior.
 
+## Move and inspect items
+
+InvMove permits movement in ordinary inventories. Focused text fields, Ponder, books, advancements, unrecognized mod screens, and the journal keep it disabled. Opening an inventory retains sneaking and does not dismount a seated player.
+
+Hold Shift over a shulker box to preview its contents. Clean Tooltips shows durability and enchantments without extra blank lines between sections.
+
 ## Authored defaults
 
 | Interaction | Owner and behavior |
@@ -30,9 +36,9 @@ Hold **Left Alt** and click an inventory slot to edit its lock with the default 
 
 ## Known creative-screen issue
 
-Compat 0.30.0 repairs FTB Library's return to an existing creative inventory screen when native closing reset its client menu. It preserves survival/chest behavior and a newly active server menu. With the adapter disabled or on older builds, close and reopen the inventory to clear misplaced IPN controls. Texture changes cannot repair stale screen or container ownership.
+Compat's optional repair handles FTB Library's return to an existing creative inventory screen when native closing reset its client menu. It preserves survival/chest behavior and a newly active server menu. With the adapter disabled or on older builds, close and reopen the inventory to clear misplaced IPN controls. Texture changes cannot repair stale screen or container ownership.
 
-InvMove movement and focused-input rules are described in [getting started](getting-started.md#controls). Report the screen, game mode and sequence of actions when an inventory interaction differs from these defaults.
+Report the screen, game mode, and action sequence when an inventory interaction differs from these defaults.
 
 ## Pickup notifications
 

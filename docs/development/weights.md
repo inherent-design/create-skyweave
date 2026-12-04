@@ -42,15 +42,7 @@ Escalated 1.3.2 already supplies Sable walkway collision callbacks. CBC 5.11.7 m
 
 ## Verification, 2026-10-29
 
-The 2026-10-29 headless comparison used Create Skyweave source `8aed6cb` before and after the classifications above, NeoForge 21.1.264, Java 21, Sable 2.0.6 and Aeronautics/Simulated 1.3.2. The 101 installed dependency JARs were identical between runs and matched the pack's downloaded artifacts; only the shared fixes JAR changed. Its SHA-256 changed from `11eb87e393fa886645a3039ca7f757a3de6de8779e715135704a41202e500ead` to `08889c597b21623c2353ab677738209ec7e6bacc6a7d2eed8794a270478210c8`. The packaged delta contains only the Sable `light`, `super_light` and `super_heavy` block tags. Skyweave Compat `9e674ff` was not modified.
-
-Native property queries covered all 9,545 registered blocks and 330,524 states at a fixed flat-world fixture coordinate. The independently reviewed selection changed 23,624 states belonging to 1,005 blocks in 19 mod families. Every other state retained its mass; all 13,769 zero-mass states and all volume values were unchanged. Existing explicit upstream mass selectors were excluded from the additions. Asset-only, unregistered DnD colors were excluded as well.
-
-Each isolated server assembled 194 fixtures through Simulated and compared the actual Sable mass tracker with the placed states and independently expected weights. Fixtures include representative implementation families, empty container shells, Create/vanilla and existing-integration controls, top/bottom/double slabs, ordinary door halves, open/closed garage and portcullis segments, two-position lights, connected/empty balcony states, collisionless decorations and flywheel axes, complete two-part stone lanterns and connected pillar stacks, with dry and waterlogged variants. Three additional complete BnB wheel fixtures covered X/Y/Z axes. Wall/ceiling attachments had support cages. Connection-driven placed states were recorded; explicitly requested state properties were checked. Both runs completed the checks and shut down normally; their disposable worlds were removed.
-
-`python3 scripts/build-resource-patches.py --check` and `python3 scripts/audit-changes.py` passed after regeneration. Local fixture definitions, manifests, comparison reports and work/future-integration notes are retained in `.git/captures/weight-review/`. These are historical evidence, not runnable tooling or distributed pack content.
-
-This establishes state-level classification and representative assembled mass, not every moving mechanism, contents-dependent inventory/tank behavior, copied material, inertia equivalence, or aircraft handling. Collision geometry, volume, inertia definitions, lift and cargo mechanics were not changed. Existing startup warnings about unregistered optional resources are not evidence of a new weight regression. The classification policy above distinguishes direct counterparts from deliberate extrapolations and retained defaults.
+[The original weight comparison](verification/integrations.md#building-weight-comparison-2026-10-29) records the exact source, dependency set, tag delta, all-state queries, assembled fixtures, and limits. It supports the classification policy above; it does not establish aircraft handling, all moving machinery, or every later dependency version.
 
 ## Transmission & Linkage
 

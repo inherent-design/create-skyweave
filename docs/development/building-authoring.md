@@ -1,6 +1,6 @@
 # Building authoring
 
-The building workshop derives a Creative editing environment from Create: Skyweave's locked content. It keeps useful construction and decorative providers, their required dependencies, matching configurations, and visual resources. Mighty Architectury is an authoring tool; a baked village template must not require it at runtime.
+The building workshop derives a Creative editing environment from Create: Skyweave's locked content. It keeps useful construction and decorative providers, their required dependencies, matching configurations, and visual resources. Mighty is an authoring tool; a baked village template must not require it at runtime.
 
 The White Terrace freight kit has two appearance-approved variants: an 11×22 depot and a 17×27 hall. The smaller depot is selected for the first proposed entry. Both remain outside active village pools; the selected revision still needs current natural-island support, approach, and saved-reopen qualification. Candidate approval, placement qualification, and pool activation are separate decisions.
 
@@ -14,14 +14,14 @@ The White Terrace freight kit has two appearance-approved variants: an 11×22 de
 
 ## Prepare the workshop
 
-Use a new output directory for each preparation. Commands refuse to overwrite existing candidates or runtimes.
+Run these commands from the pack repository root with the configured Python environment. Replace every `/absolute/...` placeholder with an actual task-owned path or the specified existing read-only input. Use a new output directory for each preparation; commands refuse to overwrite existing candidates or runtimes.
 
 ```sh
-python scripts/building-authoring.py theme \
+python3 scripts/building-authoring.py theme \
   --brief authoring/buildings/white-terrace/brief.json \
   --output /absolute/work/white-terrace.zip
 
-python scripts/building-authoring.py environment \
+python3 scripts/building-authoring.py environment \
   --pack . \
   --selection authoring/buildings/environment.json \
   --output /absolute/work/authoring-project
@@ -35,7 +35,7 @@ The derivation checks recorded file digests and follows required provider relati
 The derived project's `authoring-environment.json` records parent manifest, lock, bindings, and selector identities, selected and omitted content, and pending checks. A changed parent requires a fresh derivation. Inherit documented parent selection exceptions and local artifact digests when reviewing that change. Do not add blanket provider pins from the parent lock; resolve the derived intent normally, inspect any changed artifacts, and qualify the resulting runtime.
 
 ```sh
-python scripts/building-authoring.py prepare-api-proof \
+python3 scripts/building-authoring.py prepare-api-proof \
   --brief authoring/buildings/white-terrace/brief.json \
   --theme /absolute/work/white-terrace.zip \
   --mighty /absolute/downloads/mightyarchitect-3.2.2+mc1.21.1-neoforge.jar \
@@ -43,7 +43,7 @@ python scripts/building-authoring.py prepare-api-proof \
   --java-home /absolute/java-21 \
   --output /absolute/work/api-proof
 
-python scripts/building-authoring.py prepare-runtime \
+python3 scripts/building-authoring.py prepare-runtime \
   --pack . \
   --project /absolute/work/authoring-project \
   --prepared-probe /absolute/work/api-proof \
@@ -63,7 +63,7 @@ For a repeatability check, also pass `--compare-exports-from /absolute/work/reta
 After obtaining desktop access, use the same runner for a scripted fixture or an interactive workshop:
 
 ```sh
-python scripts/building-authoring.py run --root /absolute/work/authoring-client
+python3 scripts/building-authoring.py run --root /absolute/work/authoring-client
 ```
 
 Scripted runs retain their actual exit and native report in `run-result.json` and require a fresh fixture. Interactive runs report only the session exit and make no automatic qualification claim. Relaunch the same interactive workshop with the same command; it preserves its worlds and numbered logs/results in `interactive-sessions/`, with `run-result.json` storing the latest result. A native file lock prevents simultaneous launchers; an unfinished live process must be inspected before reopening. Scripted runs have a bounded duration. Interactive sessions remain open until closed. An interrupted run attempts graceful termination of its own process and retains the PID if it cannot confirm exit.
@@ -87,7 +87,7 @@ Use the exact furnished NBT exports selected for review. `--templates-from` prep
 Add `--candidate narrow-depot` or `--candidate wide-freight-hall` to `prepare-api-proof` to qualify only that exact brief variant. Omitting it retains the two-candidate comparison. This selects a fixture input; the exact approved hashes and chosen entry belong to the admission proposal, not the command-line option.
 
 ```sh
-python scripts/building-authoring.py prepare-api-proof \
+python3 scripts/building-authoring.py prepare-api-proof \
   --brief authoring/buildings/white-terrace/brief.json \
   --theme /absolute/work/white-terrace.zip \
   --mighty /absolute/downloads/mightyarchitect-3.2.2+mc1.21.1-neoforge.jar \
@@ -96,7 +96,7 @@ python scripts/building-authoring.py prepare-api-proof \
   --templates-from /absolute/work/authoring-client/exports \
   --output /absolute/work/template-proof
 
-python scripts/building-authoring.py prepare-runtime \
+python3 scripts/building-authoring.py prepare-runtime \
   --pack . \
   --project /absolute/work/authoring-project \
   --prepared-probe /absolute/work/template-proof \
@@ -107,12 +107,12 @@ python scripts/building-authoring.py prepare-runtime \
 On the qualified macOS ARM64 host, prepare the actual production bootstrap from public Prism component metadata and installed libraries. This reads neither account data nor personal instances:
 
 ```sh
-python scripts/building-authoring.py production-bootstrap \
+python3 scripts/building-authoring.py production-bootstrap \
   --root /absolute/work/full-pack-placement \
   --prism-root /absolute/PrismLauncher \
   --java-home /absolute/java-21
 
-python scripts/building-authoring.py run --root /absolute/work/full-pack-placement
+python3 scripts/building-authoring.py run --root /absolute/work/full-pack-placement
 ```
 
 A production run differs from a ModDev run: their transformed Minecraft bytecode can differ even at the same game version. The production adapter currently supports only the exact documented 1.21.1/NeoForge 21.1.265/macOS ARM64 metadata combination. Requalify it before widening that contract. Game arguments are passed as an argument array; BootstrapLauncher does not expand a post-main `@file` itself.
@@ -122,11 +122,11 @@ The same production preparation accepts an authoring runtime. It preserves the f
 For an independent saved-world check, prepare another matching template runtime, then copy the completed owned fixture save under its native session lock. Existing destination saves are refused. The product/resource cohort must match; only the observer JAR may differ.
 
 ```sh
-python scripts/building-authoring.py prepare-reopen \
+python3 scripts/building-authoring.py prepare-reopen \
   --root /absolute/work/full-pack-reopen \
   --source /absolute/work/full-pack-placement
 
-python scripts/building-authoring.py run --root /absolute/work/full-pack-reopen
+python3 scripts/building-authoring.py run --root /absolute/work/full-pack-reopen
 ```
 
 The template consumer checks both normal and 90° placement, actual registered states, explicit air, native empty processors and jigsaw replacement, and required block-entity payload fields. Reopen performs inspection without placing the templates again. It records native resource owners and sampled model geometry. These are bounded placement and rendering witnesses; a flat fixture's solid base cells do not establish terrain fitting on a natural island. Current freight candidates contain no template entities; adding them requires a corresponding entity-custody check.
@@ -142,7 +142,7 @@ Read the heightmap from an explicitly loaded native chunk. `Level.getHeight` ret
 Write a local comparison from a completed authoring preview:
 
 ```sh
-python scripts/building-authoring.py review \
+python3 scripts/building-authoring.py review \
   --root /absolute/work/authoring-client \
   --output /absolute/work/white-terrace-review.html
 ```
@@ -162,7 +162,7 @@ Keep the proposed pool/profile association inactive until separately approved. R
 Run the focused tool checks:
 
 ```sh
-python -m unittest discover -s tests -p test_building_authoring.py -v
+python3 -m unittest discover -s tests -p test_building_authoring.py -v
 ```
 
 When updating Mighty, inspect the exact packaged theme codecs, palette resolution, composition, fallback, and export behavior before changing the pinned authoring artifact. Repeat native discovery and export controls. Requalify registry/resource winners when a material provider, model library, Compat adaptation, or relevant configuration changes. Retain useful results and previews before removing only task-owned disposable runs; never remove annotated worlds or another task's evidence.

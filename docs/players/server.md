@@ -1,104 +1,87 @@
-# Server setup and maintenance
+# Host and maintain a server
 
-Use the server archive from the same Create: Skyweave release as your clients.
-
-New server templates set `allow-nether=false`. Compat's optional default-on access policy also prevents native portal activation and Nether entry in marked Skyweave worlds, including singleplayer. It preserves ordinary fire, inert portal ruins and stored dimension/player data. Existing server properties remain installation-local until explicitly changed. Do not delete Nether world files to apply the policy. See the [dimension policy](../development/team-world-progress.md#dimension-access-policy).
+Use the server distribution from the same Create: Skyweave release as your clients. Server setup, updating, pregeneration, and replacing a world are separate operations; choose the one you intend before changing saved data.
 
 ## First launch
 
-1. Extract `server-references.zip` into its own directory. Keep its `.empack-tools/` directory and `.empack-consumer/` release assets beside the launch scripts. The included Java bootstrap downloads and verifies the exact empack engine and prepares the pack before starting the game. First preparation needs network access; no global empack or Python installation is required.
-2. Set `JAVA_HOME` to a Java 21 installation, or make Java 21 the `java` on your `PATH`. Run `start.sh` on macOS/Linux or `start.bat` on Windows and confirm the Java version in the startup output.
-3. Review Minecraft's EULA and accept it in the generated EULA file if you agree.
-4. Start the server and add players with `whitelist add <player>` in its console.
+1. Extract the archive ending in `-server-references.zip` into its own directory. Keep `.empack-tools/`, `.empack-consumer/`, and the launch/install scripts together. First preparation downloads and verifies the required engine and files; no global empack or Python is needed.
+2. Set `JAVA_HOME` to Java 21 or put Java 21 on `PATH`. Run `start.sh` on macOS/Linux or `start.bat` on Windows and confirm the reported Java version.
+3. Review Minecraft's EULA. Accept it in the generated EULA file only if you agree, then start again.
+4. Add permitted players with `whitelist add <player>` in the server console.
 
-The pack enables and enforces the whitelist. The default port is 25565, normal view distance is 16 chunks, and simulation distance is 12 chunks. Server files live under `game/`; the default world is `game/world`.
+The whitelist is enabled and enforced. Files live under `game/`, with the default world at `game/world`.
 
-## Garbage collection
+| Setting             | Authored default |
+| ------------------- | ---------------- |
+| Server port         | 25565            |
+| View distance       | 16 chunks        |
+| Simulation distance | 12 chunks        |
+| Fresh maximum heap  | 12 GiB           |
 
-Keep Java 21's default G1 collector as the server baseline. The client ZGC setting does not apply to the dedicated server. Before changing collectors, measure GC pauses alongside tick times during normal play and pre-generation. Test ZGC only if collection pauses contribute to stalls, and compare tick times, CPU use and memory use with the same workload. No server-specific GC tuning is shipped.
+## World generation and access
 
-Fresh installs seed `game/user_jvm_args.txt` with `-Xmx12G`, a 12 GiB maximum heap. Java chooses the initial heap unless you set it. empack preserves an existing file during preparation, repair and updates, so existing installations retain their current heap until the operator edits that file and restarts. Arguments appended to `start.sh` go to Minecraft. Reserve memory outside the Java heap for native data and other processes. The full pack needs more than 2 GiB to start in the measured fixture. See the [measured launch policy](../development/performance.md#heap-and-collector-decisions).
+New worlds use `skyweave_compat:islands_v1`. Keep the matching Compat artifact and generation configuration with the save. Changing `level-type` does not convert an existing world, and incompatible changes to a marked generation identity are rejected.
 
-The [performance procedure](../development/performance.md) describes bounded recordings for startup, disconnect/shutdown, GC and terrain/structure lookup. Use isolated fixtures before changing a playing server's JVM or background generation settings.
+The server template sets `allow-nether=false`. Compat's default-on policy also prevents portal activation and Nether entry in marked Skyweave worlds, including singleplayer. Fire, inert ruins, saved dimension/player data, and unmarked worlds retain their own behavior. Do not delete Nether files to apply this policy. Existing server properties remain local until the operator changes them; [dimension policy](../development/team-world-progress.md#dimension-access-policy) describes the boundaries.
+
+<a id="garbage-collection"></a>
+
+## Set memory and measure stalls
+
+Fresh installs seed `game/user_jvm_args.txt` with `-Xmx12G`. Existing files survive preparation, repair, and updates; edit that file and restart to change the heap. Java chooses the initial heap unless specified. Arguments appended to `start.sh` go to Minecraft, not the JVM. Leave host memory outside the heap for native data and other applications.
+
+Use Java 21's default G1 collector as the server baseline. Client ZGC settings do not transfer to a server. Before changing collectors, compare GC pauses, tick times, CPU, and memory under the same workload. The measured full pack needs more than 2 GiB to start; that observation is not a recommended operating heap. [Performance investigation](../development/performance.md#heap-and-collector-decisions) owns the measured policy and startup, shutdown, GC, and generation procedures.
 
 ## Terrain and distant generation
 
-New dedicated worlds use `skyweave_compat:islands_v1`. Keep Skyweave: Compatibility Patches and the generation configuration with the world. The preset requires a new world; changing `level-type` does not convert an existing save. Generation identity checks reject incompatible changes to a marked world.
-
-DH uses `CHUNKS_ONLY` with `INTERNAL_SERVER` to build LODs from the island generator's actual chunks. The authored worker settings are four threads and a runtime ratio of 1.0. To recalculate the LOW_IMPACT thread count for the host, use this server command:
+DH uses `CHUNKS_ONLY` and `INTERNAL_SERVER` to build LODs from real generated chunks. Authored workers are four threads at runtime ratio 1.0. To recalculate the LOW_IMPACT count for the host, run:
 
 ```text
 /dh config common.threadPreset LOW_IMPACT
 ```
 
-DH synchronization on load and real-time updates are enabled. The authored per-player bandwidth limit is 2048 KB/s, with 64 generation/download requests and 100 sync requests per second. DH negotiates the lower client/server limits; existing installations need matching settings on both endpoints. Several players filling fresh caches can use the sum of their individual bandwidth allowances. A large pregen does not override the client's LOD display radius or make transfer immediate. Keep download progress optional in the client UI. See [missing distant terrain](graphics.md#missing-distant-terrain) for client checks.
+Synchronization on load and real-time updates are enabled. Defaults allow 2048 KB/s per player, 64 generation/download requests per second, and 100 sync requests per second. DH negotiates the lower endpoint limits; several players can use the sum of their allowances. Pregeneration does not override a client's display radius or make transfer immediate. [Missing distant terrain](graphics.md#missing-distant-terrain) covers client checks and optional progress display.
 
-## Wayfinder
+<a id="wayfinder"></a> <a id="finding-islands-and-structures"></a>
 
-Operators with permission level 2 can press **F12** while looking at terrain or run `/skyweavecompat wayfinder`. Both use the same server policy. Press again or use `/skyweavecompat wayfinder cancel` to cancel a pending query. A successful warp preserves view direction. The cooldown is off by default. Spectator mode, riding and fall-flying currently prevent use, including for operators.
+## Operator tools
 
-Native loaded terrain works without Distant Horizons. Distant targeting needs a compatible client and existing DH data along the sight ray. Available coarser observations can lead to bounded native destination refinement; genuinely missing data remains unknown. There is no configured distance limit. The server checks real footing, body space and hazards before moving the player.
-
-The server owns `config/skyweave/skyweave_compat-wayfinder.json`; changes apply at server startup. It controls permission policy, cooldown, upward placement lookup, work limits and a block/tag blacklist. Lookup searches up to 16 blocks above the pointed block by default; it never searches downward. Client configuration cannot grant remote access.
-
-Diagnostic visibility is a live client preference, default off. Enable **Maps → Skyweave: Compatibility Patches → Debug messages** to see private operator feedback immediately, without restarting either endpoint. Its file is `config/skyweave/skyweave_compat-wayfinder-client.toml`. A server without the updated protocol retains native command feedback instead. Existing installations must remove the retired `debugMessages` field from the server policy deliberately; the current schema rejects it rather than silently deleting it. Other explicit policy values remain authoritative. See the [Compat configuration reference](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/configuration.md#wayfinder).
-
-## Finding islands and structures
-
-Operators with permission level2 can search without running a broad synchronous `/locate`. Island search reads planning metadata without generating chunks; structure search verifies native starts and can save early chunk metadata.
-
-```text
-/skyweavecompat islands search 24000
-/skyweavecompat structures search 24000 family=villages
-/skyweavecompat structures search 24000 structure=ctov:medium/village_plains
-/skyweavecompat structures search 24000 structure=#minecraft:village
-/skyweavecompat structures status
-/skyweavecompat structures page 2
-/skyweavecompat structures cancel
-```
-
-Use tab completion for island filters and structure families, IDs or tags. Searches continue automatically within their limits. Click result coordinates to prepare a teleport; no teleport executes automatically, and the structure's stored altitude is not a guarantee of a safe landing. A partial search is inconclusive. Unsupported placements and omitted IDs are reported; historical starts without current placement grids are outside the structure command's coverage.
-
-The structure candidate count is placement work, not discovered settlements. The default 65,536-candidate cap can be reached at different radii; enlarging the radius alone does not increase that cap or guarantee more verified results. Planning feeds a bounded verification queue while enumeration continues. Progress distinguishes planning, metadata and native work; time-limited zero-result searches remain inconclusive. Island searches use a separate bounded metadata-cell traversal, so their progress counts are not comparable.
-
-Both searches retain progress and results through a same-connection, same-dimension respawn, using the original search center. Status, pages and cancellation remain available to the replacement player. Disconnect, dimension change or lost operator permission retires that ownership. A pending Wayfinder teleport cancels on respawn because its original sight ray no longer applies.
-
-Search limits are in `game/config/skyweave/skyweave_compat-search.json`, editable through World generation → Sky Archipelago on a client installation. They apply after restart without changing terrain identity. Client settings do not administer a remote server. See [Compat command details](https://github.com/mannie-exe/skyweave-compat/blob/main/README.md#structure-search).
+[Wayfinder and island/structure search](operator-tools.md) provide sight-based travel and discovery commands. They require server authority and have different world-generation costs. Planning results, verified structure starts, and safe teleport destinations are distinct.
 
 ## Webmap
 
-Server exports include BlueMap. Clients do not download BlueMap or its configs.
+BlueMap is server-only. On a fresh installation, review its resource-download terms and set `accept-download: true` in `game/config/bluemap/core.conf` if you agree, then restart. Its web server listens on TCP **8100** at `http://localhost:8100/`; public access needs the owner's routing/firewall setup.
 
-On a fresh server, review BlueMap's resource-download terms and set `accept-download: true` in `game/config/bluemap/core.conf` if you agree, then restart. Existing installations retain their acceptance and operator settings. The enabled web server listens on TCP **8100**; open `http://localhost:8100/` on the host. Public access requires the owner's routing/firewall configuration.
+The Overworld map covers saved chunks, including unvisited pregenerated terrain, across Y -128 through 767. It does not generate terrain. One render worker limits competition with gameplay and DH. Disabling cave culling preserves island undersides but includes interiors and increases tile size. Zoom in for accurate geometry; distant tiles remain height fields.
 
-The Overworld map covers all saved chunks with no horizontal boundary, including unvisited pregenerated terrain, across Y -128 to 767. It does not generate terrain itself. One render worker limits competition with gameplay and DH. Disabling cave culling preserves shaded island undersides but also renders interiors and increases tile size. Zoom in for accurate island geometry; distant tiles remain a height field.
-
-Configuration under `game/config/bluemap/` is seeded once, so future pack installs preserve local edits. If upgrading the earlier local setup, remove active `min-x`, `max-x`, `min-z` and `max-z` from `maps/world.conf`, then restart. Use console command `bluemap` for status; new saved chunks are picked up automatically.
+Files under `game/config/bluemap/` are seeded, preserving operator edits. If retaining an older map's horizontal crop, remove its active `min-x`, `max-x`, `min-z`, and `max-z` only when deliberately expanding it, then restart. Console command `bluemap` shows status; newly saved chunks are picked up automatically. [BlueMap integration](../development/compatibility.md#bluemap-model-parsing) describes rendering limits.
 
 ## Updates
 
-Stop the server cleanly before replacing files. Reference installs also need the matching bootstrap snapshot and launcher digest; follow [existing reference installations](../development/build.md#existing-reference-installations). Retain:
+Stop the server cleanly and follow [reference-installation maintenance](../development/installations.md#update-a-reference-installation). Preserve:
 
-- The entire world directory, including dimension data, DH databases and Sable sublevels.
-- The world's Sky Archipelago and Skyweave: Compatibility Patches configuration and presets.
-- Server-specific settings, whitelist, operators and ban lists.
-- DH's installation-specific configuration, including its generated `serverId`.
+- The complete world, including dimensions, Sable sublevels, and DH databases.
+- The world's generator/configuration identity and presets.
+- Whitelist, operators, bans, server preferences, and credentials.
+- Installation-specific DH configuration, including its generated `serverId`.
 
-Apply the new mod set and review configuration changes against those retained files. Re-extracting an archive over an old installation can leave obsolete JARs behind; replacing the whole directory without retaining local files can reset access lists and configuration.
+Use the complete matching mod set and reconcile configuration edits. Extracting over an old installation can leave obsolete JARs; replacing the directory without retaining local files can reset settings and access lists.
 
-DH's Overworld database is `game/world/data/DistantHorizons.sqlite`. Dimension folders have their own databases. Do not copy or move a live SQLite database file by itself; committed data can still be in its WAL. Stop the server first, or use SQLite's backup API for a consistent snapshot.
+The Overworld DH database is `game/world/data/DistantHorizons.sqlite`; other dimensions have their own. Do not copy a live SQLite file alone: committed data can remain in its WAL. Stop first or use SQLite's backup API for a consistent snapshot. Client-only shader presets and polygon fixes do not require a server mod update on their own.
 
-The client-only polygon fix and shader presets are excluded from server exports. An update to those alone does not require changing the server's mod set.
+<a id="new-world-pregeneration"></a>
 
-## New-world pregeneration
+## Pregenerate terrain
 
-After stopping the server and verifying a complete world/config backup, remove the previous world from the configured `level-name` path. Leave `level-seed=` blank to let Minecraft choose a random seed at next launch. Do not copy the old `level.dat`, region files or DH databases into the new world. Keep installation identity, whitelist and operator settings.
+Pregeneration writes real chunks and LODs to the selected world and can use substantial disk space. It does not require deleting an existing world. Preserve its generation identity and verify the intended dimension and center before starting.
 
-With this pack's DH `CHUNKS_ONLY` / `INTERNAL_SERVER` configuration, start the server and enter these commands in its console (without a leading slash):
+With the selected DH `CHUNKS_ONLY` / `INTERNAL_SERVER` configuration, use the server console without a leading slash:
 
 ```text
 dh pregen start minecraft:overworld 0 0 1024
 dh pregen status
 ```
 
-The radius is 1024 chunks (16,384 blocks), centered at block coordinates 0, 0. `dh pregen stop` cancels the job. The installed DH 3.3.3 command implementation accepts dimension, X/Z origin and chunk radius, with a minimum radius of 32 chunks. This run generates real chunks and LODs; allow sufficient disk space. Storage use depends on the generated terrain and LOD data. The example uses the world origin, not spawn; replace X/Z with the actual spawn coordinates to center the run there.
+The radius is **1024 chunks**, or **16,384 blocks**; X/Z are block coordinates. This example centers on the world origin, not spawn. Replace the center/radius deliberately; the selected command accepts a minimum radius of 32 chunks. `dh pregen stop` requests cancellation.
+
+Only when intentionally replacing a world: stop the server, verify a complete world/configuration backup, and retire the old world at the configured `level-name` path. Leave `level-seed=` blank for a random seed. Do not carry over `level.dat`, regions, or DH databases into that new world. Retain installation identity and access lists. An ordinary release update is not authorization for this reset.

@@ -35,9 +35,13 @@ For a saved-world census, count valid start records and physical layouts separat
 
 Gelids replace zombies in cold-biome tags and inflict freezing. Thickets replace jungle zombies and inflict poison; Verdants replace jungle skeletons and fire poison arrows. The improved Stray, Husk and Bogged selections also replace eligible vanilla entities. In the selected binary, ordinary replacement accepts natural, chunk-generation and structure spawn reasons, checks the actual biome at the entity's physical position, and rolls the configured 30% chance. This is conditional on an eligible base spawn, not 30% of the monster cap; native biome spawn tables can also supply Strays, Husks and Bogged independently. Ordinary block spawners use the separate 5% per-emission profile below; trial chambers retain their own switches and alias selections.
 
+### Per-emission spawners
+
 The managed encounter profile selects `PER_EMISSION`: after choosing the lowest-priority enabled matching biome mapping, one 5% roll applies to each eligible zombie/skeleton block-spawner attempt. It uses the emitted position's native seeded 3D biome lookup over existing chunks. Overlapping tags never add independent rolls. Native light, obstruction, initialization, equipment, delay and activation remain; mixed base/variant identities share the native nearby cap. Names and applicable NBT survive, while stored `SpawnData`, `SpawnPotentials` and the preview are unchanged. Failed emissions do not reroll or insert a fallback. Trial spawners, minecarts, eggs, passengers and authored non-base types retain native behavior.
 
 All six native `*SpawnerChance` values are explicitly zero, preventing generation-time conversion from stacking with per-emission selection. Compat refuses startup if per-emission mode is combined with nonzero native dungeon chances. To restore native generation-time conversion, select `NATIVE_TYPE`, deliberately set the desired native chances and restart. Native conversion chooses a stored type once in `MonsterRoomFeature`; it does not roll each emission. Existing authored variant spawners remain variants and are not automatically migrated.
+
+### Trial chamber aliases and cadence
 
 Trial chambers use separate enabled switches. Against the pinned native alias lists, Gelid and Thicket extend melee choices from zombie/husk/spider to five equally weighted choices; Murk and Verdant extend the paired ranged/slow-ranged choices from skeleton/stray/bogged to five equally weighted groups. Each choice is therefore 20% in its family before other modifications. Alias choices apply across a generated structure, not independently to each mob emission. Small-melee choices and Breeze content remain unchanged. These additions do not use ordinary dungeon or per-emission chances or require the corresponding surface biome; trial Murks bypass the natural ocean-depth predicate.
 
@@ -46,6 +50,8 @@ The four supplied trial-spawner templates configure 20 ticks between successful 
 Resource Patches repairs the selected 1.0.30 archive's two missing slow-ranged references. The `minecraft:trial_chambers/spawner/slow_ranged/{murk,verdant}` pools reuse V&V's existing ranged templates with the pack-owned `create_skyweave:variants_slow_ranged` processor. Its native `append_static` modifier merges only timing/scaling into normal and ominous configurations: 160 ticks between opportunities, four simultaneous mobs and two more per additional player, matching native slow-ranged templates. Native block-entity loading merges normal into ominous; both V&V configurations are explicitly corrected because both supplied 20-tick values. Total-mob scaling, variant IDs, equipment and rewards remain intact. Ranged and melee templates keep their existing cadence.
 
 The overrides and processor require V&V through native NeoForge resource conditions. They retain pool weight one, rigid projection, empty fallback and the existing family aliases. No third-party NBT is redistributed or edited. On a V&V/Minecraft update, inspect the effective template closure and actual normal/ominous decoded configurations; retire redundant overrides only after the upstream repair is qualified. Resource repair is independent of Compat's optional spawner mode. With Lithostitched 1.8.1, Compat's independent `variantsandventures.lithostitched_trials` bridge also restores these additions after Lithostitched replaces the native alias types. It runs after that modifier pass and before level creation, preserves native selection/RNG while normalizing the two extension slots, then replays V&V's original updater and its enable switches. Small-melee and Breeze content remain unchanged. Restart the server after changing this configuration or its alias resources; hot reload is not supported. Existing generated trial chambers and stored spawner identities are not migrated.
+
+### Height and local water
 
 The six minimum-height settings are absolute lower bounds. Using -128 removes the old -64 cutoff; it does not remap biome selection or prove spawning in every overlapping island layer. The selected in-game controls allow this value. Verify server ownership, actual stored/queried 3D biome tags and the unchanged native light/fluid rules when changing world generation.
 
@@ -57,11 +63,17 @@ The selected Gelid, Thicket and Verdant replacement handlers combine the entity-
 
 Illager Invasion expands familiar raids with ranged, shield, support and spellcasting roles. Its configured Invoker stays out of ordinary raids; it can still be encountered through other routes. The native Imbuing Table, enchantment upgrades, platinum trim effects and other equipment/rewards are gameplay additions requiring separate balance review. They are not removed by disabling raid participation.
 
+### Patrols
+
 The selected patrol mixin replaces each newly created patrol member with a Marauder on a 50% roll. Raid participation switches do not disable this patrol path or authored structure residents. There is no single native switch for all three systems. Disabling vanilla patrol spawning is broader than suppressing only Marauders.
 
 The pinned vanilla patrol scheduler attempts every 12,000 to 13,199 ticks, approximately 10 to 11 minutes at 20 TPS. It requires at least five calendar days elapsed, daytime and a one-in-five roll, then chooses one player server-side. Spectators and players within the native two-section village-proximity check are rejected. A candidate offsets each horizontal axis by 24 to 47 blocks, requires the surrounding chunks already present, rejects `without_patrol_spawns` biomes, and uses the top motion-blocking non-leaf height. Physical space, supporting block, non-Peaceful difficulty and block light at most 8 must pass; group attempts are `ceil(effective local difficulty) + 1`, with the first member as leader. This custom-spawner path is separate from the ordinary monster-cap selection. Void, stacked top heightmaps and missing terrain can reject island candidates. The pack’s independent Compat control replaces only the 20% probability gate with 15%; standalone Compat defaults to the exact native 20% RNG path. The interval, five-day/daytime rules and Illager Invasion’s separate Marauder substitution remain native. This percentage is not a realized per-player patrol rate.
 
+### Village raids
+
 Village raids retain the native 1.21.1 trigger: drink an ominous bottle for Bad Omen, enter a logical village to gain 30 seconds of Raid Omen, then create or extend a raid at the stored position. A logical village uses occupied village POIs, not just a structure ID. Vanilla raiders remain and Illager Invasion augments the wave roster. Patrols and the five authored enemy structures provide fights outside villages without creating an independent wave-based invasion timer or requiring Bad Omen.
+
+### Structure placement
 
 Structure rarity is data-driven, not controlled by the raid TOML:
 
@@ -79,11 +91,15 @@ Before biome, exclusion and fitting, ordinary random-spread candidate density is
 
 ## Disabled and held directions
 
+### Hostile Skies
+
 Hostile Skies' automatic tick path returns when `enableRaidSpawns=false`. Keeping it off does not remove operator commands, ship capture or other content. Permission-level-2 commands include `/hostileskies ships`, `/hostileskies spawnraid [ship] [omen]` and `/hostileskies stopraid`; manual spawning does not use the automatic-enable gate.
 
-The selected native controls permit 1 to 120 minutes between attempts and 1 to 20 active raids. The staged owner-selected rules are 90 minutes between attempts, starting chance 0%, a 33.333333333333336-percentage-point increase after failed eligible rolls, maximum 100%, and eight active raids server-wide. Automatic spawning remains off. With a fresh/reset chance and no blocked attempts, rolls occur at elapsed hours `1.5:0%, 3:33⅓%, 4.5:66⅔%, 6:100%`. A successful spawn resets the chance. This uses server game time, not each player's active hours; a capacity or eligibility block adds the separate native one percentage point. A 100% random roll does not override unavailable ships, valid placement, player eligibility or capacity handling. Stored chance and last-attempt time survive restarts; changing the base does not erase an existing saved chance.
+The selected native controls permit 1 to 120 minutes between attempts and 1 to 20 active raids. The authored rules are 90 minutes between attempts, starting chance 0%, a 33.333333333333336-percentage-point increase after failed eligible rolls, maximum 100%, and eight active raids server-wide. Automatic spawning remains off. With a fresh/reset chance and no blocked attempts, rolls occur at elapsed hours `1.5:0%, 3:33⅓%, 4.5:66⅔%, 6:100%`. A successful spawn resets the chance. This uses server game time, not each player's active hours; a capacity or eligibility block adds the separate native one percentage point. A 100% random roll does not override unavailable ships, valid placement, player eligibility or capacity handling. Stored chance and last-attempt time survive restarts; changing the base does not erase an existing saved chance.
 
 Native personal cooldown remains ten minutes and nearby eligible players group within 200 horizontal blocks. Creative/spectator players, players on cooldown and players already targeted by an active raid are ineligible. Each automatic attempt selects one group; increasing the cap does not spawn eight ships at once. Tier weighting, unlocks, Bad Omen scaling and encounter departure are separate rules; do not enable this as a side effect of installing new illagers.
+
+### Held invasion candidates
 
 BK's Invaders is held for review, not installed. The reviewed 2.0.2 artifact requires EF and four additional mods: Armaments 4.5.11, Armor 3.0.1, Weapon Skills 2.0.13 and Poise & Stance 4.2.7. That stack adds gear, skills, rendering hooks and a global stagger/stamina/guard/dodge overhaul. Poise & Stance also defaults to replacing PC4's stamina provider and can restore tracked configuration defaults on updates; merely disabling ambient invasions would not neutralize those dependencies.
 
@@ -93,8 +109,8 @@ Invaders separates random attacks, structure-entry encounters, authored resident
 
 When updating these dependencies:
 
-1. Resolve and pin exact native artifacts with empack, then review loader metadata, required libraries and both installation sides. Check equivalent selections across provider catalogs to avoid duplicate JARs.
-2. Compare native config readers, server/client ownership, startup registration and runtime consumers. Generate canonical configs in an isolated server, reapply deliberate rules and verify save/reopen bytes. Review managed-file digests and bindings together.
+1. Resolve the intended native artifacts with empack, then review loader metadata, required libraries, and both installation sides. The lock retains exact versions and digests; author pins need a documented [selection exception](patches.md#dependency-selection). Check equivalent selections across provider catalogs to avoid duplicate JARs.
+2. Compare native config readers, server/client ownership, startup registration and runtime consumers. Generate canonical configs in an isolated server, reapply deliberate rules and verify save/reopen bytes. Review managed-file reconciliation and bindings together; keep archive/source integrity assertions with their owning generators.
 3. Compare biome tags, spawn reasons, absolute-height/sea-level rules, raid wave composition, patrol substitution, structure sets/pools/processors and authored inhabitants. Config loading alone does not prove correct natural spawning.
 4. Qualify entity AI/ability/animation transitions with the selected movement stack in an isolated actual-pack client/server. Include cliffs, water, doors, friendly fire, recruiting/following, death/reconnect and unsupported/native fallback. Ship navigation and parkour-capable NPC behavior remain distinct work.
 5. Build and inspect all exports; verify common JAR/config inclusion and the absence of held dependencies. Recheck retained village fitting and saved generation identity before any separately authorized rollout. Changing rules does not authorize a world reset.

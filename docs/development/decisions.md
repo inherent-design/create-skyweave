@@ -1,79 +1,49 @@
-# Pack decisions
+# Accepted pack decisions
 
-This index records accepted direction and its consequences. Owning guides contain
-current settings and verification limits; Git history and archived release notes
-retain superseded implementations and release details.
+This page records direction and rationale. Domain guides own current settings and contracts; verification owns tested inputs and limits. Git and release notes preserve superseded implementations.
 
-## Identity and progression
+<a id="identity-and-progression"></a>
 
-Create: Skyweave centers on islands, Create production and Aeronautics transport.
-Skyweave remains the separate civilization mod. Automated Logistics is deferred
-because that future system should own route/service authority. Earlier technologies
-need repeated uses and natural resource constraints, not compulsory recipe gates.
-The [progression guide](progression.md) traces current routes and unresolved overlaps.
+## Make geography matter
 
-FTB Quests and FTB Teams are selected for shared, non-linear capability progression.
-Keep Questlog available during the trial while replacing its authoring workflow.
-Chapters cross mod boundaries, completion claims require observable evidence,
-and reward scope is independent of shared progress. The [quest guide](journal.md)
-owns writing/budgets; [authoring](authoring.md) owns source and generation.
-[Team/world progress](team-world-progress.md) owns secondary-island starts and
-Nether access closure. Team-specific spawning, onboarding and home/progress-reset
-policy are deferred; initial world-spawn recovery onto a secondary island remains
-in scope. The [prison](prison.md) is planned content, not an installed
-dimension. No quest rewards impose an arbitrary progression gate.
+Create: Skyweave combines island exploration, Create production, and Aeronautics transport. Evaluate useful outward and return journeys, cargo, fuel, and repeated use. Earlier technologies should retain roles through natural resource constraints and alternatives rather than compulsory recipe gates. [Progression](progression.md) owns the routes and unresolved overlaps.
 
-Elytra retain vanilla flight. Do a Barrel Roll was removed after reported movement
-and rotation jitter; the cause remains unresolved, and ordinary banking/smoothing
-does not explain the reported fault. Aileron is deferred: heat-assisted routes and
-rechargeable boosts remain useful ideas, but adopting its implementation would
-require compatibility and correctness work beyond the current scope. Reliable
-Gliders retains its existing heat updrafts.
+Skyweave is the separate civilization mod. Automated Logistics is deferred because that system should own service/route authority; the pack does not claim a simulated economy or contextual NPC behavior.
 
-## Geography and settlements
+## Use capability quests without recipe locks
 
-For ordinary Sky Archipelago worlds, the 2026-10-21 review selected CONSISTENT
-1494 over DYNAMIC's seed-wide
-32 to 1500 range. The original seed's native layout matched at 1494; other seeds
-retain location/shape variation without changing that spacing scale. This is a
-pack policy, not a claim that DYNAMIC is defective. See [world generation](worldgen.md).
+FTB Quests and FTB Teams are the selected authoring/progress system. Capability chapters cross mod boundaries, and completion/reward claims need observable definitions. Questlog retains legacy content without a competing authoring system. See [quest design](journal.md), [authoring](authoring.md), and [team/world policy](team-world-progress.md).
 
-The expanded preset instead uses the authored Skyweave: Compatibility Patches geometry, with island-relative
-geology and clearance. Its current values belong in [world generation](worldgen.md).
+Rewards supplement further use instead of replacing scarce discoveries. Team completion, individual/team rewards, and world milestones remain distinct. Team-specific onboarding, homes, and reset policy are deferred. Initial secondary-island spawn recovery has its own implemented scope; the [prison dimension](prison.md) remains planned content.
 
-Sky Villages was selected over Create: Sky Village. Skyweave: Compatibility Patches places
-floating settlements around sampled archipelago terrain, rather than directly on
-islands or anywhere in the void. Foundation ore/crop rules reduce easily stripped
-wealth while retaining useful settlement supplies. Placement and resource evidence,
-including known sampling limits, live in [structures](structures.md).
+## Keep flight roles distinct
 
-## Rendering
+Elytra retain vanilla steering and firework propulsion. Do a Barrel Roll was removed after reported movement/rotation jitter; the cause remains unresolved. Ordinary banking/smoothing does not explain that report. Aileron's heat-assisted routes and rechargeable boosts remain ideas; its adoption needs separate correctness and integration work.
 
-SeedGen is excluded because its vanilla noise reconstruction disagrees with island
-terrain. DH rendering is enabled after player testing; shaders remain optional.
-That default is not a cross-platform performance benchmark.
+The earlier Reliable Gliders heat-updraft direction is superseded by Parachutist wingsuits, canopy rigs, and backpack canopy modules. Do not carry its removed recipe or repair requirements into the replacement. [Equipment](equipment.md#parachutist-wingsuits-and-canopies) owns acquisition, migration, deployment, and their limits. Phantom membranes repair vanilla Elytra and are not Canopy Assembly ingredients.
 
-DH Polygon Fix retains the two-integer native polygon query required by DH 3.3.3.
-The 1.0.1 validation included 10,000 Apple GL query/restore cycles and cross-platform
-CI with Linux/Mesa testing; 1.0.2 retains that runtime implementation.
-[Published patch checks](https://github.com/mannie-exe/dh-polygon-fix/actions/runs/39382246888)
-and [compatibility](compatibility.md#dh-polygon-fix) bound the claim.
+<a id="geography-and-settlements"></a>
 
-Shader presets reduce reflection sampler pressure and shadow distance. Measured
-pipeline counts are in [shader verification](compatibility.md#shader-verification);
-no fixed-scene FPS improvement or universal GPU compatibility is claimed.
+## Preserve world identity and settlement purpose
 
-Resource choices favor vanilla materials and narrow model changes over full reskins.
-Icons was rejected for visual clutter. Reviewed overlaps use explicit pack priority
-and small pinned model patches; [resource interactions](compatibility.md#resource-interactions)
-and the Atlas retain evidence and outstanding comparisons.
+Ordinary Sky Archipelago worlds use the accepted CONSISTENT spacing policy rather than a seed-wide DYNAMIC scale. The original review matched its seed at 1494; that historical comparison does not make DYNAMIC defective or set the expanded preset's geometry. [World generation](worldgen.md) owns current values and saved-world boundaries.
 
-## Distribution and preservation
+The expanded preset uses Compat's separate geometry and island-relative geology/clearance. Keep its configuration with the saved world. Sky Villages was selected over Create: Sky Village; floating settlements sit around sampled terrain rather than arbitrarily in the void. Foundation ore/crop rules limit easy stripping while retaining useful supplies. [Structures](structures.md) owns placement and resource evidence.
 
-Reference profiles are the default. Dependencies remain external references;
-authored configuration and maintained patches are built from source. Publishing
-requires separate authorization, a versioned tag and verified release assets.
-Editable launcher/config defaults use seed policies so updates retain player data.
-The [build guide](build.md) owns procedures and the Unix terminal workaround.
+<a id="rendering"></a>
 
-Verification specific to a release is retained with its [release notes](../README.md#source-and-releases).
+## Scope rendering changes to their problem
+
+SeedGen is excluded because vanilla-noise reconstruction does not match island terrain. DH rendering is enabled following player testing; shaders are optional. Neither choice is a cross-platform benchmark.
+
+DH Polygon Fix supplies the two-integer polygon query required by DH 3.3.3. The patch's 1.0.2 release retains the 1.0.1 runtime correction. Its [published checks](https://github.com/mannie-exe/dh-polygon-fix/actions/runs/39382246888) and [integration record](verification/integrations.md#dh-polygon-fix) preserve the earlier Apple/Mesa and transformation scope. Other native graphics crashes are not attributed to this defect by association.
+
+Shader presets reduce reflection sampler pressure and shadow distance. [Sampler measurements](verification/integrations.md#shader-sampler-controls) retain exact inputs; they do not establish a fixed-scene FPS gain. Resource choices favor vanilla materials and selective model changes. Icons was rejected for visual clutter. Use explicit resource priority and the owning [resource-maintenance](patches.md#visual-patch-boundaries) and [Atlas](web/models.md) records for accepted/pending selections.
+
+<a id="distribution-and-preservation"></a>
+
+## Separate distribution from local state
+
+Reference profiles are the default; they reference dependencies and carry authored configuration and maintained patches. Publishing requires its own authorization, matching versioned tag, and verified hosted assets. [Release preparation](releasing.md) owns the procedure.
+
+Pack gameplay rules default to managed ownership, with justified seeds for player/operator preferences and native-owned files. Editability alone does not make a file a seed. [Installation policy](authoring.md#installation-file-policies) owns those decisions; [installation maintenance](installations.md) preserves local state and [packaging](packaging.md#reference-bootstrap) owns the engine/bootstrap contract. No normal update implies world regeneration.

@@ -1,6 +1,6 @@
 # Culinary integration
 
-Cookery 1.6.0 and Tavern 1.2.0 retain their cooking, farming, brewing, furniture, and food-effect systems. Resource Patches owns the selected recipe, ingredient, and drink-data changes. Visual Patches owns held bucket bindings. The native configuration files own their supported gameplay switches; optional Compat adaptations own behavior that resources cannot express.
+The selected Cookery 1.7.0 and Tavern 1.2.0 retain their cooking, farming, brewing, furniture, and food-effect systems. Resource Patches owns the selected recipe, ingredient, and drink-data changes. Visual Patches owns held bucket bindings. The native configuration files own their supported gameplay switches; optional Compat adaptations own behavior that resources cannot express.
 
 ## Ordinary wheat flour and dough
 
@@ -39,7 +39,7 @@ Both replacements require Create and Cookery. They retain the original input bre
 
 The other 83 Cookery milling routes are removed rather than imported into Create. Create's existing wheat recipe is unchanged: one guaranteed Create flour, a 25% chance of two extra flour, and a 25% seed chance, averaging 1.5 flour and 0.25 seed. Other valid Create milling/crushing recipes and addon contributions keep their native inputs, yields, timings, and power requirements. Existing flour/dough interoperability is unchanged.
 
-Cookery 1.6.0 has no native config switch for its millstone or Create fallback. The bridge runs **from Create into Cookery**, not in reverse: a mill obtained through creative/commands or retained in an existing world can still process loaded Create milling recipes. Resource removal does not disable this runtime bridge. The alpha policy closes normal acquisition and does not migrate or destroy placed machines, unregister saved IDs, or add a Compat prohibition.
+The original Cookery 1.6.0 review found no native config switch for its millstone or Create fallback. The bridge runs **from Create into Cookery**, not in reverse: a mill obtained through creative/commands or retained in an existing world can still process loaded Create milling recipes. Resource removal does not disable this runtime bridge. The selected policy closes normal acquisition and does not migrate or destroy placed machines, unregister saved IDs, or add a Compat prohibition.
 
 When updating Cookery, enumerate its exact native milling IDs and acquisition/discovery resources again. Compare the original recipes with the explicit overrides; new upstream routes require review. Create 6.0.10 declares 47 core and 199 conditional integration recipes, but conditions and populated tags decide what actually loads. Keep this dated source comparison distinct from the native loaded-manager and actual machine checks.
 
@@ -70,25 +70,25 @@ Rice consumption/ingredient bowls, placed-versus-held saturation, signature poti
 
 Visual Patches binds all six Tavern juice buckets to the existing Refined Buckets body, normal/first-person meshes, and Punchy definitions. It references Tavern's six static native fluid surfaces, preserves GUI/frame/ground models, and changes no fluid, consumption, vessel, or item-use behavior. Cookery's oil is an item/oil-pot system in this selection, not another registered juice bucket.
 
-Cookery includes Sable seat-retention and destruction tags. Tavern 1.2.0 does not. A separately reproduced native admission defect leaves required conditional Quark IDs in Cookery's own item tag and Carry On's shared blacklist. [The upstream finding](upstream.md#cookery-conditional-furniture-tags) records the repair boundary; the tag loads remain unresolved by this data pass.
+Cookery includes Sable seat-retention and destruction tags. Tavern 1.2.0 does not. The selected Compat’s default-on `kaleidoscope_cookery.optional_furniture_tags` adaptation makes nine Quark-only references optional in Cookery’s original contribution to its item-content tag and Carry On’s blacklist while Quark is absent. It preserves foreign contributions, ordinary required entries, and Quark-present behavior. [The upstream finding](upstream.md#cookery-conditional-furniture-tags) records the original failure; [the adapter contract](https://github.com/mannie-exe/skyweave-compat/blob/v0.48.0/docs/development/adapters.md#cookery-optional-furniture-tags) owns admission and retirement. This tag repair is separate from moving-seat behavior.
 
 Both native seat entities validate the block at their current position and suppress ordinary movement, so adding a tag alone is not qualification of moving-seat lifecycle or rider frames. Review current Sable/Aeronautics/Simulated/Beyond ownership before adding a competing seat adapter. Land seating remains distinct from translation, rotation, tilt, disassembly, and reopening.
 
-## Cookery 1.7 candidate review
+<a id="cookery-17-candidate-review"></a>
 
-The 1.7.0 resource comparison against the held 1.6.0 baseline finds 51 added recipes, no removed recipe IDs, and two changed recipes. The additions are 45 syrup-stockpot recipes, five raw-skewer recipes, and the kitchen shelf. Apple, chorus-fruit, glow-berry, and sweet-berry skewers each use two fruits and one stick; the caterpillar skewer uses one caterpillar and one stick. The shelf uses four barrels around one dispenser. Keep these native costs while qualifying the candidate.
+## Cookery version migration
 
-Both fixed and flexible dough-drop soup recipes change their flour ingredient from `c:flour` to `c:flours/wheat`; their other ingredients and outputs are unchanged. This agrees with the authored ordinary-flour family and does not replace the selected milling or dough policies above. Recipe resources alone do not establish registry continuity, serving, container returns, rendering, or saved-item compatibility. Stockpot, shelf, and food controls retain their separate evidence scopes; the larger Cookery migration remains under qualification.
+Cookery 1.7.0 is selected. Its resource comparison against the earlier 1.6.0 baseline found 51 added recipes, no removed recipe IDs, and two changed recipes. The additions are 45 syrup-stockpot recipes, five raw-skewer recipes, and the kitchen shelf. Apple, chorus-fruit, glow-berry, and sweet-berry skewers each use two fruits and one stick; the caterpillar skewer uses one caterpillar and one stick. The shelf uses four barrels around one dispenser. The pack retains these native costs.
+
+Both fixed and flexible dough-drop soup recipes change their flour ingredient from `c:flour` to `c:flours/wheat`; their other ingredients and outputs are unchanged. This agrees with the authored ordinary-flour family and does not replace the selected milling or dough policies above. Recipe resources alone do not establish registry continuity, serving, container returns, rendering, or saved-item compatibility. Stockpot, shelf, and food controls retain their separate evidence scopes; coverage beyond the recorded controls remains a separate playtest task.
 
 Retain the native 1.7 stove and oil-tool behavior for the alpha trial. Newly placed stoves start lit, whereas native 1.6 placement starts unlit. Extinguishing with a survival shovel still costs one durability point. This placement-default change does not introduce a pack fuel or ignition rule, and the trial does not rewrite existing block states.
 
 Oil transfer now accepts the plural `kaleidoscope_cookery:kitchen_shovels` item tag in pots and enamel basins; stove extinguishing uses that tag when clearing stored tool oil. Stirring and serving retain the separate singular `kaleidoscope_cookery:kitchen_shovel` tag. Cookery's shipped tags still name its original shovel. A private test input adds a wooden shovel only to the plural tag to demonstrate the changed consumer; the pack does not add that entry.
 
-Matched 1.6 and 1.7 minimum-provider controls each pass 44 native survival FakePlayer cases: actual stove placement, heated and cold pots, empty and filled tools, open-basin oil counts of zero, one, 31, and 32, extinguishing wear, and the pot's offhand refusal. They preserve oil accounting, held tool identity, count, unrelated components, cargo, and refused state with all Cookery adapters explicitly off. The changed plural-tag behavior needs no additional repair in these controls. This does not qualify connected input, full playing-cohort behavior, natural cooking, finished-product serving, oil-pot persistence, or rendering.
-
 The five candied skewers also retain native placement and retrieval. Secondary use places an upright block on a top face or a side block on a horizontal face; the bottom face refuses placement. A matching item adds one up to the native block limit, consuming one in survival and retaining the held stack in Creative. The native block action gives one item to an empty hand or publishes one loose item when a different item is held. Removing the last item removes the block. Limits depend on the item and upright/side form; the pack adds no replacement storage or interaction rule.
 
-A separate 80-case minimum-provider control passes 445 native game-mode Use calls and ten survival mining calls across all five items, with actual facing, full/blocked/offhand refusals, base item components, named cargo, and exact quantities checked. Thirty distinct dropped item entities are verified in the native level and retired after the fixture. This is an arranged FakePlayer action check, not physical input, TCP, natural pickup, custom-component storage in placed skewers, food or weapon effects, mob attraction/pathfinding, rendering, or disk qualification.
+[The Cookery migration controls](verification/integrations.md#cookery-17-migration-controls) record stove/oil and skewer tests, including their FakePlayer and networking limits. They do not qualify all cooking or saved-item behavior.
 
 ## Stock-Aid cookbook integration
 

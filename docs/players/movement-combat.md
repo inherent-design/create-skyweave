@@ -14,6 +14,8 @@ Better Combat uses weapon profiles for attack range, swing shape, wind-up, and c
 
 Try sideways and backward sprinting with the sprint key, then repeat while attacking with a weapon. Omnidirectional Movement changes how sprinting starts and moves. Better Combat's attack timing and movement restrictions still apply. [Omnidirectional Movement](https://modrinth.com/mod/omnidirectional-movement).
 
+The selected Compat corrects one false item-use delay after partial mining: if Use was already ready before mining reset the charge, mining alone does not block it. Actual attack wind-up, hits, misses, feints, the charge display, and ordinary shield delay retain Better Combat’s rules. This applies to item Use generally, including shields, food, and placement.
+
 ## Grappling
 
 Skybound adds the Grappling Hook. Its two shaped recipes combine a rope coupling, chain, dough or leather binder, and either two iron pickaxes or two iron sheets; the head materials cannot be mixed. The sheet route rewards investing in a mechanical press. The pack sets its default maximum rope length to **64 blocks**. Throw speed and gravity remain native, so that length does not guarantee the same horizontal firing distance. Upgrades are available through smithing. Native smithing upgrade recipes and upgrade limits remain unchanged.

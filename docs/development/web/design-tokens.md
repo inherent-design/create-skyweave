@@ -88,7 +88,9 @@ Stack children have no outer block margins. Native `details` owns visibility; `d
 | --- | --- |
 | `Button` | Native button, default type `button`, action intent and shared state paint |
 | `IconButton` | Shared intent, Material glyph and accessible tooltip/name |
-| `Field`, `fieldControl`, `createField` | Stable labels/descriptions/invalid state across React, Astro and DOM |
+| `Field` | React/Astro label, hint, and error presentation; caller owns the input and validation |
+| `fieldControl` | Pure attributes for a supplied control ID and boolean hint/error presence |
+| `createField` | DOM label/control wrapper using the control’s existing ID; no automatic hint, error, or persistence behavior |
 | `SourceEditor` | Labeled code textarea and action slot; no persistence policy |
 | `Disclosure`, `createDisclosure` | Native disclosure with a stacked body |
 | `Workbench` | Responsive browser/editor columns and bounded list |
@@ -98,9 +100,27 @@ Stack children have no outer block margins. Native `details` owns visibility; `d
 | `SortableList` | Ordered selection, drag/manual operations and announcements |
 | `PreviewSurface`, `PreviewProgress` | Preview containment and unobtrusive busy indication |
 
-`Field` callers own validation and control behavior. React supplies generated control attributes; Astro spreads `fieldControl(id, { hint, error })` onto its slotted control. `SourceEditor` does not parse or save. Journal JSON, model JSON and scenario YAML retain separate draft/persistence logic.
+`Field` callers own validation and control behavior. React’s `children` is a render function receiving the control attributes. Astro callers spread `fieldControl(id, { hint: Boolean(hint), error: Boolean(error) })` onto the slotted control. Both booleans default to false; absent descriptions and valid state produce undefined ARIA attributes. DOM callers assign the control’s ID before `createField(labelText, control)` and add any required descriptive/invalid attributes themselves. `SourceEditor` does not parse or save. Journal JSON, model JSON and scenario YAML retain separate draft/persistence logic.
 
 Activity has one header entry point. Roomy authoring pages may dock it; dense and narrow pages use the overlay. Editor validation stays near its owner. Notifications use `layer-notification`; tooltips use `layer-tooltip`. Dialog focus, dismissal, unsaved changes and operation semantics are behavior, not token responsibilities.
+
+### Add a React field
+
+For example, `web/src/FieldExample.tsx` can use the existing component as follows. This complete component renders an uncontrolled input and hint; it does not validate, save, or generate files.
+
+```tsx
+import Field from "./components/ui/Field";
+
+export default function FieldExample() {
+  return (
+    <Field id="recipe-name" label="Recipe name" hint="Use a descriptive name.">
+      {(attributes) => <input {...attributes} defaultValue="" />}
+    </Field>
+  );
+}
+```
+
+The caller keeps the control’s native input behavior. Pass an error message only when its own validator has a result; the wrapper displays it and connects the corresponding ARIA state. Use the source editor instead for JSON/YAML drafts with their existing validation and persistence owner.
 
 ## Domain boundaries
 

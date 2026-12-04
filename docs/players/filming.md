@@ -2,9 +2,16 @@
 
 Flashback records gameplay for later playback, camera editing and video export. Flashback NeoForge Fixed supplies the Connector, Create and Sable replay adaptations. CMDCam provides camera control during live gameplay. All four additions, including CMDCam's CreativeCore dependency, install on clients only; a dedicated server does not need them.
 
-Recording is manual. In a world, open the pause menu and use Flashback's recording controls. Finish the recording there, or disconnect to finish it automatically. Quicksave is on: finishing saves with default values instead of opening the Save Replay screen. It does not automatically begin recording. Open the saved replay through Flashback's main-menu entry, make camera keyframes in its editor, then export. Initial export preferences are 1920 × 1080 at 30 frames per second, H.264/MP4 with game audio and no supersampling. Export preferences remain editable. Voice-chat recording is off. Flashback’s tip-of-the-day popup is off by default.
+## Record and export a take
 
-Move the replay camera away from the recorded player before composing a shot, and add camera keyframes for the exported movement. The initial replay view can overlap the recorded player's model. On Apple Silicon, choose an encoder Flashback actually lists; the qualified native H.264 encoder is `h264_videotoolbox`.
+1. Enter the world, open the pause menu, and start recording through Flashback’s controls. Recording is manual.
+2. Record a short take in an already generated area. Finish through the pause menu, or disconnect to finish automatically.
+3. Open the saved replay from Flashback’s main-menu entry. Move its camera away from the recorded player, add camera keyframes, and preview the shot.
+4. Export a short range before committing to a long render. On Apple Silicon, choose an encoder Flashback actually lists; the checked native H.264 encoder is `h264_videotoolbox`.
+
+Quicksave is on: finishing saves with default values instead of opening Save Replay. It does not start recording. Initial export preferences are 1920 × 1080 at 30 frames per second, H.264/MP4 with game audio and no supersampling. Export preferences remain editable. Voice-chat recording and the tip-of-the-day popup are off by default.
+
+The initial replay view can overlap the recorded player’s model. Camera keyframes control the exported movement; moving the preview camera alone does not establish a path.
 
 For a clean Euphoria recording, disable **Display shader in-game messages** in Euphoria Patcher's configuration (`display.doDisplayShaderInGameMessage` in `config/euphoria_patcher/settings.toml`). Its shader update banner can remain visible when the ordinary HUD is hidden. This is a personal presentation choice; the pack retains the existing notification default.
 
@@ -16,7 +23,7 @@ Disable Dynamic FPS before exporting in the ordinary playable pack, particularly
 
 ## Live camera paths
 
-New defaults provide the camera controls below. **Mod** means the native primary modifier: Command on macOS, Control on Windows/Linux. Function keys may need Fn. Existing installations retain their saved assignments; review **Options → Controls → CMDCam** after an update. Its client configuration loads on world entry; that is not evidence it resets saved keybindings.
+Fresh installations receive the camera controls below. **Mod** means the native primary modifier: Command on macOS, Control on Windows/Linux. Function keys may need Fn. Existing installations retain their saved assignments; review **Options → Controls → CMDCam** after an update. Its client configuration loads on world entry; that is not evidence it resets saved keybindings.
 
 | Action | Default |
 | --- | --- |

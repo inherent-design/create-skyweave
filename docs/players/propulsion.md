@@ -1,6 +1,6 @@
 # Propulsion 2.0
 
-These notes describe the 2.0 alpha source trial, not an already published pack update. Production and aircraft balance remain largely unplaytested; native mod behavior is the starting point.
+The pack selects Propulsion 2.0, introduced in the [0.26.0 update](../releases/0.26.0.md). Review these migration boundaries before using an older aircraft. Production and aircraft balance remain largely unplaytested; native mod behavior is the starting point.
 
 ## Breaking changes
 

@@ -15,16 +15,6 @@ pnpm setup:python
 
 The Node test runner executes files serially with a two-minute limit per file. This bounds the independent filesystem fixtures and their watcher load; assertions, scoped concurrency checks, and observation deadlines remain unchanged. Use the pinned Node environment, for example `mise exec -- pnpm verify`, rather than an unrelated Node already on PATH.
 
-## UI dependency updates
-
-Astro, its React integration, React/React DOM and `@xyflow/react` are coupled. Check their official documentation, peer ranges and Node requirements together; keep runtime and type packages aligned in the lock. The item grid and authoring controllers remain TypeScript, so a graph upgrade does not require converting other pages to React. Keep `client:only="react"` graph islands browser-owned.
-
-Keep TypeScript compatible with Astro's checker. The current stable checker rejects TypeScript 7.0; use the pinned 6.0 release until a supported checker migration is available. Keep Node typings on the configured Node major rather than adopting newer runtime APIs through types alone. Review Three.js runtime and type updates together, including rendering migration notes.
-
-`pnpm check:unused` runs Knip across application sources, scripts and tests and is part of `pnpm verify`. The server-rendered resource index loads its filesystem projection reader through Node, outside Astro SSR bundling, so source-relative tool identities retain their original URLs. Keep this boundary when upgrading Astro or Node; do not disable identity checks to accommodate a relocated bundle. Framework plugins discover Astro and Playwright entry points. Keep exceptions narrow and explained; a browser URL imported by a test is not a Node filesystem import. Review findings before removing exports or marking files as entry points. Do not exclude whole source areas to get a passing result.
-
-After changing these dependencies, run `pnpm verify`, the browser suite and a private-data-free shell build. Check recipe nodes, fixed slots, narrow layouts, minimap/keyboard navigation, focus/disclosures across culling, Back navigation, and repeated graph visits. Compare representative loading and interaction costs; do not assume a renderer upgrade improves performance. [Data](data.md) owns the component and projection boundaries, and [verification](verification.md) owns results.
-
 ## Local paths
 
 Defaults live in [`data/local.example.json`](../../../web/data/local.example.json). Create ignored `data/local.json` to override any subset. Paths support `~`; relative paths resolve from `web/`. The default pack path is `..`; the server default is `../../create-skyweave-server/game`, beside the pack checkout. Override these when using a different installation layout.
@@ -36,7 +26,7 @@ Defaults live in [`data/local.example.json`](../../../web/data/local.example.jso
 | `vanilla` | Minecraft 1.21.1 client JAR used for vanilla models and textures |
 | `java` | Java 21 JDK `bin` directory |
 
-For example, a non-Prism installation can override just the client JAR:
+For a non-Prism installation, create `data/local.json` with the following complete document, replacing the placeholder path with the existing client JAR:
 
 ```json
 {
@@ -58,7 +48,7 @@ Open <http://127.0.0.1:4321>. `data:refresh` runs runtime capture, JAR extractio
 
 For a manually separated capture, pass the same `--work` directory to both `scripts/runtime.py` and `scripts/extract.py`. The extraction inputs include that capture's audit configuration and log, not just its exported JSON. A custom runtime capture followed by default-path extraction can mix two different environments. Keep the capture until extraction and diagnosis finish, then compile and publish through the workspace owner. Prefer `pnpm data:refresh` for the standard workflow.
 
-The same refresh is available in Edit data. The workspace admits one mutation per pack and one native worker; pure source queries remain available while work runs. Run one authoring server per pack; it does not lock separate shell processes or other dev servers. Do not run concurrent captures or command-line compiles while the editor is saving. See [named jobs](#named-authoring-jobs) for process limits and cancellation.
+The same refresh is available in Edit data. The workspace admits one mutation per pack and one native worker; pure source queries remain available while work runs. Run one authoring server per pack; it does not lock separate shell processes or other dev servers. Do not run concurrent captures or command-line compiles while the editor is saving. See [named jobs](workspace.md#named-authoring-jobs) for process limits and cancellation.
 
 World sampling is optional and has its own timestamp:
 
@@ -119,30 +109,26 @@ The [pack authoring editor](authoring.md) uses the configured pack's generator a
 
 For browser checks, `ATLAS_TEST_PORT=4359 pnpm exec playwright test` selects a separate loopback port when the usual test port is occupied. The harness refuses to reuse an existing server; do not stop unrelated previews to obtain a port.
 
+## Diagnosis
+
+| Failure | Check |
+| --- | --- |
+| Empty map on fresh checkout | Configure inputs and run `data:refresh` |
+| Vanilla client JAR missing | Set `vanilla` in `data/local.json` |
+| Java compile or server startup failure | JDK 21, installed NeoForge libraries, pack/server alignment and `.cache/runtime.log` |
+| Missing `complete.json` | Capture failed; resolve the log error and repeat refresh |
+| Missing audit config/log during extraction | Run `data:refresh` to recreate its inputs |
+| World view has no survey | Run `data:world`, then `data:compile` |
+| YAML revision conflict | Reload from disk and reapply the intended edit |
+| Recipe scenario rejected in game | Inspect the target mod's codec; YAML validation cannot validate arbitrary game recipes |
+
+[Data pipeline](data.md) owns implementation behavior and source limitations. [Verification](verification.md) owns actual check results.
+
 ## Named authoring jobs
 
-`scripts/jobs.mjs` owns the registry and runner for named Python and Node workers. Workbench handlers call a registered name with server-owned directory context; requests cannot choose a program, shell command, script path or argument vector. The registry records input validation, fixed arguments, working-directory role, expected outputs, timeout, output cap and cancellation policy.
+The local service exposes registered previews, validation, capture, generation, and export actions. [The worker reference](workspace.md#named-authoring-jobs) lists their inputs, output limits, cancellation behavior, and extension requirements. Browser requests cannot supply a command, working directory, or arbitrary filesystem path.
 
-| Jobs | Inputs and output | Limits |
-| --- | --- | --- |
-| `quests.preview`, `quests.validate`, `quests.generate` | No process inputs; read configured or temporary quest source; generate native FTB SNBT and locale files only when requested | 30 s, 2 MiB |
-| `config.audit`, `config.validate` | No inputs; inspect the register or validate its temporary source copy | 30 s, 2 MiB |
-| `models.preview`, `models.validate` | Model document on stdin, at most 1 MB; return preview JSON or validation | 30 s; 8 MiB for preview, 2 MiB for validation |
-| `resources.generate` | No inputs; generate the selected client resource ZIP | 180 s, 2 MiB |
-| `snapshot.fingerprint`, `snapshot.capture`, `snapshot.extract` | No inputs; fingerprint or explicitly regenerate implementation evidence | 30 s for fingerprint, 660 s for capture/extraction; 2 MiB |
-| `scenario.export` | Validated saved recipe changes on stdin; staged ZIP | 30 s, 2 MiB |
-
-Activity shows service operations and up to 20 terminal outcomes for the current host session. Pure reads add no outcomes; explicit previews are named operations. The panel exposes the current worker, bounded diagnostics, supported cancellation and any stages committed before a failure. The subprocess runner's current/last worker is not a separate authoring history. Audit exit code 1 means differences were found and is returned as an audit result, rather than an execution failure.
-
-The object workbench additionally uses `objects.inputs` (180 s), `objects.export` (60 s), `objects.generate` (180 s) and `objects.preview` (30 s). Texture previews use `textures.generate` (180 s). Their outputs are staged and admitted as scoped artifacts. `map.compile` is the named Node projection worker. Worker input/output locations are server-owned; none is accepted from an arbitrary browser path. `snapshot.check` runs only the source fingerprint. `snapshot.refresh` owns capture, extraction and compilation as one staged operation; browser payloads cannot enable world-generation probes or select capture paths. Capture retains at most 32 MiB of process logs and invalidates its completion marker on overflow, timeout, fatal diagnostics or unsuccessful shutdown. Standalone capture owns its process group; workspace capture inherits the named worker's group for host shutdown.
-
-Resource bundles admit at most 256 MiB total and 16 MiB per JSON file. Complete map bundles use a separate 512 MiB total and 32 MiB JSON budget, with 10,000 files in either profile. The current map's JSON is approximately 300 MiB; its detail files are not small preview payloads. Downloads remain scoped and do not enter the WebSocket control frame. Preview readers keep their separate 8 MiB default.
-
-Preview and validation jobs support cancellation on macOS/Linux. Cancellation or timeout terminates the process group and escalates to KILL after 500 ms. Output beyond the cap is discarded and stops the job. Jobs that write generated files do not offer Cancel: interruption can leave partial generated output, particularly during capture or multi-file journal generation. Inspect committed stages, current files and Recovery before retrying an interrupted or unknown operation; a disconnect is not proof that it failed. These are trusted repository scripts, not a sandbox for arbitrary code.
-
-To add a workbench process, register its fixed worker and a typed service operation with explicit effect, schemas, authority, revision checks and publication contract. Invoke it through the native executor and expose its existing Activity state. Keep process steps separate from successful source saves or generated publication. Add focused execution/failure and UI checks; avoid another `spawn` or `execFile` wrapper. Remove callers, registry entries and applicable tests/docs together when retiring a worker. Restart `pnpm dev` after changing loaded Node authoring code. Activity reports the restart requirement, and the service blocks further authoring until restart. Reads and cancellation remain available. Save drafts and wait for named jobs to finish first. A degraded-monitoring warning also requires restart to restore the dedicated source watcher.
-
-Saving source, generating output and installing into Minecraft remain distinct. Other open views receive source and generated-revision changes over the shared socket. Clean views refresh from saved data; dirty editors retain drafts and offer deliberate reload. These refreshes do not generate outputs. Direct YAML edits still need `pnpm data:compile`; the graph's Reload data button only rereads existing browser JSON. It does not capture or compile anything.
+Inspect Activity and committed stages after a failure or disconnect. A successful source save remains saved if later generation fails; cancellation does not roll back earlier stages. Save drafts and finish jobs before restarting a host whose loaded code changed. Direct YAML edits need `pnpm data:compile`; Reload data only rereads existing compiled output.
 
 ## Output and cleanup
 
@@ -150,7 +136,7 @@ Saving source, generating output and installing into Minecraft remain distinct. 
 
 From `web/`, use `pnpm artifacts:plan` to preview and `pnpm artifacts:prune` to preview and apply cleanup. Both commands use the app's retention implementation and explicitly include all validated scopes in this local store, including legacy pack identities. They print JSON receipts containing counts, logical byte totals, retained generation IDs and retention reasons. Redirect output to a receipt file when keeping an audit. Actual free-space gain can differ from logical bytes removed.
 
-The policy is **current generation, or latest two when no current generation exists**, independently per pack and projection namespace. Pins and required dependencies remain protected. Recent publication and completed reads do not add retention windows. The [data guide](data.md#filesystem-boundary) owns the provenance and collection rules.
+The policy is **current generation, or latest two when no current generation exists**, independently per pack and projection namespace. Pins and required dependencies remain protected. Recent publication and completed reads do not add retention windows. The [workspace reference](workspace.md#artifact-reads-and-retention) owns the provenance and collection rules.
 
 For habitual cleanup, run `pnpm artifacts:watch` explicitly. It performs an immediate preview/apply pass and repeats every 30 minutes until interrupted. This interval schedules checks; it is not a file-age retention rule. Busy or invalid stores are reported and deferred. The command does not install a daemon, stop an Atlas host, alter source data, or change Minecraft instances. A single pass is also suitable after a completed authoring session. Save drafts and finish jobs before closing other Atlas hosts attached to the store.
 
@@ -168,28 +154,19 @@ The scoped service operations remain `artifacts.retention`, `artifacts.prune` an
 
 Live projection aliases require an active workspace generation; old files in `public/generated` are not a fallback. Run `pnpm data:compile` after CLI capture or survey imports, or rebuild saved sources in the app. Do not hand-edit generated snapshots. Removing `public/generated` also removes textures; `data:compile` alone cannot recreate those. Use a full refresh after cleaning capture dependencies. Retain evidence while it supports a documented claim; remove redundant run output.
 
-## Deployment preparation
+## UI dependency updates
 
-The application is not deployed. The root [web deployment workflow](../../../.github/workflows/web-deploy.yml) is manual and only builds the empty application shell and runs Wrangler's dry run. `wrangler.toml` configures static assets with no route, account or domain, and disables public Workers and preview URLs. There are no editing endpoints in the static output.
+Astro, its React integration, React/React DOM and `@xyflow/react` are coupled. Check their official documentation, peer ranges and Node requirements together; keep runtime and type packages aligned in the lock. The item grid and authoring controllers remain TypeScript, so a graph upgrade does not require converting other pages to React. Keep `client:only="react"` graph islands browser-owned.
 
-A local build materializes the active map, object, and texture workspace projections. `dist/workspace-snapshot/manifest.json` records scope, input identities, public intent, and unavailable projections. Native inputs and job records are excluded. A checkout without admitted generations builds an empty read-only shell. Existing reviewed media remains included; review its rights and the selected projection content before publication. See [data ownership](data.md#filesystem-boundary) for the materialization contract. Run `pnpm test:static` after building to check read-only pages without a workspace host. `pnpm deploy` is an actual publication command; it is not part of setup or CI.
+Keep TypeScript compatible with Astro's checker. The current stable checker rejects TypeScript 7.0; use the pinned 6.0 release until a supported checker migration is available. Keep Node typings on the configured Node major rather than adopting newer runtime APIs through types alone. Review Three.js runtime and type updates together, including rendering migration notes.
 
-## Diagnosis
+`pnpm check:unused` runs Knip across application sources, scripts and tests and is part of `pnpm verify`. The server-rendered resource index loads its filesystem projection reader through Node, outside Astro SSR bundling, so source-relative tool identities retain their original URLs. Keep this boundary when upgrading Astro or Node; do not disable identity checks to accommodate a relocated bundle. Framework plugins discover Astro and Playwright entry points. Keep exceptions narrow and explained; a browser URL imported by a test is not a Node filesystem import. Review findings before removing exports or marking files as entry points. Do not exclude whole source areas to get a passing result.
 
-| Failure | Check |
-| --- | --- |
-| Empty map on fresh checkout | Configure inputs and run `data:refresh` |
-| Vanilla client JAR missing | Set `vanilla` in `data/local.json` |
-| Java compile or server startup failure | JDK 21, installed NeoForge libraries, pack/server alignment and `.cache/runtime.log` |
-| Missing `complete.json` | Capture failed; resolve the log error and repeat refresh |
-| Missing audit config/log during extraction | Run `data:refresh` to recreate its inputs |
-| World view has no survey | Run `data:world`, then `data:compile` |
-| YAML revision conflict | Reload from disk and reapply the intended edit |
-| Recipe scenario rejected in game | Inspect the target mod's codec; YAML validation cannot validate arbitrary game recipes |
-
-[Data pipeline](data.md) owns implementation behavior and source limitations. [Verification](verification.md) owns actual check results.
+After changing these dependencies, run `pnpm verify`, the browser suite and a private-data-free shell build. Check recipe nodes, fixed slots, narrow layouts, minimap/keyboard navigation, focus/disclosures across culling, Back navigation, and repeated graph visits. Compare representative loading and interaction costs; do not assume a renderer upgrade improves performance. [Data](data.md) owns the component and projection boundaries, and [verification](verification.md) owns results.
 
 ## Optional generation comparison
+
+This is a legacy Sky Archipelago 1.3.6 probe. The selected pack uses 1.4; revalidate its reflected API before enabling it. It is not part of the standard capture path or current generation acceptance.
 
 `pnpm data:runtime --worldgen` adds the maintained Sky Archipelago probe. It reads only the configured server world's `level.dat`, decodes the seed and generator, and compares native spacing, island descriptors and column profiles without opening that world. The normal disposable flat audit server still runs. The receipt stores a seed hash, not the playing seed. It compares the original DYNAMIC 32 to 1500 configuration with its seed-equivalent CONSISTENT value.
 
@@ -225,3 +202,9 @@ web/.cache/python/bin/python scripts/build-resource-objects.py
 These standalone commands prepare inspection caches; they do not replace the workspace's active projection. Use **Refresh previews** in the local workbench to publish a checked generation. **Preview tools** exposes explicit input-fetch and static-export steps when their prerequisites need refreshing.
 
 The optional static model export needs the exact mapped client and locked loader libraries; see [resource authoring](models.md#stack-and-static-export-maintenance). Source editing, shipping generation and installation remain separate. Generated previews and candidate archives stay in ignored cache/output directories.
+
+## Deployment preparation
+
+The application is not deployed. The root [web deployment workflow](../../../.github/workflows/web-deploy.yml) is manual and only builds the empty application shell and runs Wrangler's dry run. `wrangler.toml` configures static assets with no route, account or domain, and disables public Workers and preview URLs. There are no editing endpoints in the static output.
+
+A local build materializes the active map, object, and texture workspace projections. `dist/workspace-snapshot/manifest.json` records scope, input identities, public intent, and unavailable projections. Native inputs and job records are excluded. A checkout without admitted generations builds an empty read-only shell. Existing reviewed media remains included; review its rights and the selected projection content before publication. See [static-delivery contract](workspace.md#socket-and-static-delivery) for the materialization contract. Run `pnpm test:static` after building to check read-only pages without a workspace host. `pnpm deploy` is an actual publication command; it is not part of setup or CI.

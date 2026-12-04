@@ -1,85 +1,81 @@
-# Installation and worlds
+# Install, configure, and update the client
 
-Create: Skyweave runs on Minecraft 1.21.1, the manifest-pinned NeoForge and Java 21.
-
-## Client installation
-
-1. Download a pack from [GitHub Releases](https://github.com/mannie-exe/create-skyweave/releases).
-2. Import `prism-references.zip` into Prism Launcher, or import the `.mrpack` into a launcher that supports Modrinth packs. Prism's generated Java bootstrap downloads and verifies the exact empack engine and released files; keep its `.empack-tools/` directory and generated pre-launch and wrapper commands. No global empack installation is required.
-3. Select Java 21 in the instance settings and launch the game. The Prism profile sets a maximum heap of 12 GiB; existing launcher choices remain local.
-
-If preparation fails before the game starts, check the selected Java executable, network access and the bootstrap's exact-version diagnostic. A missing `.empack-tools/` directory or old global empack command indicates an incomplete or older import; reimport the current reference archive rather than inserting host-specific paths into shared templates. A `ModifiedManagedFile` conflict is a different issue: review the local file before accepting a replacement; do not bypass verification.
-
-Use [graphics settings](graphics.md) to enable shaders or configure distant terrain. The server archive is for [hosting](server.md), not client installation.
-
-## Mod settings
-
-Open the Skyweave: Compatibility Patches config button from the Mods menu to enter its workspace Home. Navigation stays available on Home and settings pages. Local settings and **This world** are different editing contexts: world settings require a running world and the appropriate permission. Unavailable destinations explain why they cannot open.
-
-Editing a field changes a draft. Save writes it; the entry’s application requirement explains whether it needs a reload, reopen, restart, or another owner action. A successful save alone does not prove the running behavior changed. Existing player preferences remain installation-local where their file policy preserves them.
-
-See [harvesting and the cookbook](cooking.md) for the crop controls and Stock-Aid settings.
+Use the complete Create: Skyweave distribution for your launcher. Minecraft **1.21.1**, the manifest-selected NeoForge, and **Java 21** are required. Match the server's pack release when playing multiplayer.
 
 ## Memory requirements
 
-At least 12 GiB of system memory is required. New Prism exports set a 12 GiB (12288 MiB) maximum heap. Leave additional host memory for the operating system, native rendering, distant-terrain buffers and other applications. Running a client and server together requires headroom beyond both heaps.
+The stated system-memory minimum is 12 GiB. The default game heap can itself use 12 GiB, so reserve additional host memory for the operating system, rendering, distant terrain, and other applications. Running client and server together needs room beyond both heaps.
 
-Prism uses a 512 MiB initial heap and Java 21 generational ZGC. For Modrinth imports, select the 12 GiB cap in your launcher. Server archives use NeoForge's initial JVM arguments and Java 21's default G1 collector. Existing launcher and server JVM preferences belong to each installation. See the [server configuration guide](server.md#garbage-collection) for server heap settings.
+Prism exports use a 512 MiB initial and 12 GiB maximum heap. For a Modrinth import, select the 12 GiB cap in the launcher. Existing installations keep their local memory choices. [Server memory settings](server.md#set-memory-and-measure-stalls) have a separate owner.
+
+## Client installation
+
+1. Download a [published release](https://github.com/mannie-exe/create-skyweave/releases).
+2. Import the archive ending in `-prism-references.zip` into Prism Launcher, or the `.mrpack` into a compatible launcher.
+3. Select Java 21 and launch. The reference bootstrap downloads and verifies its exact engine and pack files; first preparation needs network access. Keep `.empack-tools/` and the generated preparation/wrapper commands. A global empack installation is unnecessary.
+
+Use the [server archive](server.md) for hosting rather than client installation. [Graphics settings](graphics.md) covers optional shaders and distant terrain.
+
+### If preparation fails
+
+Check the selected Java executable, network access, and the bootstrap's exact-version diagnostic. Missing bootstrap files or an old global empack command usually mean an incomplete or older import; reimport a complete reference distribution rather than inserting host paths into shared templates.
+
+A `ModifiedManagedFile` conflict means a pack-owned file differs from the expected bytes. Review that local file before accepting a replacement. Do not bypass verification or discard a deliberate edit to clear the message. [Installation maintenance](../development/installations.md) explains the advanced update workflow.
+
+## New worlds
+
+New singleplayer and dedicated worlds use **Skyweave Islands**. Large islands have smaller companions and wide gaps between clusters. Build bounds run from Y -128 through 767, leaving space for building and flight. Ore and selected underground features follow the large island's geological height rather than one absolute mining level. Companions share that frame; a small island need not contain every resource.
+
+Floating villages appear beside some clusters, with up to three per cluster and no village most common. Lootr gives personal loot in supported containers; it does not generate structures. Carry On excludes Lootr containers and Aeronautics/Sable objects. Survival resource access, ship storage, and complete journeys remain playtest subjects.
+
+Use a new world to select this preset. Existing worlds are not converted. Preserve each world's generation configuration; incompatible changes to a marked generation identity are rejected. Operators can use [island and structure searches](operator-tools.md#find-islands-and-structures), whose results have different generation costs and do not prove a safe landing.
+
+## Mod settings
+
+Open the Skyweave: Compatibility Patches config button in the Mods menu to enter workspace Home. Navigation stays available on Home and settings pages. Local settings and **This world** edit different sources; world settings need a running world and the appropriate permission. An unavailable destination explains its missing prerequisite.
+
+Editing changes a draft. Save writes it, and the entry's application requirement explains whether a reload, reopen, restart, or another action is needed. A saved value is not necessarily effective yet. Player-owned preferences stay local where their file policy preserves them.
 
 ## Controls
 
-Use **Options → Controls → Key Binds** to search bindings with Controlling. Better Third Person separates walking direction from the third-person camera. Elytra retain vanilla steering and firework propulsion. Glider and ship controls remain separate.
+Open **Options → Controls → Key Binds** to search bindings. Existing installations retain seeded choices until deliberately updated.
 
-InvMove permits movement in ordinary inventories. Focused text fields, Ponder, books, advancements and unrecognized mod screens keep movement disabled. This includes the journal by default. Sneaking is retained when opening an inventory; inventory input does not dismount a seated player.
+| Task | Guide |
+| --- | --- |
+| Walk, fight, use equipment, or control the camera | [Movement and combat](movement-combat.md) |
+| Sort, transfer, refill, or move in inventories | [Inventory controls](inventory.md) |
+| Open quests and claim rewards | [Quests and legacy journal](journal.md) |
+| Harvest crops or use the cookbook | [Harvesting and the cookbook](cooking.md) |
+| Record, edit, and export footage | [Filming](filming.md) |
 
-Grave accent (`) opens FTB Quests in new pack defaults. Questlog remains available through its inventory button with its opening key unbound; see [quests](journal.md) for the current content and authoring boundaries.
+Ping Wheel uses **G** for location pings in the authored defaults. Pings last ten seconds at reduced volume; mouse side buttons remain available for rebinds. Operators can use **F12** for [Wayfinder](operator-tools.md#wayfinder), subject to server policy.
 
-See [movement and combat](movement-combat.md) for the authored movement and interaction controls.
+## Death and recovery
 
-Mouse Tweaks supplies drag and wheel gestures; Inventory Profiles Next adds manual sorting, transfers and refill. See [inventory controls](inventory.md) for ownership, defaults and the current creative-screen workaround.
+YiGD stores recoverable inventory, equipment, and the equipped Traveler's Backpack with its contents in an owner-controlled grave. Right-click your grave to recover them. There is no random item loss or recovery fee. Recoverable XP follows vanilla death-drop amounts; previous levels are not fully preserved.
 
-Ping Wheel uses **G** for **Ping Location** in new defaults; mouse side buttons remain optional rebinds. Pings last ten seconds with reduced volume. Operators can use **F12** for [Wayfinder](server.md#wayfinder), a sight-based teleport. It is rebindable under Skyweave: Compatibility Patches; ordinary players cannot use it unless the server explicitly changes its access policy. Hold Shift over a shulker box for its contents preview. Clean Tooltips displays durability and enchantments without extra blank lines between sections.
+A grave on a supported Sable deck moves with the ship. After a void fall from a verified deck, placement prefers that ship. If it is unavailable or lacks space, placement searches near its last verified location. An unloaded ship's existing grave stays saved. If placement is blocked, recovery remains pending; ask the operator rather than assuming items fell into the void.
+
+Traveler's Backpack does not create a competing death block. Its storage, equipment controls, and dropped-item protection remain enabled. Claim existing graves before removing YiGD or disabling construct recovery.
+
+## Existing installations
+
+Read the target release's notes and back up local data before updating. Stop the client/server before replacing files. Preserve saves, generation configuration, player settings, and other installation-local files. An ordinary update does not require terrain regeneration or DH cache deletion.
+
+Install the complete selected mod set. Do not leave obsolete JARs beside replacements or update DH independently of its exact-version patch. Shader presets are separate files; replacing only a JAR does not apply them. Reference installs need the matching launcher/bootstrap assets as well as game content; see [installation maintenance](../development/installations.md#update-a-reference-installation). [Server updates](server.md#updates) additionally cover access lists, world data, and SQLite/WAL handling.
 
 ## Client garbage collection
 
-Prism exports default to Generational ZGC on Java 21 to reduce collection pauses. Existing instances and Modrinth imports can set these arguments in their launcher:
+Prism's Java 21 default is Generational ZGC. Existing instances and Modrinth imports can select it in the launcher:
 
 ```text
 -XX:+UseZGC -XX:+ZGenerational
 ```
 
-In Prism, open **Edit instance → Settings → Java**, enable the Java arguments override, and enter both flags. Restart the game after changing them. Keep the memory limits separate in Prism's memory settings; start with the pack's 12 GiB maximum and adjust based on actual usage. Do not combine these flags with another collector selection or `-XX:+DisableExplicitGC`.
+In Prism, use **Edit instance → Settings → Java**, enable the argument override, and enter both flags. Keep heap limits in the memory settings and restart after changing arguments. Do not combine these flags with another collector or `-XX:+DisableExplicitGC`.
 
-These defaults are specific to Java 21. Existing player choices remain local; normal empack preparation does not replace launcher arguments. ZGC cannot address rendering or chunk-generation bottlenecks, and its gameplay performance still needs comparison with G1 in this pack. See the [Java 21 GC guide](https://docs.oracle.com/en/java/javase/21/gctuning/hotspot-virtual-machine-garbage-collection-tuning-guide.pdf).
-
-## New worlds
-
-New single-player worlds default to **Skyweave Islands**. Dedicated-server creation uses the same preset. Deep large islands have smaller companions and wide gaps between clusters. Build bounds are Y=-128 through 767; the terrain band leaves room above the islands for building and flight.
-
-Ore and selected underground features follow the large island's geological height, rather than the absolute world height. Companions share that frame; small islands need not contain every resource. Floating villages appear beside some clusters, with at most three per cluster and zero most common.
-
-Create a new world to use this preset. Existing worlds are not converted. Keep the generation configuration with each world; changing a marked world's generation identity is rejected instead of silently altering future chunks.
-
-Operators can use the [island and structure searches](server.md#finding-islands-and-structures) to find places to inspect. These have different generation costs and return suggested teleport coordinates.
-
-Lootr provides personal loot in supported containers; it does not add structures. Carry On excludes Lootr containers and Aeronautics/Sable objects. Ship storage, resource access and survival progression still need gameplay testing.
-
-## Death and recovery
-
-YiGD stores recoverable inventory, equipment and the equipped Traveler's Backpack with its contents in a grave. Right-click your grave to recover them. Graves stay owner-controlled, with no random item loss or recovery fee. Recoverable XP follows the vanilla death-drop amount; previous levels are not fully preserved.
-
-A grave on a supported Sable deck moves with the ship. After falling from a verified deck into the void, recovery prefers that ship. If the construct is lost or cannot provide space, placement searches near its last verified location. An unloaded ship's existing grave stays saved. If nearby placement is blocked, the saved recovery remains pending; ask the server operator rather than assuming the items were dropped into the void.
-
-Traveler's Backpack does not place a separate death-recovery block. Normal backpack storage, equipment controls and dropped-item protections remain enabled. Claim existing graves before removing YiGD or disabling construct recovery.
-
-## Existing installations
-
-Read the target release's notes before updating. Stop the client or server before replacing its files. Use a fresh instance for a clean client test, and retain any single-player saves and personal settings you want to carry over.
-
-Use the selected release's complete dependency set. Do not retain obsolete JARs beside their replacements or update DH independently of its exact-version patch. Shader presets are separate files, so a JAR-only update does not apply them.
-
-Server updates must retain the world and its generation configuration; see [server maintenance](server.md#updates). A normal pack update does not require regenerating terrain or deleting DH caches.
+Launcher arguments remain local; ordinary preparation does not replace them. ZGC does not fix rendering or chunk-generation bottlenecks, and its gameplay performance needs comparison with G1 for the same workload. The [Java 21 GC guide](https://docs.oracle.com/en/java/javase/21/gctuning/hotspot-virtual-machine-garbage-collection-tuning-guide.pdf) explains the collector; dedicated servers retain their separate baseline.
 
 ## Issue reports
 
-Include the pack version, operating system, Java version, what you were doing, and the relevant log or crash report. Mention any changed mods or shader settings. For missing distant terrain, follow the [LOD checks](graphics.md#missing-distant-terrain) first. For a native JVM crash, include the `hs_err_pid*.log` file as well as Minecraft's log.
+Include the installed pack version, operating system, Java version, action that failed, and relevant log/crash report. Mention changed mods, settings, or shaders. Use the [LOD checks](graphics.md#missing-distant-terrain) for missing distant terrain. Include `hs_err_pid*.log` with a JVM crash as well as the Minecraft log.

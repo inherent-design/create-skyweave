@@ -4,9 +4,9 @@ Use this register to review equipment, acquisition and presentation together. Th
 
 ## Kaleidoscope trial equipment
 
-Cookery 1.6.0 and Tavern 1.2.0 retain native recipes and values for this trial. The selectors include Cookery kitchen tools, stove/pot/stockpot, chopping board, tray, spit, steamer and teapot; Tavern pressing tub, barrel and tap; and their lunch bag, shaker, lid and cup utilities. These are source-reviewed classifications, not a refreshed native registry/acquisition capture. Avoid reporting new totals from the older native dataset.
+The selected Cookery and Tavern retain their native equipment values except for the [authored culinary policy](culinary.md), including retired millstone and sickle acquisition. The selectors include Cookery kitchen tools, stove/pot/stockpot, chopping board, tray, spit, steamer and teapot; Tavern pressing tub, barrel and tap; and their lunch bag, shaker, lid and cup utilities. These are source-reviewed classifications, not a refreshed native registry/acquisition capture. Avoid reporting new totals from the older native dataset.
 
-Their crafted stations and tools lead into custom cooking, drying, tea, pressing, barrel and shaker recipe systems. The Cookery millstone is retired; Create owns the selected milling progression, including the retained Cookery ingredient conversions. Seeds, animal drops, crops, tree decorators and food/drink effects also affect acquisition and progression. Keep ordinary food/ingredients and decorative palettes outside equipment classification. Compat 0.42.1 supplies the optional millstone insertion repair for exactly Cookery 1.6.0; native capability/processing checks do not qualify every automation network or production route. Tavern's managed common config disables infinite lava-cauldron filling; all other trial settings retain native defaults. [Compatibility](compatibility.md#sable-beyond-and-kaleidoscope) owns integration concerns and future in-world station adapters.
+Their crafted stations and tools lead into custom cooking, drying, tea, pressing, barrel and shaker recipe systems. The Cookery millstone is retired; Create owns the selected milling progression, including the retained Cookery ingredient conversions. Seeds, animal drops, crops, tree decorators and food/drink effects also affect acquisition and progression. Keep ordinary food/ingredients and decorative palettes outside equipment classification. The selected Compat supplies the optional millstone insertion adaptation for exactly Cookery 1.7.0; native capability/processing checks do not qualify every automation network or production route. Tavern's managed common config disables infinite lava-cauldron filling; all other trial settings retain native defaults. [Compatibility](compatibility.md#sable-beyond-and-kaleidoscope) owns integration concerns and future in-world station adapters.
 
 ## Wearable equipment
 
@@ -14,13 +14,13 @@ Lamb Lanterns 1.2.0 makes existing vanilla and soul lanterns wearable in a dedic
 
 ### Parachutist wingsuits and canopies
 
-Parachutist 1.1.0 replaces Reliable Gliders. Compat 0.46.0 supplies the selected, separately configurable equipment, backpack-canopy, and Red Bull adaptations. Wingsuits and combined rigs use the native Curios Body slot; the Accessories bridge presents that slot as cape. A backpack uses the separate Back slot, and chest armor remains independent. The wingsuit chest alternative and standalone canopy equipment are disabled. No dedicated glider slot or Accessories routing/preference override remains.
+Parachutist 1.1.0 replaces Reliable Gliders. Compat supplies the selected, separately configurable equipment, backpack-canopy, and Red Bull adaptations. Wingsuits and combined rigs use the native Curios Body slot; the Accessories bridge presents that slot as cape. A backpack uses the separate Back slot, and chest armor remains independent. The wingsuit chest alternative and standalone canopy equipment are disabled. No dedicated glider slot or Accessories routing/preference override remains.
 
 The Canopy Assembly uses Parachutist's existing `parachutist:parachute` and colored parachute items, not a new assembly registry ID. Craft it with `WWW / CLC / R R`: any wool, chain, leather, and `simulated:rope_coupling`. Combining an assembly with a wingsuit produces a rig; combining it with a blank backpack upgrade produces the removable canopy module. These routes retain the assembly's dye/name/components and support dismantling. A deployment binds the rig first, then the backpack source if no eligible rig is present; it does not stack sources or switch to another source after deployment.
 
 Use native **H** or its rebound key to deploy; Sneak+Use deployment is disabled. The authored initial Accessories-screen key is **Y**. Seeded player rebindings are preserved during updates, so existing installations need their actual H/Y overlap checked. Native `deploymentTicks=0` initializes eligible opening without an added delay. Native durability, flight, collision, and canopy fall protection remain authoritative; there is no custom safe-landing exemption. The altimeter and goggles retain their instrument roles. The selected Compat release enables `parachutist.responsive_deployment`: eligible opening works during ascent, at the apex, or during descent, with a three-tick takeoff buffer for a request made immediately before leaving the ground. Failed opening attempts do not consume the native debounce; successful opening retains its five-tick debounce. Equipment priority, environmental checks, native movement, and fall protection remain authoritative. Physical key-input and full-pack flight behavior remain playtest checks.
 
-`build-parachutist-policies.py` owns three exact, version-admitted bundles: equipment/assembly policy, independent Red Bull recipe/viewer removal, and client-only white/dyed square assembly icons. Compat admits them through the corresponding immutable feature choices. Preserve explicit false values; removing a feature must not leave an unconditional duplicate policy in Resource Patches. The pack opts into all three adaptations in its managed startup file. The current library/consumer selection is recorded in [dependency selection](patches.md#dependency-selection).
+`build-parachutist-policies.py` owns three exact, version-admitted bundles: equipment/assembly policy, independent Red Bull recipe/viewer removal, and client-only white/dyed square assembly icons. Compat admits them through the corresponding immutable feature choices. Preserve explicit false values; removing a feature must not leave an unconditional duplicate policy in Resource Patches. All three adaptations default on in the selected Compat; the managed startup file retains the pack’s explicit choices. The current library/consumer selection is recorded in [dependency selection](patches.md#dependency-selection).
 
 The released Compat handoff qualifies its exact E0 subjects and resource bytes; it does not establish migration of an existing modpack save. Before opening a save without Reliable Gliders, explicitly reconcile its removed registry items and equipment slots. There is no automatic lossless conversion. Player-data replacement and installation are separate operations; source updates do not modify saves. The generic `accessories_compat_layer.curio_break` repair remains independent of the retired provider.
 
@@ -58,7 +58,7 @@ The 2026-11-18 native capture contains 9,928 items and 9,267 blocks from 212 loa
 
 From `web/`, refresh the native registry with `pnpm data:runtime`, decorate it with `pnpm data:extract`, then run `pnpm data:equipment`. The exporter adds registered item/block type hierarchies, default-state block-entity evidence and actual loaded mod versions. A metadata placeholder such as `${file.jarVersion}` is not a resolved runtime version. The classifier refuses captures lacking the required type evidence.
 
-For an isolated export, use explicit matching inputs rather than replacing the displayed Atlas snapshot:
+For an isolated export, use explicit matching inputs rather than replacing the displayed Atlas snapshot. The following command runs from `web/`; replace all three `/path/to` placeholders with an existing matching runtime directory, catalog file, and task-owned output file:
 
 ```sh
 pnpm data:equipment --runtime /path/to/runtime --catalog /path/to/catalog.json --output /path/to/equipment.json
@@ -84,60 +84,62 @@ The 2026-11-18 isolated packaged client checks all 45 wearable Artifacts through
 
 The 93 shader-off captures report no GL errors or model-load failures. Crystal Heart raises the client's synchronized maximum health from 20 to 30; removing equipment restores the original maximum health, attack speed, movement speed, scale and luck. This qualifies the native slot/synchronization path, default equipped poses and that attribute effect. It does not prove every ability, equipment combination, combat/moving-ship interaction, resource option/reload, shader or remote-server behavior. The separate Compat model-rotation adapter repairs four held meshes; it does not own these equipped models. Follow the [coupled dependency release rule](patches.md) before shipping artwork that needs this adapter.
 
-### Item decisions
+<a id="item-decisions"></a>
 
-All rows retain native effect/loot values for owner triage. The effect wording comes from the pinned configuration definitions; it is not a measured gameplay claim. Source references identify the corresponding table definitions below.
+### Item reference
+
+The rows identify the native effect or configurable quantity for equipment review. They preserve the pinned configuration definitions’ meaning; they do not report measured ability strength or select a balance change. Source references identify the corresponding table definitions below.
 
 | Registry item | Effect or native setting | Loot references |
 | --- | --- | --- |
-| `artifacts:anglers_hat` (Angler's Hat) | The amount of extra levels of luck of the sea that are granted by the Angler's Hat | L01, L02, L05, L11, L12, L13, L17, L25, L33, L37 |
-| `artifacts:antidote_vessel` (Antidote Vessel) | the Antidote Vessel reduces the duration of negative effects | L01, L02, L05, L11, L12, L24, L34, L37 |
-| `artifacts:aqua_dashers` (Aqua-Dashers) | the Aqua-Dashers allow the wearer to sprint on water | L01, L02, L06, L07, L08, L09, L11, L12, L13, L24, L37 |
-| `artifacts:bunny_hoppers` (Bunny Hoppers) | How much the Bunny Hoppers reduce or increase fall damage | L01, L02, L06, L11, L12, L13, L17, L33, L37 |
-| `artifacts:charm_of_shrinking` (Charm of Shrinking) | How much the Charm of Shrinking decreases or increases the player's Scale | L01, L02, L07, L11, L12, L18, L20, L22, L36, L37 |
-| `artifacts:charm_of_sinking` (Charm of Sinking) | the Charm of Sinking removes the wearer's collision with water | L01, L02, L04, L09, L11, L12, L14, L21, L34, L37 |
-| `artifacts:chorus_totem` (Chorus Totem) | the Chorus Totem is consumed after activating | L01, L02, L11, L12, L15, L37 |
-| `artifacts:cloud_in_a_bottle` (Cloud in a Bottle) | the Cloud in a Bottle allows the wearer to double jump | L01, L02, L07, L08, L11, L12, L15, L19, L25, L37 |
-| `artifacts:cowboy_hat` (Cowboy Hat) | How much the Cowboy Hat increases the speed of ridden mounts | L01, L02, L03, L11, L12, L18, L20, L37 |
-| `artifacts:cross_necklace` (Cross Necklace) | The amount of extra ticks the player stays invincible for after taking damage while wearing the Cross Necklace | L01, L02, L11, L12, L18, L19, L25, L34, L37 |
-| `artifacts:crystal_heart` (Crystal Heart) | The amount of extra health points that are granted by the Crystal Heart | L01, L02, L11, L12, L15, L19, L37 |
-| `artifacts:digging_claws` (Digging Claws) | How much the Digging Claws increase the wearer's mining speed | L01, L02, L05, L08, L11, L12, L13, L35, L37 |
+| `artifacts:anglers_hat` (Angler's Hat) | Configures extra levels of luck of the sea that are granted by the Angler's Hat | L01, L02, L05, L11, L12, L13, L17, L25, L33, L37 |
+| `artifacts:antidote_vessel` (Antidote Vessel) | Native behavior: Antidote Vessel reduces the duration of negative effects | L01, L02, L05, L11, L12, L24, L34, L37 |
+| `artifacts:aqua_dashers` (Aqua-Dashers) | Native behavior: Aqua-Dashers allow the wearer to sprint on water | L01, L02, L06, L07, L08, L09, L11, L12, L13, L24, L37 |
+| `artifacts:bunny_hoppers` (Bunny Hoppers) | Configures the Bunny Hoppers reduce or increase fall damage | L01, L02, L06, L11, L12, L13, L17, L33, L37 |
+| `artifacts:charm_of_shrinking` (Charm of Shrinking) | Configures the Charm of Shrinking decreases or increases the player's Scale | L01, L02, L07, L11, L12, L18, L20, L22, L36, L37 |
+| `artifacts:charm_of_sinking` (Charm of Sinking) | Native behavior: Charm of Sinking removes the wearer's collision with water | L01, L02, L04, L09, L11, L12, L14, L21, L34, L37 |
+| `artifacts:chorus_totem` (Chorus Totem) | Native behavior: Chorus Totem is consumed after activating | L01, L02, L11, L12, L15, L37 |
+| `artifacts:cloud_in_a_bottle` (Cloud in a Bottle) | Native behavior: Cloud in a Bottle allows the wearer to double jump | L01, L02, L07, L08, L11, L12, L15, L19, L25, L37 |
+| `artifacts:cowboy_hat` (Cowboy Hat) | Configures the Cowboy Hat increases the speed of ridden mounts | L01, L02, L03, L11, L12, L18, L20, L37 |
+| `artifacts:cross_necklace` (Cross Necklace) | Configures extra ticks the player stays invincible for after taking damage while wearing the Cross Necklace | L01, L02, L11, L12, L18, L19, L25, L34, L37 |
+| `artifacts:crystal_heart` (Crystal Heart) | Configures extra health points that are granted by the Crystal Heart | L01, L02, L11, L12, L15, L19, L37 |
+| `artifacts:digging_claws` (Digging Claws) | Configures the Digging Claws increase the wearer's mining speed | L01, L02, L05, L08, L11, L12, L13, L35, L37 |
 | `artifacts:eternal_steak` (Eternal Steak) | Reusable cooked food with a 15-second cooldown | Cook `artifacts:everlasting_beef`: furnace 200 ticks, smoker 100 or campfire 600 (`artifacts:eternal_steak_furnace`, `_smoker`, `_campfire`) |
-| `artifacts:everlasting_beef` (Everlasting Beef) | the Everlasting Beef can be eaten | L01, L02, L11, L12, L27, L37, L38, L39 |
-| `artifacts:feral_claws` (Feral Claws) | How much the Feral Claws increase the wearer's attack speed | L01, L02, L07, L11, L12, L13, L21, L36, L37 |
+| `artifacts:everlasting_beef` (Everlasting Beef) | Native behavior: Everlasting Beef can be eaten | L01, L02, L11, L12, L27, L37, L38, L39 |
+| `artifacts:feral_claws` (Feral Claws) | Configures the Feral Claws increase the wearer's attack speed | L01, L02, L07, L11, L12, L13, L21, L36, L37 |
 | `artifacts:fire_gauntlet` (Fire Gauntlet) | How long an entity is set on fire for after being attacked by an entity wearing the Fire Gauntlet | L01, L02, L05, L11, L12, L20, L25, L37 |
-| `artifacts:flame_pendant` (Flame Pendant) | The duration in seconds the Flame Pendant goes on cooldown for after setting an entity on fire | L01, L02, L07, L11, L12, L14, L37 |
-| `artifacts:flippers` (Flippers) | How much the Flippers increase the wearer's swim speed | L01, L02, L11, L12, L13, L21, L25, L37 |
-| `artifacts:golden_hook` (Golden Hook) | The amount of extra experience dropped by entities that are killed by players wearing the Golden Hook | L01, L02, L11, L12, L13, L21, L37 |
-| `artifacts:helium_flamingo` (Helium Flamingo) | The duration in seconds the Helium Flamingo goes on cooldown for when stopping flight | L01, L02, L09, L11, L12, L15, L24, L37 |
+| `artifacts:flame_pendant` (Flame Pendant) | Configures the duration in seconds the Flame Pendant goes on cooldown for after setting an entity on fire | L01, L02, L07, L11, L12, L14, L37 |
+| `artifacts:flippers` (Flippers) | Configures the Flippers increase the wearer's swim speed | L01, L02, L11, L12, L13, L21, L25, L37 |
+| `artifacts:golden_hook` (Golden Hook) | Configures extra experience dropped by entities that are killed by players wearing the Golden Hook | L01, L02, L11, L12, L13, L21, L37 |
+| `artifacts:helium_flamingo` (Helium Flamingo) | Configures the duration in seconds the Helium Flamingo goes on cooldown for when stopping flight | L01, L02, L09, L11, L12, L15, L24, L37 |
 | `artifacts:kitty_slippers` (Kitty Slippers) | Repels creepers, hisses at phantoms and changes hurt sounds | L01, L02, L03, L11, L12, L13, L17, L33, L37 |
-| `artifacts:lucky_scarf` (Lucky Scarf) | The amount of extra levels of fortune that are granted by the Lucky Scarf | L01, L02, L05, L11, L12, L13, L16, L20, L24, L25, L37 |
-| `artifacts:night_vision_goggles` (Night Vision Goggles) | The strength of the night vision effect applied by the Night Vision Goggles | L01, L02, L03, L08, L11, L12, L18, L20, L21, L37 |
+| `artifacts:lucky_scarf` (Lucky Scarf) | Configures extra levels of fortune that are granted by the Lucky Scarf | L01, L02, L05, L11, L12, L13, L16, L20, L24, L25, L37 |
+| `artifacts:night_vision_goggles` (Night Vision Goggles) | Configures the strength of the night vision effect applied by the Night Vision Goggles | L01, L02, L03, L08, L11, L12, L18, L20, L21, L37 |
 | `artifacts:novelty_drinking_hat` (Novelty Drinking Hat) | Increases eating and drinking speed; native bonus fields remain unchanged. | L01, L02, L04, L08, L11, L12, L13, L18, L37 |
-| `artifacts:obsidian_skull` (Obsidian Skull) | The amount of time in seconds the Obsidian Skull goes on cooldown for after taking fire damage | L01, L02, L03, L08, L11, L12, L20, L21, L37 |
-| `artifacts:onion_ring` (Onion Ring) | The duration of haste that is applied per food point eaten while wearing the Onion Ring | L01, L02, L06, L08, L09, L11, L12, L14, L37 |
-| `artifacts:panic_necklace` (Panic Necklace) | The duration in seconds the Panic Necklace goes on cooldown for after taking damage | L01, L02, L08, L11, L12, L19, L37 |
-| `artifacts:pickaxe_heater` (Pickaxe Heater) | the Pickaxe Heater smelts mined ores | L01, L02, L07, L08, L09, L11, L12, L24, L37 |
+| `artifacts:obsidian_skull` (Obsidian Skull) | Configures time in seconds the Obsidian Skull goes on cooldown for after taking fire damage | L01, L02, L03, L08, L11, L12, L20, L21, L37 |
+| `artifacts:onion_ring` (Onion Ring) | Configures the duration of haste that is applied per food point eaten while wearing the Onion Ring | L01, L02, L06, L08, L09, L11, L12, L14, L37 |
+| `artifacts:panic_necklace` (Panic Necklace) | Configures the duration in seconds the Panic Necklace goes on cooldown for after taking damage | L01, L02, L08, L11, L12, L19, L37 |
+| `artifacts:pickaxe_heater` (Pickaxe Heater) | Native behavior: Pickaxe Heater smelts mined ores | L01, L02, L07, L08, L09, L11, L12, L24, L37 |
 | `artifacts:plastic_drinking_hat` (Plastic Drinking Hat) | Increases eating and drinking speed; native bonus fields remain unchanged. | L01, L02, L04, L08, L11, L12, L13, L18, L37 |
-| `artifacts:pocket_piston` (Pocket Piston) | The amount of extra knockback that is granted by the Pocket Piston | L01, L02, L07, L11, L12, L18, L19, L35, L37 |
-| `artifacts:power_glove` (Power Glove) | The amount of extra damage that is dealt by melee attacks from players wearing the Power Glove | L01, L02, L03, L11, L12, L19, L20, L24, L25, L37 |
-| `artifacts:rooted_boots` (Rooted Boots) | the Rooted Boots replenish hunger when standing on grass | L01, L02, L07, L09, L11, L12, L17, L19, L24, L37 |
-| `artifacts:running_shoes` (Running Shoes) | How much the Running Shoes increase the wearer's sprinting speed | L01, L02, L06, L11, L12, L18, L21, L26, L37 |
-| `artifacts:scarf_of_invisibility` (Scarf of Invisibility) | the Scarf of Invisibility makes players invisible | L01, L02, L11, L12, L14, L19, L21, L33, L37 |
-| `artifacts:shock_pendant` (Shock Pendant) | the Shock Pendant cancels damage from lightning | L01, L02, L03, L09, L11, L12, L14, L37 |
-| `artifacts:snorkel` (Snorkel) | the Snorkel's water breathing effect depletes when underwater | L01, L02, L03, L11, L12, L13, L21, L25, L37 |
-| `artifacts:snowshoes` (Snowshoes) | the Snowshoes allow the wearer to walk on powdered snow | L01, L02, L07, L10, L11, L12, L16, L31, L32, L37 |
-| `artifacts:steadfast_spikes` (Steadfast Spikes) | How much knockback resistance is granted by the Steadfast Spikes | L01, L02, L07, L11, L12, L19, L21, L26, L37 |
-| `artifacts:strider_shoes` (Strider Shoes) | the Strider Shoes allow sneaking on lava | L01, L02, L06, L11, L12, L18, L20, L22, L37 |
-| `artifacts:superstitious_hat` (Superstitious Hat) | The amount of extra levels of Looting that are granted by the Superstitious Hat | L01, L02, L04, L08, L11, L12, L19, L24, L25, L26, L37 |
-| `artifacts:thorn_pendant` (Thorn Pendant) | The duration in seconds the Thorn Pendant goes on cooldown for after activating | L01, L02, L07, L11, L12, L14, L20, L37 |
-| `artifacts:umbrella` (Umbrella) | the Umbrella slows the player's falling speed when held | L01, L02, L04, L11, L12, L13, L14, L33, L37 |
-| `artifacts:universal_attractor` (Universal Attractor) | The level of the magnetism effect that is applied by the Universal Attractor | L01, L02, L04, L11, L12, L14, L20, L21, L37 |
-| `artifacts:vampiric_glove` (Vampiric Glove) | The probability that damage is absorbed when attacking an entity with the Vampiric Gloves | L01, L02, L06, L08, L11, L12, L14, L26, L37 |
-| `artifacts:villager_hat` (Villager Hat) | The amount of extra reputation that is granted by the Villager Hat when trading with villagers | L01, L02, L07, L11, L12, L16, L28, L29, L30, L31, L32, L37 |
-| `artifacts:warp_drive` (Warp Drive) | the Warp Drive causes ender pearls to not be consumed | L01, L02, L04, L09, L11, L12, L15, L22, L34, L37 |
-| `artifacts:whoopee_cushion` (Whoopee Cushion) | The probability that a fart sound plays when sneaking or double jumping while wearing the Whoopee Cushion | L01, L02, L07, L11, L12, L14, L23, L33, L37 |
-| `artifacts:withered_bracelet` (Withered Bracelet) | The duration the Withered Bracelet goes on cooldown for after inflicting wither on an entity | L01, L02, L05, L11, L12, L18, L22, L37 |
+| `artifacts:pocket_piston` (Pocket Piston) | Configures extra knockback that is granted by the Pocket Piston | L01, L02, L07, L11, L12, L18, L19, L35, L37 |
+| `artifacts:power_glove` (Power Glove) | Configures extra damage that is dealt by melee attacks from players wearing the Power Glove | L01, L02, L03, L11, L12, L19, L20, L24, L25, L37 |
+| `artifacts:rooted_boots` (Rooted Boots) | Native behavior: Rooted Boots replenish hunger when standing on grass | L01, L02, L07, L09, L11, L12, L17, L19, L24, L37 |
+| `artifacts:running_shoes` (Running Shoes) | Configures the Running Shoes increase the wearer's sprinting speed | L01, L02, L06, L11, L12, L18, L21, L26, L37 |
+| `artifacts:scarf_of_invisibility` (Scarf of Invisibility) | Native behavior: Scarf of Invisibility makes players invisible | L01, L02, L11, L12, L14, L19, L21, L33, L37 |
+| `artifacts:shock_pendant` (Shock Pendant) | Native behavior: Shock Pendant cancels damage from lightning | L01, L02, L03, L09, L11, L12, L14, L37 |
+| `artifacts:snorkel` (Snorkel) | Native behavior: Snorkel's water breathing effect depletes when underwater | L01, L02, L03, L11, L12, L13, L21, L25, L37 |
+| `artifacts:snowshoes` (Snowshoes) | Native behavior: Snowshoes allow the wearer to walk on powdered snow | L01, L02, L07, L10, L11, L12, L16, L31, L32, L37 |
+| `artifacts:steadfast_spikes` (Steadfast Spikes) | Configures knockback resistance is granted by the Steadfast Spikes | L01, L02, L07, L11, L12, L19, L21, L26, L37 |
+| `artifacts:strider_shoes` (Strider Shoes) | Native behavior: Strider Shoes allow sneaking on lava | L01, L02, L06, L11, L12, L18, L20, L22, L37 |
+| `artifacts:superstitious_hat` (Superstitious Hat) | Configures extra levels of Looting that are granted by the Superstitious Hat | L01, L02, L04, L08, L11, L12, L19, L24, L25, L26, L37 |
+| `artifacts:thorn_pendant` (Thorn Pendant) | Configures the duration in seconds the Thorn Pendant goes on cooldown for after activating | L01, L02, L07, L11, L12, L14, L20, L37 |
+| `artifacts:umbrella` (Umbrella) | Native behavior: Umbrella slows the player's falling speed when held | L01, L02, L04, L11, L12, L13, L14, L33, L37 |
+| `artifacts:universal_attractor` (Universal Attractor) | Configures the level of the magnetism effect that is applied by the Universal Attractor | L01, L02, L04, L11, L12, L14, L20, L21, L37 |
+| `artifacts:vampiric_glove` (Vampiric Glove) | Configures the probability that damage is absorbed when attacking an entity with the Vampiric Gloves | L01, L02, L06, L08, L11, L12, L14, L26, L37 |
+| `artifacts:villager_hat` (Villager Hat) | Configures extra reputation that is granted by the Villager Hat when trading with villagers | L01, L02, L07, L11, L12, L16, L28, L29, L30, L31, L32, L37 |
+| `artifacts:warp_drive` (Warp Drive) | Native behavior: Warp Drive causes ender pearls to not be consumed | L01, L02, L04, L09, L11, L12, L15, L22, L34, L37 |
+| `artifacts:whoopee_cushion` (Whoopee Cushion) | Configures the probability that a fart sound plays when sneaking or double jumping while wearing the Whoopee Cushion | L01, L02, L07, L11, L12, L14, L23, L33, L37 |
+| `artifacts:withered_bracelet` (Withered Bracelet) | Configures the duration the Withered Bracelet goes on cooldown for after inflicting wither on an entity | L01, L02, L05, L11, L12, L18, L22, L37 |
 
 ### Loot-source definitions
 

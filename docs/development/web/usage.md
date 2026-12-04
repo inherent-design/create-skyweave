@@ -1,5 +1,7 @@
 # Map guide
 
+Open the local Atlas after [setup](setup.md). Item map browses acquisition; Progression graph expands dependencies; Evidence and World & ores show captured records. Editing and generation require `pnpm dev`; static snapshots support browsing only.
+
 ## Item grid
 
 Search by item name or identifier, filter by namespace or route status, and scroll in both directions. Drag with the mouse to pan; touch and trackpad scrolling remain available. Scrollbars are hidden. Click or drag the minimap to move across the grid; arrow keys pan while the grid or minimap is focused, Home returns to the origin, and End moves to the far corner. The minimap scales the two grid axes independently to keep both directions usable across the tall layout. Hover for a summary; select an item for its acquisition paths, recipes, uses, drops, tags, implementation hooks and source records. Direct links use `/?item=minecraft:iron_ingot`; existing review links redirect to the normal Atlas.
@@ -55,7 +57,7 @@ The separate Village survey compares controlled foundation/chest yields with nat
 
 ## Editing
 
-Edit data exposes the eight files in `data/authored`. Save & rebuild validates the selected domain and recompiles the map. Reload from disk before saving if another editor changed the same file. Direct YAML edits require `pnpm data:compile`. The [data reference](data.md#ownership) lists each domain's responsibility.
+Edit data exposes the eight files in `data/authored`. Save & rebuild map validates the selected domain and recompiles the map. Reload from disk before saving if another editor changed the same file. Direct YAML edits require `pnpm data:compile`. The [data reference](data.md#ownership) lists each domain's responsibility.
 
 Recipe edits are scenarios. Export recipe datapack packages complete replacement recipes or disable conditions; it never installs them. Test and install a reviewed patch separately. The changed resources must be included in the audit capture before its results can verify that change; world-only datapacks are not imported. Other domain edits affect interpretation and assumptions, not game configuration.
 

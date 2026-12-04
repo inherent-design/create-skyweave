@@ -2,12 +2,6 @@
 
 FTB Quests and FTB Teams are selected for a non-linear, team-aware capability graph. Both quest mods remain installed for the trial; the generator and Atlas editor target FTB Quests exclusively, with one mechanics/text owner. See [team and world progress](team-world-progress.md) for spawn, membership and dimension-access boundaries, and [pack authoring](authoring.md) for tool ownership.
 
-## Installed Questlog implementation
-
-Questlog provides an optional, bookless journal for Create: Skyweave. The selected artifact is recorded in `empack.yml`; the current implementation review covers Questlog 3.5.4 on Minecraft 1.21.1 / NeoForge.
-
-Skyweave: Compatibility Patches' Questlog adaptations own wrapped rows, reward previews, bookmark preferences and runtime notifications. The pack enables its three independent startup switches and native completion flags. Review the exact Questlog pin and Skyweave: Compatibility Patches hooks together before upgrading either. Keep the native Questlog panel textures replaceable; adding panel overrides also requires checking controls, ink colors and per-entry skins. Existing client palettes may need a reviewed color-only merge rather than replacement of all user presentation settings.
-
 ## Ownership
 
 - `authoring/quests/book.json`, `chapters/` and `locales/` own FTB mechanics, chapter organization and sparse locale/shared text.
@@ -87,7 +81,7 @@ Rewards should help players exercise a capability they have begun to acquire. Pr
 
 Treat 10% to 20% of a small useful setup or operating batch as a starting budget, not a multiplier on the objective count. Account for bottleneck materials, access, recipe yields and repeated use rather than assigning one universal item value. Budget across the entire route so ingredient, machine and operation entries do not reimburse the same investment repeatedly. Check whether rewards themselves complete other entries and whether that cascade is intentional.
 
-For example, the current Mechanical Crafter recipe produces three, while the Crushing Wheel arrangement uses 21. Three extra crafters represent about 14% of that station. One membrane is already half the glider recipe's membrane cost. The journal uses the three-crafter expansion and does not reward membranes. Indivisible items justify a smaller alternative, no material reward or an explicit exception; do not inflate objectives just to make a percentage work.
+For example, the current Mechanical Crafter recipe produces three, while the Crushing Wheel arrangement uses 21. Three extra crafters represent about 14% of that station. The retired glider recipe’s two-membrane cost was an earlier reward-budget comparison. Current wingsuit/canopy and Elytra maintenance costs have different owners. The journal uses the three-crafter expansion and does not reward membranes. Indivisible items justify a smaller alternative, no material reward or an explicit exception; do not inflate objectives just to make a percentage work.
 
 Do not supply the scarce discovery that should motivate the next expedition. Avoid mandatory rewards, lottery-dependent progression and rewarding preparation as if it established sustained operation. A kit can be several ordinary rewards collected together; physical crates need a gameplay purpose beyond packaging. Keep contents understandable before collection and check inventory overflow and choice behavior in the installed version before enabling a reward design.
 
@@ -115,7 +109,7 @@ The hinge entry supplies two shafts toward a twelve-shaft drive/control setup, a
 
 ### Traveler's Backpack
 
-Four Field supplies entries cover the pack and its existing operating controls. They use Traveler's Backpack 10.1.40's native advancements rather than custom detectors or possession checks for components that may already be installed.
+Four Field supplies entries cover the pack and its existing operating controls. The original Traveler’s Backpack 10.1.40 review established these native advancement triggers rather than custom detectors or possession checks for components that may already be installed. Recheck their call sites against the selected artifact when updating; the original version is evidence provenance, not a pack pin.
 
 | Entry | Native condition | Limit |
 | --- | --- | --- |
@@ -132,7 +126,7 @@ These are authoring reference batches, not measured trip durations or proven min
 
 | Route | Total supplement | Reference use and limit |
 | --- | --- | --- |
-| Food, glider and field rest | 5 bread across three entries | About 21% of a 24-food travel reserve; the one-bread rest supplement is an indivisible rounding exception; no membranes or leather |
+| Food, travel, and field rest | 5 bread across three entries | About 21% of a 24-food travel reserve; the one-bread rest supplement is an indivisible rounding exception; no membranes or leather |
 | Backpack tool and fluid use | 4 torches and 2 glass | 12.5% of a 32-torch reserve and 17% of the glass for a pair of backpack tanks; no complete upgrade, hose or extra backpack |
 | Animal breeding | 4 wheat | 17% of a 24-wheat breeding/feed reserve; no new animal or crop species |
 | Enchanting | 3 lapis | 17% of an 18-lapis session; no enchanted equipment or levels |
@@ -163,6 +157,12 @@ Generated definitions use empack's managed policy. Preserve FTB native IDs acros
 6. Refresh affected Atlas acquisition, interaction and runtime evidence through its owning pipeline. Keep authoring, generated files, the resource JAR and player documentation aligned. A text edit alone does not require recapturing a world.
 
 [Dependency maintenance](patches.md) owns cross-project update boundaries and installation order. Builds do not install files into personal instances.
+
+## Installed Questlog implementation
+
+Questlog provides an optional, bookless journal for Create: Skyweave. The selected artifact is recorded in `empack.yml`; the current implementation review covers Questlog 3.5.4 on Minecraft 1.21.1 / NeoForge.
+
+Skyweave: Compatibility Patches' Questlog adaptations own wrapped rows, reward previews, bookmark preferences and runtime notifications. The pack enables its three independent startup switches and native completion flags. Review the exact Questlog pin and Skyweave: Compatibility Patches hooks together before upgrading either. Keep the native Questlog panel textures replaceable; adding panel overrides also requires checking controls, ink colors and per-entry skins. Existing client palettes may need a reviewed color-only merge rather than replacement of all user presentation settings.
 
 ## Verification boundaries
 
