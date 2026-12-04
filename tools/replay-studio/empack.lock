@@ -2145,7 +2145,7 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/mannie-exe/cookery-stock-aid/releases/download/v0.1.0/cookery-stock-aid-0.1.0.jar
+          https://github.com/inherent-design/cookery-stock-aid/releases/download/v0.1.0/cookery-stock-aid-0.1.0.jar
         kind: url
       expected:
         accepted-observation: null
@@ -10883,7 +10883,7 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/mannie-exe/skyweave-compat/releases/download/v0.48.0/skyweave-compat-0.48.0-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/skyweave-compat/releases/download/v0.48.0/skyweave-compat-0.48.0-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
@@ -12461,7 +12461,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: df3654abbbdc9aae253966f49a4e30f1e69512d992631857021a7ac45c7a1177
+intent-revision: b79e1003a9ad4738928dc46b8ebdabde3225818a436395560011df58d5a18063
 java-policy:
   historical-minimum: 21
   id: empack-java-1

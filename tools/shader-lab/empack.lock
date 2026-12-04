@@ -376,7 +376,7 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/mannie-exe/skyweave-compat/releases/download/v0.48.0/skyweave-compat-0.48.0-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/skyweave-compat/releases/download/v0.48.0/skyweave-compat-0.48.0-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
@@ -407,7 +407,7 @@ dependencies:
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: 71194ddfa0e3584d1c0ad21becc26107d1d2c5f76baab1f2d5696a364494cfe7
+intent-revision: 4f0ff42f3ede6947f13e944f109000b72b42e36f73980df3abc3dfb17115f365
 java-policy:
   historical-minimum: 21
   id: empack-java-1
