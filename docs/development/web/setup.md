@@ -13,6 +13,8 @@ pnpm setup:python
 
 `setup:python` creates `.cache/python` and installs the pinned NumPy requirement. It is needed for world sampling and Python tests. With mise and pnpm already available, `mise install` followed by `mise run setup` runs the equivalent setup. Java and Minecraft instances are configured separately.
 
+The Node test runner executes files serially with a two-minute limit per file. This bounds the independent filesystem fixtures and their watcher load; assertions, scoped concurrency checks, and observation deadlines remain unchanged. Use the pinned Node environment, for example `mise exec -- pnpm verify`, rather than an unrelated Node already on PATH.
+
 ## UI dependency updates
 
 Astro, its React integration, React/React DOM and `@xyflow/react` are coupled. Check their official documentation, peer ranges and Node requirements together; keep runtime and type packages aligned in the lock. The item grid and authoring controllers remain TypeScript, so a graph upgrade does not require converting other pages to React. Keep `client:only="react"` graph islands browser-owned.
