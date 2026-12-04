@@ -483,6 +483,15 @@
       "reason": "Build the three exact Compat 0.46.0-admitted bundles through build-parachutist-policies.py: conditional assembly/equipment recipes and native Back eligibility, separate Red Bull removal, and client-only white/dyed assembly icons. Explicit feature false restores upstream admission; no unconditional duplicate data overrides. The optional-entry flight-equipment tag supplies the shared acquisition target covering seventeen wingsuit variants and the backpack canopy module without changing quest progress IDs or rewards.",
       "reference": "docs/development/equipment.md#parachutist-wingsuits-and-canopies",
       "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "overrides/common/config/rightclickharvest.json5"
+      ],
+      "review": "reviewed",
+      "reason": "Use the owner-selected RightClickHarvest policy: no hoe requirement or hunger cost, radius harvesting enabled, and native REWARD XP. Retain generated warning defaults. Gameplay policy is managed; installation conflicts still require reconciliation.",
+      "reference": "docs/development/culinary.md#harvesting-and-sickle-acquisition",
+      "family": "pack-rules"
     }
   ]
 }

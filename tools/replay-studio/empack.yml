@@ -167,6 +167,16 @@ dependencies:
     environment:
       client: required
       server: unsupported
+  cookery-stock-aid:
+    source:
+      kind: url
+      downloads:
+      - https://github.com/mannie-exe/cookery-stock-aid/releases/download/v0.1.0/cookery-stock-aid-0.1.0.jar
+    digests:
+      sha256: 11c903981ab9217ffcbb173fcb13a481ec82dd3479093f3634dbd46fdd6c723e
+      sha512: ace0edb19dc26ca0a451038a8528935ea5e6e66fa52ab42f0248d51ec02cf214e56324b51b671b64c0e75e4e0288a4a6e54296b91aa2cb091f5abeca8fe704db
+    type: mod
+    side: both
   cool-rain-reforged:
     source: modrinth:cool-rain-reforged
     environment:
@@ -305,6 +315,11 @@ dependencies:
     digests:
       sha1: e5931d2ed1990c98b40bb60555362fb1b761447d
       sha512: b59f30e1541b6138ffee2efe7d7f1a639118799124925b57e58dbcb67a994144435882a7e40e25eaba3dc299536c92c3dcdf01ff3476d5ab99b7985a94317e99
+  diegesis-api:
+    source: modrinth:diegesis-api
+    releases: any
+    type: mod
+    side: both
   distanthorizons:
     source: modrinth:uCdwusMi
   distraction-free-recipes:
@@ -580,10 +595,10 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/mannie-exe/lootr-styled/releases/download/v0.3.0/lootr-styled-1.21.1-neoforge-0.3.0.jar
+      - https://github.com/mannie-exe/lootr-styled/releases/download/v0.4.0/lootr-styled-1.21.1-neoforge-0.4.0.jar
     digests:
-      sha256: 83bf5f2bf73b5e07763558509872fb1b0e594d00487a2edda142be6b7533991d
-      sha512: f44d8263a2c41513a8078c774bfefe2fcb5624a2e6484d749edeeaf4cede7a08ff9310bed41ac21f0e147fc8d329d4cb5274fac86b00a83ea6882f5b32a069ca
+      sha256: 48f8a8976c656f90b3c6fc62dccb149780bad5b768baaf77f65957aece2f5e32
+      sha512: 1e0e60176368aa93ce299692547f41a60da4b87368702ee0f3ad9c52099213b4765ac0a24da4258fdedcb19d4fd84b7c922dab1e8cbea0dbfb3808e58a8b8b83
     type: mod
     side: client
   low-on-fire:
@@ -793,10 +808,10 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/mannie-exe/reform/releases/download/v0.5.0/reform-0.5.0-mc1.21.1-neoforge.jar
+      - https://github.com/mannie-exe/reform/releases/download/v0.6.0/reform-0.6.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: 156678e22ceaa525457a3e3881831d2396b2a09cd169e6ccc347914f7e864293
-      sha512: 42404fcd9ce7549759e2f827d985d533bbd92b8efa669aa27bc7f110a13c180a81e1e248e3dad73d07d4a18a881ca3d5bc95076c6d518a6f724df5bafddb8653
+      sha256: 72476b5f7c8fd68315c3b7c2acf5b5a0142f832efd37da96f026ed231fa203ad
+      sha512: 8921e64c016dfa1629de76b4422970f9645b6eb707237090660b44bc9b19df27e583d1b30e0153a7c05f1f828fc56306d4fca407fa5ef08b7407df2b363b259b
     type: mod
     side: both
   reliable-emi:
@@ -807,6 +822,8 @@ dependencies:
     environment:
       client: required
       server: unsupported
+  rightclickharvest:
+    source: modrinth:rightclickharvest
   rpl:
     source: modrinth:B3pb093D
   sable:
@@ -851,10 +868,10 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/mannie-exe/skyweave-compat/releases/download/v0.47.0/skyweave-compat-0.47.0-mc1.21.1-neoforge.jar
+      - https://github.com/mannie-exe/skyweave-compat/releases/download/v0.48.0/skyweave-compat-0.48.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: 38712f5b144e78e38dedac509925988bbf17373af5ddbc4a7d25effe25ba91c0
-      sha512: 5c0608a8d62a1bb45f69ad9275bd91c04628671c1810cd84f5123f437fe9afcbf0c0fc66e3a0d5fe0f75debe0f7cabfc3f96bb18e58cc544cf110b35bdfe9adb
+      sha256: 9b0215ce349ca52eec8dfe09df461ecd78061f32c3b1101df8852bc636cabb20
+      sha512: 2b308585119e16f13dabb08c88bb67959bcfc4a9cc14c8a28a6d6764e58767c5bdf4cd1e559533dc1a171cdf20dfca4ad9965ad8b33ede8714cb709ddb98bf13
     type: mod
     side: both
   snow-real-magic:

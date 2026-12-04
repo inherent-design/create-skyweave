@@ -149,6 +149,8 @@ def prepare(check=False, release_tag=None):
         else:
             project = entry['selection']['project']
             dependency = {'source': f"{project['provider']}:{project['project']}", 'type': entry['content']}
+        if isinstance(dependency, str):
+            dependency = {'source': dependency}
         source = dependency.get('source')
         if isinstance(source, dict) and source.get('kind') == 'local':
             original = (ROOT / source['path']).resolve(strict=True)

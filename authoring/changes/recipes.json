@@ -306,6 +306,24 @@
       "review": "reviewed",
       "reason": "Restore Create6 generic tag-based platinum crushing after Propulsion2.0 disables ore/raw-block routes and changes raw-item output. Preserve exact Create ingredients, metal/XP yields and400-work duration, including when Propulsion is absent.",
       "reference": "docs/development/progression.md"
+    },
+    {
+      "paths": [
+        "resource-patches/data/kaleidoscope_cookery/recipe/sickle.json",
+        "resource-patches/data/kaleidoscope_cookery/advancement/recipes/tools/sickle.json"
+      ],
+      "review": "reviewed",
+      "reason": "Disable only Cookery sickle crafting and its recipe-book unlock while adopting RightClickHarvest. Preserve item registration, existing world/inventory stacks, and creative/testing access; runtime sickle interaction remains a separate Compat responsibility.",
+      "reference": "docs/development/culinary.md#harvesting-and-sickle-acquisition"
+    },
+    {
+      "paths": [
+        "resource-patches/data/rightclickharvest/tags/block/blacklist.json",
+        "resource-patches/data/rightclickharvest/tags/block/radius_harvest_blacklist.json"
+      ],
+      "review": "reviewed",
+      "reason": "Remove the temporary Cookery tomato/chili/rice exclusions for Compat expanded-crop handling, preserving upstream and unrelated blacklist entries. Remove only cocoa, sugar cane, and cactus from the native radius blacklist through additive NeoForge removals so the selected shared hoe footprints apply. Grapes remain shear-only; disabling the adapter requires reviewing these accompanying tags. Order Resource Patches after RightClickHarvest so removals apply to its loaded tag entries.",
+      "reference": "docs/development/culinary.md#harvesting-and-sickle-acquisition"
     }
   ]
 }

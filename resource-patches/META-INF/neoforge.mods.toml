@@ -129,3 +129,10 @@ type="optional"
 versionRange="[0,)"
 ordering="AFTER"
 side="BOTH"
+
+[[dependencies.skyweave_resource_patches]]
+modId="rightclickharvest"
+type="optional"
+versionRange="[4.7.2,)"
+ordering="AFTER"
+side="BOTH"
