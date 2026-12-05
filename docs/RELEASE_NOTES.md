@@ -19,9 +19,16 @@
 - Retain the selected Sodium/Sodium Extra betas, Flashback NeoForge Fixed 1.0.21, direct Iris/Colorwheel/IrisSearch sources, standalone Veil/ImGuiMC, and Analog Audio selection. These renderer and acquisition exceptions remain deliberate.
 - Align Shader Lab’s public Compat runner and Replay Studio’s derived public settings/cookbook dependencies with the playable pack. Studio still excludes its documented optional optimizers.
 
+## Capture tools and controls
+
+- Add client-only Pixelshot 21.1.2 and Isometric Renders 0.4.7+1.21 to the playable pack and Replay Studio. Pixelshot uses its NeoForge build; Isometric Renders uses the existing Sinytra Connector and owo-lib. The server needs neither capture mod.
+- Set fresh-install controls to F6 for the Pixelshot camera, Shift+F6 for its menu, Mod+F6 for a high-resolution screenshot, and apostrophe for Isometric area selection. Move Veil’s editor to Shift+F12. Mod means Command on macOS and Control on Windows/Linux. Camera rotation uses arrows, zoom uses Page Up/Down, and panorama/preset cycling remain unassigned.
+- Existing installations retain saved bindings. Review Options → Controls to adopt these keys and free Veil’s old F6 assignment. Pixelshot camera/export preferences remain local after their initial seed.
+- Add filming instructions for still-image capture and `/isorender` output. Startup and registered-control checks passed; rendered output with shaders, moving constructs, and replays remains for playtesting.
+
 ## Documentation and update guidance
 
-- Add harvesting/cookbook instructions, refresh the exact content inventory, correct stale compatibility text and links, and clarify build prerequisites and metadata ownership. Prison dimension changes are design notes, not installed content.
+- Add harvesting/cookbook instructions, refresh the exact content inventory, correct stale compatibility text and links, and clarify build prerequisites and metadata ownership. Reorganize maintained guides around player and maintainer tasks, and use the transferred inherent-design repository links. Prison dimension changes are design notes, not installed content.
 - Update both client and server to a coherent pack before multiplayer use. Preserve worlds, player data, book contents, preferences, and installation-local settings; no world reset is required by this release. Review managed-file conflicts rather than overwriting local edits silently.
 - Return all cookbook tray items before removing or downgrading Stock-Aid. Older books retain their manual source choice until Auto is selected. Later metadata-admitted Diegesis betas are runtime attempts, not qualified combinations.
 - Producer native checks cover the changed adapters and cookbook slices; source/archive checks do not establish every physical input, full-pack protection interaction, recipe, renderer, lifecycle, or accessibility case. Preparing this release does not sync or restart installed instances.

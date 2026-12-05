@@ -13,6 +13,16 @@ Each section records its tested source or release and its limits. Historical pas
 
 Use the selected dependency’s producer record and the test’s stated inputs before extending a result to a later pack. Historical evidence is not a complete current compatibility matrix.
 
+## Capture tools intake
+
+At `78ba456`, Pixelshot 21.1.2 and Fabric Isometric Renders 0.4.7+1.21 were added to the playable client and derived Replay Studio. All 244 prior root dependency records retain their selected versions and digests. Pixelshot uses its NeoForge build; Isometric Renders loads through the existing Connector and owo-lib, with its catalog mismatch recorded in [dependency exceptions](patches.md#direct-source-exceptions).
+
+Three isolated full-pack title clients exited normally. The final capture records 243 native mappings, 61 IPN definitions, and 25 EMI definitions after resource reload, including the approved F6 capture bank, apostrophe area selection, and Shift+F12 Veil editor. Pixelshot generated the seeded client preferences. No global Isometric Renders config was produced at title startup. The eight input-audit and ten Studio tests, configuration audit, quest output checks, and local documentation links pass.
+
+Reference exports and stopped installations of DEV, the server, and Replay Studio pass archive, bootstrap-preparation, installed-content, and side checks. The two additions are absent on the server. Seven superseded generated Studio JARs were identified against current selections and retained outside export inputs; final client archive mod bytes match the last native capture. Other saved controls, worlds, and preferences were preserved during the explicitly selected local update. That operation does not change the ordinary seeded-update policy.
+
+These checks establish loading, registered controls, and packaging. They do not exercise physical shortcut dispatch, screenshot or object-render output, shader combinations, moving constructs, replay rendering, multiplayer, or a new world. No installed game was launched by the update.
+
 ## Release preparation 0.27.0
 
 The complete Main update includes the public settings/cookbook cohort, managed harvesting policy and resources, responsive canopy behavior, and the retained prison design notes. All 338 pack unit tests pass. The three release-mode playable exports and derived Studio export pass CRC, unique-entry, exact public-dependency, side-placement, and shared Resource Patches identity/content checks. Shader Lab and Studio checks pass with the same public Compat runner and selected parent inputs. No client, server, world, or gameplay run is part of this preparation.

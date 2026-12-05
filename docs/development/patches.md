@@ -4,7 +4,7 @@ Update coupled components together, then verify the behavior the patch protects.
 
 ## Update sequence
 
-1. Read the relevant row above and the owning guide. Record current exact versions and the behavior to preserve. Keep Minecraft pinned unless explicitly approved.
+1. Read the relevant dependency exception below and the owning integration guide. Record current exact versions and the behavior to preserve. Keep Minecraft pinned unless explicitly approved.
 2. Run `empack update --all --json` for provider candidates. URL-pinned content needs a separate artifact/metadata check. Do not replace metadata workarounds merely because a newer catalog entry exists.
 3. Update intent through empack, inspect the resulting lock and synchronize the author workspace. When a URL file changes, update its digests and placement filename in `empack.bindings.yml` together. Check both runtime metadata and side requirements; resource packs and visual patches belong on clients only.
 4. Compare affected upstream resources against local overrides. For visual inputs, update `authoring/visual-patches.json` only after inspecting the new model structure, active overlays and texture variables. The generator intentionally stops on unreviewed versions or hashes.

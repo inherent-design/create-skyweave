@@ -20,13 +20,15 @@ Prepare the parent through its normal wrapper first so Studio inherits the maint
 
 `--prepare-only` refreshes derived authoring files without acquiring dependencies or exporting. The builder reads the root manifest, lock, bindings, authored overrides, and client templates. It keeps exact transitive selections and their content types. `empack.yml`, `empack.bindings.yml`, and `empack.lock` retain the Studio snapshot; generated overrides and local artifacts remain ignored. Update the root pack deliberately, then regenerate Studio. Do not independently update Studio's providers to different versions.
 
-An explicitly selected development candidate can override a retained dependency through `selection.json`'s `dependencyOverrides`. Local candidate files must remain inside the parent project and match their declared SHA-256. The builder inspects their native dependencies and copies them into Studio's local artifacts; the exported consumer carries their exact bytes. This does not change the parent pack's pin or publish a release. `featureOverrides` applies Studio-specific boolean startup settings while retaining other authored choices.
+### Derive and verify the selected content
 
 Studio inherits the root Compat selection and explicitly enables `flashback.distant_horizons_levels` for its replacement replay-level lifecycle adapter. Source derivation and artifact checks do not establish correct LOD rendering in a particular replay; that remains an in-game check.
 
 On first preparation, the builder copies the root authoring baseline and asks empack to remove the excluded providers. This retains exact provider evidence and records the participation change through empack. Native descriptor checks precede the removal; empack's separate warning about unknown provider relationships remains visible. empack owns subsequent reconciliation and materialization; do not hand-edit its lock. Dependency-owned files in parent overrides remain empack placements rather than becoming duplicate authored inputs in Studio. The source baseline inherits the selected re:form, Lootr: Styled, Skyweave: Compatibility Patches, and Cookery: Stock-Aid inputs from the root manifest, including explicitly selected local candidates. Materialize and verify the derived lock separately; a Studio snapshot does not publish local inputs or establish an editing-session qualification.
 
 Before exporting, compare the actual mod inventory with the derived lock and parent selection. Older untracked JARs can remain in `tools/replay-studio/pack/mods/` after filename changes and enter an archive alongside their replacements. Retain recovery copies outside export inputs and remove only confirmed superseded generated files. Source derivation and a valid lock do not exclude such extra files; inspect the finished archive.
+
+## Install or update Studio
 
 The Prism export uses reference delivery and snapshot updates. Import the whole ZIP into a new Prism instance, or preserve the entire exported launcher layout before using empack's `instance install` with `--layout prism` and the embedded release's verified SHA-256. Keep **both** `.empack-tools/` and `.minecraft/.empack-consumer/` in the instance: its pre-launch command needs the consumer release and assets even after game files are installed. Copying only the game files, `instance.cfg`, and launcher helpers leaves an incomplete bootstrap. Verify the actual pre-launch command as well as `instance check`. Do not merge it over a playing instance.
 
@@ -57,3 +59,7 @@ Copy `flashback/replays/` and `flashback/editor_states/` together. The editor-st
 Flashback records absolute DH data-directory references in replay metadata. Moving a replay does not embed distant terrain or make those databases independent. Preserve the referenced world/LOD data; copied replays can still refer to DEV's existing paths. Relocating those databases and qualifying safe ownership is a separate operation. Missing paths can remove distant scenery even when nearby replay chunks are present.
 
 Photon retains the pack's unsupported-on-Apple limitation. Removing optimization mods does not establish support for a shader, moving machinery, or replay payload that was already unsupported.
+
+## Test a local candidate
+
+An explicitly selected development candidate can override a retained dependency through `selection.json`'s `dependencyOverrides`. Local candidate files must remain inside the parent project and match their declared SHA-256. The builder inspects their native dependencies and copies them into Studio's local artifacts; the exported consumer carries their exact bytes. This does not change the parent pack's pin or publish a release. `featureOverrides` applies Studio-specific boolean startup settings while retaining other authored choices.
