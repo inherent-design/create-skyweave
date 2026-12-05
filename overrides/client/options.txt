@@ -330,3 +330,16 @@ key_key.keybindatlas.open_keyboard:key.keyboard.f7
 key_key.keybindatlas.cycle_sets:key.keyboard.unknown
 key_key.keybindatlas.open_controller:key.keyboard.unknown
 key_key.keybindatlas.cycle_controller_sets:key.keyboard.unknown
+key_key.isometric-renders.area_select:key.keyboard.apostrophe
+key_key.pixelshot.high_resolution_screenshot:key.keyboard.f6:CONTROL
+key_key.pixelshot.open_menu:key.keyboard.f6:SHIFT
+key_key.pixelshot.orthographic_camera:key.keyboard.f6
+key_key.pixelshot.panoramic_screenshot:key.keyboard.unknown
+key_key.pixelshot.rotate_down:key.keyboard.down
+key_key.pixelshot.rotate_left:key.keyboard.left
+key_key.pixelshot.rotate_right:key.keyboard.right
+key_key.pixelshot.rotate_up:key.keyboard.up
+key_key.pixelshot.switch_preset:key.keyboard.unknown
+key_key.pixelshot.zoom_in:key.keyboard.page.up
+key_key.pixelshot.zoom_out:key.keyboard.page.down
+key_key.veil.editor:key.keyboard.f12:SHIFT

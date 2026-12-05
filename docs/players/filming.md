@@ -1,6 +1,6 @@
 # Filming
 
-Flashback records gameplay for later playback, camera editing and video export. Flashback NeoForge Fixed supplies the Connector, Create and Sable replay adaptations. CMDCam provides camera control during live gameplay. All four additions, including CMDCam's CreativeCore dependency, install on clients only; a dedicated server does not need them.
+Flashback records gameplay for later playback, camera editing and video export. Flashback NeoForge Fixed supplies the Connector, Create and Sable replay adaptations. CMDCam provides camera control during live gameplay. Pixelshot adds high-resolution screenshots and an orthographic camera. Isometric Renders exports images of selected world areas, blocks, items, and entities through the existing Connector bridge. These capture tools install on clients only; a dedicated server does not need them.
 
 ## Record and export a take
 
@@ -20,6 +20,26 @@ Rendering a replay can take longer than the footage's running time. Record short
 For a separate editing installation, use [Replay Studio](../../tools/replay-studio/README.md). It keeps the pack's content and shaders while excluding optional optimization mods that can suppress or change export rendering. Copy replay ZIPs together with their editor states to preserve camera work. Existing world loading is expected from the retained content but has not been natively qualified in this snapshot; use world copies.
 
 Disable Dynamic FPS before exporting in the ordinary playable pack, particularly when leaving Minecraft in the background. Its installed NeoForge build can skip export draws after Flashback clears the capture target, producing black encoded frames. Replay Studio excludes it. **Dummy Render Frames** renders extra frames before every saved frame: eight means nine scene renders per saved frame, rather than eight warm-up frames only at cuts. Start at zero and test a short range before raising it for temporal shader effects. AAC avoids the installed audio writer's incompatible Opus sample format.
+
+## Screenshots and object renders
+
+Pixelshot and Isometric Renders are available in both the ordinary pack and Replay Studio. Vanilla F2 screenshots remain unchanged. Fresh-install defaults are:
+
+| Action | Control |
+| --- | --- |
+| Pixelshot orthographic camera | F6 |
+| Pixelshot camera configuration | Shift+F6 |
+| Pixelshot high-resolution screenshot | Mod+F6 |
+| Isometric area selection | Apostrophe (`'`) |
+| Pixelshot panorama / preset cycling | Unassigned; bind deliberately in Controls |
+
+**Mod** is Command on macOS and Control on Windows/Linux. Veil’s developer editor uses Shift+F12, leaving F6 for capture. These new defaults preserve Keyboard Atlas F7, Iris reload F8, Punchy settings F9, CMDCam playback F10, and the creative-toolbar C binding. All other existing controls and modifier suffixes are preserved. Existing installations receive only missing new mappings during the selected update; subsequent rebinds remain player-owned.
+
+Pixelshot starts with 3840 × 2160 screenshots, tiled rendering off, and 1024-pixel panorama tiles. Its generated `config/pixelshot-client.toml` is a seed, so later camera/export preferences stay local. While its orthographic camera is active, arrow keys rotate it, Page Up zooms in, and Page Down zooms out. The zoom remap avoids Jade’s bracket/backslash actions. Keep one camera controller active at a time; leave Pixelshot's camera before returning to Moves, CMDCam, or replay camera work. Higher image sizes and tiled rendering can consume substantial memory or stall rendering; start with a modest image before increasing them.
+
+For Isometric Renders, select the area's two corners with the selection key, then use `/isorender area`; sneaking while selecting clears the selection. Use `/isorender` completion for block, item, entity, player, and tooltip modes. Its render screen owns scale, angle, output, and animation settings. **Open Folder** finds the output; the default location is the game's `renders/` directory. Ordinary image export needs no encoder. Animated conversion invokes `ffmpeg` from the game's process environment; an AnalogLib-managed executable is not automatically on that path.
+
+Isometric Renders emits no global configuration file during title startup; do not create a guessed configuration file or distribute exported images/history. The selected Fabric build's catalog lists Minecraft 1.21, while its loader metadata admits 1.21.1. [Dependency selection](../development/patches.md#direct-source-exceptions) records the exact bridge input. Both mods loaded and their controls were collected in an isolated full-pack title client. That does not qualify rendered output with every shader, moving construct, or replay; start such comparisons with shaders off.
 
 ## Live camera paths
 

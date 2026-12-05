@@ -26,7 +26,13 @@ Studio inherits the root Compat selection and explicitly enables `flashback.dist
 
 On first preparation, the builder copies the root authoring baseline and asks empack to remove the excluded providers. This retains exact provider evidence and records the participation change through empack. Native descriptor checks precede the removal; empack's separate warning about unknown provider relationships remains visible. empack owns subsequent reconciliation and materialization; do not hand-edit its lock. Dependency-owned files in parent overrides remain empack placements rather than becoming duplicate authored inputs in Studio. The source baseline inherits the selected re:form, Lootr: Styled, Skyweave: Compatibility Patches, and Cookery: Stock-Aid inputs from the root manifest, including explicitly selected local candidates. Materialize and verify the derived lock separately; a Studio snapshot does not publish local inputs or establish an editing-session qualification.
 
+Before exporting, compare the actual mod inventory with the derived lock and parent selection. Older untracked JARs can remain in `tools/replay-studio/pack/mods/` after filename changes and enter an archive alongside their replacements. Retain recovery copies outside export inputs and remove only confirmed superseded generated files. Source derivation and a valid lock do not exclude such extra files; inspect the finished archive.
+
 The Prism export uses reference delivery and snapshot updates. Import the whole ZIP into a new Prism instance, or preserve the entire exported launcher layout before using empack's `instance install` with `--layout prism` and the embedded release's verified SHA-256. Keep **both** `.empack-tools/` and `.minecraft/.empack-consumer/` in the instance: its pre-launch command needs the consumer release and assets even after game files are installed. Copying only the game files, `instance.cfg`, and launcher helpers leaves an incomplete bootstrap. Verify the actual pre-launch command as well as `instance check`. Do not merge it over a playing instance.
+
+## Still-image capture
+
+Studio inherits Pixelshot and Isometric Renders from the parent selection, including their client-only placement, native preferences, and new-only shortcut seeds. See [screenshots and object renders](../../docs/players/filming.md#screenshots-and-object-renders). Pixelshot uses its native NeoForge build; Isometric Renders uses the reviewed Fabric/Connector route and the parent owo-lib. Do not install a second Fabric API or ship the disposable input collector. Startup/binding checks do not establish shader, replay, or moving-construct render correctness.
 
 ## Rendering choices
 

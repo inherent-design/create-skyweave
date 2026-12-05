@@ -2,6 +2,13 @@
   "schema": 2,
   "records": [
     {
+      "paths": ["overrides/client/config/pixelshot-client.toml"],
+      "review": "reviewed",
+      "reason": "Seed the exact native-generated Pixelshot client preferences: 3840x2160 high-resolution images, tiled rendering off, 1024-pixel panorama tiles and the native orthographic zoom/rotation defaults. These are local camera/export preferences; players may adjust them, and the native writer owns later saves. Capture shortcuts live in the existing options.txt seed, with existing bindings and modifier metadata preserved. Isometric Renders exposes per-render controls and emits no global configuration file during title startup; do not invent one or distribute generated renders/history.",
+      "reference": "docs/players/filming.md",
+      "family": "client-preferences"
+    },
+    {
       "paths": ["overrides/client/config/punchy/triggerable-keybindings.json"],
       "review": "reviewed",
       "reason": "Seed native-owned Punchy trigger preferences with both legacy sword shortcuts unassigned. Its deferred resource registration restores this file after options loading and writes changed player bindings; options.txt alone does not preserve an initial unassignment. Keep both seed owners aligned on a fresh install without overwriting existing player choices. Source-bound input auditing includes the native store.",
@@ -21,7 +28,7 @@
     {
       "paths": ["overrides/client/options.txt"],
       "review": "reviewed",
-      "reason": "Select Fresh base, Details, Objects, Quivers and Bray\u2019s FA zombie variants in that increasing-priority order. Add Motschen’s Better Leaves 9.6, dedicated Fresh Vines, the native-format Punchy potion backport and Artifacts 3D; retain the existing Refined/Luminous/Fluid & Foolish/backpack selections. Keep Visual Patches last for maintained model, bucket, chain and animation bindings. Seed existing distances and the complete post-fix input map: preserve core play, separate Left Alt building from Right Alt Create tools, supply camera/path/marker and non-keypad Jade controls, and move Ping/Wayfinder to G/F12. Avoid macOS app hide/window-cycle/settings shortcuts and native modified-F11 interception; retain contextual editor shortcuts. Explicitly seed audited native mappings; use the qualified optional input repairs for the U/Mod+U/Shift+U camera group and explicit platform-modifier undo/redo. Existing players retain their preferences.",
+      "reason": "Select Fresh base, Details, Objects, Quivers and Bray\u2019s FA zombie variants in that increasing-priority order. Add Motschen\u2019s Better Leaves 9.6, dedicated Fresh Vines, the native-format Punchy potion backport and Artifacts 3D; retain the existing Refined/Luminous/Fluid & Foolish/backpack selections. Keep Visual Patches last for maintained model, bucket, chain and animation bindings. Seed existing distances and the complete post-fix input map: preserve core play, separate Left Alt building from Right Alt Create tools, supply camera/path/marker and non-keypad Jade controls, and move Ping/Wayfinder to G/F12. Avoid macOS app hide/window-cycle/settings shortcuts and native modified-F11 interception; retain contextual editor shortcuts. Explicitly seed audited native mappings; use the qualified optional input repairs for the U/Mod+U/Shift+U camera group and explicit platform-modifier undo/redo. Existing players retain their preferences. Add the owner-selected F6/Shift+F6/Mod+F6 Pixelshot camera/menu/capture bank and apostrophe Isometric selection; move only Veil\u2019s developer editor to Shift+F12. Keep all original binding metadata and unrelated assignments. Pixelshot zoom uses Page Up/Page Down to avoid Jade; panorama and preset cycling remain unassigned.",
       "reference": "docs/development/input-remap.md"
     },
     {

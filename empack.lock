@@ -127,6 +127,7 @@ coverage:
   invmovecompats: complete
   iris: unknown
   irissearch: unknown
+  isometric-renders: unknown
   jade: complete
   jade-addons-forge: complete
   jade-sable-compat: complete
@@ -177,6 +178,7 @@ coverage:
   photon-shader: complete
   pick-up-notifier: complete
   ping-wheel: complete
+  pixelshot: complete
   playeranimator: complete
   polymorph: complete
   ponder: unknown
@@ -6850,6 +6852,43 @@ dependencies:
     selection: null
     source-selector: null
     title: Iris & Oculus Search
+  isometric-renders:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/M0aimenU/versions/KimpqFwb/isometric-renders-0.4.7%2B1.21.jar
+        kind: url
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: 2870531bdf5eb39e5b2afc7c93647c9d6780209e
+          sha512: >-
+            86d5053f139181bc5e1d02d06e410f209069b4d6333c2c38b0b835055b20874f621670f43133b4a294f5b88a3bd44195d2984d50c65486894deeefe23c4e1c93
+        size: null
+      placements:
+      - destination: mods/isometric-renders-0.4.7+1.21.jar
+        environment:
+          client: required
+          server: unsupported
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: 2870531bdf5eb39e5b2afc7c93647c9d6780209e
+          sha512: >-
+            86d5053f139181bc5e1d02d06e410f209069b4d6333c2c38b0b835055b20874f621670f43133b4a294f5b88a3bd44195d2984d50c65486894deeefe23c4e1c93
+        location: null
+        source: url-file
+      slot: primary
+    identity:
+      key: isometric-renders
+      kind: url
+    incompatibilities: []
+    selection: null
+    source-selector: null
+    title: isometric-renders
   jade:
     content: mod
     files:
@@ -9499,6 +9538,61 @@ dependencies:
       provider: modrinth
       selector: ping-wheel
     title: Ping Wheel
+  pixelshot:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/MUoQGQVU/versions/RGOFwLyB/Pixelshot-v21.1.2-1.21.1-NeoForge.jar
+        kind: provider
+        pin:
+          project:
+            project: MUoQGQVU
+            provider: modrinth
+          selection:
+            id: RGOFwLyB
+            provider: modrinth
+        slot: Pixelshot-v21.1.2-1.21.1-NeoForge.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: bed949e71306ff965559ef710507e56cae7635cd
+          sha512: >-
+            4aa5074a2b683001a3775642e76b084eddf16e50900953e2fc7c66e2a71f9f025f9a96ccbb4116af2824a855e3b9a4c8e19d76e4ccb9967a668b3a558a153abd
+        size: 80789
+      placements:
+      - destination: mods/Pixelshot-v21.1.2-1.21.1-NeoForge.jar
+        environment:
+          client: required
+          server: unsupported
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: bed949e71306ff965559ef710507e56cae7635cd
+          sha512: >-
+            4aa5074a2b683001a3775642e76b084eddf16e50900953e2fc7c66e2a71f9f025f9a96ccbb4116af2824a855e3b9a4c8e19d76e4ccb9967a668b3a558a153abd
+        location: MUoQGQVU
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: MUoQGQVU
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: MUoQGQVU
+        provider: modrinth
+      selection:
+        id: RGOFwLyB
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: pixelshot
+    title: Pixelshot
   playeranimator:
     content: mod
     files:
@@ -13021,7 +13115,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 9a79a627f36b427f27b0d6ee83f9a2655b36c9434e62e43074b920d2a6a3b090
+intent-revision: 896620c0832c1d8b888594700385a717c2bbb123068b52f80b61c11ea2935840
 java-policy:
   historical-minimum: 21
   id: empack-java-1
@@ -13162,6 +13256,8 @@ required-edges:
   mt-ct-d:
   - fusion-connected-textures
   pick-up-notifier:
+  - puzzles-lib
+  pixelshot:
   - puzzles-lib
   power-grid:
   - architectury-api

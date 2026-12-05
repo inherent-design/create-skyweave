@@ -711,6 +711,7 @@ policies:
   config/variantsandventures.json: managed
   config/pickupnotifier-client.toml: seed
   config/hmioutline.json: seed
+  config/pixelshot-client.toml: seed
   config/ftbquests/quests/.skyweave-generated.json: managed
   config/ftbquests/quests/chapter_groups.snbt: managed
   config/ftbquests/quests/chapters/control.snbt: managed

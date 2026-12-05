@@ -46,6 +46,8 @@ Filming/editing controls are first-class, not removed to make a conflict count g
 | Action | Authored control |
 | --- | --- |
 | HUD / screenshot / perspective | Native F1 / F2 / F5. |
+| Pixelshot camera / menu / high-resolution image | F6 / Shift+F6 / Mod+F6. Native IN_GAME context; arrows rotate and Page Up/Page Down zoom only in its orthographic mode. Veil’s developer editor moves to Shift+F12. |
+| Isometric area selection | Apostrophe; crouch+selection clears; `/isorender` remains the command route. |
 | Moves orbit / custom camera / editor | U / Mod+U / Shift+U. |
 | CMDCam roll left / right / reset | Mod+Left / Mod+Right / Mod+Down. |
 | CMDCam zoom in / out / reset | Mod+= / Mod+− / Mod+Up. |

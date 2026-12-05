@@ -25,6 +25,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Azimuth API | 1.4.10 | [Exact version](https://modrinth.com/mod/azimuth-api/version/dxtZVosY) |
 | Better Climbing | 4-neoforge | [Exact version](https://modrinth.com/mod/better-climbing/version/RJgDIKSn) |
 | Better Combat | 2.4.0+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/better-combat/version/VhIOvcXP) |
+| Isometric Renders | 0.4.7+1.21 | [Publisher download](https://cdn.modrinth.com/data/M0aimenU/versions/KimpqFwb/isometric-renders-0.4.7%2B1.21.jar) |
 | Motschen’s Better Leaves (client only) | 9.6 | [Exact version](https://modrinth.com/resourcepack/better-leaves/version/w4ReEpuG) |
 | Better Third Person | 1.9.0 | [Exact version](https://modrinth.com/mod/better-third-person/version/aG5y4JUQ) |
 | Better Villages | 3.3.1 | [Exact version](https://modrinth.com/mod/better-village/version/1IEc4yoG) |
@@ -70,6 +71,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Library Ferret | 4.0.0 | [Exact version](https://modrinth.com/mod/library-ferret/version/AKcIMUil) |
 | Lithostitched | 1.8.1-neoforge-21.1 | [Exact version](https://modrinth.com/mod/lithostitched/version/cZu4cHY3) |
 | Mouse Tweaks | 2.26.1 | [Exact version](https://modrinth.com/mod/mouse-tweaks/version/9I21YYxf) |
+| Pixelshot | 21.1.2 | [Exact version](https://modrinth.com/mod/pixelshot/version/RGOFwLyB) |
 | Refined Tools | 3.0 | [Exact version](https://modrinth.com/resourcepack/refined-tools/version/ndAFoNmO) |
 | Refined Torches | 2.1 | [Exact version](https://modrinth.com/resourcepack/refined-torches/version/e7EW6ibn) |
 | Refined Buckets | 3.0 | [Exact version](https://modrinth.com/resourcepack/refined-buckets/version/3xfWCDi5) |

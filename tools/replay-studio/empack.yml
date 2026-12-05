@@ -531,6 +531,16 @@ dependencies:
       sha1: 9db118b12f4bf1a20221d054b8ed57bd1603993b
       sha512: 787f177ede95dfa71b88abee82f03a0181023e3fb5de1e9ed31a21197b78db0e00b902e16d58a3bcca84851c8b2e34915928860e0610f13514c7a5477c8ae977
     type: mod
+  isometric-renders:
+    source:
+      kind: url
+      downloads:
+      - https://cdn.modrinth.com/data/M0aimenU/versions/KimpqFwb/isometric-renders-0.4.7%2B1.21.jar
+    digests:
+      sha1: 2870531bdf5eb39e5b2afc7c93647c9d6780209e
+      sha512: 86d5053f139181bc5e1d02d06e410f209069b4d6333c2c38b0b835055b20874f621670f43133b4a294f5b88a3bd44195d2984d50c65486894deeefe23c4e1c93
+    type: mod
+    side: client
   jade:
     source: modrinth:nvQzSEkH
   jade-addons-forge:
@@ -709,6 +719,10 @@ dependencies:
     environment:
       client: required
       server: required
+  pixelshot:
+    source: modrinth:pixelshot
+    type: mod
+    side: client
   playeranimator:
     source: modrinth:gedNE4y2
   polymorph:

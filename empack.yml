@@ -1002,6 +1002,21 @@ dependencies:
     releases: any
     type: mod
     side: both
+  pixelshot:
+    source: modrinth:pixelshot
+    type: mod
+    side: client
+
+  isometric-renders:
+    source:
+      kind: url
+      downloads:
+        - https://cdn.modrinth.com/data/M0aimenU/versions/KimpqFwb/isometric-renders-0.4.7%2B1.21.jar
+    digests:
+      sha1: 2870531bdf5eb39e5b2afc7c93647c9d6780209e
+      sha512: 86d5053f139181bc5e1d02d06e410f209069b4d6333c2c38b0b835055b20874f621670f43133b4a294f5b88a3bd44195d2984d50c65486894deeefe23c4e1c93
+    type: mod
+    side: client
 
 build:
   default:

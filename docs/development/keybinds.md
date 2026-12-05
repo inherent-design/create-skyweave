@@ -6,7 +6,7 @@ The [registered inventory](keybind-inventory.md) lists every mapping in the revi
 
 ## Evidence and limits
 
-The retained registration snapshot predates the selected dependency manifests. Its source-hash check reports that changed basis; it is historical input evidence until a fresh native capture is reviewed. Authored controls remain in their owning options and mod configs. A dependency or settings-library update does not establish a new complete registration or interaction audit.
+The registration snapshot is refreshed from the selected packaged client after resource reload, including Pixelshot and Isometric Renders. It records loaded bindings, native defaults, modifiers, contexts, and custom IPN/EMI definitions. This is registration and persistence evidence, not a physical input-dispatch or gameplay audit. Authored controls remain in their owning options and mod configs.
 
 The audit captures the exact packaged modpack after resource reload in a disposable native client on Minecraft 1.21.1 / NeoForge 21.1.265, using the pinned ModDev bootstrap with project classes/resources excluded. It reads registered mappings and loaded custom configuration; it does not open a world or exercise competing action handlers. Source/bytecode inspection establishes additional eligibility and modifier conditions below. Treat an observed shared key, a source-confirmed competing consumer, and a reproduced unwanted action as different findings.
 
@@ -16,7 +16,7 @@ The independent IPN text-input protection work owns reproduction and its optiona
 
 ## Interaction index
 
-The retained registration capture predates Parachutist and still lists Reliable Gliders. Keep it as historical evidence, not the current provider inventory or proof of the new equipment's interactions. The authored canopy/Accessories defaults below follow the selected equipment policy; existing player seeds require their own conflict check.
+The current capture includes the selected Parachutist provider. Original Reliable Gliders findings remain in the dated input-review record; they are not current provider inventory. Existing player seeds still require their own conflict check.
 
 Offgrid adds no keybinding; placement follows native Use and hit geometry. Chalk also adds no registered global mapping: ordinary Use draws, Sneak+Use opens symbol selection, and its box has an item-local selection screen. These two additions do not resolve CNM's separate Left Alt collision; CNM is not selected. Native drawing and save/reopen checks do not qualify every competing Use owner or focused screen.
 
@@ -37,6 +37,9 @@ The table records cross-mod context and known constraints. Exact IDs, alternativ
 | Punchy inspection | I; legacy resource shortcuts explicitly unassigned | Retain general inspection and deliberate opt-in bindings. Unique clip access/persistence remains a review point. |
 | Moves camera | U orbit, Mod+U custom camera, Shift+U editor | Qualified optional Compat admission preserves native contexts and modified/plain priority. Give one camera ownership per shot; camera-controller handoff remains separate. |
 | Moves emotes | J menu; four direct emotes unassigned | Menu access remains. Inspect resource registration, reset/reload and custom-store persistence; no new modifier bank before repair. |
+| Veil developer editor | Shift+F12 | Moved from native F6 to keep the rendering workbench available while freeing the Pixelshot bank. The library/effects remain enabled; mapping ID, category, and native context remain unchanged. |
+| Pixelshot capture | F6 camera, Shift+F6 settings, Mod+F6 high-resolution capture | Native IN_GAME mappings; arrow rotation and Page Up/Page Down zoom additionally require its active orthographic mode. Panoramas/preset cycling remain unassigned. Only new IDs are seeded; existing bindings/modifier metadata remain intact. |
+| Isometric Renders | Apostrophe area selection; `/isorender` client commands | The bridged Fabric mapping registers as UNIVERSAL; that label alone does not qualify text focus or every event path. Selection uses the native player/crouch and area state. No server mod is added. |
 | Punchy settings | F9 | Settings/menu action. Editing or binding capture owns its own keys. |
 | Accessories and backpack | Y and B | Open their respective inventory screens. `Open Backpack` in authored options is an absent legacy ID, not a second registered B action. |
 | Backpack tool cycle | = | Native equipped/tool-slot state and queued click consumer. Mod+= belongs to CMDCam; qualify native precedence and screen transitions. |
