@@ -6,6 +6,8 @@ The [registered inventory](keybind-inventory.md) lists every mapping in the revi
 
 ## Evidence and limits
 
+The stored snapshot records the 0.28.0 preparation cohort: public Compat 0.49.0, re:form 0.6.1, and DH 3.4.0. A disposable packaged client reached the title screen, captured registrations after resource reload, and exited normally. This verifies loaded versions and registered inputs, not physical shortcut dispatch or gameplay.
+
 The registration snapshot is refreshed from the selected packaged client after resource reload, including Pixelshot and Isometric Renders. It records loaded bindings, native defaults, modifiers, contexts, and custom IPN/EMI definitions. This is registration and persistence evidence, not a physical input-dispatch or gameplay audit. Authored controls remain in their owning options and mod configs.
 
 The audit captures the exact packaged modpack after resource reload in a disposable native client on Minecraft 1.21.1 / NeoForge 21.1.265, using the pinned ModDev bootstrap with project classes/resources excluded. It reads registered mappings and loaded custom configuration; it does not open a world or exercise competing action handlers. Source/bytecode inspection establishes additional eligibility and modifier conditions below. Treat an observed shared key, a source-confirmed competing consumer, and a reproduced unwanted action as different findings.
@@ -37,7 +39,7 @@ The table records cross-mod context and known constraints. Exact IDs, alternativ
 | Punchy inspection | I; legacy resource shortcuts explicitly unassigned | Retain general inspection and deliberate opt-in bindings. Unique clip access/persistence remains a review point. |
 | Moves camera | U orbit, Mod+U custom camera, Shift+U editor | Qualified optional Compat admission preserves native contexts and modified/plain priority. Give one camera ownership per shot; camera-controller handoff remains separate. |
 | Moves emotes | J menu; four direct emotes unassigned | Menu access remains. Inspect resource registration, reset/reload and custom-store persistence; no new modifier bank before repair. |
-| Veil developer editor | Shift+F12 | Moved from native F6 to keep the rendering workbench available while freeing the Pixelshot bank. The library/effects remain enabled; mapping ID, category, and native context remain unchanged. |
+| Veil developer editor | Shift+F12 | Moved from native F6 to free the Pixelshot bank; bare F12 stays with Wayfinder. Compat’s default-on `veil.keybinding_modifiers` adapter enforces the assigned modifier and native binding priority for keyboard/mouse. The editor remains Veil-owned, and its mapping ID/category/context are unchanged. |
 | Pixelshot capture | F6 camera, Shift+F6 settings, Mod+F6 high-resolution capture | Native IN_GAME mappings; arrow rotation and Page Up/Page Down zoom additionally require its active orthographic mode. Panoramas/preset cycling remain unassigned. Only new IDs are seeded; existing bindings/modifier metadata remain intact. |
 | Isometric Renders | Apostrophe area selection; `/isorender` client commands | The bridged Fabric mapping registers as UNIVERSAL; that label alone does not qualify text focus or every event path. Selection uses the native player/crouch and area state. No server mod is added. |
 | Punchy settings | F9 | Settings/menu action. Editing or binding capture owns its own keys. |

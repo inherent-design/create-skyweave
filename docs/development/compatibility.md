@@ -25,7 +25,7 @@ The [world-runtime adoption contract](world-runtime.md) coordinates future indiv
 
 Skyweave's marked island preset disables Sky Archipelago's native rivers and lakes. Dynamic Waters 13.1.0 supplies terrain-following mountain watersheds and basin lakes through Compat's supported-column bridge. Its lowland mode remains `VANILLA`; `NONE` also rewrites density inputs. Mountain tunnels are disabled. Native Lagoon/Broken Reef habitats remain independent. Coastal Lagoon treatment is enabled; the perimeter variant is disabled in current defaults. Generation settings belong to the saved world identity; these changes require a fresh world rather than modifying old chunks in place.
 
-Temperature-sensitive island consumers use reference Y64 while block positions, light and collision remain real. Cloud height maps to Y469.3333. Native void height darkening is disabled only in marked worlds; the supported shader recipes use scoped exposure signals for their corresponding cave/void heuristics. Other shaders retain their own behavior. Settings and limitations belong to Compat's [configuration](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/configuration.md) and [verification](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/verification.md).
+Temperature-sensitive island consumers use reference Y64 while block positions, light and collision remain real. Cloud height maps to Y469.3333. Native void height darkening is disabled only in marked worlds; the supported shader recipes use scoped exposure signals for their corresponding cave/void heuristics. Other shaders retain their own behavior. Settings and limitations belong to Compat's [configuration](https://github.com/inherent-design/skyweave-compat/blob/main/docs/configuration.md) and [verification](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/verification.md).
 
 ### World generation
 
@@ -102,7 +102,7 @@ YiGD 2.0.13 owns recoverable inventory and XP, including the Accessories-equippe
 
 `backpackDeathPlace=false` disables competing backpack placement. Retain `voidProtection=true`: it also protects loose backpack item entities, and YiGD captures the equipped item through Accessories. The backpack's native grave-mod detection avoids separate death placement; disabling item protections is unnecessary. Carry On's existing `yigd:*` exclusion keeps graves out of its pickup path.
 
-Compat's optional Sable/YiGD adapter stores construct-placement metadata in the same YiGD record. It places graves in real plots, projects tracking into world coordinates and uses bounded local fallback without duplicating contents. Temporary unloading differs from construct removal. Spawn protection and the adapter's cancellable placement event are checked; compatibility with every external claims mod is not established. See the maintained [recovery contract](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/recovery.md) and [audio boundary](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/audio.md) before upgrading their dependencies.
+Compat's optional Sable/YiGD adapter stores construct-placement metadata in the same YiGD record. It places graves in real plots, projects tracking into world coordinates and uses bounded local fallback without duplicating contents. Temporary unloading differs from construct removal. Spawn protection and the adapter's cancellable placement event are checked; compatibility with every external claims mod is not established. See the maintained [recovery contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/recovery.md) and [audio boundary](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/audio.md) before upgrading their dependencies.
 
 ### Create Radars
 
@@ -155,7 +155,7 @@ The guide remains passive, with a redstone brake capturing its current relative 
 
 Absolute Kinematics 1.0.1 adds hinges and ball joints on both sides. Its exact CurseForge CDN URL is digest-pinned because a CurseForge API key is not configured; its JAR metadata omits Create, Sable and Simulated requirements. Keep its Create, Sable, and Aeronautics/Simulated providers together; the selected Aeronautics bundle is 1.3.3. Both joints retain native mass 1.0, with no pack recipe or weight adjustment. The retained physical fixture used the earlier Simulated 1.3.2 assembly; it does not requalify the successor bundle or large articulated craft.
 
-Compat's `linear_bearing.ponder` and `linear_bearing.jade` switches add machinery tutorials and server-backed inspection. The shared Resource Patches assets supply English names for internal carriage blocks and corrects the gyro acquisition advancement's old stabilization claim. Guidance does not add another drive or progression gate. The mod's [machinery reference](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/linear-bearing.md#ponder-and-jade) owns registration, optional loading and update procedures.
+Compat's `linear_bearing.ponder` and `linear_bearing.jade` switches add machinery tutorials and server-backed inspection. The shared Resource Patches assets supply English names for internal carriage blocks and corrects the gyro acquisition advancement's old stabilization claim. Guidance does not add another drive or progression gate. The mod's [machinery reference](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/linear-bearing.md#ponder-and-jade) owns registration, optional loading and update procedures.
 
 ### Sable Beyond and Kaleidoscope
 
@@ -293,15 +293,13 @@ Lamb's exact universal JAR is URL-pinned because its catalog requires Fabric API
 
 ### Distant Sable rendering
 
-Compat 0.22.1 supplies two independent default-on client adaptations. The distance repair requires SSRD 1.8.8, Sable 2.0.6 and Iris 1.8.14-beta.1; the opaque-occlusion repair additionally requires DH 3.3.3. Both preserve their startup switches and physical-side/version checks. No authored view distance or terrain generation changes are required.
+Compat supplies independent client distance, opaque-occlusion, and terrain-coverage adaptations for the admitted SSRD/Sable renderer tuple. The selected DH family is stable 3.4.x; its projection bridge adapts SSRD 1.8.8 to the changed DH render-definition argument. Keep each adaptation’s optional dependencies, startup switch, and version checks intact. These hooks do not raise server tracking distance, activate dormant ships, or change terrain generation. [DH maintenance](patches.md#distant-horizons-lifecycle) owns the update checks.
 
 The [distant-construct controls](verification/integrations.md#distant-sable-rendering) cover their named shaders and lifecycle events. Translucent composition, distant block entities/Flywheel, other shaderpacks, and multiplayer visuals remain outside that evidence.
 
 ### DH Polygon Fix
 
-Clients include [DH Polygon Fix 1.0.2](https://github.com/mannie-exe/dh-polygon-fix/releases/tag/v1.0.2) with the original DH 3.3.3 JAR. It backports upstream !126's two-integer polygon-mode query. The earlier scalar query overwrote an adjacent canary on Apple OpenGL and Linux/Mesa and could cause delayed native JVM crashes.
-
-The patch requires exactly DH 3.3.3. Remove it when upgrading DH and verify the replacement includes the upstream fix. Keep it client-only across supported platforms; dedicated servers do not need it. SSRD interfaces are unchanged.
+DH 3.4 includes the upstream two-integer polygon-mode query. The old exact-3.3.3 DH Polygon Fix addon is removed from this selection and must not be installed beside it. Its [original crash controls](verification/integrations.md#dh-polygon-fix) remain historical evidence; Compat owns the separate supported DH lifecycle and macOS generic-rendering adaptations.
 
 ### DH luminous columns
 

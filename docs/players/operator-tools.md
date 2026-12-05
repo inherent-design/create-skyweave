@@ -14,7 +14,7 @@ The server's `config/skyweave/skyweave_compat-wayfinder.json` controls access, c
 
 Enable the client **Debug messages** preference for private operator feedback. It applies live from `config/skyweave/skyweave_compat-wayfinder-client.toml`. A server without that protocol uses command feedback. This preference changes diagnostics, not server permission or destination eligibility.
 
-The server parser rejects retired display fields `debugMessages` and `hideHotkeyPermissionMessage`. Remove them deliberately while preserving the other policy fields; display preferences belong to the client file. See [Compat configuration](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/configuration.md#wayfinder) for the current owner.
+The server parser rejects retired display fields `debugMessages` and `hideHotkeyPermissionMessage`. Remove them deliberately while preserving the other policy fields; display preferences belong to the client file. See [Compat configuration](https://github.com/inherent-design/skyweave-compat/blob/main/docs/configuration.md#wayfinder) for the current owner.
 
 ## Find islands and structures
 
@@ -38,7 +38,7 @@ The structure candidate count measures placement work, not discovered settlement
 
 A cancelled, failed, or partial zero-result search is inconclusive. Manual searches have no whole-job wall-time deadline; use Cancel when a finite search is no longer useful. Unsupported placements and omitted IDs are reported. Historical starts outside the current placement grids are not covered by the structure command.
 
-Search settings live in `game/config/skyweave/skyweave_compat-search.json` on a dedicated server. After editing, an operator can run `/skyweavecompat settings reload search`; only a valid complete policy is published. Installation settings are defaults, separate from a running server. During singleplayer play, **This world → Edit world policies** edits the integrated server’s policy with operator permission. Use native operator commands for a remote server. [Generation policy](../development/worldgen.md#structure-discoveries) explains the accepted legacy fields and operational limits; these do not change terrain identity. [Compat command details](https://github.com/mannie-exe/skyweave-compat/blob/main/README.md#structure-search) own the implementation reference.
+Search settings live in `game/config/skyweave/skyweave_compat-search.json` on a dedicated server. After editing, an operator can run `/skyweavecompat settings reload search`; only a valid complete policy is published. Installation settings are defaults, separate from a running server. During singleplayer play, **This world → Edit world policies** edits the integrated server’s policy with operator permission. Use native operator commands for a remote server. [Generation policy](../development/worldgen.md#structure-discoveries) explains the accepted legacy fields and operational limits; these do not change terrain identity. [Compat command details](https://github.com/inherent-design/skyweave-compat/blob/main/docs/configuration/operator-tools.md#structure-search) own the implementation reference.
 
 ### Respawn, disconnect, and cancellation
 

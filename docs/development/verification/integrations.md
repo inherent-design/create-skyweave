@@ -16,7 +16,7 @@ The adaptation selects exact throwable connector 0.4.3 and Simulated 1.3.3. A fr
 
 ## Recipe-viewer configuration
 
-The selected GUI 0.7.1 restores the native JEI configuration factory. A combined JEI/EMI client opens usage and recipe pages, scrolls the settings screen, returns to the same recipe owner, and transfers an ordinary crafting recipe through EMI's native handler. The original server crafting action preserves the expected input, output, and unrelated cargo. Dependency selection remains automatic; the lockfile records the exact qualified bytes. Compat's [verification record](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/verification.md) owns the native scope and limits.
+The selected GUI 0.7.1 restores the native JEI configuration factory. A combined JEI/EMI client opens usage and recipe pages, scrolls the settings screen, returns to the same recipe owner, and transfers an ordinary crafting recipe through EMI's native handler. The original server crafting action preserves the expected input, output, and unrelated cargo. Dependency selection remains automatic; the lockfile records the exact qualified bytes. Compat's [verification record](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/verification.md) owns the native scope and limits.
 
 ## Create Radars connected sublevels
 
@@ -58,7 +58,7 @@ Native lighting evidence covers moving and nested contraptions, source removal, 
 
 ## Distant Sable rendering
 
-The native fixture reproduced shader-only disappearance beyond native view distance without the repair. With both adapters, the hull renders at distance and remains hidden behind opaque DH terrain in the qualified BSL/Colorwheel and Complementary/Euphoria/Skyweave shaders. Shader switching, resize and dimension transitions were checked. Single-block and chunked construct draws retain scoped state restoration. Translucent composition, distant block entities/Flywheel, other shaderpacks and multiplayer visuals are not established by those checks. See Compat's [rendering contract](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/rendering.md#distant-constructs-with-shaders) and [verification](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/verification.md#ssrd-shader-adaptations) for exact scope, shader-fog limits and dependency-update checks. Upstream tracking: [SSRD issue 68](https://github.com/RanoldStranold/SSRD/issues/68).
+The native fixture reproduced shader-only disappearance beyond native view distance without the repair. With both adapters, the hull renders at distance and remains hidden behind opaque DH terrain in the qualified BSL/Colorwheel and Complementary/Euphoria/Skyweave shaders. Shader switching, resize and dimension transitions were checked. Single-block and chunked construct draws retain scoped state restoration. Translucent composition, distant block entities/Flywheel, other shaderpacks and multiplayer visuals are not established by those checks. See Compat's [rendering contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/rendering.md#distant-constructs-with-shaders) and [verification](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/verification.md#ssrd-shader-adaptations) for exact scope, shader-fog limits and dependency-update checks. Upstream tracking: [SSRD issue 68](https://github.com/RanoldStranold/SSRD/issues/68).
 
 ## DH Polygon Fix
 
@@ -68,7 +68,7 @@ Version 1.0.2 retains the 1.0.1 runtime implementation and adds documentation an
 
 DH 3.3.3 can transfer glow lichen's tint and emissive material to the entire segment below it when `tintWithAvoidedBlocks=true`. This creates pale, luminous stripes on distant cliffs and can replace a liquid segment's material. A physical client fixture reproduced the transfer onto stone, lava and water; source and flowing lava alone retained the correct orange color.
 
-The check used Complementary Unbound r5.9.3 with Euphoria 1.10.5, with shaders enabled and disabled. Glow lichen was also identified on the reported live cliff. That supports this explanation for the observed pale patches, but does not establish that every historical liquid-color symptom has the same cause. Modded fluids and other shaders remain untested. See Skyweave: Compatibility Patches' [DH development notes](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/lod.md) for the conversion boundary and upstream report candidate.
+The check used Complementary Unbound r5.9.3 with Euphoria 1.10.5, with shaders enabled and disabled. Glow lichen was also identified on the reported live cliff. That supports this explanation for the observed pale patches, but does not establish that every historical liquid-color symptom has the same cause. Modded fluids and other shaders remain untested. See Skyweave: Compatibility Patches' [DH development notes](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/lod.md) for the conversion boundary and upstream report candidate.
 
 ## Shader sampler controls
 
@@ -134,7 +134,7 @@ This upstream-only assessment motivated the adapter that now ships. See [the cur
 
 Inspection on 2026-10-31 of the pinned Hoofprint 1.3.0+1.21 JAR confirms that `config/hoofprint.toml` cannot extend the scroll range. `defaultScale = -1` selects half the GUI scale rounded up; `1` starts at the farthest existing zoom and `10` at the closest. Scrolling is independently hard-coded to integer map scales 1..10, equivalent to display pixels per block. `-2` is outside the declared range and has no additional zoom-out semantics.
 
-Keep the current pack default pending an adapter. The [Compat investigation](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/hoofprint.md) owns the source/bytecode evidence and proposed fractional client zoom, including initialization, dimension changes and pointer anchoring. It is not implemented or verified in game; the pack retains the existing default.
+Keep the current pack default pending an adapter. The [Compat investigation](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/hoofprint.md) owns the source/bytecode evidence and proposed fractional client zoom, including initialization, dimension changes and pointer anchoring. It is not implemented or verified in game; the pack retains the existing default.
 
 ## Pack 0.14.0 integration snapshot
 
@@ -244,7 +244,7 @@ Earlier density samples cover six anchors across seeds 42 and 8675309. Each used
 
 The qualified 0.5.0 survey separately samples three anchors on seed 42 with interiors, large veins and local water enabled. Atlas displays its artifact hash, reference-depth ore bands and ore adjacent to air or fluid. Exposure excludes chunk-edge columns and does not establish a reachable mining route. Keep these samples distinct from the server's dated saved-world survey and older density runs.
 
-Earlier creative flight checks demonstrated a glued cargo balloon, save/reopen and an outward/return crossing of roughly 1.5 km each way. Those are historical checks on the earlier terrain version, not current-grid fuel budgets or wing-borne flight evidence. Delivery endpoint checks do not establish completed deliveries. Exact versions, hashes, samples and limits belong in the mod's [verification record](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/verification.md).
+Earlier creative flight checks demonstrated a glued cargo balloon, save/reopen and an outward/return crossing of roughly 1.5 km each way. Those are historical checks on the earlier terrain version, not current-grid fuel budgets or wing-borne flight evidence. Delivery endpoint checks do not establish completed deliveries. Exact versions, hashes, samples and limits belong in the mod's [verification record](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/verification.md).
 
 The Atlas keeps saved-world surveys separate from imported isolated surveys. [World data](../web/data.md#island-generation-surveys) describes provenance and import. Remaining play checks include cave access, mining time, flight budgets, survival controls and delivery completion. No recipe changes compensate for thin terrain.
 

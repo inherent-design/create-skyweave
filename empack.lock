@@ -76,7 +76,6 @@ coverage:
   cubic-sun-moon: complete
   curios: complete
   defaultworldtype: complete
-  dh-polygon-fix: unknown
   diegesis-api: complete
   distanthorizons: complete
   distraction-free-recipes: complete
@@ -4219,43 +4218,6 @@ dependencies:
       provider: modrinth
       selector: kZvO1mDq
     title: Default World Type
-  dh-polygon-fix:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://github.com/mannie-exe/dh-polygon-fix/releases/download/v1.0.2/dh-polygon-fix-1.0.2-mc1.21.1-neoforge.jar
-        kind: url
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: e5931d2ed1990c98b40bb60555362fb1b761447d
-          sha512: >-
-            b59f30e1541b6138ffee2efe7d7f1a639118799124925b57e58dbcb67a994144435882a7e40e25eaba3dc299536c92c3dcdf01ff3476d5ab99b7985a94317e99
-        size: null
-      placements:
-      - destination: mods/dh-polygon-fix-1.0.2-mc1.21.1-neoforge.jar
-        environment:
-          client: required
-          server: unsupported
-        layer: client
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: e5931d2ed1990c98b40bb60555362fb1b761447d
-          sha512: >-
-            b59f30e1541b6138ffee2efe7d7f1a639118799124925b57e58dbcb67a994144435882a7e40e25eaba3dc299536c92c3dcdf01ff3476d5ab99b7985a94317e99
-        location: null
-        source: url-file
-      slot: content
-    identity:
-      key: dh-polygon-fix
-      kind: url
-    incompatibilities: []
-    selection: null
-    source-selector: null
-    title: dh-polygon-fix
   diegesis-api:
     content: mod
     files:
@@ -4317,25 +4279,25 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/uCdwusMi/versions/9w34y8ai/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar
+          https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar
         kind: provider
         pin:
           project:
             project: uCdwusMi
             provider: modrinth
           selection:
-            id: 9w34y8ai
+            id: NDESCE0g
             provider: modrinth
-        slot: DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar
+        slot: DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: 4357b4d19fab818780c94f0e43dad1cc931634b2
+          sha1: 2975f421a148cc2bee70db15ca97ed2bbde07126
           sha512: >-
-            d14b32d3fd143a06514d6ad388eee11e9d657c84e1a937aaf8d033b1137fb43ef8b05cff1011a994cc42f3106823c51234f8bc18d72bb05bc317a20ea83c50ed
-        size: 28289212
+            e2b075a4f5279c15bd221ec4ed146b62e1c71977af653706a6891dddd3644864779603cafda6f93be97ec9d7e274b6dcc224e5b0a9ba8774b55ad0ae58e281a6
+        size: 31246038
       placements:
-      - destination: mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar
+      - destination: mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar
         environment:
           client: required
           server: required
@@ -4343,9 +4305,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 4357b4d19fab818780c94f0e43dad1cc931634b2
+          sha1: 2975f421a148cc2bee70db15ca97ed2bbde07126
           sha512: >-
-            d14b32d3fd143a06514d6ad388eee11e9d657c84e1a937aaf8d033b1137fb43ef8b05cff1011a994cc42f3106823c51234f8bc18d72bb05bc317a20ea83c50ed
+            e2b075a4f5279c15bd221ec4ed146b62e1c71977af653706a6891dddd3644864779603cafda6f93be97ec9d7e274b6dcc224e5b0a9ba8774b55ad0ae58e281a6
         location: uCdwusMi
         source: provider-catalog
       slot: primary
@@ -4360,7 +4322,7 @@ dependencies:
         project: uCdwusMi
         provider: modrinth
       selection:
-        id: 9w34y8ai
+        id: NDESCE0g
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -10570,14 +10532,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/mannie-exe/reform/releases/download/v0.6.0/reform-0.6.0-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/reform/releases/download/v0.6.1/reform-0.6.1-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 72476b5f7c8fd68315c3b7c2acf5b5a0142f832efd37da96f026ed231fa203ad
+          sha256: 3dbfba42f03119c7c489a1d84fea6d076750c4b4e9a94e05ff7943bafd60ab0d
           sha512: >-
-            8921e64c016dfa1629de76b4422970f9645b6eb707237090660b44bc9b19df27e583d1b30e0153a7c05f1f828fc56306d4fca407fa5ef08b7407df2b363b259b
+            974917b6a3e4a3d08a155a709ae2636c19b6714c72fec92b6f3d2a0e9361fd12a711553f4edde83e1990e31eb423296afc00d20b9469809094d52e4b10db23e2
         size: null
       placements:
       - destination: mods/reform.jar
@@ -10588,9 +10550,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 72476b5f7c8fd68315c3b7c2acf5b5a0142f832efd37da96f026ed231fa203ad
+          sha256: 3dbfba42f03119c7c489a1d84fea6d076750c4b4e9a94e05ff7943bafd60ab0d
           sha512: >-
-            8921e64c016dfa1629de76b4422970f9645b6eb707237090660b44bc9b19df27e583d1b30e0153a7c05f1f828fc56306d4fca407fa5ef08b7407df2b363b259b
+            974917b6a3e4a3d08a155a709ae2636c19b6714c72fec92b6f3d2a0e9361fd12a711553f4edde83e1990e31eb423296afc00d20b9469809094d52e4b10db23e2
         location: null
         source: url-file
       slot: primary
@@ -11482,14 +11444,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.48.0/skyweave-compat-0.48.0-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/skyweave-compat/releases/download/v0.49.0/skyweave-compat-0.49.0-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 9b0215ce349ca52eec8dfe09df461ecd78061f32c3b1101df8852bc636cabb20
+          sha256: b33c2c658b071dbbdcd6379bf3031f7ba9f50c04c89bc22e695dccf325502b0c
           sha512: >-
-            2b308585119e16f13dabb08c88bb67959bcfc4a9cc14c8a28a6d6764e58767c5bdf4cd1e559533dc1a171cdf20dfca4ad9965ad8b33ede8714cb709ddb98bf13
+            8f3dfeba24d0951873849ac001043f6a9edd6fb60db1a7f46970aac1e6bf13516878123deae1f2169814dc2c15771cd581481d80459bbd130e325e05e4a941d9
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11500,9 +11462,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 9b0215ce349ca52eec8dfe09df461ecd78061f32c3b1101df8852bc636cabb20
+          sha256: b33c2c658b071dbbdcd6379bf3031f7ba9f50c04c89bc22e695dccf325502b0c
           sha512: >-
-            2b308585119e16f13dabb08c88bb67959bcfc4a9cc14c8a28a6d6764e58767c5bdf4cd1e559533dc1a171cdf20dfca4ad9965ad8b33ede8714cb709ddb98bf13
+            8f3dfeba24d0951873849ac001043f6a9edd6fb60db1a7f46970aac1e6bf13516878123deae1f2169814dc2c15771cd581481d80459bbd130e325e05e4a941d9
         location: null
         source: url-file
       slot: primary
@@ -13115,7 +13077,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 896620c0832c1d8b888594700385a717c2bbb123068b52f80b61c11ea2935840
+intent-revision: 26937531cd49a8baf6c797c829f34402b15b156c409b7483a2129950991e9f6a
 java-policy:
   historical-minimum: 21
   id: empack-java-1

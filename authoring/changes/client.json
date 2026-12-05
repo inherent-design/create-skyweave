@@ -34,7 +34,7 @@
     {
       "paths": ["overrides/common/config/DistantHorizons.toml"],
       "review": "reviewed",
-      "reason": "Bound multiplayer LOD transfers to 2048 KB/s, 64 fresh requests and 100 sync requests. Disable height-based cave culling for floating island undersides. Exclude glow lichen from LOD rendering because DH 3.3.3 transfers its tint and emissive material to columns below, including fluids; native lichen remains visible. Retain 256-chunk rendering, four workers, CHUNKS_ONLY generation and hidden progress; preserve installation-specific identities. Disable the native updater so the curated pack owns dependency updates; retain the existing health warnings and other presentation choices.",
+      "reason": "Use the native DH 3.4 schema-6 configuration with the existing pack choices: multiplayer LOD transfers at 2048 KB/s, 64 fresh requests and 100 sync requests; 256-chunk rendering, four workers, CHUNKS_ONLY generation and hidden progress. Disable height-based cave culling for island undersides and the native updater so the pack owns dependency updates. Retain the glow-lichen rendering exclusion from the DH 3.3.3 investigation pending a separate 3.4 visual check; native lichen stays visible. Include the new native block-model defaults, omit installation-specific serverId, and retain existing health warnings and presentation choices. LOD regeneration and native settings regeneration are accepted for this migration; no external converter or mandatory pregen is introduced.",
       "reference": "docs/development/compatibility.md#dh-multiplayer-cache-filling",
       "family": "host-settings"
     },

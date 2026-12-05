@@ -45,7 +45,7 @@ Run `empack sync --materialize` after changing file policies. Build and instance
 
 ## Glass support resources
 
-The Macaw mosaic profile in `resource-patches/assets/skyweave_compat/transparency/` replaces Compat's same-ID default through normal resource priority. Maintain actual registered blocks/panes, not every translucent or similarly named window. Other topology or provider changes require native geometry/CT/reload qualification. Rebuild Resource Patches, verify the winning profile and check the affected shader combinations; the builder's file equality alone does not qualify rendering. Runtime adapters, schema limits and fallback behavior belong to [Compat's glass contract](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/rendering.md#glass-backfaces).
+The Macaw mosaic profile in `resource-patches/assets/skyweave_compat/transparency/` replaces Compat's same-ID default through normal resource priority. Maintain actual registered blocks/panes, not every translucent or similarly named window. Other topology or provider changes require native geometry/CT/reload qualification. Rebuild Resource Patches, verify the winning profile and check the affected shader combinations; the builder's file equality alone does not qualify rendering. Runtime adapters, schema limits and fallback behavior belong to [Compat's glass contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/rendering.md#glass-backfaces).
 
 ## Configuration register
 

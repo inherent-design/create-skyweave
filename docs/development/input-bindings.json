@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "recordedAt": "2026-12-05T11:34:03.665928+00:00",
+  "recordedAt": "2026-12-05T14:24:09.415908+00:00",
   "scope": "Actual Options.keyMappings registration and effective keys on TitleScreen in a marked owned client; no world or input-dispatch qualification",
   "sources": {
-    "empack.yml": "d33dfec20538faf54ad7e78ce24fa3e7f60e255f7f93309ca4f680ee5b27e014",
-    "empack.lock": "dae193ef7ad9045c0da0b6f50991e0d6109a3efe96bfb0a447072e1ac6338a47",
-    "empack.bindings.yml": "1f78015dcaec12d7474189f47025bfeb4ce239e4ebab0f071190a9c325e01c29",
+    "empack.yml": "b14f7b04ad7637946f4cdce5a44d796e63064f823339704beb8b6a5342522e43",
+    "empack.lock": "2c9aea481146be8390851a2ce673e85438420ee1865e2c6a9354e4a6f4730fb2",
+    "empack.bindings.yml": "ff5e38d74ef17f51987393b7cb3ea3816f05c2e82ec378b1d2dd33ba2a48925d",
     "overrides/client/options.txt": "22edb2d93555ec52f122c92589cd4021447b5c6f26ee016ebdd1ce2ac6646e41",
     "authoring/visual-patches.json": "247d4194dd42db97102ffac8e28fb288b950537d1081386142e4c27dca42ad30",
     "authoring/resource-selections.json": "c44c12f0301ea3882735864f80e766109d8feb1b6e66a4f773e1d148b61f11ee",
@@ -27,7 +27,7 @@
     "Create-Accessories-Compat.jar": "fef9d4a14e2c7cdaf4f7f49ba223ff4c3fbd1b9eb8333e967df5fde072b3be3d",
     "DefaultWorldType-1.21-5.0.4.jar": "3cc1c09a78368025c435cf7c5c69cd2ceb2ef0c26355ad32d80939e7aad2d559",
     "Design-n-Decor-1.21.1-2.2b.jar": "af0264e8ba44b77744d9a6173b79fcc39758c5b975fbb377d4000e85bfcd2c8f",
-    "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar": "864e70def5b0d54d619b940b66bb2784e91d3f3fc253064fdc1b3fc5786cbfab",
+    "DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar": "f7fb18da888cd0cdb7130f7e654a6544ef35f788ccf2279f2cbc280d82596730",
     "EasyAnvils-v21.1.0-1.21.1-NeoForge.jar": "dcd0e562710a639b4fdd60a7500dc9404c6fbd1007215a088248ce1c57ccc6dc",
     "EasyMagic-v21.1.4-1.21.1-NeoForge.jar": "e641a83dcd0dd1a66c545069a706349df94f5b64dc5a252944596439009a699f",
     "EuphoriaPatcher-1.11.2-r5.10-neoforge.jar": "59a543081b180d4d5da54a30bdeb9aea39ff9394ff6a93918104f73aeecd9cab",
@@ -116,7 +116,6 @@
     "creativecore.jar": "51f7bacd997e7821bf927a96939c901dd3b8f6d5310fda672dc01140a6192da9",
     "cristellib-neoforge-1.21.1-3.1.7.jar": "11e05dbc97bd3fe1790bd6361747240e314c1dbf40b590ea20cc691dc8396c38",
     "curios.jar": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
-    "dh-polygon-fix-1.0.2-mc1.21.1-neoforge.jar": "9348109cc71428f2ad6016abc74a57ec0646a48a2cc1cebafcc3522decb665f1",
     "diegesis-neoforge-1.21.1-1.0.0-beta.21.jar": "495a6a2b10e75dbd880d97997aa247e7914b7c41b3772e49899616cb8d088d22",
     "distraction-free-recipes.jar": "006bd026ce6a89df1a111868c6cae57ff02ae2ed8362abb99f8d371413571f40",
     "dynamic-fps.jar": "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e",
@@ -198,7 +197,7 @@
     "rechiseled-1.2.6-neoforge-mc1.21.jar": "cd638bb122d7e1afce4f38b1c7da3af99be7b9f523869cfbc15e5347db5f8d9a",
     "rechiseledcreate-1.1.1-neoforge-mc1.21.jar": "ba89cd5d1221621ed226cc7f1c26dc84a660cc4f6d122753052429f96d71248d",
     "reddensstonelantern-1.0.4-neoforge-1.21.1.jar": "401bc898c2d11de178a8cdd1225874940e5a3a3baa9a2cc1137f817b6a8ed53e",
-    "reform.jar": "72476b5f7c8fd68315c3b7c2acf5b5a0142f832efd37da96f026ed231fa203ad",
+    "reform.jar": "3dbfba42f03119c7c489a1d84fea6d076750c4b4e9a94e05ff7943bafd60ab0d",
     "remi-neoforge-1.21.1-4.9.0.jar": "6dd1c7a56dc71a8abedbf2d3277ee8976ac00c1fe4015c947b81c31bd44b4f4f",
     "resourcefullib-neoforge-1.21-3.0.12.jar": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261",
     "respackopts-4.14.0+1.21.1.forge.4.jar": "e5c505097ddac82abf351808473f8fb4c8eb24f3a7cf1e6333644f708b4dbc65",
@@ -214,8 +213,8 @@
     "simple_snowy_fix-1.21.1-1.21.11-2.2.1-neoforge.jar": "2d43c17f4cf3d6fa4db4ac26a29af169b5225b22110e75df2ad4fe28c60f42ad",
     "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar": "0b6594418245efbe4ae2cf7fde133878d56a4c41eff06e231ba7e1a233e0b615",
     "sky_archipelago-1.4.jar": "4aa55186f8c49c4143cc0d9fd8e11acad103edaf0cc8dcee7845ac10c80ccc20",
-    "skyweave-compat.jar": "9b0215ce349ca52eec8dfe09df461ecd78061f32c3b1101df8852bc636cabb20",
-    "skyweave-resource-patches-0.1.0.jar": "eabb10d6b0498fba44ed224c8439534f4a69044e4739d78b71f02ea8ee421a9e",
+    "skyweave-compat.jar": "b33c2c658b071dbbdcd6379bf3031f7ba9f50c04c89bc22e695dccf325502b0c",
+    "skyweave-resource-patches-0.1.0.jar": "34d388a384698856512daf858243eb981a5721c27527cee4fdd6dd13b798bab5",
     "snowundertrees-1.21.1-1.7.jar": "744eb08f8438272f1792f2793795165b9d0ac1002e68d02610b0b521a7f65eb6",
     "sodium-extra.jar": "916314686fd79cfe5af3937e0ac1c54df5e7fe1088695aef45919c4f26bd7699",
     "sodium-neoforge-0.8.13+mc1.21.1.jar": "55c311153a0a5e4053c1ad5e8b108603a1aa2e7f32b20ddc04b82b9e780bda79",
@@ -238,7 +237,7 @@
   "collector": {
     "modId": "keybind_audit",
     "version": "1",
-    "sha256": "26330503d0d2db0bb987572f3aa39ece34905e3b120f590ddce90a7abc8c3796"
+    "sha256": "3b39d8de4c0b2d3d6b4aed23bd6825c0bd11d35fdedae14520810336ded43c2a"
   },
   "mods": {
     "c2me_fixes_worldgen_threading_issues": "0.4.0-alpha.0.124+1.21.1",
@@ -392,7 +391,6 @@
     "betteroceanmonuments": "1.21.1-NeoForge-4.1.2",
     "c2me_opts_natives_math": "0.4.0-alpha.0.124+1.21.1",
     "aerocables": "0.4.0",
-    "dh_polygon_fix": "1.0.2",
     "analoglib": "0.1.1",
     "kaleidoscope_tavern": "1.2.0-neoforge+mc1.21.1",
     "ritchiesprojectilelib": "2.1.2",
@@ -403,7 +401,7 @@
     "simulated": "1.3.3",
     "c2me_opts_math": "0.4.0-alpha.0.124+1.21.1",
     "mcwdoors": "1.1.5",
-    "reform": "0.6.0",
+    "reform": "0.6.1",
     "carryon": "2.2.6",
     "carryon_animation_fix": "1.0.0",
     "connector": "2.0.0-beta.17+1.21.1",
@@ -475,7 +473,7 @@
     "cclayer": "0.1.13",
     "pingwheel": "1.12.2",
     "grassrise_better_lighting": "2.0.0",
-    "skyweave_compat": "0.48.0",
+    "skyweave_compat": "0.49.0",
     "fabric_resource_loader_v0": "1.3.1+4ea8954419",
     "trender": "1.0.17",
     "invmove": "0.9.3",
@@ -487,7 +485,7 @@
     "sway": "2.4.5",
     "mc2_interactivefoliage": "2.2.1",
     "betterdeserttemples": "1.21.1-NeoForge-4.1.5",
-    "distanthorizons": "3.3.3",
+    "distanthorizons": "3.4.0",
     "txnilib": "1.0.24",
     "parachutist": "1.1.0",
     "skinlayers3d": "1.11.4",
@@ -1999,7 +1997,7 @@
       "defaultInput": "key.keyboard.d",
       "modifier": "NONE",
       "defaultModifier": "NONE",
-      "context": "design.inherent.skyweavecompat.client.input.PowerGridInput$1@2f80171d",
+      "context": "design.inherent.skyweavecompat.client.input.PowerGridInput$1@688c346e",
       "contextClass": "design.inherent.skyweavecompat.client.input.PowerGridInput$1",
       "class": "net.minecraft.client.KeyMapping",
       "display": "D"
@@ -2013,7 +2011,7 @@
       "defaultInput": "key.keyboard.s",
       "modifier": "NONE",
       "defaultModifier": "NONE",
-      "context": "design.inherent.skyweavecompat.client.input.PowerGridInput$1@2f80171d",
+      "context": "design.inherent.skyweavecompat.client.input.PowerGridInput$1@688c346e",
       "contextClass": "design.inherent.skyweavecompat.client.input.PowerGridInput$1",
       "class": "net.minecraft.client.KeyMapping",
       "display": "S"
@@ -2027,7 +2025,7 @@
       "defaultInput": "key.keyboard.t",
       "modifier": "NONE",
       "defaultModifier": "NONE",
-      "context": "design.inherent.skyweavecompat.client.input.PowerGridInput$1@2f80171d",
+      "context": "design.inherent.skyweavecompat.client.input.PowerGridInput$1@688c346e",
       "contextClass": "design.inherent.skyweavecompat.client.input.PowerGridInput$1",
       "class": "net.minecraft.client.KeyMapping",
       "display": "T"
@@ -2041,7 +2039,7 @@
       "defaultInput": "key.keyboard.r",
       "modifier": "NONE",
       "defaultModifier": "NONE",
-      "context": "design.inherent.skyweavecompat.client.input.PowerGridInput$1@2f80171d",
+      "context": "design.inherent.skyweavecompat.client.input.PowerGridInput$1@688c346e",
       "contextClass": "design.inherent.skyweavecompat.client.input.PowerGridInput$1",
       "class": "net.minecraft.client.KeyMapping",
       "display": "."
@@ -2055,7 +2053,7 @@
       "defaultInput": "key.keyboard.x",
       "modifier": "NONE",
       "defaultModifier": "NONE",
-      "context": "design.inherent.skyweavecompat.client.input.PowerGridInput$1@2f80171d",
+      "context": "design.inherent.skyweavecompat.client.input.PowerGridInput$1@688c346e",
       "contextClass": "design.inherent.skyweavecompat.client.input.PowerGridInput$1",
       "class": "net.minecraft.client.KeyMapping",
       "display": "X"
@@ -3427,7 +3425,7 @@
       "defaultInput": "key.keyboard.left.shift",
       "modifier": "NONE",
       "defaultModifier": "NONE",
-      "context": "com.mred231.aeroworks.AeroworksKeys$1@4dbc75eb",
+      "context": "com.mred231.aeroworks.AeroworksKeys$1@6e66a495",
       "contextClass": "com.mred231.aeroworks.AeroworksKeys$1",
       "class": "net.minecraft.client.KeyMapping",
       "display": "Left Shift"
@@ -4575,7 +4573,7 @@
       "defaultInput": "key.keyboard.k",
       "modifier": "NONE",
       "defaultModifier": "NONE",
-      "context": "EmoteContext[mapping=net.minecraft.client.KeyMapping@b4ce899, original=UNIVERSAL]",
+      "context": "EmoteContext[mapping=net.minecraft.client.KeyMapping@6bf5e4c1, original=UNIVERSAL]",
       "contextClass": "design.inherent.skyweavecompat.client.input.MovesBindingActivity$EmoteContext",
       "class": "net.minecraft.client.KeyMapping",
       "display": "Not Bound"
@@ -4589,7 +4587,7 @@
       "defaultInput": "key.keyboard.h",
       "modifier": "NONE",
       "defaultModifier": "NONE",
-      "context": "EmoteContext[mapping=net.minecraft.client.KeyMapping@a6d02ba, original=UNIVERSAL]",
+      "context": "EmoteContext[mapping=net.minecraft.client.KeyMapping@23e1b025, original=UNIVERSAL]",
       "contextClass": "design.inherent.skyweavecompat.client.input.MovesBindingActivity$EmoteContext",
       "class": "net.minecraft.client.KeyMapping",
       "display": "Not Bound"
@@ -4603,7 +4601,7 @@
       "defaultInput": "key.keyboard.j",
       "modifier": "NONE",
       "defaultModifier": "NONE",
-      "context": "EmoteContext[mapping=net.minecraft.client.KeyMapping@77a11238, original=UNIVERSAL]",
+      "context": "EmoteContext[mapping=net.minecraft.client.KeyMapping@74919ed9, original=UNIVERSAL]",
       "contextClass": "design.inherent.skyweavecompat.client.input.MovesBindingActivity$EmoteContext",
       "class": "net.minecraft.client.KeyMapping",
       "display": "Not Bound"
@@ -4617,7 +4615,7 @@
       "defaultInput": "key.keyboard.l",
       "modifier": "NONE",
       "defaultModifier": "NONE",
-      "context": "EmoteContext[mapping=net.minecraft.client.KeyMapping@70084c16, original=UNIVERSAL]",
+      "context": "EmoteContext[mapping=net.minecraft.client.KeyMapping@26fd252a, original=UNIVERSAL]",
       "contextClass": "design.inherent.skyweavecompat.client.input.MovesBindingActivity$EmoteContext",
       "class": "net.minecraft.client.KeyMapping",
       "display": "Not Bound"
@@ -6243,84 +6241,6 @@
       "serialized": {}
     },
     {
-      "id": "Hotkeys.DUMP_ITEM_NBT_TO_CHAT",
-      "display": "",
-      "keyCodes": [],
-      "defaultKeyCodes": [],
-      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "alternatives": [],
-      "serialized": {}
-    },
-    {
-      "id": "Hotkeys.GLOBAL_BOOKMARK_TRADE",
-      "display": "b",
-      "keyCodes": [
-        66
-      ],
-      "defaultKeyCodes": [
-        66
-      ],
-      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "alternatives": [],
-      "serialized": {}
-    },
-    {
-      "id": "Hotkeys.GLOBAL_BOOKMARK_TRADE1",
-      "display": "",
-      "keyCodes": [],
-      "defaultKeyCodes": [],
-      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "alternatives": [],
-      "serialized": {}
-    },
-    {
-      "id": "Hotkeys.GLOBAL_BOOKMARK_TRADE2",
-      "display": "",
-      "keyCodes": [],
-      "defaultKeyCodes": [],
-      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "alternatives": [],
-      "serialized": {}
-    },
-    {
-      "id": "Hotkeys.LOCAL_BOOKMARK_TRADE",
-      "display": "l",
-      "keyCodes": [
-        76
-      ],
-      "defaultKeyCodes": [
-        76
-      ],
-      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "alternatives": [],
-      "serialized": {}
-    },
-    {
-      "id": "Hotkeys.LOCAL_BOOKMARK_TRADE1",
-      "display": "",
-      "keyCodes": [],
-      "defaultKeyCodes": [],
-      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "alternatives": [],
-      "serialized": {}
-    },
-    {
-      "id": "Hotkeys.LOCAL_BOOKMARK_TRADE2",
-      "display": "",
-      "keyCodes": [],
-      "defaultKeyCodes": [],
-      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "alternatives": [],
-      "serialized": {}
-    },
-    {
       "id": "Hotkeys.APPLY_PROFILE",
       "display": "r + h",
       "keyCodes": [
@@ -6583,6 +6503,84 @@
       "serialized": {}
     },
     {
+      "id": "Hotkeys.DUMP_ITEM_NBT_TO_CHAT",
+      "display": "",
+      "keyCodes": [],
+      "defaultKeyCodes": [],
+      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "alternatives": [],
+      "serialized": {}
+    },
+    {
+      "id": "Hotkeys.GLOBAL_BOOKMARK_TRADE",
+      "display": "b",
+      "keyCodes": [
+        66
+      ],
+      "defaultKeyCodes": [
+        66
+      ],
+      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "alternatives": [],
+      "serialized": {}
+    },
+    {
+      "id": "Hotkeys.GLOBAL_BOOKMARK_TRADE1",
+      "display": "",
+      "keyCodes": [],
+      "defaultKeyCodes": [],
+      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "alternatives": [],
+      "serialized": {}
+    },
+    {
+      "id": "Hotkeys.GLOBAL_BOOKMARK_TRADE2",
+      "display": "",
+      "keyCodes": [],
+      "defaultKeyCodes": [],
+      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "alternatives": [],
+      "serialized": {}
+    },
+    {
+      "id": "Hotkeys.LOCAL_BOOKMARK_TRADE",
+      "display": "l",
+      "keyCodes": [
+        76
+      ],
+      "defaultKeyCodes": [
+        76
+      ],
+      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "alternatives": [],
+      "serialized": {}
+    },
+    {
+      "id": "Hotkeys.LOCAL_BOOKMARK_TRADE1",
+      "display": "",
+      "keyCodes": [],
+      "defaultKeyCodes": [],
+      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "alternatives": [],
+      "serialized": {}
+    },
+    {
+      "id": "Hotkeys.LOCAL_BOOKMARK_TRADE2",
+      "display": "",
+      "keyCodes": [],
+      "defaultKeyCodes": [],
+      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "alternatives": [],
+      "serialized": {}
+    },
+    {
       "id": "Hotkeys.RELOAD_CUSTOM_CONFIGS",
       "display": "r + y",
       "keyCodes": [
@@ -6619,22 +6617,6 @@
       "serialized": {}
     },
     {
-      "id": "Hotkeys.OPEN_CONFIG_MENU",
-      "display": "r + c",
-      "keyCodes": [
-        82,
-        67
-      ],
-      "defaultKeyCodes": [
-        82,
-        67
-      ],
-      "settings": "KeybindSettings(context=In-game, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "defaultSettings": "KeybindSettings(context=In-game, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
-      "alternatives": [],
-      "serialized": {}
-    },
-    {
       "id": "Hotkeys.AUTO_REFILL_GAME_TOGGLE_FOR_SLOT",
       "display": "Ctrl + r",
       "keyCodes": [
@@ -6663,6 +6645,22 @@
       ],
       "settings": "KeybindSettings(context=In-game / Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
       "defaultSettings": "KeybindSettings(context=In-game / Gui, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "alternatives": [],
+      "serialized": {}
+    },
+    {
+      "id": "Hotkeys.OPEN_CONFIG_MENU",
+      "display": "r + c",
+      "keyCodes": [
+        82,
+        67
+      ],
+      "defaultKeyCodes": [
+        82,
+        67
+      ],
+      "settings": "KeybindSettings(context=In-game, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
+      "defaultSettings": "KeybindSettings(context=In-game, activateOn=Press, allowExtraKeys=false, orderSensitive=true, modifierKey=Normal)",
       "alternatives": [],
       "serialized": {}
     },
@@ -6897,6 +6895,20 @@
       "serialized": {}
     },
     {
+      "id": "LockedSlotsSettings.LOCK_SLOTS_SWITCH_CONFIG_MODIFIER",
+      "display": "Alt",
+      "keyCodes": [
+        342
+      ],
+      "defaultKeyCodes": [
+        342
+      ],
+      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=true, orderSensitive=true, modifierKey=Normal)",
+      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=true, orderSensitive=true, modifierKey=Normal)",
+      "alternatives": [],
+      "serialized": {}
+    },
+    {
       "id": "LockedSlotsSettings.LOCK_SLOTS_CONFIG_KEY",
       "display": "Left Button",
       "keyCodes": [
@@ -6925,20 +6937,6 @@
       "display": "",
       "keyCodes": [],
       "defaultKeyCodes": [],
-      "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=true, orderSensitive=true, modifierKey=Normal)",
-      "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=true, orderSensitive=true, modifierKey=Normal)",
-      "alternatives": [],
-      "serialized": {}
-    },
-    {
-      "id": "LockedSlotsSettings.LOCK_SLOTS_SWITCH_CONFIG_MODIFIER",
-      "display": "Alt",
-      "keyCodes": [
-        342
-      ],
-      "defaultKeyCodes": [
-        342
-      ],
       "settings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=true, orderSensitive=true, modifierKey=Normal)",
       "defaultSettings": "KeybindSettings(context=Gui, activateOn=Press, allowExtraKeys=true, orderSensitive=true, modifierKey=Normal)",
       "alternatives": [],

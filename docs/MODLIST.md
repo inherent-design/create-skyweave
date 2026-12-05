@@ -84,8 +84,8 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Punched Backpacks! | 2.1 | [Exact version](https://modrinth.com/resourcepack/punched-backpacks/version/prexQWb0) |
 | Punchy! | 3.2b | [Exact version](https://modrinth.com/mod/punchy-fpa/version/aVZEe0j8) |
 | Punchy! Moves | 1.0.9b | [Exact version](https://modrinth.com/mod/punchymoves/version/8dHgPPh6) |
-| re:form | 0.6.0 | [Published release](https://github.com/mannie-exe/reform/releases/tag/v0.6.0) |
-| Skyweave: Compatibility Patches | 0.48.0 | [Public prerelease](https://github.com/mannie-exe/skyweave-compat/releases/tag/v0.48.0) |
+| re:form | 0.6.1 | [Published release](https://github.com/inherent-design/reform/releases/tag/v0.6.1) |
+| Skyweave: Compatibility Patches | 0.49.0 (prerelease) | [Published release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.49.0) |
 | Cookery: Stock-Aid | 0.1.0 | [Published release](https://github.com/mannie-exe/cookery-stock-aid/releases/tag/v0.1.0); requires Cookery, Diegesis, and re:form |
 | Diegesis | 1.0.0-beta.21 | [Exact version](https://modrinth.com/mod/diegesis-api/version/BmVVo8me) |
 | JamLib | 1.3.6+1.21.1 | [Exact version](https://modrinth.com/mod/jamlib/version/n6UM6TcS) |
@@ -127,8 +127,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Cubic Sun & Moon | 1.8.5 | [Exact version](https://modrinth.com/version/zHa4qeKn) |
 | Curios API | 9.6.1+1.21.1 | [Selected source](https://modrinth.com/mod/curios/version/8lywiRts) |
 | Default World Type | 1.21-5.0.4 | [Exact version](https://modrinth.com/version/CCrwlupr) |
-| Distant Horizons Polygon Fix (client) | 1.0.2 | [Exact release](https://github.com/mannie-exe/dh-polygon-fix/releases/tag/v1.0.2) |
-| Distant Horizons | 3.3.3-1.21.1 | [Exact version](https://modrinth.com/mod/distanthorizons/version/9w34y8ai) |
+| Distant Horizons | 3.4.0-1.21.1 | [Exact version](https://modrinth.com/mod/distanthorizons/version/NDESCE0g) |
 | Distraction Free Recipes (EMI / REI / JEI) | 1.2.1 | [Exact version](https://modrinth.com/mod/distraction-free-recipes/version/H0rFJIiC) |
 | Dynamic FPS | 3.11.4 | [Exact version](https://modrinth.com/mod/dynamic-fps/version/T238FZpQ) |
 | Dynamic Waters | 13.1.0 | [Exact version](https://modrinth.com/mod/wL4lvEci/version/At4uOo4s) |

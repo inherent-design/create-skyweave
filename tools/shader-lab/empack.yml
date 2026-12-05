@@ -41,9 +41,9 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/inherent-design/skyweave-compat/releases/download/v0.48.0/skyweave-compat-0.48.0-mc1.21.1-neoforge.jar
+      - https://github.com/inherent-design/skyweave-compat/releases/download/v0.49.0/skyweave-compat-0.49.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: 9b0215ce349ca52eec8dfe09df461ecd78061f32c3b1101df8852bc636cabb20
-      sha512: 2b308585119e16f13dabb08c88bb67959bcfc4a9cc14c8a28a6d6764e58767c5bdf4cd1e559533dc1a171cdf20dfca4ad9965ad8b33ede8714cb709ddb98bf13
+      sha256: b33c2c658b071dbbdcd6379bf3031f7ba9f50c04c89bc22e695dccf325502b0c
+      sha512: 8f3dfeba24d0951873849ac001043f6a9edd6fb60db1a7f46970aac1e6bf13516878123deae1f2169814dc2c15771cd581481d80459bbd130e325e05e4a941d9
     type: other-file
     side: client

@@ -13,7 +13,7 @@ The broader [world-runtime program](world-runtime.md) owns coupled water, render
 | [Connection limits](progression.md#ropes-and-connection-limits) | Current authored ranges, units, configuration owners, and independent link-system limits |
 | [Ballistic limits](progression.md#ballistic-limits) | Exact reviewed mechanisms, calculated reach, and source-versus-gameplay qualification limits |
 | [Connector compatibility](compatibility.md#throwable-rope-connector-ranges) | Optional startup adaptation and supported native dependency boundary |
-| [Compat Longshot design](https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/longshot.md) | Proposed optional keys, exact implementation seams, dependency order, and acceptance controls |
+| [Compat Longshot design](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/longshot.md) | Proposed optional keys, exact implementation seams, dependency order, and acceptance controls |
 | [Content triage](content-triage.md#sable-and-moving-machinery) | Native ownership, moving frames, custody, and review routing |
 | [Input ownership](keybinds.md) | Controls, custom dispatch, modifiers, and player preferences |
 | [Performance investigation](performance.md) | Workload construction, profiling, and cost evidence |

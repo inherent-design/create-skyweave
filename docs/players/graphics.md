@@ -12,7 +12,9 @@ The pack's LOD radius is **256 chunks**. A server pregenerated to 1024 chunks do
 
 Cave culling is disabled (`enableCaveCulling = false`) so its height-based cutoff does not hide low islands and undersides. Existing clients should check this setting if those surfaces disappear. Keep frustum culling enabled.
 
-Keep the release's DH Polygon Fix installed with DH 3.3.3 on clients, including macOS. The fix is version-specific; remove it when upgrading DH.
+DH 3.4 includes the polygon-query correction; do not install the older DH Polygon Fix addon. Compat supplies the remaining supported lifecycle repairs, SSRD projection adaptation, and a macOS guard that keeps unsupported generic effects from disabling terrain rendering. These adaptations are separate from shader support.
+
+When upgrading from DH 3.3, old DH settings may reset and detailed LODs may regenerate. That is expected for this update. Minecraft worlds and player data stay in place; no world reset or pregeneration is required. Update clients and server to the same DH family.
 
 ## Shader selection
 
