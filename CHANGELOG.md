@@ -2,6 +2,12 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.28.0 · 2026-12-05
+
+### Features
+
+- **pack:** Adopt public DH 3.4 cohort ([3d66587](https://github.com/inherent-design/create-skyweave/commit/3d665876f837d844f1456e06bca2349509d64fcc))
+
 ## v0.27.0 · 2026-12-05
 
 ### Features
