@@ -21,11 +21,17 @@ Cookery’s sickle recipe and special use are disabled. Existing sickles remain 
 
 ## Cookbook
 
-Cookery: Stock-Aid suggests normal and flexible wok and stockpot recipes from available ingredients. It does not cook, and other station families are not supported. The review book is available through `/give @s cookery_stock_aid:cookbook`; normal survival acquisition has not been added.
+Cookery: Stock-Aid's **Cooking: The Book** suggests normal and flexible wok and stockpot recipes from available ingredients. It does not cook, and other station families are not supported. Craft one ordinary book with one bowl in any crafting grid to obtain it. You can also cook one ordinary book in an oiled, heated wok: wait 200 ticks, stir three times, then sneak-use a kitchen shovel to collect it. This is a normal recipe, not a flexible-quality dish. For operator testing, the item ID remains `cookery_stock_aid:cookbook`.
 
 The tray contains nine real item slots, ordered left to right. Auto source mode uses inventory when the tray is empty and switches to tray-only while it holds ingredients. Clearing the tray restores inventory matching. Manual choices stay selected through tray edits; older books retain their choice until you select Auto.
 
-Use the labeled controls and icon tooltips to inspect recipes, change filters, manage favorites, or return tray items. The missing-type slider runs from 0 to 3. Base and vessel icons show the actual recipe requirements. A base-tilt preference in settings runs from 0° to 90° and defaults to 42°; close and reopen the book after saving it.
+Use the labeled controls and icon tooltips to inspect recipes, change filters, manage favorites, or return tray items. The missing-type control offers 0, 1, 2, or 3 types. Ingredient amounts, base, and vessel information describe the actual recipe requirements. Recipe details also show nutrition for the recipe’s display item; cooking quality and other modifiers can affect the meal you actually produce. A base-tilt preference in settings runs from 0° to 90° and defaults to 42°; close and reopen the book after saving it.
+
+The suggestion list wraps, actions sit along the right page edge, and Search is inline. Quantity variants can share a suggestion card; choose an actual recipe variant before reading its details or favoriting it. Normal and flexible wok/stockpot details use compact ingredient grids with separate Base and Vessel rows. Grouping changes presentation, not recipe IDs, quantities, or cooking behavior. Acquisition recipes for the book are excluded from meal suggestions and favorites.
+
+Nutrition defaults to two fixed hunger/saturation unit icons with exact numeric gains beside them, including fractions. Black contours follow the icons' shapes; they do not add square frames or empty hunger backgrounds. Turn Nutrition numbers Off in the cookbook settings and Save to use the proportional icon row instead. Existing preference values are preserved; a missing setting defaults to On. The optional row uses at most ten symbols and identifies overflow; its numeric tooltip remains uncapped.
+
+Readiness remains in the recipe list, while the detail page marks missing ingredients in red without repeating an overall readiness banner.
 
 Tray contents, favorites, and source choice persist with the book. Remembered recipe selection lasts only for the session. Return all tray items before removing or downgrading Stock-Aid; do not discard a book containing ingredients.
 

@@ -84,9 +84,9 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Punched Backpacks! | 2.1 | [Exact version](https://modrinth.com/resourcepack/punched-backpacks/version/prexQWb0) |
 | Punchy! | 3.2b | [Exact version](https://modrinth.com/mod/punchy-fpa/version/aVZEe0j8) |
 | Punchy! Moves | 1.0.9b | [Exact version](https://modrinth.com/mod/punchymoves/version/8dHgPPh6) |
-| re:form | 0.6.1 | [Published release](https://github.com/inherent-design/reform/releases/tag/v0.6.1) |
-| Skyweave: Compatibility Patches | 0.49.0 (prerelease) | [Published release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.49.0) |
-| Cookery: Stock-Aid | 0.1.0 | [Published release](https://github.com/mannie-exe/cookery-stock-aid/releases/tag/v0.1.0); requires Cookery, Diegesis, and re:form |
+| re:form | 0.6.2 | [Published release](https://github.com/inherent-design/reform/releases/tag/v0.6.2) |
+| Skyweave: Compatibility Patches | 0.49.1 (prerelease) | [Published release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.49.1) |
+| Cookery: Stock-Aid | 0.1.2 | [Published release](https://github.com/inherent-design/cookery-stock-aid/releases/tag/v0.1.2); requires Cookery, Diegesis, and re:form |
 | Diegesis | 1.0.0-beta.21 | [Exact version](https://modrinth.com/mod/diegesis-api/version/BmVVo8me) |
 | JamLib | 1.3.6+1.21.1 | [Exact version](https://modrinth.com/mod/jamlib/version/n6UM6TcS) |
 | RightClickHarvest | 4.7.2-1.21.1 | [Exact version](https://modrinth.com/mod/rightclickharvest/version/HyE2GtVg) |

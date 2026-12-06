@@ -222,7 +222,15 @@
     {
       "paths": [
         "overrides/common/config/easyanvils-common.toml",
-        "overrides/common/config/easyanvils-server.toml",
+        "overrides/common/config/easyanvils-server.toml"
+      ],
+      "review": "reviewed",
+      "reason": "Use a 25% matching-item durability bonus and zero repair/rename level fees while preserving enchantment pricing and other maintenance rules. Free repair output uses the selected optional Compat correction for Easy Anvils' zero-cost guard; native server-menu controls passed, with full-pack playtest still separate.",
+      "reference": "docs/development/compatibility.md#controls-and-resource-packs",
+      "family": "pack-rules"
+    },
+    {
+      "paths": [
         "overrides/common/config/easymagic-common.toml",
         "overrides/common/config/easymagic-server.toml",
         "overrides/common/config/pingwheel.server.json"

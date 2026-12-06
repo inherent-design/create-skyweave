@@ -8,7 +8,7 @@
 	#Default Value: 2
 	# Default: 2
 	# Range: > 0
-	repair_with_other_item_cost = 2
+	repair_with_other_item_cost = 0
 	#Renaming any item in an anvil no longer costs any enchantment levels at all. Can be restricted to only name tags.
 	#Default Value: ALL_ITEMS
 	#Allowed Values: NEVER, ALL_ITEMS, NAME_TAGS_ONLY
@@ -24,7 +24,7 @@
 	#Default Value: 0.12
 	# Default: 0.12
 	# Range: 0.0 ~ 1.0
-	repair_with_other_item_bonus_durability = 0.12
+	repair_with_other_item_bonus_durability = 0.25
 	#Costs for applying enchantments from enchanted books are halved.
 	#Default Value: true
 	halved_book_costs = true
@@ -32,7 +32,7 @@
 	#Default Value: 1
 	# Default: 1
 	# Range: > 0
-	repair_with_material_unit_cost = 1
+	repair_with_material_unit_cost = 0
 
 [prior_work_penalty]
 	#FIXED: When renaming / repairing, ignore any prior work penalty on the item. Makes prior work penalty only relevant when new enchantments are added.
