@@ -2,6 +2,12 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.29.0 · 2026-12-06
+
+### Features
+
+- **pack:** Update cookbook and repair behavior ([8d8c0bf](https://github.com/inherent-design/create-skyweave/commit/8d8c0bfe57591d541d8e5330854ed548534b8931))
+
 ## v0.28.0 · 2026-12-05
 
 ### Features
