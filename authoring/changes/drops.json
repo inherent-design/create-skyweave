@@ -4,7 +4,7 @@
     {
       "paths": ["overrides/common/config/yigd.json"],
       "review": "reviewed",
-      "reason": "Owner-only inventory recovery with native vanilla dropped XP, no random loss, costs, expiry or teleport. Keep last-ground placement off; Overworld minimum -127 leaves supporting-block space.",
+      "reason": "Owner-only inventory recovery with native vanilla dropped XP, no random loss, costs, expiry or teleport. Prefer native last-ground placement while retaining void graves and all recoverable items; Overworld minimum -127 leaves supporting-block space. Sable recovery still owns verified deck-relative placement.",
       "reference": "docs/development/compatibility.md",
       "family": "mixed-preferences"
     },

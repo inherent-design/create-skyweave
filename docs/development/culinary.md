@@ -2,6 +2,18 @@
 
 The selected Cookery 1.7.0 and Tavern 1.2.0 retain their cooking, farming, brewing, furniture, and food-effect systems. Resource Patches owns the selected recipe, ingredient, and drink-data changes. Visual Patches owns held bucket bindings. The native configuration files own their supported gameplay switches; optional Compat adaptations own behavior that resources cannot express.
 
+## Fishing
+
+Hands-On Fishing owns the selected rod assembly, cast, fight, and landing. Starcatcher supplies the preferred collection interface; Tide retains its fish, equipment, journal data, and void-fishing rules. Diegesis and the declared native dependencies remain required. Starcatcher's Delight and inventory bundling are deferred.
+
+The managed server configs disable Tide's competing vanilla-rod override and both foreign minigames. Automatic Starcatcher guide/rod grants and Tide journal grants/discovery toasts are disabled. Starcatcher's native guide key and crafting remain available. Keep Hands-On's journal: it exposes native angler progression and is not just a duplicate catalogue. Collection records, team sharing, golden rules, tackle, fish life, and native difficulty retain their owners. Client display and unit preferences are not distributed as gameplay rules.
+
+Resource Patches declares the initial fishing population profile. Its 512-block regions, 0.35 resident fraction, and 0.03 visitor multiplier are configurable playtest defaults, not measured catch probabilities or a balance result. Compat combines only native-eligible lazy factories, deduplicates imported species, and keeps non-fish budgets separate. [The adaptation contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/fishing.md) owns its exact domains, reload behavior, and opt-outs.
+
+Cookery's legacy `c:raw_fishes` recipe tag forwards the providers' standard `c:foods/raw_fish` classification. This retains their ingredient exclusions and existing vanilla fish; live-fish buckets are not ingredients. Native cooking creates its declared meal or cooked-fish output without carrying raw trophy measurements into it. Keep trophy or golden specimens separately when choosing ingredients.
+
+Resource Patches declares initial physical measurement profiles separately from Hands-On handling weight. Tide starts from its native size, with body-type and per-species mass calibration; authored Starcatcher paired profiles and the intentional massless Cloudfin remain distinct. Bedrock Bug receives an individual tiny-invertebrate estimate, rather than globally rescaling imports. These are first-playtest game estimates, not empirical biological measurements. Existing catches and records are not rewritten. Native grade, challenge, yield, rewards, and handling mechanics retain their owners. The linked Compat contract owns schema, precision, reload, component, and opt-out behavior. Complex interface consolidation and the later animation review retain their first-playtest gates.
+
 ## Ordinary wheat flour and dough
 
 Create wheat flour and Cookery flour belong to `c:flours/wheat`; `c:flours` and Cookery's `c:flour` expose that family to existing recipes. Create dough and Cookery raw dough belong to `c:foods/dough/wheat`, with the generic food-dough and legacy dough tags bridged without cycles. Flour and dough remain separate families. Raw wheat, Create cinder flour, and Confectionery's flavored intermediates are not ordinary wheat substitutes.
@@ -90,11 +102,11 @@ The five candied skewers also retain native placement and retrieval. Secondary u
 
 [The Cookery migration controls](verification/integrations.md#cookery-17-migration-controls) record stove/oil and skewer tests, including their FakePlayer and networking limits. They do not qualify all cooking or saved-item behavior.
 
-## Stock-Aid cookbook integration
+## Cookbook integration
 
-[The player guide](../players/cooking.md#cookbook) owns book acquisition, source modes, controls, and item recovery. Stock-Aid owns its screen, nine-slot book inventory, recipe matching, and persistence; Diegesis provides its scene/runtime integration, and re:form owns the settings workflow. Resource Patches does not replace those behaviors.
+[The player guide](../players/cooking.md#cookbook) owns book acquisition, source modes, controls, and item recovery. Cooking: The Book owns its screen, nine-slot book inventory, recipe matching, and persistence; Diegesis provides its scene/runtime integration, and re:form owns the settings workflow. Resource Patches does not replace those behaviors.
 
-[Dependency selection](patches.md#dependency-selection) owns provider admission and coupled update policy. Keep both-side Stock-Aid installation coherent; preserve book UUIDs, item components, favorites, and source choices. Recipe selection is session-local. Return stored items before removal or downgrade; the Auto source state has no qualified downgrade conversion.
+[Dependency selection](patches.md#dependency-selection) owns provider admission and coupled update policy. Keep both-side Cooking: The Book installation coherent; preserve book UUIDs, item components, favorites, and source choices. The alpha namespace change from `cookery_stock_aid` to `cooking_the_book` deliberately has no automatic conversion or coinstallation route; old books and their contents may be lost. New books use the new namespace. Recipe selection is session-local. Return stored items before removal or downgrade; the Auto source state has no qualified downgrade conversion.
 
 Focused producer checks cover normal/flexible wok and stockpot suggestions, keyboard flow, item custody, settings save/fresh-reader persistence, and a dedicated-server writer/reconnect control. They do not qualify every recipe, remote lifecycle, localization, accessibility case, or whole-pack interaction. Record exact executed subjects and limits in [pack verification](verification.md); a metadata-admitted successor needs affected checks before adoption.
 

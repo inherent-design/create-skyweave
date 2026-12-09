@@ -52,7 +52,7 @@ Ping Wheel uses **G** for location pings in the authored defaults. Pings last te
 
 ## Death and recovery
 
-YiGD stores recoverable inventory, equipment, and the equipped Traveler's Backpack with its contents in an owner-controlled grave. Right-click your grave to recover them. There is no random item loss or recovery fee. Recoverable XP follows vanilla death-drop amounts; previous levels are not fully preserved.
+YiGD stores recoverable inventory, equipment, and the equipped Traveler's Backpack with its contents in an owner-controlled grave. Right-click your grave to recover them. There is no random item loss or recovery fee. Recoverable XP follows vanilla death-drop amounts; previous levels are not fully preserved. The authored defaults prefer the last grounded position and retain void graves when needed; existing installations keep their seeded settings until deliberately updated.
 
 A grave on a supported Sable deck moves with the ship. After a void fall from a verified deck, placement prefers that ship. If it is unavailable or lacks space, placement searches near its last verified location. An unloaded ship's existing grave stays saved. If placement is blocked, recovery remains pending; ask the operator rather than assuming items fell into the void.
 

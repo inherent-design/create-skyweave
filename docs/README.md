@@ -13,6 +13,7 @@ Player guides explain installation and operation. Development documents describe
 | Learn movement, combat, and equipment controls | [Movement and combat](players/movement-combat.md) |
 | Sort, transfer, refill, or inspect inventory | [Inventory controls](players/inventory.md) |
 | Harvest crops or plan Cookery ingredients | [Harvesting and the cookbook](players/cooking.md) |
+| Assemble fishing tackle or track catches | [Fishing](players/fishing.md) |
 | Follow quests and claim rewards | [Quests and legacy journal](players/journal.md) |
 | Use flight machinery | [Propulsion](players/propulsion.md) |
 | Record gameplay, edit cameras, or export footage | [Filming](players/filming.md) |

@@ -128,6 +128,8 @@ def prepare(check=False, release_tag=None):
         'runtime': deepcopy(manifest['runtime']), 'dependencies': {},
         'build': {'default': ['prism'], 'profiles': {'prism': deepcopy(manifest['build']['profiles']['prism'])}},
         'sources': deepcopy(manifest['sources'])}
+    if 'dependency-policy' in manifest:
+        recipe['dependency-policy'] = deepcopy(manifest['dependency-policy'])
     provided, required, removed = {}, {}, {}
     for key, entry in sorted(lock['dependencies'].items()):
         ids, needs = set(), set()

@@ -115,6 +115,25 @@ class ResourcePackRepairs(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'requires review'):
                 repair('refined-torches', source, SOURCE)
 
+    def test_foreign_lantern_support_survives_vanilla_lantern_subtraction(self):
+        entries = self.torch_entries()
+        path = 'assets/minecraft/punchy/compat/compat.json'
+        profile = json.loads(entries[path])
+        foreign = {'kind': 'LANTERN', 'keep_arm_tuning': True,
+                   'physics': [{'name': 'FULL_PENDULUM', 'limitDeg': 55.0}]}
+        profile['itemSpecific']['additionallanterns:amethyst_lantern'] = foreign
+        entries[path] = json.dumps(profile).encode()
+        definition = 'assets/minecraft/punchy/model_parts_items/definitions/compat/lantern/main/amethyst_lantern.json'
+        entries[definition] = b'{"item":"additionallanterns:amethyst_lantern"}'
+        with fixture(entries) as source:
+            output = repair('refined-torches', source, SOURCE)
+        with ZipFile(io.BytesIO(output)) as result:
+            repaired = json.loads(result.read(path))
+            self.assertNotIn('LANTERN', repaired['item'])
+            self.assertEqual(repaired['itemSpecific']['additionallanterns:amethyst_lantern'], foreign)
+            self.assertEqual(result.read(definition), entries[definition])
+            self.assertFalse(set(result.namelist()) & REFINED_LANTERN_FILES)
+
     def test_only_unreferenced_orphan_bow_sidecars_are_removed(self):
         entries = self.tool_entries()
         with fixture(entries) as source:

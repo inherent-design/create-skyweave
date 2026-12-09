@@ -3,7 +3,7 @@
   "records": [
     {
       "paths": [
-        "overrides/client/shaderpacks/BSL_v10.1.8 + Clrwl_1.0.5 + Skyweave_0.3.1.zip.txt"
+        "overrides/client/shaderpacks/BSL_v10.1.9 + Clrwl_1.0.5 + Skyweave_0.3.2.zip.txt"
       ],
       "review": "reviewed",
       "reason": "Reduce sampler pressure and shadow distance while retaining the tested shader effects.",
@@ -11,7 +11,7 @@
     },
     {
       "paths": [
-        "overrides/client/shaderpacks/Complementary Unbound r5.10 + Euphoria 1.11.2 + Skyweave 0.4.2.zip.txt"
+        "overrides/client/shaderpacks/Complementary Unbound r5.10.1 + Euphoria 1.11.6 + Skyweave 0.4.3.zip.txt"
       ],
       "review": "reviewed",
       "reason": "Retain the existing preset for the lab-generated shader with texture-aware window layers and opaque frame materials.",

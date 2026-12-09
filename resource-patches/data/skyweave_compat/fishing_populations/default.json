@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "regionWidth": 512,
+  "residentFraction": 0.35,
+  "visitorWeight": 0.03
+}

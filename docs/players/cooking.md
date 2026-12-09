@@ -21,7 +21,7 @@ Cookery’s sickle recipe and special use are disabled. Existing sickles remain 
 
 ## Cookbook
 
-Cookery: Stock-Aid's **Cooking: The Book** suggests normal and flexible wok and stockpot recipes from available ingredients. It does not cook, and other station families are not supported. Craft one ordinary book with one bowl in any crafting grid to obtain it. You can also cook one ordinary book in an oiled, heated wok: wait 200 ticks, stir three times, then sneak-use a kitchen shovel to collect it. This is a normal recipe, not a flexible-quality dish. For operator testing, the item ID remains `cookery_stock_aid:cookbook`.
+**Cooking: The Book** suggests normal and flexible wok and stockpot recipes from available ingredients. It does not cook, and other station families are not supported. Craft one ordinary book with one bowl in any crafting grid to obtain it. You can also cook one ordinary book in an oiled, heated wok: wait 200 ticks, stir three times, then sneak-use a kitchen shovel to collect it. This is a normal recipe, not a flexible-quality dish. For operator testing, the item ID is `cooking_the_book:cookbook`.
 
 The tray contains nine real item slots, ordered left to right. Auto source mode uses inventory when the tray is empty and switches to tray-only while it holds ingredients. Clearing the tray restores inventory matching. Manual choices stay selected through tray edits; older books retain their choice until you select Auto.
 
@@ -33,6 +33,8 @@ Nutrition defaults to two fixed hunger/saturation unit icons with exact numeric 
 
 Readiness remains in the recipe list, while the detail page marks missing ingredients in red without repeating an overall readiness banner.
 
-Tray contents, favorites, and source choice persist with the book. Remembered recipe selection lasts only for the session. Return all tray items before removing or downgrading Stock-Aid; do not discard a book containing ingredients.
+Tray contents, favorites, and source choice persist with the book. Remembered recipe selection lasts only for the session. Return all tray items before removing or downgrading Cooking: The Book; do not discard a book containing ingredients.
+
+The current alpha changes the old Stock-Aid item, component, and configuration namespaces without migration. Old `cookery_stock_aid` books, embedded tray contents, and favorites can disappear when a world loads. Create a new book; do not install both projects together.
 
 These instructions describe the selected source. Check the installed pack’s release before expecting these additions in an older installation. [Culinary integration](../development/culinary.md) owns configuration, recipe policy, and verification limits.

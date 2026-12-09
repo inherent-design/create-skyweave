@@ -1,0 +1,2315 @@
+{
+  "schema": 1,
+  "units": {
+    "size": "cm",
+    "mass": "g"
+  },
+  "bodyTypes": {
+    "streamlined": {
+      "mode": "POWER",
+      "basis": "Initial gameplay mass estimate for this body type; not a measured biological density.",
+      "referenceSizeCm": 10,
+      "referenceMassGrams": 12,
+      "sizeDeviationCm": 0,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    },
+    "deep_bodied": {
+      "mode": "POWER",
+      "basis": "Initial gameplay mass estimate for this body type; not a measured biological density.",
+      "referenceSizeCm": 10,
+      "referenceMassGrams": 20,
+      "sizeDeviationCm": 0,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    },
+    "elongated": {
+      "mode": "POWER",
+      "basis": "Initial gameplay mass estimate for this body type; not a measured biological density.",
+      "referenceSizeCm": 10,
+      "referenceMassGrams": 3,
+      "sizeDeviationCm": 0,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    },
+    "flatfish": {
+      "mode": "POWER",
+      "basis": "Initial gameplay mass estimate for this body type; not a measured biological density.",
+      "referenceSizeCm": 10,
+      "referenceMassGrams": 10,
+      "sizeDeviationCm": 0,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    },
+    "ray_span": {
+      "mode": "POWER",
+      "basis": "Initial gameplay mass estimate for this body type; not a measured biological density.",
+      "referenceSizeCm": 100,
+      "referenceMassGrams": 5000,
+      "sizeDeviationCm": 0,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    },
+    "shark": {
+      "mode": "POWER",
+      "basis": "Initial gameplay mass estimate for this body type; not a measured biological density.",
+      "referenceSizeCm": 100,
+      "referenceMassGrams": 10000,
+      "sizeDeviationCm": 0,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    },
+    "gelatinous": {
+      "mode": "POWER",
+      "basis": "Initial gameplay mass estimate for this body type; not a measured biological density.",
+      "referenceSizeCm": 10,
+      "referenceMassGrams": 15,
+      "sizeDeviationCm": 0,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    },
+    "small_invertebrate": {
+      "mode": "POWER",
+      "basis": "Initial gameplay mass estimate for this body type; not a measured biological density.",
+      "referenceSizeCm": 10,
+      "referenceMassGrams": 8,
+      "sizeDeviationCm": 0,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    },
+    "cephalopod": {
+      "mode": "POWER",
+      "basis": "Initial gameplay mass estimate for this body type; not a measured biological density.",
+      "referenceSizeCm": 10,
+      "referenceMassGrams": 12,
+      "sizeDeviationCm": 0,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    },
+    "snail": {
+      "mode": "POWER",
+      "basis": "Initial gameplay mass estimate for this body type; not a measured biological density.",
+      "referenceSizeCm": 10,
+      "referenceMassGrams": 30,
+      "sizeDeviationCm": 0,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    },
+    "sea_star": {
+      "mode": "POWER",
+      "basis": "Initial gameplay mass estimate for this body type; not a measured biological density.",
+      "referenceSizeCm": 10,
+      "referenceMassGrams": 25,
+      "sizeDeviationCm": 0,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    },
+    "fantasy_fish": {
+      "mode": "POWER",
+      "basis": "Initial gameplay mass estimate for this body type; not a measured biological density.",
+      "referenceSizeCm": 10,
+      "referenceMassGrams": 12,
+      "sizeDeviationCm": 0,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    },
+    "fantasy_dense": {
+      "mode": "POWER",
+      "basis": "Initial gameplay mass estimate for this body type; not a measured biological density.",
+      "referenceSizeCm": 10,
+      "referenceMassGrams": 160,
+      "sizeDeviationCm": 0,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    },
+    "native_paired": {
+      "mode": "PAIRED",
+      "basis": "Preserve each native Starcatcher paired profile through explicit per-item values.",
+      "referenceSizeCm": 100,
+      "referenceMassGrams": 1000,
+      "sizeDeviationCm": 20,
+      "massDeviationGrams": 200,
+      "exponent": 3
+    },
+    "native_massless": {
+      "mode": "MASSLESS",
+      "basis": "Preserve the authored intentional zero-mass fantasy exception.",
+      "referenceSizeCm": 100,
+      "referenceMassGrams": 0,
+      "sizeDeviationCm": 20,
+      "massDeviationGrams": 0,
+      "exponent": 3
+    }
+  },
+  "fish": {
+    "minecraft:cod": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/minecraft/starcatcher/fish/cod.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 80.0,
+      "referenceMassGrams": 12000.0,
+      "sizeDeviationCm": 40.0,
+      "massDeviationGrams": 7000.0
+    },
+    "minecraft:pufferfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/minecraft/starcatcher/fish/pufferfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 70.0,
+      "referenceMassGrams": 10000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 3000.0
+    },
+    "minecraft:salmon": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/minecraft/starcatcher/fish/salmon.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 80.0,
+      "referenceMassGrams": 10000.0,
+      "sizeDeviationCm": 40.0,
+      "massDeviationGrams": 8000.0
+    },
+    "minecraft:tropical_fish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/minecraft/starcatcher/fish/tropical_fish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 70.0,
+      "referenceMassGrams": 10000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 3000.0
+    },
+    "starcatcher:agave_bream": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/agave_bream.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 36.0,
+      "referenceMassGrams": 2000.0,
+      "sizeDeviationCm": 12.0,
+      "massDeviationGrams": 1000.0
+    },
+    "starcatcher:amethystback": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/amethystback.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 300.0,
+      "referenceMassGrams": 16000.0,
+      "sizeDeviationCm": 150.0,
+      "massDeviationGrams": 7000.0
+    },
+    "starcatcher:aquamarine_pike": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/aquamarine_pike.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 75.0,
+      "referenceMassGrams": 5000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 3000.0
+    },
+    "starcatcher:aurora": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/aurora.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 10.0,
+      "referenceMassGrams": 120.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 30.0
+    },
+    "starcatcher:azure_crystalback_minnow": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/azure_crystalback_minnow.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 6.0,
+      "referenceMassGrams": 5.0,
+      "sizeDeviationCm": 4.0,
+      "massDeviationGrams": 3.0
+    },
+    "starcatcher:bigeye_tuna": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/bigeye_tuna.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 150.0,
+      "referenceMassGrams": 120000.0,
+      "sizeDeviationCm": 50.0,
+      "massDeviationGrams": 60000.0
+    },
+    "starcatcher:black_eel": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/black_eel.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 500.0,
+      "referenceMassGrams": 6000.0,
+      "sizeDeviationCm": 150.0,
+      "massDeviationGrams": 2000.0
+    },
+    "starcatcher:blossomfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/blossomfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 6000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 4000.0
+    },
+    "starcatcher:blue_crystal_fin": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/blue_crystal_fin.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 12.0,
+      "referenceMassGrams": 70.0,
+      "sizeDeviationCm": 4.0,
+      "massDeviationGrams": 30.0
+    },
+    "starcatcher:blue_herring": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/blue_herring.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 40.0,
+      "referenceMassGrams": 1600.0,
+      "sizeDeviationCm": 12.0,
+      "massDeviationGrams": 1100.0
+    },
+    "starcatcher:blue_ice_pike": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/blue_ice_pike.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 35.0,
+      "referenceMassGrams": 1600.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 1200.0
+    },
+    "starcatcher:bluegigi": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/bluegigi.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 20.0,
+      "referenceMassGrams": 400.0,
+      "sizeDeviationCm": 5.0,
+      "massDeviationGrams": 100.0
+    },
+    "starcatcher:boreal": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/boreal.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 30.0,
+      "referenceMassGrams": 1000.0,
+      "sizeDeviationCm": 15.0,
+      "massDeviationGrams": 200.0
+    },
+    "starcatcher:brassgill": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from compat/create/data/create/starcatcher/fish/brassgill.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 7.0,
+      "referenceMassGrams": 17400.0,
+      "sizeDeviationCm": 1.0,
+      "massDeviationGrams": 800.0
+    },
+    "starcatcher:bright_amethyst_snapper": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/bright_amethyst_snapper.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 7000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 2000.0
+    },
+    "starcatcher:cactifish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/cactifish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 100.0,
+      "referenceMassGrams": 10000.0,
+      "sizeDeviationCm": 50.0,
+      "massDeviationGrams": 3000.0
+    },
+    "starcatcher:carpenjoe": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/carpenjoe.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 178.0,
+      "referenceMassGrams": 72000.0,
+      "sizeDeviationCm": 0.0,
+      "massDeviationGrams": 0.0
+    },
+    "starcatcher:cerberay": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/cerberay.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 200.0,
+      "referenceMassGrams": 4000.0,
+      "sizeDeviationCm": 53.0,
+      "massDeviationGrams": 300.0
+    },
+    "starcatcher:charfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/charfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 135.0,
+      "referenceMassGrams": 4000.0,
+      "sizeDeviationCm": 25.0,
+      "massDeviationGrams": 700.0
+    },
+    "starcatcher:chorus_crab": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/chorus_crab.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 15.0,
+      "referenceMassGrams": 700.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 300.0
+    },
+    "starcatcher:chorus_minnow": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/chorus_minnow.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 250.0,
+      "referenceMassGrams": 6000.0,
+      "sizeDeviationCm": 60.0,
+      "massDeviationGrams": 2200.0
+    },
+    "starcatcher:cinder_squid": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/cinder_squid.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 40.0,
+      "referenceMassGrams": 1300.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 700.0
+    },
+    "starcatcher:clam": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/clam.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 20.0,
+      "referenceMassGrams": 1000.0,
+      "sizeDeviationCm": 5.0,
+      "massDeviationGrams": 400.0
+    },
+    "starcatcher:cloudfin": {
+      "bodyType": "native_massless",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/cloudfin.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Intentional authored massless exception.",
+      "referenceSizeCm": 920.0,
+      "referenceMassGrams": 0.0,
+      "sizeDeviationCm": 120.0,
+      "massDeviationGrams": 0.0
+    },
+    "starcatcher:coggill": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from compat/create/data/create/starcatcher/fish/coggill.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 80.0,
+      "referenceMassGrams": 12000.0,
+      "sizeDeviationCm": 40.0,
+      "massDeviationGrams": 7000.0
+    },
+    "starcatcher:cogtopus": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from compat/create/data/create/starcatcher/fish/cogtopus.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 7.0,
+      "referenceMassGrams": 7400.0,
+      "sizeDeviationCm": 1.0,
+      "massDeviationGrams": 800.0
+    },
+    "starcatcher:conch": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/conch.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 5.0,
+      "referenceMassGrams": 100.0,
+      "sizeDeviationCm": 2.0,
+      "massDeviationGrams": 49.0
+    },
+    "starcatcher:cryospine": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/cryospine.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 35.0,
+      "referenceMassGrams": 1600.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 1200.0
+    },
+    "starcatcher:crystalback_boreal": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/crystalback_boreal.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 30.0,
+      "referenceMassGrams": 6000.0,
+      "sizeDeviationCm": 15.0,
+      "massDeviationGrams": 2000.0
+    },
+    "starcatcher:crystalback_minnow": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/crystalback_minnow.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 6.0,
+      "referenceMassGrams": 5.0,
+      "sizeDeviationCm": 4.0,
+      "massDeviationGrams": 3.0
+    },
+    "starcatcher:crystalback_sturgeon": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/crystalback_sturgeon.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 400.0,
+      "referenceMassGrams": 100000.0,
+      "sizeDeviationCm": 200.0,
+      "massDeviationGrams": 50000.0
+    },
+    "starcatcher:crystalback_trout": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/crystalback_trout.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 35.0,
+      "referenceMassGrams": 1600.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 1200.0
+    },
+    "starcatcher:dark_amethyst_snapper": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/dark_amethyst_snapper.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 7000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 2000.0
+    },
+    "starcatcher:deepjaw_herring": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/deepjaw_herring.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 30.0,
+      "referenceMassGrams": 300.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 100.0
+    },
+    "starcatcher:deepslatefish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/deepslatefish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 420.0,
+      "referenceMassGrams": 70000.0,
+      "sizeDeviationCm": 70.0,
+      "massDeviationGrams": 20000.0
+    },
+    "starcatcher:downfall_bream": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/downfall_bream.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 36.0,
+      "referenceMassGrams": 2000.0,
+      "sizeDeviationCm": 12.0,
+      "massDeviationGrams": 1000.0
+    },
+    "starcatcher:dreamliner": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/dreamliner.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 235.0,
+      "referenceMassGrams": 7000.0,
+      "sizeDeviationCm": 25.0,
+      "massDeviationGrams": 700.0
+    },
+    "starcatcher:driftfin": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/driftfin.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 16.0,
+      "referenceMassGrams": 167.0,
+      "sizeDeviationCm": 3.0,
+      "massDeviationGrams": 70.0
+    },
+    "starcatcher:drifting_bream": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/drifting_bream.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 36.0,
+      "referenceMassGrams": 2000.0,
+      "sizeDeviationCm": 12.0,
+      "massDeviationGrams": 1000.0
+    },
+    "starcatcher:dripfin": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/dripfin.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 300.0,
+      "referenceMassGrams": 16000.0,
+      "sizeDeviationCm": 150.0,
+      "massDeviationGrams": 7000.0
+    },
+    "starcatcher:drive_pike": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from compat/create/data/create/starcatcher/fish/drive_pike.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 7.0,
+      "referenceMassGrams": 7400.0,
+      "sizeDeviationCm": 1.0,
+      "massDeviationGrams": 800.0
+    },
+    "starcatcher:dusktail_snapper": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/dusktail_snapper.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 7000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 2000.0
+    },
+    "starcatcher:eel_dynamo": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from compat/create/data/create/starcatcher/fish/eel_dynamo.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 7.0,
+      "referenceMassGrams": 7400.0,
+      "sizeDeviationCm": 1.0,
+      "massDeviationGrams": 800.0
+    },
+    "starcatcher:elderscale": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/elderscale.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 160.0,
+      "referenceMassGrams": 2300.0,
+      "sizeDeviationCm": 85.0,
+      "massDeviationGrams": 652.0
+    },
+    "starcatcher:embergill": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/embergill.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 220.0,
+      "referenceMassGrams": 5700.0,
+      "sizeDeviationCm": 70.0,
+      "massDeviationGrams": 900.0
+    },
+    "starcatcher:end_glow": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/end_glow.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 235.0,
+      "referenceMassGrams": 7000.0,
+      "sizeDeviationCm": 25.0,
+      "massDeviationGrams": 700.0
+    },
+    "starcatcher:fossilized_angelfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/fossilized_angelfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 700.0,
+      "referenceMassGrams": 36000.0,
+      "sizeDeviationCm": 150.0,
+      "massDeviationGrams": 7000.0
+    },
+    "starcatcher:frostbit_jelly": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/frostbit_jelly.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 35.0,
+      "referenceMassGrams": 1600.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 1200.0
+    },
+    "starcatcher:frostgill_chub": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/frostgill_chub.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 30.0,
+      "referenceMassGrams": 1400.0,
+      "sizeDeviationCm": 10.0,
+      "massDeviationGrams": 600.0
+    },
+    "starcatcher:frostjaw_trout": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/frostjaw_trout.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 35.0,
+      "referenceMassGrams": 1600.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 1200.0
+    },
+    "starcatcher:garnet_mackerel": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/garnet_mackerel.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 40.0,
+      "referenceMassGrams": 2000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 1500.0
+    },
+    "starcatcher:geode_eel": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/geode_eel.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 500.0,
+      "referenceMassGrams": 10000.0,
+      "sizeDeviationCm": 150.0,
+      "massDeviationGrams": 2000.0
+    },
+    "starcatcher:ghostly_pike": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/ghostly_pike.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 75.0,
+      "referenceMassGrams": 5000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 3000.0
+    },
+    "starcatcher:glimmergill": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/glimmergill.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 35.0,
+      "referenceMassGrams": 1600.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 1200.0
+    },
+    "starcatcher:glowing_dark": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/glowing_dark.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 100.0,
+      "referenceMassGrams": 3000.0,
+      "sizeDeviationCm": 10.0,
+      "massDeviationGrams": 600.0
+    },
+    "starcatcher:glowstone_pufferfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/glowstone_pufferfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 35.0,
+      "referenceMassGrams": 1000.0,
+      "sizeDeviationCm": 25.0,
+      "massDeviationGrams": 700.0
+    },
+    "starcatcher:glowstone_seeker": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/glowstone_seeker.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 120.0,
+      "referenceMassGrams": 3700.0,
+      "sizeDeviationCm": 40.0,
+      "massDeviationGrams": 900.0
+    },
+    "starcatcher:gold_fan": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/gold_fan.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 70.0,
+      "referenceMassGrams": 4000.0,
+      "sizeDeviationCm": 50.0,
+      "massDeviationGrams": 2000.0
+    },
+    "starcatcher:hollowbelly_darter": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/hollowbelly_darter.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 6.0,
+      "referenceMassGrams": 7.0,
+      "sizeDeviationCm": 2.0,
+      "massDeviationGrams": 6.0
+    },
+    "starcatcher:icetooth_sturgeon": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/icetooth_sturgeon.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 400.0,
+      "referenceMassGrams": 100000.0,
+      "sizeDeviationCm": 200.0,
+      "massDeviationGrams": 50000.0
+    },
+    "starcatcher:ironjaw_herring": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/ironjaw_herring.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 30.0,
+      "referenceMassGrams": 300.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 100.0
+    },
+    "starcatcher:joel": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/joel.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 69.0,
+      "referenceMassGrams": 2000.0,
+      "sizeDeviationCm": 0.0,
+      "massDeviationGrams": 600.0
+    },
+    "starcatcher:king_of_the_frost": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/king_of_the_frost.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 35.0,
+      "referenceMassGrams": 1600.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 1200.0
+    },
+    "starcatcher:lava_crab": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/lava_crab.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 15.0,
+      "referenceMassGrams": 700.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 300.0
+    },
+    "starcatcher:lightning_bass": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/lightning_bass.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 40.0,
+      "referenceMassGrams": 1300.0,
+      "sizeDeviationCm": 12.0,
+      "massDeviationGrams": 620.0
+    },
+    "starcatcher:lilac_minnow": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/lilac_minnow.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 6.0,
+      "referenceMassGrams": 5.0,
+      "sizeDeviationCm": 4.0,
+      "massDeviationGrams": 3.0
+    },
+    "starcatcher:lily_snapper": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/lily_snapper.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 7000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 2000.0
+    },
+    "starcatcher:livid_bamboo": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/livid_bamboo.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 620.0,
+      "referenceMassGrams": 5300.0,
+      "sizeDeviationCm": 270.0,
+      "massDeviationGrams": 700.0
+    },
+    "starcatcher:lush_pike": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/lush_pike.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 75.0,
+      "referenceMassGrams": 5000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 3000.0
+    },
+    "starcatcher:magma_fish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/magma_fish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 120.0,
+      "referenceMassGrams": 3700.0,
+      "sizeDeviationCm": 40.0,
+      "massDeviationGrams": 900.0
+    },
+    "starcatcher:mechanical_brass_snail": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from compat/create/data/create/starcatcher/fish/mechanical_brass_snail.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 7.0,
+      "referenceMassGrams": 1400.0,
+      "sizeDeviationCm": 1.0,
+      "massDeviationGrams": 800.0
+    },
+    "starcatcher:mechanical_snail": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from compat/create/data/create/starcatcher/fish/mechanical_snail.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 3.0,
+      "referenceMassGrams": 400.0,
+      "sizeDeviationCm": 1.0,
+      "massDeviationGrams": 100.0
+    },
+    "starcatcher:meka_agave_bream": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from compat/create/data/create/starcatcher/fish/meka_agave_bream.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 36.0,
+      "referenceMassGrams": 2000.0,
+      "sizeDeviationCm": 12.0,
+      "massDeviationGrams": 1000.0
+    },
+    "starcatcher:mirage_carp": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/mirage_carp.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 6000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 4000.0
+    },
+    "starcatcher:mistback_chub": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/mistback_chub.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 30.0,
+      "referenceMassGrams": 1400.0,
+      "sizeDeviationCm": 10.0,
+      "massDeviationGrams": 600.0
+    },
+    "starcatcher:molten_deepslate_crab": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/molten_deepslate_crab.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 15.0,
+      "referenceMassGrams": 700.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 300.0
+    },
+    "starcatcher:molten_shrimp": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/molten_shrimp.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 10.0,
+      "referenceMassGrams": 20.0,
+      "sizeDeviationCm": 3.0,
+      "massDeviationGrams": 10.0
+    },
+    "starcatcher:morganite": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/morganite.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 120.0,
+      "referenceMassGrams": 7000.0,
+      "sizeDeviationCm": 80.0,
+      "massDeviationGrams": 1000.0
+    },
+    "starcatcher:mossfin": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/mossfin.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 120.0,
+      "referenceMassGrams": 7000.0,
+      "sizeDeviationCm": 70.0,
+      "massDeviationGrams": 3000.0
+    },
+    "starcatcher:mothfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/mothfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 12.0,
+      "referenceMassGrams": 70.0,
+      "sizeDeviationCm": 4.0,
+      "massDeviationGrams": 30.0
+    },
+    "starcatcher:nebula_squid": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/nebula_squid.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 40.0,
+      "referenceMassGrams": 1300.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 700.0
+    },
+    "starcatcher:oasis_sturgeon": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/oasis_sturgeon.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 6000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 4000.0
+    },
+    "starcatcher:obidontiee": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/obidontiee.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 17.7,
+      "referenceMassGrams": 1200.0,
+      "sizeDeviationCm": 5.0,
+      "massDeviationGrams": 200.0
+    },
+    "starcatcher:obsidian_crab": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/obsidian_crab.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 15.0,
+      "referenceMassGrams": 700.0,
+      "sizeDeviationCm": 8.0,
+      "massDeviationGrams": 300.0
+    },
+    "starcatcher:obsidian_eel": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/obsidian_eel.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 500.0,
+      "referenceMassGrams": 70000.0,
+      "sizeDeviationCm": 150.0,
+      "massDeviationGrams": 13000.0
+    },
+    "starcatcher:pale_carp": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/pale_carp.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 6000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 4000.0
+    },
+    "starcatcher:pale_pinfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/pale_pinfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 15.0,
+      "referenceMassGrams": 150.0,
+      "sizeDeviationCm": 5.0,
+      "massDeviationGrams": 100.0
+    },
+    "starcatcher:peakdweller": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/peakdweller.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 100.0,
+      "referenceMassGrams": 10000.0,
+      "sizeDeviationCm": 50.0,
+      "massDeviationGrams": 5000.0
+    },
+    "starcatcher:petal_bass": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/petal_bass.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 420.0,
+      "referenceMassGrams": 2000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 100.0
+    },
+    "starcatcher:petaldrift_carp": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/petaldrift_carp.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 6000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 4000.0
+    },
+    "starcatcher:phillipsfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from compat/create/data/create/starcatcher/fish/phillipsfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 7.0,
+      "referenceMassGrams": 100.0,
+      "sizeDeviationCm": 1.0,
+      "massDeviationGrams": 60.0
+    },
+    "starcatcher:pinfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/pinfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 15.0,
+      "referenceMassGrams": 150.0,
+      "sizeDeviationCm": 5.0,
+      "massDeviationGrams": 100.0
+    },
+    "starcatcher:pink_koi": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/pink_koi.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 3000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 2000.0
+    },
+    "starcatcher:pipehead": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from compat/create/data/create/starcatcher/fish/pipehead.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 7.0,
+      "referenceMassGrams": 2400.0,
+      "sizeDeviationCm": 1.0,
+      "massDeviationGrams": 400.0
+    },
+    "starcatcher:pure_strain": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/pure_strain.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 3000.0,
+      "sizeDeviationCm": 40.0,
+      "massDeviationGrams": 1500.0
+    },
+    "starcatcher:purple_carp": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/purple_carp.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 150.0,
+      "referenceMassGrams": 4000.0,
+      "sizeDeviationCm": 70.0,
+      "massDeviationGrams": 1200.0
+    },
+    "starcatcher:pyrotrout": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/pyrotrout.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 40.0,
+      "referenceMassGrams": 1200.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 700.0
+    },
+    "starcatcher:rainfin": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/rainfin.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 32.0,
+      "referenceMassGrams": 9500.0,
+      "sizeDeviationCm": 9.0,
+      "massDeviationGrams": 200.0
+    },
+    "starcatcher:redscaled_tuna": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/redscaled_tuna.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 150.0,
+      "referenceMassGrams": 120000.0,
+      "sizeDeviationCm": 50.0,
+      "massDeviationGrams": 60000.0
+    },
+    "starcatcher:ripple_catfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/ripple_catfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 3500.0,
+      "sizeDeviationCm": 13.0,
+      "massDeviationGrams": 731.0
+    },
+    "starcatcher:rockgill": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/rockgill.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 100.0,
+      "referenceMassGrams": 10000.0,
+      "sizeDeviationCm": 50.0,
+      "massDeviationGrams": 5000.0
+    },
+    "starcatcher:rose_siamese_fish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/rose_siamese_fish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 30.0,
+      "referenceMassGrams": 1000.0,
+      "sizeDeviationCm": 10.0,
+      "massDeviationGrams": 500.0
+    },
+    "starcatcher:sage_catfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/sage_catfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 100.0,
+      "referenceMassGrams": 10000.0,
+      "sizeDeviationCm": 50.0,
+      "massDeviationGrams": 3000.0
+    },
+    "starcatcher:sandtail": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/sandtail.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 200.0,
+      "referenceMassGrams": 1600.0,
+      "sizeDeviationCm": 100.0,
+      "massDeviationGrams": 1200.0
+    },
+    "starcatcher:scalding_pike": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/scalding_pike.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 75.0,
+      "referenceMassGrams": 5000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 3000.0
+    },
+    "starcatcher:scorched_bloodsucker": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/scorched_bloodsucker.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 1700.0,
+      "sizeDeviationCm": 30.0,
+      "massDeviationGrams": 300.0
+    },
+    "starcatcher:scorchfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/scorchfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 6000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 4000.0
+    },
+    "starcatcher:sculkfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/sculkfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 30.0,
+      "referenceMassGrams": 2000.0,
+      "sizeDeviationCm": 10.0,
+      "massDeviationGrams": 600.0
+    },
+    "starcatcher:sea_bass": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/sea_bass.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 40.0,
+      "referenceMassGrams": 1600.0,
+      "sizeDeviationCm": 12.0,
+      "massDeviationGrams": 1100.0
+    },
+    "starcatcher:shadowfin": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/shadowfin.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 120.0,
+      "referenceMassGrams": 7000.0,
+      "sizeDeviationCm": 70.0,
+      "massDeviationGrams": 3000.0
+    },
+    "starcatcher:shroomfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/shroomfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 70.0,
+      "referenceMassGrams": 4000.0,
+      "sizeDeviationCm": 50.0,
+      "massDeviationGrams": 2000.0
+    },
+    "starcatcher:silverfin_pike": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/silverfin_pike.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 75.0,
+      "referenceMassGrams": 5000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 3000.0
+    },
+    "starcatcher:silverveil_perch": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/silverveil_perch.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 27.0,
+      "referenceMassGrams": 500.0,
+      "sizeDeviationCm": 11.0,
+      "massDeviationGrams": 352.0
+    },
+    "starcatcher:sludge_catfish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/sludge_catfish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 100.0,
+      "referenceMassGrams": 10000.0,
+      "sizeDeviationCm": 50.0,
+      "massDeviationGrams": 3000.0
+    },
+    "starcatcher:spacejelly": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/spacejelly.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 100.0,
+      "referenceMassGrams": 10.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 1.0
+    },
+    "starcatcher:sporefish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/sporefish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 70.0,
+      "referenceMassGrams": 4000.0,
+      "sizeDeviationCm": 50.0,
+      "massDeviationGrams": 2000.0
+    },
+    "starcatcher:stonefish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/stonefish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 300.0,
+      "referenceMassGrams": 26000.0,
+      "sizeDeviationCm": 150.0,
+      "massDeviationGrams": 7000.0
+    },
+    "starcatcher:sun_seeking_carp": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/sun_seeking_carp.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 6000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 4000.0
+    },
+    "starcatcher:suneater": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/suneater.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 100.0,
+      "referenceMassGrams": 3000.0,
+      "sizeDeviationCm": 10.0,
+      "massDeviationGrams": 600.0
+    },
+    "starcatcher:sunflower_carp": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/sunflower_carp.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 920.0,
+      "referenceMassGrams": 6000.0,
+      "sizeDeviationCm": 120.0,
+      "massDeviationGrams": 400.0
+    },
+    "starcatcher:sunny_sturgeon": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/sunny_sturgeon.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 400.0,
+      "referenceMassGrams": 100000.0,
+      "sizeDeviationCm": 200.0,
+      "massDeviationGrams": 50000.0
+    },
+    "starcatcher:the_quarrish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/the_quarrish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 620.0,
+      "referenceMassGrams": 700000.0,
+      "sizeDeviationCm": 270.0,
+      "massDeviationGrams": 300000.0
+    },
+    "starcatcher:thunder_bass": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/thunder_bass.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 40.0,
+      "referenceMassGrams": 1200.0,
+      "sizeDeviationCm": 12.0,
+      "massDeviationGrams": 800.0
+    },
+    "starcatcher:twilight_koi": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/twilight_koi.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 3500.0,
+      "sizeDeviationCm": 13.0,
+      "massDeviationGrams": 731.0
+    },
+    "starcatcher:valve": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from compat/create/data/create/starcatcher/fish/valve.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 7.0,
+      "referenceMassGrams": 300.0,
+      "sizeDeviationCm": 1.0,
+      "massDeviationGrams": 100.0
+    },
+    "starcatcher:vesani": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/vesani.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 10.0,
+      "referenceMassGrams": 67.0,
+      "sizeDeviationCm": 3.0,
+      "massDeviationGrams": 0.0
+    },
+    "starcatcher:vivid_moss": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/vivid_moss.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 120.0,
+      "referenceMassGrams": 7000.0,
+      "sizeDeviationCm": 70.0,
+      "massDeviationGrams": 3000.0
+    },
+    "starcatcher:voidbiter": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/voidbiter.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 50.0,
+      "referenceMassGrams": 2000.0,
+      "sizeDeviationCm": 15.0,
+      "massDeviationGrams": 200.0
+    },
+    "starcatcher:voidfin": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/voidfin.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 250.0,
+      "referenceMassGrams": 6000.0,
+      "sizeDeviationCm": 60.0,
+      "massDeviationGrams": 800.0
+    },
+    "starcatcher:ward": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/ward.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 50.0,
+      "referenceMassGrams": 2600.0,
+      "sizeDeviationCm": 10.0,
+      "massDeviationGrams": 600.0
+    },
+    "starcatcher:whiteveil": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/whiteveil.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 100.0,
+      "referenceMassGrams": 33000.0,
+      "sizeDeviationCm": 30.0,
+      "massDeviationGrams": 7000.0
+    },
+    "starcatcher:willish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/willish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 75.0,
+      "referenceMassGrams": 4000.0,
+      "sizeDeviationCm": 25.0,
+      "massDeviationGrams": 700.0
+    },
+    "starcatcher:willow_bream": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/willow_bream.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 36.0,
+      "referenceMassGrams": 2000.0,
+      "sizeDeviationCm": 12.0,
+      "massDeviationGrams": 1000.0
+    },
+    "starcatcher:wintery_pike": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/wintery_pike.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 75.0,
+      "referenceMassGrams": 5000.0,
+      "sizeDeviationCm": 20.0,
+      "massDeviationGrams": 3000.0
+    },
+    "starcatcher:yellowstone_fish": {
+      "bodyType": "native_paired",
+      "sizeBasis": "Authored Starcatcher paired size from data/starcatcher/starcatcher/fish/yellowstone_fish.json. Native grade is an inverse linear parameter.",
+      "massBasis": "Authored Starcatcher paired mass; preserve its original grade relationship without changing HOF handling weight.",
+      "referenceSizeCm": 600.0,
+      "referenceMassGrams": 22000.0,
+      "sizeDeviationCm": 150.0,
+      "massDeviationGrams": 7000.0
+    },
+    "tide:abyss_angler": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 20.0–35.0 cm from data/tide/fishing/fish/underground/abyss_angler.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 27.5,
+      "referenceMassGrams": 249.5625,
+      "fallbackLowCm": 20.0,
+      "fallbackHighCm": 35.0
+    },
+    "tide:alpha_fish": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–60.0 cm from data/tide/fishing/fish/void/alpha_fish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 50.0,
+      "referenceMassGrams": 1500.0,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 60.0
+    },
+    "tide:amber_rockfish": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 35.0–60.0 cm from data/tide/fishing/fish/void/amber_rockfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 47.5,
+      "referenceMassGrams": 2143.4375,
+      "fallbackLowCm": 35.0,
+      "fallbackHighCm": 60.0
+    },
+    "tide:anchovy": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 6.0–12.0 cm from data/tide/fishing/fish/saltwater/anchovy.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 9.0,
+      "referenceMassGrams": 8.748,
+      "fallbackLowCm": 6.0,
+      "fallbackHighCm": 12.0
+    },
+    "tide:angelfish": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 10.0–13.0 cm from data/tide/fishing/fish/saltwater/angelfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 11.5,
+      "referenceMassGrams": 30.4175,
+      "fallbackLowCm": 10.0,
+      "fallbackHighCm": 13.0
+    },
+    "tide:anglerfish": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 20.0–35.0 cm from data/tide/fishing/fish/underground/anglerfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 27.5,
+      "referenceMassGrams": 249.5625,
+      "fallbackLowCm": 20.0,
+      "fallbackHighCm": 35.0
+    },
+    "tide:aquathorn": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 32.0–45.0 cm from data/tide/fishing/fish/saltwater/aquathorn.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 38.5,
+      "referenceMassGrams": 684.7995,
+      "fallbackLowCm": 32.0,
+      "fallbackHighCm": 45.0
+    },
+    "tide:arapaima": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 240.0–340.0 cm from data/tide/fishing/fish/freshwater/arapaima.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 290.0,
+      "referenceMassGrams": 292668.0,
+      "fallbackLowCm": 240.0,
+      "fallbackHighCm": 340.0
+    },
+    "tide:ash_perch": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 15.0–30.0 cm from data/tide/fishing/fish/lava/ash_perch.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 22.5,
+      "referenceMassGrams": 227.8125,
+      "fallbackLowCm": 15.0,
+      "fallbackHighCm": 30.0
+    },
+    "tide:bedrock_bug": {
+      "bodyType": "small_invertebrate",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 3.0–4.5 cm from data/tide/fishing/fish/void/bedrock_bug.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Individual tiny-invertebrate game estimate: 0.5 g at 3.75 cm. Correct the demonstrated import-size mismatch; do not rescale other species.",
+      "referenceSizeCm": 3.75,
+      "referenceMassGrams": 0.5,
+      "fallbackLowCm": 3.0,
+      "fallbackHighCm": 4.5
+    },
+    "tide:bedrock_tetra": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 2.8–4.5 cm from data/tide/fishing/fish/underground/bedrock_tetra.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 3.65,
+      "referenceMassGrams": 0.5835255,
+      "fallbackLowCm": 2.8,
+      "fallbackHighCm": 4.5
+    },
+    "tide:black_crappie": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 25.0–35.0 cm from data/tide/fishing/fish/freshwater/black_crappie.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 30.0,
+      "referenceMassGrams": 540.0,
+      "fallbackLowCm": 25.0,
+      "fallbackHighCm": 35.0
+    },
+    "tide:blazing_swordfish": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 180.0–290.0 cm from data/tide/fishing/fish/lava/blazing_swordfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 235.0,
+      "referenceMassGrams": 155734.5,
+      "fallbackLowCm": 180.0,
+      "fallbackHighCm": 290.0
+    },
+    "tide:blossom_bass": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 35.0–65.0 cm from data/tide/fishing/fish/freshwater/blossom_bass.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 50.0,
+      "referenceMassGrams": 2500.0,
+      "fallbackLowCm": 35.0,
+      "fallbackHighCm": 65.0
+    },
+    "tide:blue_neonfish": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 20.0–35.0 cm from data/tide/fishing/fish/void/blue_neonfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 27.5,
+      "referenceMassGrams": 249.5625,
+      "fallbackLowCm": 20.0,
+      "fallbackHighCm": 35.0
+    },
+    "tide:bluegill": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 15.0–30.0 cm from data/tide/fishing/fish/freshwater/bluegill.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Individual deep-bodied game estimate: 225 g at native midpoint 22.5 cm.",
+      "referenceSizeCm": 22.5,
+      "referenceMassGrams": 225,
+      "fallbackLowCm": 15.0,
+      "fallbackHighCm": 30.0
+    },
+    "tide:brook_trout": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 30.0–50.0 cm from data/tide/fishing/fish/freshwater/brook_trout.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 40.0,
+      "referenceMassGrams": 768.0,
+      "fallbackLowCm": 30.0,
+      "fallbackHighCm": 50.0
+    },
+    "tide:bull_shark": {
+      "bodyType": "shark",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 210.0–265.0 cm from data/tide/fishing/fish/freshwater/bull_shark.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial shark game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 237.5,
+      "referenceMassGrams": 133964.84375,
+      "fallbackLowCm": 210.0,
+      "fallbackHighCm": 265.0
+    },
+    "tide:carp": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–80.0 cm from data/tide/fishing/fish/freshwater/carp.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 4320.0,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 80.0
+    },
+    "tide:catfish": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–75.0 cm from data/tide/fishing/fish/freshwater/catfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 57.5,
+      "referenceMassGrams": 3802.1875,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 75.0
+    },
+    "tide:cave_crawler": {
+      "bodyType": "small_invertebrate",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 45.0–60.0 cm from data/tide/fishing/fish/underground/cave_crawler.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial small_invertebrate game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 52.5,
+      "referenceMassGrams": 1157.625,
+      "fallbackLowCm": 45.0,
+      "fallbackHighCm": 60.0
+    },
+    "tide:cave_eel": {
+      "bodyType": "elongated",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 90.0–115.0 cm from data/tide/fishing/fish/underground/cave_eel.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial elongated game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 102.5,
+      "referenceMassGrams": 3230.671875,
+      "fallbackLowCm": 90.0,
+      "fallbackHighCm": 115.0
+    },
+    "tide:chasm_eel": {
+      "bodyType": "elongated",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 120.0–180.0 cm from data/tide/fishing/fish/underground/chasm_eel.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial elongated game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 150.0,
+      "referenceMassGrams": 10125.0,
+      "fallbackLowCm": 120.0,
+      "fallbackHighCm": 180.0
+    },
+    "tide:chorus_cod": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 55.0–75.0 cm from data/tide/fishing/fish/void/chorus_cod.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 65.0,
+      "referenceMassGrams": 3295.5,
+      "fallbackLowCm": 55.0,
+      "fallbackHighCm": 75.0
+    },
+    "tide:coelacanth": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 140.0–190.0 cm from data/tide/fishing/fish/saltwater/coelacanth.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 165.0,
+      "referenceMassGrams": 53905.5,
+      "fallbackLowCm": 140.0,
+      "fallbackHighCm": 190.0
+    },
+    "tide:crimson_fangjaw": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 35.0–65.0 cm from data/tide/fishing/fish/lava/crimson_fangjaw.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 50.0,
+      "referenceMassGrams": 1500.0,
+      "fallbackLowCm": 35.0,
+      "fallbackHighCm": 65.0
+    },
+    "tide:crystal_shrimp": {
+      "bodyType": "small_invertebrate",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 4.0–8.0 cm from data/tide/fishing/fish/underground/crystal_shrimp.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial small_invertebrate game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 6.0,
+      "referenceMassGrams": 1.728,
+      "fallbackLowCm": 4.0,
+      "fallbackHighCm": 8.0
+    },
+    "tide:crystalline_carp": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–80.0 cm from data/tide/fishing/fish/underground/crystalline_carp.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 4320.0,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 80.0
+    },
+    "tide:darkness_eater": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 170.0–230.0 cm from data/tide/fishing/fish/void/darkness_eater.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 200.0,
+      "referenceMassGrams": 96000.0,
+      "fallbackLowCm": 170.0,
+      "fallbackHighCm": 230.0
+    },
+    "tide:deep_blue": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 38.0–65.0 cm from data/tide/fishing/fish/void/deep_blue.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 51.5,
+      "referenceMassGrams": 1639.0905,
+      "fallbackLowCm": 38.0,
+      "fallbackHighCm": 65.0
+    },
+    "tide:deep_grouper": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 55.0–75.0 cm from data/tide/fishing/fish/underground/deep_grouper.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 65.0,
+      "referenceMassGrams": 5492.5,
+      "fallbackLowCm": 55.0,
+      "fallbackHighCm": 75.0
+    },
+    "tide:devils_hole_pupfish": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 1.4–2.6 cm from data/tide/fishing/fish/underground/devils_hole_pupfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 2.0,
+      "referenceMassGrams": 0.096,
+      "fallbackLowCm": 1.4,
+      "fallbackHighCm": 2.6
+    },
+    "tide:dragon_fish": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 550.0–750.0 cm from data/tide/fishing/fish/void/dragon_fish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 650.0,
+      "referenceMassGrams": 3295500.0,
+      "fallbackLowCm": 550.0,
+      "fallbackHighCm": 750.0
+    },
+    "tide:dripstone_darter": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 35.0–55.0 cm from data/tide/fishing/fish/underground/dripstone_darter.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 45.0,
+      "referenceMassGrams": 1093.5,
+      "fallbackLowCm": 35.0,
+      "fallbackHighCm": 55.0
+    },
+    "tide:dutchman_sock": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 4.0–7.0 cm from data/tide/fishing/fish/void/dutchman_sock.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 5.5,
+      "referenceMassGrams": 1.9965,
+      "fallbackLowCm": 4.0,
+      "fallbackHighCm": 7.0
+    },
+    "tide:echo_snapper": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 65.0–85.0 cm from data/tide/fishing/fish/underground/echo_snapper.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 75.0,
+      "referenceMassGrams": 8437.5,
+      "fallbackLowCm": 65.0,
+      "fallbackHighCm": 85.0
+    },
+    "tide:elytrout": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 35.0–60.0 cm from data/tide/fishing/fish/void/elytrout.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 47.5,
+      "referenceMassGrams": 1286.0625,
+      "fallbackLowCm": 35.0,
+      "fallbackHighCm": 60.0
+    },
+    "tide:ember_koi": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–50.0 cm from data/tide/fishing/fish/lava/ember_koi.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 45.0,
+      "referenceMassGrams": 1822.5,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 50.0
+    },
+    "tide:ender_glider": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 48.0–70.0 cm from data/tide/fishing/fish/void/ender_glider.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 59.0,
+      "referenceMassGrams": 2464.548,
+      "fallbackLowCm": 48.0,
+      "fallbackHighCm": 70.0
+    },
+    "tide:enderfin": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 35.0–55.0 cm from data/tide/fishing/fish/void/enderfin.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 45.0,
+      "referenceMassGrams": 1093.5,
+      "fallbackLowCm": 35.0,
+      "fallbackHighCm": 55.0
+    },
+    "tide:endergazer": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 25.0–35.0 cm from data/tide/fishing/fish/void/endergazer.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 30.0,
+      "referenceMassGrams": 324.0,
+      "fallbackLowCm": 25.0,
+      "fallbackHighCm": 35.0
+    },
+    "tide:flounder": {
+      "bodyType": "flatfish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–55.0 cm from data/tide/fishing/fish/saltwater/flounder.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial flatfish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 47.5,
+      "referenceMassGrams": 1071.71875,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 55.0
+    },
+    "tide:frostbite_flounder": {
+      "bodyType": "flatfish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–55.0 cm from data/tide/fishing/fish/freshwater/frostbite_flounder.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial flatfish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 47.5,
+      "referenceMassGrams": 1071.71875,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 55.0
+    },
+    "tide:gilded_minnow": {
+      "bodyType": "fantasy_dense",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 8.0–15.0 cm from data/tide/fishing/fish/underground/gilded_minnow.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_dense game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 11.5,
+      "referenceMassGrams": 243.34,
+      "fallbackLowCm": 8.0,
+      "fallbackHighCm": 15.0
+    },
+    "tide:glowfish": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 55.0–75.0 cm from data/tide/fishing/fish/underground/glowfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 65.0,
+      "referenceMassGrams": 3295.5,
+      "fallbackLowCm": 55.0,
+      "fallbackHighCm": 75.0
+    },
+    "tide:great_white_shark": {
+      "bodyType": "shark",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 370.0–490.0 cm from data/tide/fishing/fish/saltwater/great_white_shark.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial shark game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 430.0,
+      "referenceMassGrams": 795070.0,
+      "fallbackLowCm": 370.0,
+      "fallbackHighCm": 490.0
+    },
+    "tide:guppy": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 4.0–7.0 cm from data/tide/fishing/fish/freshwater/guppy.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 5.5,
+      "referenceMassGrams": 1.9965,
+      "fallbackLowCm": 4.0,
+      "fallbackHighCm": 7.0
+    },
+    "tide:incandescent_larva": {
+      "bodyType": "small_invertebrate",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 2.0–4.0 cm from data/tide/fishing/fish/void/incandescent_larva.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial small_invertebrate game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 3.0,
+      "referenceMassGrams": 0.216,
+      "fallbackLowCm": 2.0,
+      "fallbackHighCm": 4.0
+    },
+    "tide:inferno_guppy": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 4.0–7.0 cm from data/tide/fishing/fish/lava/inferno_guppy.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 5.5,
+      "referenceMassGrams": 1.9965,
+      "fallbackLowCm": 4.0,
+      "fallbackHighCm": 7.0
+    },
+    "tide:iron_tetra": {
+      "bodyType": "fantasy_dense",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 2.8–4.5 cm from data/tide/fishing/fish/underground/iron_tetra.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_dense game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 3.65,
+      "referenceMassGrams": 7.78034,
+      "fallbackLowCm": 2.8,
+      "fallbackHighCm": 4.5
+    },
+    "tide:judgment_fish": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–80.0 cm from data/tide/fishing/fish/void/judgment_fish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 2592.0,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 80.0
+    },
+    "tide:lapis_lanternfish": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 5.0–15.0 cm from data/tide/fishing/fish/underground/lapis_lanternfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 10.0,
+      "referenceMassGrams": 12.0,
+      "fallbackLowCm": 5.0,
+      "fallbackHighCm": 15.0
+    },
+    "tide:largemouth_bass": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 35.0–65.0 cm from data/tide/fishing/fish/freshwater/largemouth_bass.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 50.0,
+      "referenceMassGrams": 2500.0,
+      "fallbackLowCm": 35.0,
+      "fallbackHighCm": 65.0
+    },
+    "tide:luminescent_jellyfish": {
+      "bodyType": "gelatinous",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–50.0 cm from data/tide/fishing/fish/underground/luminescent_jellyfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial gelatinous game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 45.0,
+      "referenceMassGrams": 1366.875,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 50.0
+    },
+    "tide:mackerel": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 30.0–45.0 cm from data/tide/fishing/fish/saltwater/mackerel.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 37.5,
+      "referenceMassGrams": 632.8125,
+      "fallbackLowCm": 30.0,
+      "fallbackHighCm": 45.0
+    },
+    "tide:magma_mackerel": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 30.0–45.0 cm from data/tide/fishing/fish/lava/magma_mackerel.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 37.5,
+      "referenceMassGrams": 632.8125,
+      "fallbackLowCm": 30.0,
+      "fallbackHighCm": 45.0
+    },
+    "tide:mahi_mahi": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 85.0–130.0 cm from data/tide/fishing/fish/saltwater/mahi_mahi.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 107.5,
+      "referenceMassGrams": 14907.5625,
+      "fallbackLowCm": 85.0,
+      "fallbackHighCm": 130.0
+    },
+    "tide:manta_ray": {
+      "bodyType": "ray_span",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 400.0–650.0 cm from data/tide/fishing/fish/saltwater/manta_ray.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Individual ray game estimate: 750 kg at native size 525 cm. Native span/length basis is unspecified; this is not biological certification.",
+      "referenceSizeCm": 525.0,
+      "referenceMassGrams": 750000,
+      "fallbackLowCm": 400.0,
+      "fallbackHighCm": 650.0
+    },
+    "tide:mantyvern": {
+      "bodyType": "ray_span",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 280.0–360.0 cm from data/tide/fishing/fish/void/mantyvern.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial ray_span game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 320.0,
+      "referenceMassGrams": 163840.0,
+      "fallbackLowCm": 280.0,
+      "fallbackHighCm": 360.0
+    },
+    "tide:marstilus": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 100.0–124.0 cm from data/tide/fishing/fish/saltwater/marstilus.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 112.0,
+      "referenceMassGrams": 16859.136,
+      "fallbackLowCm": 100.0,
+      "fallbackHighCm": 124.0
+    },
+    "tide:midas_fish": {
+      "bodyType": "fantasy_dense",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 50.0–80.0 cm from data/tide/fishing/fish/underground/midas_fish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_dense game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 65.0,
+      "referenceMassGrams": 43940.0,
+      "fallbackLowCm": 50.0,
+      "fallbackHighCm": 80.0
+    },
+    "tide:mirage_catfish": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–75.0 cm from data/tide/fishing/fish/freshwater/mirage_catfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 57.5,
+      "referenceMassGrams": 3802.1875,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 75.0
+    },
+    "tide:mooneye": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 23.0–35.0 cm from data/tide/fishing/fish/freshwater/mooneye.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 29.0,
+      "referenceMassGrams": 292.668,
+      "fallbackLowCm": 23.0,
+      "fallbackHighCm": 35.0
+    },
+    "tide:nephrosilu": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 55.0–90.0 cm from data/tide/fishing/fish/void/nephrosilu.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 72.5,
+      "referenceMassGrams": 4572.9375,
+      "fallbackLowCm": 55.0,
+      "fallbackHighCm": 90.0
+    },
+    "tide:neptune_koi": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–50.0 cm from data/tide/fishing/fish/saltwater/neptune_koi.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 45.0,
+      "referenceMassGrams": 1822.5,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 50.0
+    },
+    "tide:obsidian_pike": {
+      "bodyType": "fantasy_dense",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 60.0–80.0 cm from data/tide/fishing/fish/lava/obsidian_pike.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_dense game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 70.0,
+      "referenceMassGrams": 54880.0,
+      "fallbackLowCm": 60.0,
+      "fallbackHighCm": 80.0
+    },
+    "tide:ocean_perch": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–50.0 cm from data/tide/fishing/fish/saltwater/ocean_perch.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 45.0,
+      "referenceMassGrams": 1822.5,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 50.0
+    },
+    "tide:pale_clubfish": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–65.0 cm from data/tide/fishing/fish/void/pale_clubfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 52.5,
+      "referenceMassGrams": 1736.4375,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 65.0
+    },
+    "tide:pentapus": {
+      "bodyType": "cephalopod",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 30.0–90.0 cm from data/tide/fishing/fish/void/pentapus.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial cephalopod game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 2592.0,
+      "fallbackLowCm": 30.0,
+      "fallbackHighCm": 90.0
+    },
+    "tide:pike": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 60.0–80.0 cm from data/tide/fishing/fish/freshwater/pike.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 70.0,
+      "referenceMassGrams": 4116.0,
+      "fallbackLowCm": 60.0,
+      "fallbackHighCm": 80.0
+    },
+    "tide:pluto_snail": {
+      "bodyType": "snail",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 10.0–20.0 cm from data/tide/fishing/fish/saltwater/pluto_snail.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial snail game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 15.0,
+      "referenceMassGrams": 101.25,
+      "fallbackLowCm": 10.0,
+      "fallbackHighCm": 20.0
+    },
+    "tide:rainbow_trout": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 50.0–75.0 cm from data/tide/fishing/fish/freshwater/rainbow_trout.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 62.5,
+      "referenceMassGrams": 2929.6875,
+      "fallbackLowCm": 50.0,
+      "fallbackHighCm": 75.0
+    },
+    "tide:red_40": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 12.0–25.0 cm from data/tide/fishing/fish/void/red_40.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 18.5,
+      "referenceMassGrams": 75.9795,
+      "fallbackLowCm": 12.0,
+      "fallbackHighCm": 25.0
+    },
+    "tide:red_snapper": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 30.0–60.0 cm from data/tide/fishing/fish/saltwater/red_snapper.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 45.0,
+      "referenceMassGrams": 1822.5,
+      "fallbackLowCm": 30.0,
+      "fallbackHighCm": 60.0
+    },
+    "tide:sailfish": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 180.0–270.0 cm from data/tide/fishing/fish/saltwater/sailfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 225.0,
+      "referenceMassGrams": 136687.5,
+      "fallbackLowCm": 180.0,
+      "fallbackHighCm": 270.0
+    },
+    "tide:sand_tiger_shark": {
+      "bodyType": "shark",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 215.0–275.0 cm from data/tide/fishing/fish/freshwater/sand_tiger_shark.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial shark game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 245.0,
+      "referenceMassGrams": 147061.25,
+      "fallbackLowCm": 215.0,
+      "fallbackHighCm": 275.0
+    },
+    "tide:saturn_cuttlefish": {
+      "bodyType": "cephalopod",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 90.0–120.0 cm from data/tide/fishing/fish/saltwater/saturn_cuttlefish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial cephalopod game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 105.0,
+      "referenceMassGrams": 13891.5,
+      "fallbackLowCm": 90.0,
+      "fallbackHighCm": 120.0
+    },
+    "tide:shadow_shark": {
+      "bodyType": "shark",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 250.0–305.0 cm from data/tide/fishing/fish/void/shadow_shark.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial shark game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 277.5,
+      "referenceMassGrams": 213692.34375,
+      "fallbackLowCm": 250.0,
+      "fallbackHighCm": 305.0
+    },
+    "tide:shadow_snapper": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 35.0–65.0 cm from data/tide/fishing/fish/underground/shadow_snapper.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 50.0,
+      "referenceMassGrams": 2500.0,
+      "fallbackLowCm": 35.0,
+      "fallbackHighCm": 65.0
+    },
+    "tide:shooting_starfish": {
+      "bodyType": "sea_star",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 70.0–85.0 cm from data/tide/fishing/fish/saltwater/shooting_starfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial sea_star game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 77.5,
+      "referenceMassGrams": 11637.109375,
+      "fallbackLowCm": 70.0,
+      "fallbackHighCm": 85.0
+    },
+    "tide:sleepy_carp": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–80.0 cm from data/tide/fishing/fish/void/sleepy_carp.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 60.0,
+      "referenceMassGrams": 4320.0,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 80.0
+    },
+    "tide:slimy_salmon": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 55.0–95.0 cm from data/tide/fishing/fish/freshwater/slimy_salmon.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 75.0,
+      "referenceMassGrams": 5062.5,
+      "fallbackLowCm": 55.0,
+      "fallbackHighCm": 95.0
+    },
+    "tide:smallmouth_bass": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 35.0–52.0 cm from data/tide/fishing/fish/freshwater/smallmouth_bass.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 43.5,
+      "referenceMassGrams": 1646.2575,
+      "fallbackLowCm": 35.0,
+      "fallbackHighCm": 52.0
+    },
+    "tide:snatcher_squid": {
+      "bodyType": "cephalopod",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 110.0–170.0 cm from data/tide/fishing/fish/void/snatcher_squid.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial cephalopod game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 140.0,
+      "referenceMassGrams": 32928.0,
+      "fallbackLowCm": 110.0,
+      "fallbackHighCm": 170.0
+    },
+    "tide:snook": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 38.0–68.0 cm from data/tide/fishing/fish/saltwater/snook.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 53.0,
+      "referenceMassGrams": 1786.524,
+      "fallbackLowCm": 38.0,
+      "fallbackHighCm": 68.0
+    },
+    "tide:soulscale": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 35.0–60.0 cm from data/tide/fishing/fish/lava/soulscale.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 47.5,
+      "referenceMassGrams": 1286.0625,
+      "fallbackLowCm": 35.0,
+      "fallbackHighCm": 60.0
+    },
+    "tide:spore_stalker": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 35.0–55.0 cm from data/tide/fishing/fish/saltwater/spore_stalker.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 45.0,
+      "referenceMassGrams": 1093.5,
+      "fallbackLowCm": 35.0,
+      "fallbackHighCm": 55.0
+    },
+    "tide:sturgeon": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 140.0–250.0 cm from data/tide/fishing/fish/freshwater/sturgeon.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 195.0,
+      "referenceMassGrams": 88978.5,
+      "fallbackLowCm": 140.0,
+      "fallbackHighCm": 250.0
+    },
+    "tide:sun_emblem": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 50.0–60.0 cm from data/tide/fishing/fish/saltwater/sun_emblem.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 55.0,
+      "referenceMassGrams": 1996.5,
+      "fallbackLowCm": 50.0,
+      "fallbackHighCm": 60.0
+    },
+    "tide:swordfish": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 180.0–290.0 cm from data/tide/fishing/fish/saltwater/swordfish.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 235.0,
+      "referenceMassGrams": 155734.5,
+      "fallbackLowCm": 180.0,
+      "fallbackHighCm": 290.0
+    },
+    "tide:tuna": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 90.0–150.0 cm from data/tide/fishing/fish/saltwater/tuna.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 120.0,
+      "referenceMassGrams": 20736.0,
+      "fallbackLowCm": 90.0,
+      "fallbackHighCm": 150.0
+    },
+    "tide:uranias_pisces": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 180.0–220.0 cm from data/tide/fishing/fish/saltwater/uranias_pisces.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 200.0,
+      "referenceMassGrams": 96000.0,
+      "fallbackLowCm": 180.0,
+      "fallbackHighCm": 220.0
+    },
+    "tide:vengeance": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 50.0–80.0 cm from data/tide/fishing/fish/void/vengeance.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 65.0,
+      "referenceMassGrams": 3295.5,
+      "fallbackLowCm": 50.0,
+      "fallbackHighCm": 80.0
+    },
+    "tide:violet_carp": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 60.0–85.0 cm from data/tide/fishing/fish/void/violet_carp.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 72.5,
+      "referenceMassGrams": 7621.5625,
+      "fallbackLowCm": 60.0,
+      "fallbackHighCm": 85.0
+    },
+    "tide:voidseeker": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 40.0–65.0 cm from data/tide/fishing/fish/void/voidseeker.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 52.5,
+      "referenceMassGrams": 1736.4375,
+      "fallbackLowCm": 40.0,
+      "fallbackHighCm": 65.0
+    },
+    "tide:volcano_tuna": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 50.0–75.0 cm from data/tide/fishing/fish/lava/volcano_tuna.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 62.5,
+      "referenceMassGrams": 2929.6875,
+      "fallbackLowCm": 50.0,
+      "fallbackHighCm": 75.0
+    },
+    "tide:walleye": {
+      "bodyType": "streamlined",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 35.0–75.0 cm from data/tide/fishing/fish/freshwater/walleye.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial streamlined game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 55.0,
+      "referenceMassGrams": 1996.5,
+      "fallbackLowCm": 35.0,
+      "fallbackHighCm": 75.0
+    },
+    "tide:warped_guppy": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 4.0–7.0 cm from data/tide/fishing/fish/lava/warped_guppy.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 5.5,
+      "referenceMassGrams": 1.9965,
+      "fallbackLowCm": 4.0,
+      "fallbackHighCm": 7.0
+    },
+    "tide:white_crappie": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 20.0–30.0 cm from data/tide/fishing/fish/freshwater/white_crappie.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 25.0,
+      "referenceMassGrams": 312.5,
+      "fallbackLowCm": 20.0,
+      "fallbackHighCm": 30.0
+    },
+    "tide:windbass": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 32.0–60.0 cm from data/tide/fishing/fish/underground/windbass.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 46.0,
+      "referenceMassGrams": 1168.032,
+      "fallbackLowCm": 32.0,
+      "fallbackHighCm": 60.0
+    },
+    "tide:witherfin": {
+      "bodyType": "fantasy_fish",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 25.0–40.0 cm from data/tide/fishing/fish/lava/witherfin.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial fantasy_fish game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 32.5,
+      "referenceMassGrams": 411.9375,
+      "fallbackLowCm": 25.0,
+      "fallbackHighCm": 40.0
+    },
+    "tide:yellow_perch": {
+      "bodyType": "deep_bodied",
+      "sizeBasis": "Preserve actual native Tide factory size; if absent, map native grade across 15.0–30.0 cm from data/tide/fishing/fish/freshwater/yellow_perch.json. Native measurement basis is retained, not reinterpreted as total body length.",
+      "massBasis": "Initial deep_bodied game calibration; mass = referenceMassGrams * (nativeSizeCm / referenceSizeCm)^exponent.",
+      "referenceSizeCm": 22.5,
+      "referenceMassGrams": 227.8125,
+      "fallbackLowCm": 15.0,
+      "fallbackHighCm": 30.0
+    }
+  }
+}

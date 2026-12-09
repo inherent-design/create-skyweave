@@ -70,7 +70,9 @@ def repair(key, archive, source):
     """Retain every unaffected resource byte and refuse changed upstream contracts."""
     require(key in KEYS, 'Unknown resource-pack repair')
     infos = archive.infolist()
-    require(len(infos) <= 20000 and sum(info.file_size for info in infos) <= 256 * 1024 * 1024,
+    # Refined Torches 2.2 has 24,578 entries; retain the byte limit below.
+    entry_limit = 32768 if key == 'refined-torches' else 20000
+    require(len(infos) <= entry_limit and sum(info.file_size for info in infos) <= 256 * 1024 * 1024,
             'Resource repair input exceeds archive limits')
     require(len({info.filename for info in infos}) == len(infos), 'Duplicate resource repair input')
     require(all(not PurePosixPath(info.filename).is_absolute() and '\\' not in info.filename
@@ -112,7 +114,8 @@ def repair(key, archive, source):
         profile = json.loads(entries[profile_path])
         require(profile.get('item', {}).get('LANTERN', {}).get('keep_arm_tuning') is True,
                 'Refined lantern tuning changed')
-        require(not any('lantern' in key.lower() for key in profile.get('itemSpecific', {})),
+        require(not any(key.startswith('minecraft:') and 'lantern' in key.lower()
+                        for key in profile.get('itemSpecific', {})),
                 'Refined lantern-specific tuning requires review')
         del profile['item']['LANTERN']
         entries[profile_path] = (json.dumps(profile, ensure_ascii=False, indent=2) + '\n').encode()

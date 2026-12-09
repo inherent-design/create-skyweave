@@ -14,25 +14,25 @@ dependencies:
     files:
     - acquisition:
         downloads:
-        - https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip
+        - https://cdn.modrinth.com/data/Q1vvjJYV/versions/UOovZBcu/BSL_v10.1.9.zip
         kind: provider
         pin:
           project:
             project: Q1vvjJYV
             provider: modrinth
           selection:
-            id: Y68yiql9
+            id: UOovZBcu
             provider: modrinth
-        slot: BSL_v10.1.8.zip
+        slot: BSL_v10.1.9.zip
       expected:
         accepted-observation: null
         digests:
-          sha1: e89818c8827d0131c102fb480c3c3446624db0df
+          sha1: ca1e7c1ca62e131dec5fc2955f103066be92e92d
           sha512: >-
-            94a3c25d6820868db624e11347873e6b572e7cd571967d9ac6f4690ca5d37ca302a7645d85eec800e0654541e3825fba14d37b5a25d3996aaf038178552be26f
-        size: 1134153
+            859cce5cb6f4601bdf3e26b94411d3434e080c3af71086910eea558f00b1e5f8fd318efe8294caf408a54e1e6e0e7a04e738948bdeefb493de48e23ce88dd250
+        size: 1137645
       placements:
-      - destination: shaderpacks/BSL_v10.1.8.zip
+      - destination: shaderpacks/BSL_v10.1.9.zip
         environment:
           client: required
           server: unsupported
@@ -40,9 +40,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: e89818c8827d0131c102fb480c3c3446624db0df
+          sha1: ca1e7c1ca62e131dec5fc2955f103066be92e92d
           sha512: >-
-            94a3c25d6820868db624e11347873e6b572e7cd571967d9ac6f4690ca5d37ca302a7645d85eec800e0654541e3825fba14d37b5a25d3996aaf038178552be26f
+            859cce5cb6f4601bdf3e26b94411d3434e080c3af71086910eea558f00b1e5f8fd318efe8294caf408a54e1e6e0e7a04e738948bdeefb493de48e23ce88dd250
         location: Q1vvjJYV
         source: provider-catalog
       slot: primary
@@ -57,7 +57,7 @@ dependencies:
         project: Q1vvjJYV
         provider: modrinth
       selection:
-        id: Y68yiql9
+        id: UOovZBcu
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -124,25 +124,25 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/R6NEzAwj/versions/QJiYQisE/ComplementaryUnbound_r5.10.zip
+          https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip
         kind: provider
         pin:
           project:
             project: R6NEzAwj
             provider: modrinth
           selection:
-            id: QJiYQisE
+            id: 6R8q1g3h
             provider: modrinth
-        slot: ComplementaryUnbound_r5.10.zip
+        slot: ComplementaryUnbound_r5.10.1.zip
       expected:
         accepted-observation: null
         digests:
-          sha1: 7a9a6b667b89d6b442837c5c367cd6cc8356b400
+          sha1: 25b3b06a6101c1e401e1d4074beaa9b23fe77cc5
           sha512: >-
-            bccfca6b07ea4c75b3d7c8bfb875de54ecb3ce4416c960194974d887b65c2aebc9ebd2f6911356bdcb2b0f8740ce70adbf2fdf2e39698616c194104400f70e62
-        size: 567391
+            a4dd92aad49c96db70c12e5958febb45aea39db9d05705b9e7cab564c3e24c7b41ed39ce900a955747f2505728198b996320117429a26854781ec47264dbad02
+        size: 567670
       placements:
-      - destination: shaderpacks/ComplementaryUnbound_r5.10.zip
+      - destination: shaderpacks/ComplementaryUnbound_r5.10.1.zip
         environment:
           client: required
           server: unsupported
@@ -150,9 +150,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 7a9a6b667b89d6b442837c5c367cd6cc8356b400
+          sha1: 25b3b06a6101c1e401e1d4074beaa9b23fe77cc5
           sha512: >-
-            bccfca6b07ea4c75b3d7c8bfb875de54ecb3ce4416c960194974d887b65c2aebc9ebd2f6911356bdcb2b0f8740ce70adbf2fdf2e39698616c194104400f70e62
+            a4dd92aad49c96db70c12e5958febb45aea39db9d05705b9e7cab564c3e24c7b41ed39ce900a955747f2505728198b996320117429a26854781ec47264dbad02
         location: R6NEzAwj
         source: provider-catalog
       slot: primary
@@ -167,7 +167,7 @@ dependencies:
         project: R6NEzAwj
         provider: modrinth
       selection:
-        id: QJiYQisE
+        id: 6R8q1g3h
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -234,25 +234,25 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/4H6sumDB/versions/fqKNZqvM/EuphoriaPatcher-1.11.2-r5.10-neoforge.jar
+          https://cdn.modrinth.com/data/4H6sumDB/versions/yNsQKwpY/EuphoriaPatcher-1.11.6-r5.10.1-neoforge.jar
         kind: provider
         pin:
           project:
             project: 4H6sumDB
             provider: modrinth
           selection:
-            id: fqKNZqvM
+            id: yNsQKwpY
             provider: modrinth
-        slot: EuphoriaPatcher-1.11.2-r5.10-neoforge.jar
+        slot: EuphoriaPatcher-1.11.6-r5.10.1-neoforge.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: 7503e6443074a72438d7d1b049dae3838ae3f202
+          sha1: dd514c74859bb7eaddf0ccc21a5828ba758c8654
           sha512: >-
-            19adaa62567117fa239e19b80b04485ee7b9cbae158425dc788918e3d4e7cde4a8f4d9b181a4887b7174954de345b84d776b5b6e9803fc3b3a96699d705c90ca
-        size: 5331451
+            2681f69f7d60013ec37d316e06a8229a8257c1f16dd82684b7de774aa525df8216daf2c0fc5d58b7b740a4f8b1f7e54a4b59e4d29c98f71052244d6def1f553e
+        size: 4078564
       placements:
-      - destination: mods/EuphoriaPatcher-1.11.2-r5.10-neoforge.jar
+      - destination: mods/EuphoriaPatcher-1.11.6-r5.10.1-neoforge.jar
         environment:
           client: required
           server: unsupported
@@ -260,9 +260,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 7503e6443074a72438d7d1b049dae3838ae3f202
+          sha1: dd514c74859bb7eaddf0ccc21a5828ba758c8654
           sha512: >-
-            19adaa62567117fa239e19b80b04485ee7b9cbae158425dc788918e3d4e7cde4a8f4d9b181a4887b7174954de345b84d776b5b6e9803fc3b3a96699d705c90ca
+            2681f69f7d60013ec37d316e06a8229a8257c1f16dd82684b7de774aa525df8216daf2c0fc5d58b7b740a4f8b1f7e54a4b59e4d29c98f71052244d6def1f553e
         location: 4H6sumDB
         source: provider-catalog
       slot: primary
@@ -277,7 +277,7 @@ dependencies:
         project: 4H6sumDB
         provider: modrinth
       selection:
-        id: fqKNZqvM
+        id: yNsQKwpY
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -376,14 +376,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.49.1/skyweave-compat-0.49.1-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/skyweave-compat/releases/download/v0.50.0/skyweave-compat-0.50.0-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 3b5fc74cd98ec93bbf30f0cdda1bcdbcdb0e866b62cc6d31ca388cb4824c70e2
+          sha256: c4f28c3ec29831b4884efa01865e978e0fe082904ba0aa6f4ef0ab53f36973f0
           sha512: >-
-            e9e537abf1a0f6b4609f3ce1c43019556e2cf33035810007235daac48ed6903ae0ab7487b6a928b3078c2dacbba9b6ca2ad43cb32e8e07f431b1c56c6c8a8594
+            70c83deea4dd055a928912a32ba9631c18cc3ecf4f4eeb2b831c80c0194b57a77c2120c0f9528cd72818473b245aa04b4a15563548aabb2b657c021fc74033aa
         size: null
       placements:
       - destination: shader-tools/runner.jar
@@ -394,9 +394,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 3b5fc74cd98ec93bbf30f0cdda1bcdbcdb0e866b62cc6d31ca388cb4824c70e2
+          sha256: c4f28c3ec29831b4884efa01865e978e0fe082904ba0aa6f4ef0ab53f36973f0
           sha512: >-
-            e9e537abf1a0f6b4609f3ce1c43019556e2cf33035810007235daac48ed6903ae0ab7487b6a928b3078c2dacbba9b6ca2ad43cb32e8e07f431b1c56c6c8a8594
+            70c83deea4dd055a928912a32ba9631c18cc3ecf4f4eeb2b831c80c0194b57a77c2120c0f9528cd72818473b245aa04b4a15563548aabb2b657c021fc74033aa
         location: null
         source: url-file
       slot: content
@@ -407,7 +407,7 @@ dependencies:
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: d67aeb7cab08c2e7a1679de6b89e77ce662dfcf6f43adf47ba1be39dbf99474e
+intent-revision: d9b0f755ed5993ea21f1cde5c26c8e5397df9f768363e7ce6580167883ec7d8b
 java-policy:
   historical-minimum: 21
   id: empack-java-1

@@ -265,7 +265,7 @@ bindings:
     placement:
       files:
         primary:
-        - destination: mods/sodium-neoforge-0.8.13+mc1.21.1.jar
+        - destination: mods/sodium-neoforge-0.8.14+mc1.21.1.jar
           environment:
             client: required
             server: unsupported
@@ -306,7 +306,7 @@ bindings:
       layer: common
   lootr-styled:
     placement:
-    - destination: mods/lootr-styled-1.21.1-neoforge-0.3.0.jar
+    - destination: mods/lootr-styled.jar
       environment:
         client: required
         server: unsupported
@@ -339,7 +339,7 @@ bindings:
     placement:
       files:
         primary:
-        - destination: shader-inputs/BSL_v10.1.8.zip
+        - destination: shader-inputs/BSL_v10.1.9.zip
           environment:
             client: required
             server: unsupported
@@ -348,7 +348,7 @@ bindings:
     placement:
       files:
         primary:
-        - destination: shader-inputs/ComplementaryUnbound_r5.10.zip
+        - destination: shader-inputs/ComplementaryUnbound_r5.10.1.zip
           environment:
             client: required
             server: unsupported
@@ -407,6 +407,42 @@ bindings:
             client: required
             server: unsupported
           layer: client
+  fancytabsections:
+    placement:
+      files:
+        primary:
+        - destination: mods/fancytabsections.jar
+          environment:
+            client: required
+            server: required
+          layer: common
+  libtooltips:
+    placement:
+      files:
+        primary:
+        - destination: mods/libtooltips.jar
+          environment:
+            client: required
+            server: required
+          layer: common
+  wds-selling-bin:
+    placement:
+      files:
+        primary:
+        - destination: mods/selling-bin.jar
+          environment:
+            client: required
+            server: required
+          layer: common
+  starcatcher:
+    placement:
+      files:
+        primary:
+        - destination: mods/starcatcher.jar
+          environment:
+            client: required
+            server: required
+          layer: common
 policies:
   defaultconfigs/parachutist-server.toml: managed
   config/skyweave/data-packs/canopy-assembly-icons.zip: managed
@@ -688,6 +724,9 @@ policies:
   config/skyweave/skyweave_compat-common.toml: managed
   config/skyweave/skyweave_compat-encounters.json: managed
   config/skyweave/skyweave_compat-features.properties: managed
+  config/handson_fishing-server.toml: managed
+  config/starcatcher-server.toml: managed
+  config/tide/tide_server.json: managed
   config/skyweave/skyweave_compat-generation.json: managed
   config/skyweave/skyweave_compat-interiors.json: managed
   config/skyweave/skyweave_compat-oceans.json: managed
@@ -724,8 +763,8 @@ policies:
   config/yigd.json: seed
   icon.png: seed
   options.txt: seed
-  "shaderpacks/BSL_v10.1.8 + Clrwl_1.0.5 + Skyweave_0.3.1.zip.txt": seed
-  "shaderpacks/Complementary Unbound r5.10 + Euphoria 1.11.2 + Skyweave 0.4.2.zip.txt": seed
+  "shaderpacks/BSL_v10.1.9 + Clrwl_1.0.5 + Skyweave_0.3.2.zip.txt": seed
+  "shaderpacks/Complementary Unbound r5.10.1 + Euphoria 1.11.6 + Skyweave 0.4.3.zip.txt": seed
   shaderpacks/Photon v1.4 + Skyweave 0.3.1.zip.txt: seed
   config/guardvillagers-common.toml: managed
   config/guardvillagers-startup.toml: managed

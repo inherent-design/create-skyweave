@@ -22,6 +22,8 @@ The current capture includes the selected Parachutist provider. Original Reliabl
 
 Offgrid adds no keybinding; placement follows native Use and hit geometry. Chalk also adds no registered global mapping: ordinary Use draws, Sneak+Use opens symbol selection, and its box has an item-local selection screen. These two additions do not resolve CNM's separate Left Alt collision; CNM is not selected. Native drawing and save/reopen checks do not qualify every competing Use owner or focused screen.
 
+The fishing additions have a separate source review; they are not yet part of the stored full-pack registration snapshot. Starcatcher registers Space for its minigame, Tab for tournament expansion, and an unassigned guide binding. The selected native configs disable its minigame but retain guide-key admission. Tab can still change the tournament overlay's expansion state alongside the player list; no replacement key is authored. Hands-On and Tide expose no `RegisterKeyMappingsEvent` reference in the selected JARs. Hands-On's interaction uses ordinary Use, and its held interface retains Diegesis ownership. This is bytecode and configuration evidence, not a physical dispatch or focused-text qualification.
+
 The table records cross-mod context and known constraints. Exact IDs, alternative/unassigned keys, constructor defaults, and loaded IPN chord settings are in the generated inventory. Native item/block interactions reuse the ordinary Attack/Use/Sneak controls; this table groups their contracts instead of attempting a separate binding for every block.
 
 | Interaction family | Authored binding or gesture | Eligible owner and constraints |

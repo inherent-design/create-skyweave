@@ -25,13 +25,15 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Azimuth API | 1.4.10 | [Exact version](https://modrinth.com/mod/azimuth-api/version/dxtZVosY) |
 | Better Climbing | 4-neoforge | [Exact version](https://modrinth.com/mod/better-climbing/version/RJgDIKSn) |
 | Better Combat | 2.4.0+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/better-combat/version/VhIOvcXP) |
+| Fancy Tab Sections | 6.2.1-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/version/Nfh3zmbE) |
+| Hands-On Fishing | 1.1.1 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/hands-on-fishing/files/10068461) |
 | Isometric Renders | 0.4.7+1.21 | [Publisher download](https://cdn.modrinth.com/data/M0aimenU/versions/KimpqFwb/isometric-renders-0.4.7%2B1.21.jar) |
 | Motschen’s Better Leaves (client only) | 9.6 | [Exact version](https://modrinth.com/resourcepack/better-leaves/version/w4ReEpuG) |
 | Better Third Person | 1.9.0 | [Exact version](https://modrinth.com/mod/better-third-person/version/aG5y4JUQ) |
 | Better Villages | 3.3.1 | [Exact version](https://modrinth.com/mod/better-village/version/1IEc4yoG) |
 | BlueMap (server only) | 5.7-neoforge | [Exact version](https://modrinth.com/mod/bluemap/version/8iJcPOHJ) |
 | Bray’s Zombie Overhaul — Fresh Animations | 1.4 | [Exact version](https://modrinth.com/resourcepack/brays-zombie-overhaul-fresh-animations/version/2YAVbBRq) |
-| BSL Shaders (input) | 10.1.8 | [Exact version](https://modrinth.com/version/Y68yiql9) |
+| BSL Shaders (input) | 10.1.9 | [Exact version](https://modrinth.com/version/UOovZBcu) |
 | Cable Facades | 2.1.4 | [Exact version](https://modrinth.com/mod/cable-facades/version/XWCAtdzJ) |
 | Carry On Animation Fix | 1.0.0 | [Exact release](https://github.com/Pelly-the-Crafter/carryon-animation-fix/releases/tag/v1.0.0) |
 | Carry On | 2.2.6.13 | [Exact version](https://modrinth.com/version/PV8oLZ1q) |
@@ -42,12 +44,12 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Climbable Ropes for Create Aeronautics | 2.2.3 | [Exact version](https://modrinth.com/mod/create-aeronautics-climbable-rope/version/MQNJGin9) |
 | Cloth Config API | 15.0.140+neoforge | [Exact version](https://modrinth.com/mod/cloth-config/version/izKINKFg) |
 | CMDCam (client only) | 2.2.9 | [Exact version](https://modrinth.com/mod/cmdcam/version/ZibX3UR8) |
-| CreativeCore (client only) | 2.13.56 | [Exact version](https://modrinth.com/mod/creativecore/version/addF5vig) |
+| CreativeCore (client only) | 2.13.57 | [Exact version](https://modrinth.com/mod/creativecore/version/LjSfJJpW) |
 | Flashback (client only, through Connector) | 0.39.10 | [Exact version](https://modrinth.com/mod/flashback/version/nPzvTtsX) |
-| Flashback NeoForge Fixed (client only) | 1.0.21 | [Selected source](https://modrinth.com/mod/flashback-neoforge-fixed/version/riCakw9a) |
+| Flashback NeoForge Fixed (client only) | 1.0.24 | [Selected source](https://modrinth.com/mod/flashback-neoforge-fixed/version/e2zzM5fK) |
 | Collective | 1.21.1-8.65-fabric+forge+neo | [Exact version](https://modrinth.com/mod/collective/version/d78uVgbq) |
 | Colorwheel | 1.3.2+mc1.21.1 | [Original publisher JAR](https://cdn.modrinth.com/data/BzHgFoGz/versions/lV874ox8/colorwheel-neoforge-1.3.2%2Bmc1.21.1.jar) |
-| Complementary Unbound (input) | r5.10 | [Exact version](https://modrinth.com/version/QJiYQisE) |
+| Complementary Unbound (input) | r5.10.1 | [Exact version](https://modrinth.com/version/6R8q1g3h) |
 | Colorwheel Patcher (payload only) | 1.0.5 | [Exact version](https://modrinth.com/version/dQqV3sci) |
 | Concurrent Chunk Management Engine (NeoForge) | 0.4.0-alpha.0.124+1.21.1 | [Exact version](https://modrinth.com/mod/c2me-neoforge/version/VACgDPOc) |
 | Keybind Atlas (client only) | 3.0.0 | [Exact version](https://modrinth.com/mod/keybind-atlas/version/r5GwaT7L) |
@@ -73,7 +75,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Mouse Tweaks | 2.26.1 | [Exact version](https://modrinth.com/mod/mouse-tweaks/version/9I21YYxf) |
 | Pixelshot | 21.1.2 | [Exact version](https://modrinth.com/mod/pixelshot/version/RGOFwLyB) |
 | Refined Tools | 3.0 | [Exact version](https://modrinth.com/resourcepack/refined-tools/version/ndAFoNmO) |
-| Refined Torches | 2.1 | [Exact version](https://modrinth.com/resourcepack/refined-torches/version/e7EW6ibn) |
+| Refined Torches | 2.2 | [Exact version](https://modrinth.com/resourcepack/refined-torches/version/56FHonhE) |
 | Refined Buckets | 3.0 | [Exact version](https://modrinth.com/resourcepack/refined-buckets/version/3xfWCDi5) |
 | Luminous Lanterns x Punchy! | 1.1 | [Exact version](https://modrinth.com/resourcepack/luminous-lanterns/version/S2z4ITQ6) |
 | Modefite - Item Definition Backport | 1.0.1+1.21.1 | [Exact version](https://modrinth.com/mod/modefite-item-definition-backport/version/cy8BkRZc) |
@@ -82,12 +84,12 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Enchanted Fishing Line | 1.1.1 | [Exact version](https://modrinth.com/mod/enchanted-fishing-line/version/HNRIgUFH) |
 | Refined Сreate Buckets | 1.0 | [Exact version](https://modrinth.com/resourcepack/refined-reate-buckets/version/ByxDrT5M) |
 | Punched Backpacks! | 2.1 | [Exact version](https://modrinth.com/resourcepack/punched-backpacks/version/prexQWb0) |
-| Punchy! | 3.2b | [Exact version](https://modrinth.com/mod/punchy-fpa/version/aVZEe0j8) |
-| Punchy! Moves | 1.0.9b | [Exact version](https://modrinth.com/mod/punchymoves/version/8dHgPPh6) |
-| re:form | 0.6.2 | [Published release](https://github.com/inherent-design/reform/releases/tag/v0.6.2) |
-| Skyweave: Compatibility Patches | 0.49.1 (prerelease) | [Published release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.49.1) |
-| Cookery: Stock-Aid | 0.1.2 | [Published release](https://github.com/inherent-design/cookery-stock-aid/releases/tag/v0.1.2); requires Cookery, Diegesis, and re:form |
-| Diegesis | 1.0.0-beta.21 | [Exact version](https://modrinth.com/mod/diegesis-api/version/BmVVo8me) |
+| Punchy! | 3.2c | [Exact version](https://modrinth.com/mod/punchy-fpa/version/UdhuOSin) |
+| Punchy! Moves | 1.1 | [Exact version](https://modrinth.com/mod/punchymoves/version/v5lZ9SXt) |
+| re:form | 0.8.0 | [Published release](https://github.com/inherent-design/reform/releases/tag/v0.8.0) |
+| Skyweave: Compatibility Patches | 0.50.0 | [Published release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.50.0); public re:form 0.8.0 |
+| Cooking: The Book | 0.2.0 | [Published release](https://github.com/inherent-design/cooking-the-book/releases/tag/v0.2.0); requires Cookery, Diegesis, and public re:form 0.8.0 |
+| Diegesis | 1.0.0-beta.22 | Latest selected NeoForge 1.21.1 release; forward runtime attempt for Cooking |
 | JamLib | 1.3.6+1.21.1 | [Exact version](https://modrinth.com/mod/jamlib/version/n6UM6TcS) |
 | RightClickHarvest | 4.7.2-1.21.1 | [Exact version](https://modrinth.com/mod/rightclickharvest/version/HyE2GtVg) |
 | Create Accessories Compat | 1.0 | [Exact version](https://modrinth.com/mod/create-accessories-compat/version/2r7hvkCQ) |
@@ -136,20 +138,20 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Effortless Building | 4.2 | [Exact version](https://modrinth.com/mod/effortless-building/version/YxnBXtLv) |
 | EMI Loot | 0.7.10+1.21+neoforge | [Exact version](https://modrinth.com/mod/emi-loot/version/kOwbrV11) |
 | EMI | 1.1.24+1.21.1+neoforge | [Exact version](https://modrinth.com/mod/emi/version/5sIPA1To) |
-| Entity Culling | 1.12.2 | [Exact version](https://modrinth.com/mod/entityculling/version/8uamSG2K) |
-| Euphoria Patches | 1.11.2-r5.10-neoforge | [Exact version](https://modrinth.com/mod/euphoria-patches/version/fqKNZqvM) |
+| Entity Culling | 1.12.3 | [Exact version](https://modrinth.com/mod/entityculling/version/pp9lpd91) |
+| Euphoria Patches | 1.11.6-r5.10.1-neoforge | [Exact version](https://modrinth.com/mod/euphoria-patches/version/yNsQKwpY) |
 | Exposure | 1.9.21 | [Exact version](https://modrinth.com/version/tjX0GpFW) |
 | FerriteCore | 7.0.3-neoforge | [Exact version](https://modrinth.com/mod/ferrite-core/version/x7kQWVju) |
 | Forgified Fabric API | 0.116.15+2.3.6+1.21.1 | [Exact version](https://modrinth.com/mod/forgified-fabric-api/version/C4eskNuR) |
 | Fresh Animations | 1.11.2 | [Exact version](https://modrinth.com/resourcepack/fresh-animations/version/HC1XRKGD) |
-| Fresh Animations: Details | 2.4.0 | [Exact version](https://modrinth.com/version/XM8VyQLk) |
+| Fresh Animations: Details | 2.4.1 | [Exact version](https://modrinth.com/version/eqPgdlCz) |
 | Fresh Animations: Objects | 2.1.2 | [Exact version](https://modrinth.com/version/AIGgXNdl) |
-| Fresh Animations: Quivers | 2.3.0 | [Exact version](https://modrinth.com/version/dxPm8dtx) |
+| Fresh Animations: Quivers | 2.3.1 | [Exact version](https://modrinth.com/version/p6u9JdsO) |
 | Fresh Flower Pots | 1.5.4 | [Exact version](https://modrinth.com/version/YEM2pUsf) |
 | Fresh Vines | 1.1 | [Exact version](https://modrinth.com/resourcepack/fresh-vines/version/X7b3irib) |
-| Fusion (Connected Textures) | 1.3.16-neoforge-mc1.21.1 | [Exact version](https://modrinth.com/mod/fusion-connected-textures/version/AYDaLPK8) |
+| Fusion (Connected Textures) | 1.3.17-neoforge-mc1.21.1 | [Exact version](https://modrinth.com/mod/fusion-connected-textures/version/bMsje0Q7) |
 | Fzzy Config | 0.7.7+fix1+1.21+neoforge | [Exact version](https://modrinth.com/mod/fzzy-config/version/jRuOkBAG) |
-| Guard Villagers | 2.4.12 | [Exact version](https://modrinth.com/mod/guard-villagers/version/JyXugpy2) |
+| Guard Villagers | 2.4.13 | [Exact version](https://modrinth.com/mod/guard-villagers/version/zRqiO7Nj) |
 | Hoofprint | 1.3.0+1.21 | [Exact version](https://modrinth.com/mod/hoofprint/version/YQxLELnA) |
 | HT's TreeChop | 0.19.3 | [Exact version](https://modrinth.com/mod/treechop/version/iLXWmfax) |
 | ImGuiMC (client only) | 2.0.5+mc1.21.1 | [Exact version](https://modrinth.com/mod/imguimc/version/A6qH2kAo) |
@@ -162,7 +164,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Flyspeed (client only, through Connector) | 1.0.3 | [Exact version](https://modrinth.com/mod/flightspeed/version/TMwZ8yFg) |
 | Jade Addons (Neo/Forge) | 6.1.2+neoforge | [Exact version](https://modrinth.com/mod/jade-addons-forge/version/O3F6Dkle) |
 | Jade Sable Compat | 1.3.0 | [Exact version](https://modrinth.com/mod/jade-sable-compat/version/cxUohR7A) |
-| Jade 🔍 | 15.10.6+neoforge | [Exact version](https://modrinth.com/mod/jade/version/eYz2YBGT) |
+| Jade 🔍 | 15.11.0+neoforge | [Exact version](https://modrinth.com/mod/jade/version/j3kLnyzH) |
 | Kaleidoscope Cookery | 1.7.0 | [Exact version](https://modrinth.com/mod/kaleidoscope-cookery/version/COtTVhOl) |
 | Kaleidoscope Tavern | 1.2.0 | [Exact version](https://modrinth.com/mod/kaleidoscopetavern/version/W9ILsQt7) |
 | Just Another Rotten Flesh to Leather Mod | 1.8.0 | [Exact version](https://modrinth.com/mod/jrftl/version/ZgbUilZH) |
@@ -174,7 +176,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Linear Bearings Fix | 1.0.3 | [Exact version](https://modrinth.com/mod/linear-bearings-fix/version/MQ6XuOMQ) |
 | Lithium | mc1.21.1-0.15.4-neoforge | [Exact version](https://modrinth.com/mod/lithium/version/DDUrRVCA) |
 | Lootr | 1.21.1-1.11.38.127 | [Exact version](https://modrinth.com/version/SPOrIzX8) |
-| Lootr: Styled | 0.4.0 | [Published release](https://github.com/mannie-exe/lootr-styled/releases/tag/v0.4.0); admits stable re:form >=0.6.0 and <0.7.0 |
+| Lootr: Styled | 0.5.0 | [Published release](https://github.com/inherent-design/lootr-styled/releases/tag/v0.5.0); public re:form 0.8.0 |
 | Low On Fire | 26.3 | [Exact version](https://modrinth.com/version/yQdcUfnr) |
 | Low Shield | 3.0.0 | [Exact version](https://modrinth.com/version/AV6Mwfm5) |
 | Macaw’s Bridges | 3.1.2 | [Exact version](https://modrinth.com/mod/macaws-bridges/version/aQ7rY7ng) |
@@ -208,7 +210,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Rechiseled: Create | 1.1.1-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/rechiseled-create/version/VnOezhJR) |
 | Redden's Stone Lanterns | 1.0.4 | [Exact version](https://modrinth.com/mod/reddens-stone-lanterns/version/uehlsDrT) |
 | Redstone Tweaks | 2.4.5 | [Exact version](https://modrinth.com/resourcepack/redstone-tweaks/version/acYT0fGm) |
-| Reliable EMI (REMI) | 4.9.0-1.21.1-neoforge | [Exact version](https://modrinth.com/mod/reliable-emi/version/XQQ84u5q) |
+| Reliable EMI (REMI) | 4.9.2-1.21.1-neoforge | [Exact version](https://modrinth.com/mod/reliable-emi/version/uPvI23Cq) |
 | Parachutist | 1.1.0 | [Exact artifact](https://edge.forgecdn.net/files/9365/528/parachutist-neoforge-1.21.1-1.1.0.jar) |
 | Resourceful Lib | 3.0.12 | [Exact version](https://modrinth.com/mod/resourceful-lib/version/x99nCLTm) |
 | Ritchie's Projectile Library | 2.1.2 | [Exact version](https://modrinth.com/mod/rpl/version/hZ6B2Z0x) |
@@ -227,24 +229,28 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Kiwi | 15.8.7 (NeoForge) | [Exact version](https://modrinth.com/mod/kiwi/version/tfwJWC8g) |
 | Snow Under Trees | 1.21.1-v1.7 | [Exact version](https://modrinth.com/mod/snow-under-trees/version/OYaUDns6) |
 | Simple Snowy Fix | 2.2.1 (NeoForge) | [Exact version](https://modrinth.com/mod/simple-snowy-fix-forge-fabric/version/UlwusT7e) |
-| Sodium Extra | mc1.21.1-0.9.6-beta.2+neoforge | [Exact version](https://modrinth.com/mod/sodium-extra/version/ET3GQTqe) |
-| Sodium | mc1.21.1-0.8.14-beta.3-neoforge | [Exact version](https://modrinth.com/mod/sodium/version/sDssEy9Z) |
+| Sodium Extra | mc1.21.1-0.9.6+neoforge | [Exact version](https://modrinth.com/mod/sodium-extra/version/LXeZRwFL) |
+| Sodium | mc1.21.1-0.8.14-neoforge | [Exact version](https://modrinth.com/mod/sodium/version/EC6PqiQw) |
 | Soft Weather | 1.0 | [Exact version](https://modrinth.com/version/iAb7bpl5) |
-| Sound Physics Remastered | neoforge-1.21.1-1.5.2 | [Exact version](https://modrinth.com/version/85fA7L1W) |
+| Sound Physics Remastered | neoforge-1.21.1-1.5.5 | [Exact version](https://modrinth.com/version/FzWntP3D) |
+| Starcatcher | 4.4-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/version/RUmcTvmP) |
 | Subtle Effects | 1.15.3 | [Exact version](https://modrinth.com/mod/subtle-effects/version/1Cj3QYAu) |
 | SWAY API | 2.4.5-neoforge+1.21.1 | [Exact version](https://modrinth.com/mod/sway/version/uGTq42kW) |
+| Tide | 2.1.1 | [Exact version](https://modrinth.com/version/1ki6UyqV) |
 | Touch’n Motion | 1.0.5 | [Exact version](https://www.curseforge.com/minecraft/mc-mods/touch-and-motion/files/9524859) |
 | Variants & Ventures | neoforge-1.0.30+mc1.21.1 | [Exact version](https://modrinth.com/mod/variants-and-ventures/version/Efvt97uC) |
-| Veil (client only) | 4.4.0 | [Exact version](https://modrinth.com/mod/veil/version/4NIx84Dr) |
+| Veil (client only) | 4.5.2 | [Exact version](https://modrinth.com/mod/veil/version/IpGnlNgK) |
 | Visual Workbench | 21.1.2 | [Exact version](https://modrinth.com/mod/visual-workbench/version/3646RfLS) |
 | Spyglass Improvements | 1.5.7+mc1.21+neoforge | [Exact version](https://modrinth.com/version/F2s6rUr5) |
 | Strut Your Stuff (Struts) | 1.3.1 | [Exact version](https://modrinth.com/mod/strut-your-stuff/version/BOTN7zzN) |
 | SuperMartijn642's Config Lib | 1.1.8-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/supermartijn642s-config-lib/version/qKL9jM75) |
-| SuperMartijn642's Core Lib | 1.1.26b-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/supermartijn642s-core-lib/version/Bmsxj5pY) |
+| SuperMartijn642's Core Lib | 1.1.27-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/supermartijn642s-core-lib/version/wKQxWsDV) |
 | Surveyor Map Framework | 1.2.4+1.21 | [Exact version](https://modrinth.com/mod/surveyor/version/egJBsDTn) |
 | Towns and Towers | 1.13.11 | [Exact version](https://modrinth.com/mod/towns-and-towers/version/DZxwgj6V) |
 | Traveler's Backpack | 1.21.1-10.1.42 | [Exact version](https://modrinth.com/mod/travelersbackpack/version/5LyI0fiz) |
 | TxniLib | neoforge-1.21.1-1.0.24 | [Exact version](https://modrinth.com/mod/txnilib/version/M1CyD3Uu) |
+| wd’s Selling Bin | 1.6-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/version/e5VBKVsh) |
+| wd’s Tooltips Library | 3.0-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/version/iWg5mSSM) |
 | YetAnotherConfigLib (YACL) | 3.8.2+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/yacl/version/7TVdVtxF) |
 | You're in Grave Danger | 2.0.13 | [Exact version](https://modrinth.com/mod/yigd/version/Axk4bfXT) |
 | YUNG's API | 1.21.1-NeoForge-5.1.9 | [Exact version](https://modrinth.com/mod/yungs-api/version/2prKITKh) |

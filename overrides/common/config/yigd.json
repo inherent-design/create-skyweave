@@ -87,7 +87,7 @@
       "spawnEntity": "minecraft:zombie",
       "spawnNbt": "{ArmorItems:[{},{},{},{id:\"minecraft:player_head\",components:{\"minecraft:profile\":{name:\"${owner.name}\",id:${owner.uuid}}}}]}"
     },
-    "generateOnLastGroundPos": false,
+    "generateOnLastGroundPos": true,
     "tryGenerateOnGround": false,
     "generationMaxDistance": {
       "x": 5,

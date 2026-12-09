@@ -17,7 +17,7 @@ The Node test runner executes files serially with a two-minute limit per file. T
 
 ## Local paths
 
-Defaults live in [`data/local.example.json`](../../../web/data/local.example.json). Create ignored `data/local.json` to override any subset. Paths support `~`; relative paths resolve from `web/`. The default pack path is `..`; the server default is `../../create-skyweave-server/game`, beside the pack checkout. Override these when using a different installation layout.
+Defaults live in [`data/local.example.json`](../../../web/data/local.example.json). Create ignored `data/local.json` to override any subset. Paths support `~`; relative paths resolve from `web/`. The default pack path is `..`; the server default is `../../../instances/create-skyweave-dev/game`, under `~/production/mc/instances/` in the local checkout layout. Override these when using a different installation layout.
 
 | Key | Expected input |
 | --- | --- |

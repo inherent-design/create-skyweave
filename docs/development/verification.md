@@ -13,6 +13,50 @@ Each section records its tested source or release and its limits. Historical pas
 
 Use the selected dependency’s producer record and the test’s stated inputs before extending a result to a later pack. Historical evidence is not a complete current compatibility matrix.
 
+## Current development cohort
+
+The current source selects public re:form 0.8.0, Compat 0.50.0, Lootr: Styled 0.5.0, and Cooking: The Book 0.2.0. Main, Replay Studio, and Shader Lab retain 251, 241, and eight dependency records respectively. The final public-cohort synchronization below supersedes earlier private/candidate selections; those intermediate records retain their original test scope. The published pack remains 0.29.0 until a separate release is selected. Source adoption, archive checks, and installed-update checks do not establish every gameplay, graphics, or editing workflow.
+
+## Public Styled and tool synchronization
+
+The subsequent public cohort uses Lootr: Styled 0.5.0 with re:form 0.8.0, Compat 0.50.0, and Cooking: The Book 0.2.0. Styled is the only changed dependency among Main's 251 and Studio's 241 records; the other 250 and 240 records remain exact. Shader Lab's eight-entry lock is byte-identical, and its default build and check pass for all three recipes. The selected first-party inputs remain verified GitHub release snapshots under the explicit provider-less publishing exception.
+
+All 339 pack tests and the 509-file configuration audit pass. The four exports pass CRC, selected-runtime, and embedded-asset checks. Studio's generation and check retain the parent content and its declared exclusions. All three installed updates pass native checks while stopped. At the operator's explicit request, every exported seed is overwritten with its current default: 117 files in DEV, 82 on the server, and 110 in Studio, including controls, graphics, and shader preferences. Existing worlds, replay projects, launcher identities, and launcher Java settings remain in place. The task-created instance and prior-export backups are deleted at the operator's request. These checks do not establish a new gameplay, filming, or graphics matrix.
+
+## Public Compat adoption
+
+This intermediate source followup based on `e3502b7` selected published Compat 0.50.0, re:form 0.8.0, and Cooking: The Book 0.2.0, retaining the qualified Lootr: Styled dev.30 candidate. Only Compat changed among Main's 251 and Studio's 241 dependency records; the other 250 and 240 records remained exact. Shader Lab changed only its runner among eight dependencies. The later public Styled adoption is recorded above; this intermediate check did not include that release or a broader dependency update.
+
+All 339 pack tests and the 509-file configuration audit pass. The public Compat JAR's eleven shader-engine classes match the earlier qualified candidate; the default Lab build and check reproduce the three existing shader outputs. Studio generation and its check pass against the same public pin. These checks establish source and artifact consistency, not a new gameplay or graphics matrix.
+
+Tide's first full-cohort startup removes its server JSON file's final newline without changing any value. The authored file now uses that observed native representation, preserving its managed policy and gameplay settings. Existing local overrides and seeded preferences remain separate from pack defaults.
+
+## Fishing and playtest candidate
+
+The earlier combined source based on `e3502b7` selected public re:form 0.8.0 and Cooking: The Book 0.2.0 with qualified local Compat fishing/playtest dev.27 and Lootr: Styled dev.30. The subsequent public adoptions above replace those two local candidates. Hands-On Fishing 1.1.1, Starcatcher 4.4, Tide 2.1.1, and the reviewed renderer/content updates remain selected. That source contained 251 Main and 241 Replay Studio dependencies, excluding only Studio's ten declared services/optimizers. Two local candidate records differed only in the number of historical acceptance descriptions. The obsolete Stock-Aid entry was absent.
+
+All 339 pack tests, the 509-file configuration audit, and 14 quest outputs pass. The default Shader Lab runner matches Compat and reproduces all three recipe outputs. Prism, Modrinth, server, and Studio archives retain the selected runtimes and shared Resource Patches payload; their separate archive check records CRC, native mod placements, embedded asset digests, and the corrected client options seed. These are development exports, not a public pack release.
+
+Compat dev.27's public-provider uptake passed 793 Java and 43 tool tests, original Configure and fresh-JVM saved-file checks, dedicated startup, and refusal of the actual private dev.6 provider. Its 1,348 shipping classes were unchanged from the qualified implementation at that stage; this is not a claim that every class in the later public 0.50.0 JAR is identical. Styled's affected public-provider NeoForge 1.21.1 preview/settings journey passed; its other targets had current headless checks rather than new native executions. Cooking's public fresh reader consumed its earlier qualified writer's saved file and book identity; its hosted distributions and dedicated tests have separate producer receipts.
+
+Earlier producer checks cover fishing selection, arranged native landings, specimen components, tooltip/reload failure behavior, old and new saved catches, grave restoration, and canopy handoff within [Compat's stated scopes](https://github.com/inherent-design/skyweave-compat/blob/main/docs/development/verification/gameplay.md). Earlier disposable full-cohort rendering checks cover hand effects with Complementary and mobs/quivers with shaders off. They keep their original artifacts and versions; class carry does not turn them into new executions. Population balance, every model/food consumer, remote fishing latency, and full-pack gameplay remain unqualified. Initial physical calibration awaits playtest feedback; HOF handling weight is unchanged. Complex catalogue UI, animation followups, and independently paused rendering work remain deferred. This source qualification changes no installed instance, world, or user preference.
+
+## Empack 0.8.10 and release-policy migration
+
+The working source based on `e3502b7` uses Empack 0.8.10-beta in both CI workflows and rebuilt consumer invocations. The playable pack, Shader Lab, and Replay Studio explicitly select stable-and-beta discovery; C2ME and Sable Beyond retain alpha exceptions. Native `sync` changes only the intent revision in each lock: all 245 playable, 235 Studio, and eight Lab dependency records remain exact. Dynamic Waters, Veil, Flashback, direct-source exceptions, and the current public-library/private-consumer playtest cohort are retained.
+
+All 338 pack tests and native document checks for the three projects pass. An isolated Studio generator fixture prepares and checks 235 selections, inherits the parent release policy and exact Dynamic Waters pin, and reports no missing required native mod IDs. This qualifies policy inheritance; it does not adopt the generated candidate cohort into Studio or establish gameplay.
+
+The three playable exports and existing-cohort Studio export pass CRC and unique-entry checks. Prism, server, and Studio preparation and launch files select 0.8.10-beta and carry the public bootstrap SHA-256 `de0e997e9ebe83fc74c34ad4d3c44b6a22599d34c067a84b4234e3a99eb54a4e`. Native recipe minimums remain separate from this engine pin. Existing Modrinth-hosting domain warnings and private consumer inputs remain publication limitations. No mod upgrade, installed-instance update, game launch, or hosted CI run accompanies this migration.
+
+## Empack 0.8.9 source adoption
+
+The source intake based on `e3502b7` updates both CI engine pins to public Empack 0.8.9-beta. The host executable matches its verified release identity. An isolated checkout with task-local operational state reconciles all 245 locked dependencies without changing lock bytes, passes all 338 pack tests, builds all four distributions, and regenerates/verifies the three shader recipes. Studio retains the exact 235 shared selections. Existing Main exports and personal installation/recovery state are excluded from this qualification.
+
+The Prism, server, and Studio exports carry the public bootstrap JAR, SHA-256 `ef93741e0d48ba4c31f87da244953471c779f0ef9f893c905e75d9ac65241024`, and select engine 0.8.9-beta in their actual invocation files. All four archives pass CRC and unique-entry checks; playable exports retain their expected Resource Patches identity. Native consumer recipes remain schema 2 with minimum engine `>=0.8.4-beta`. The first verifier incorrectly equated that format floor with the invocation pin; inspecting the generated headers corrected the verifier without changing product bytes.
+
+Both delivered client and server bootstraps perform an initial install and a second ensure in disposable fixtures. Installed-content checks pass, and edited client options and server JVM seed bytes remain exact after the second ensure. No game or world is started. These are local macOS/Java 21 checks of the selected bootstrap and pack; the existing Linux CI installer is source/asset-reviewed, not executed on this host, and no new hosted CI run is claimed. Publication and installed-instance migration remain separate, unselected operations.
+
 ## Cookbook and maintenance release preparation
 
 The 0.29.0 preparation uses public [Compat 0.49.1](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.49.1), [Cookery: Stock-Aid 0.1.2](https://github.com/inherent-design/cookery-stock-aid/releases/tag/v0.1.2), and [re:form 0.6.2](https://github.com/inherent-design/reform/releases/tag/v0.6.2). Public runtime downloads match the producer SHA-256/SHA-512 handoffs and available published checksum manifests. Compat's 1,306 runtime classes are byte-identical to the qualified private maintenance candidate; Stock-Aid's successor changes include the new acquisition resources and cookbook implementation. Both actual JAR descriptors admit the retained Minecraft, NeoForge, library, Cookery, and Diegesis selections.

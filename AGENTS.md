@@ -26,7 +26,7 @@ For an authorized rename:
 - Handle installed identity separately from display text. A mod ID rename can affect dependency/loading references; a resource-pack filename rename affects Minecraft's saved pack selection. Validate load order and remove superseded managed outputs through the owning build/sync process without installing duplicates, losing user selections, or editing personal instances implicitly.
 - Regenerate derived outputs and verify archive contents, sides, priority, references, and affected runtime behavior. Retain one owner per naming rule and link to it from sibling AGENTS.md files. Record rename-specific history privately; maintained docs describe current behavior and maintenance procedures. Naming approval alone is not authorization to publish, sync, or rename unrelated identities.
 
-The local server installation is named `create-skyweave-server`; its game directory is `game/` under that root. Atlas defaults and local fixture instructions use this identity. Resolve host-specific roots through their owning configuration. Historical run records retain their original paths and do not define the current installation or authorize operations on it.
+The local server installation is named `create-skyweave-dev` at `~/production/mc/instances/create-skyweave-dev`; its game directory is `game/` under that root. Atlas defaults and local fixture instructions use this identity. Resolve host-specific roots through their owning configuration. Historical run records retain their original paths and do not define the current installation or authorize operations on it.
 
 ## Direction
 
@@ -45,6 +45,10 @@ The local server installation is named `create-skyweave-server`; its game direct
 Default distributed files to **managed** pack ownership. Use **seed** only as an explicit, justified exception for player/operator preferences, host-specific settings, credentials, installation identities or genuinely native-owned mutable files. Do not distribute caches, logs or installation-generated runtime state. A config path, native comment rewrite or editable UI alone does not establish seed ownership. Pack-owned gameplay, generation and compatibility rules should receive updates; mixed-ownership files require inspection of their actual readers/writers.
 
 empack currently defaults config files to seed, so encode pack ownership explicitly in `empack.bindings.yml`; a policy statement does not change exported artifacts. Review both client and server recipes. Preserve edited-file conflict checks and explicit opt-outs: managed does not authorize silent replacement. Existing seed-to-managed changes require deliberate reconciliation, and generation-identity guards still apply. See [installation policies](docs/development/authoring.md#installation-file-policies) for writer qualification, exceptions and verification.
+
+## Checkout layout
+
+Keep the main checkout at `~/production/mc/create-skyweave/main`. When a task needs a new branch and worktree, place its checkout beside `main` under `~/production/mc/create-skyweave/`, using a descriptive task name. Do not scatter worktrees across other directories. Preserve active work, uncommitted files, and useful recovery references; verify completion before pruning finished branches or checkouts. This source layout does not move installed clients, servers, worlds, or evidence stores.
 
 ## Work and evidence
 

@@ -17,6 +17,14 @@ Use `empack pending list` and `pending show` to inspect unfinished operations, t
 
 No update authorizes a world reset, generation-marker edit, or deletion of DH data. [Server updates](../players/server.md#updates) cover saved worlds and SQLite/WAL handling. Reimport a complete current reference layout when old bootstrap schemas are incompatible, carrying over only deliberately retained local files.
 
+## Empack engine updates
+
+Keep the generated bootstrap JAR and its invocation's exact engine version aligned with the build tool selected by CI. The consumer recipe's minimum engine is a separate format requirement: a schema-2 recipe can retain `>=0.8.4-beta` while its launcher selects 0.8.10-beta. Do not rewrite that native minimum to imitate the launcher pin. Updating source or CI does not replace an installed instance's bootstrap, invocation, or active recipe; those require a separately selected stopped-instance update.
+
+Empack 0.8.9 writes operational journal schema 6, which 0.8.8 refuses. Use a compatible engine for inspection and recovery of that state, and preserve its journals and required before-images. An older executable is not an automatic rollback route for newer state. Do not change a persistent installation's state directory or association to hide unfinished work. New disposable qualification fixtures should use an explicit task-local `--state-dir` or `EMPACK_STATE_DIR`; this keeps their operational records separate from personal installations.
+
+Empack 0.8.10 previews dependency updates unless `--apply` is supplied. Routine unchanged entries stay hidden unless `--held` is requested; an incomplete preview can still contain useful findings and returns a failing status. Removing a manifest root and running `sync` still retains its locked content, with an explicit-removal hint. Use the native removal operation when retiring that content. Release preferences and compatibility holds are maintained in [dependency selection](patches.md#dependency-selection).
+
 ## Preserve editable defaults
 
 [Installation policies](authoring.md#installation-file-policies) own managed/seed decisions; `empack.bindings.yml` encodes them. Managed updates still refuse conflicting edits. A seed supplies a missing file or fresh-install default rather than replacing a saved preference.

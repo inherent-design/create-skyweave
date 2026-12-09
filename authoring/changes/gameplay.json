@@ -24,18 +24,14 @@
       "family": "client-preferences"
     },
     {
-      "paths": [
-        "overrides/common/config/moreculling.toml"
-      ],
+      "paths": ["overrides/common/config/moreculling.toml"],
       "review": "reviewed",
       "reason": "Use Check Surrounding leaf culling to omit enclosed canopy faces. Delay item-frame LOD simplification to 256 blocks and three-face culling to 16 blocks to retain detailed resource-pack models nearby. Other settings retain the imported values; native visual and performance comparisons remain separate qualification.",
       "reference": "docs/development/performance.md#client-culling",
       "family": "client-preferences"
     },
     {
-      "paths": [
-        "overrides/common/config/entityculling.json"
-      ],
+      "paths": ["overrides/common/config/entityculling.json"],
       "review": "reviewed",
       "reason": "Exempt Simulated's launched plunger from visibility and client tick culling because its renderer draws a rope beyond the entity bounds. Preserve client ticks for Skybound hooks, Illager Invasion's invoker fangs and 14 Create Big Cannons shot/shell/autocannon projectile types for attachment following, attack animation clocks, flight, trails and flyby audio. Retain all other native values and inherited exceptions. These source-reviewed selections still require native presentation qualification.",
       "reference": "docs/development/performance.md#client-culling",
@@ -92,9 +88,7 @@
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/aeronautics_delivery_quests.toml"
-      ],
+      "paths": ["overrides/common/config/aeronautics_delivery_quests.toml"],
       "review": "reviewed",
       "reason": "Village routes retain native safety checks and a 120-minute limit. Sample destination offsets up to 6000 blocks for the sparse cluster grid; this is not a hard final-route maximum.",
       "reference": "docs/development/worldgen.md",
@@ -112,99 +106,77 @@
       "family": "host-settings"
     },
     {
-      "paths": [
-        "overrides/common/config/analogaudio/analogaudio.server.toml"
-      ],
+      "paths": ["overrides/common/config/analogaudio/analogaudio.server.toml"],
       "review": "reviewed",
       "reason": "Native radio and speaker ranges are 128 blocks. Existing attenuation, volume, spatiality and filtering remain unchanged.",
       "reference": "docs/development/compatibility.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/c2me.toml"
-      ],
+      "paths": ["overrides/common/config/c2me.toml"],
       "review": "reviewed",
       "reason": "Set global executor parallelism to 10 workers to leave more gameplay headroom during background generation. Performance improvement is unmeasured; other inherited settings remain unreviewed. Retain seed ownership for host tuning.",
       "reference": "docs/development/performance.md",
       "family": "host-settings"
     },
     {
-      "paths": [
-        "overrides/common/config/carryon-common.toml"
-      ],
+      "paths": ["overrides/common/config/carryon-common.toml"],
       "review": "reviewed",
       "reason": "Retain ordinary container carrying; exclude reviewed construct joints and linked endpoints through the pack-owned relocation tag. Keep upstream Create, protected-container and native-backpack exclusions.",
       "reference": "docs/development/compatibility.md#carry-on-machinery",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/create_connected-common.toml"
-      ],
+      "paths": ["overrides/common/config/create_connected-common.toml"],
       "review": "reviewed",
       "reason": "Hide duplicate Connected Copycats through its native category switch. Preserve registry IDs, native saved-block migration and one-to-one conversion recipes; prefer Copycats+ for ordinary shapes.",
       "reference": "docs/development/weights.md#copycat-selection",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/create_radar-server.toml"
-      ],
+      "paths": ["overrides/common/config/create_radar-server.toml"],
       "review": "reviewed",
       "reason": "Radar controls retain pack choices; directional jamming uses native full-power RPM and onset fractions.",
       "reference": "docs/development/decisions.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/createpropulsion-common.toml"
-      ],
+      "paths": ["overrides/common/config/createpropulsion-common.toml"],
       "review": "reviewed",
       "reason": "Use Propulsion2.0 native configuration defaults for the alpha trial, including fuel-free RCS and optional hydrazine; retire the old1.x schema and533.333333333 thrust tuning rather than carrying obsolete balance assumptions.",
       "reference": "docs/development/progression.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/hostile_skies-common.toml"
-      ],
+      "paths": ["overrides/common/config/hostile_skies-common.toml"],
       "review": "reviewed",
       "reason": "Keep automatic raids and explosions disabled. Stage server-wide capacity 8 and native 90-minute attempts, starting at 0 percent with one-third-of-100 failed-roll increments capped at 100 percent. Unblocked prior failures yield 3h:one-third, 4.5h:two-thirds, 6h:100 percent; blocked attempts retain the native 1-point increment.",
       "reference": "docs/development/progression.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/transition.json"
-      ],
+      "paths": ["overrides/common/config/transition.json"],
       "review": "inherited",
       "reason": "Retained from the imported pack. Individual setting intent has not been reviewed.",
       "reference": "docs/development/decisions.md",
       "family": "consent"
     },
     {
-      "paths": [
-        "overrides/common/config/travelersbackpack-server.toml"
-      ],
+      "paths": ["overrides/common/config/travelersbackpack-server.toml"],
       "review": "reviewed",
       "reason": "YiGD owns equipped backpack recovery. Disable separate death placement while retaining normal storage, equipment and loose-item protections. Other imported settings remain unchanged.",
       "reference": "docs/development/compatibility.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "templates/server/game/server.properties.template"
-      ],
+      "paths": ["templates/server/game/server.properties.template"],
       "review": "reviewed",
       "reason": "Use 16-chunk server view distance and 12-chunk simulation distance; preserve the existing world preset and other server defaults. Disable native Nether portal travel in new dedicated installations. Full ignition/travel policy and singleplayer coverage require the planned Compat adapter; this does not remove the Nether level or rewrite live server settings.",
       "reference": "docs/players/server.md",
       "family": "host-settings"
     },
     {
-      "paths": [
-        "templates/server/game/user_jvm_args.txt.template"
-      ],
+      "paths": ["templates/server/game/user_jvm_args.txt.template"],
       "review": "reviewed",
       "reason": "Seed a 12 GiB dedicated-server maximum heap; keep Java 21 initial-heap ergonomics and the default G1 collector. Empack preserves existing operator bytes across preparation, repair and updates. This sets a host budget, not a measured stutter fix.",
       "reference": "docs/development/performance.md#heap-and-collector-decisions",
@@ -241,36 +213,28 @@
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/server/config/bluemap/core.conf"
-      ],
+      "paths": ["overrides/server/config/bluemap/core.conf"],
       "review": "reviewed",
       "reason": "Limit map rendering to one worker and discover mod resources. Resource download consent belongs to each server owner.",
       "reference": "docs/development/build.md#server-webmap",
       "family": "host-settings"
     },
     {
-      "paths": [
-        "overrides/server/config/bluemap/maps/world.conf"
-      ],
+      "paths": ["overrides/server/config/bluemap/maps/world.conf"],
       "review": "reviewed",
       "reason": "Map saved Overworld chunks without horizontal or vertical crops, using native world bounds. Preserve underside visibility and explicit Seed-owned operator crops.",
       "reference": "docs/development/build.md#server-webmap",
       "family": "host-settings"
     },
     {
-      "paths": [
-        "overrides/server/config/bluemap/webapp.conf"
-      ],
+      "paths": ["overrides/server/config/bluemap/webapp.conf"],
       "review": "reviewed",
       "reason": "Use perspective view with moderate detailed and distant view defaults; these distances do not limit map generation.",
       "reference": "docs/development/build.md#server-webmap",
       "family": "host-settings"
     },
     {
-      "paths": [
-        "overrides/server/config/bluemap/webserver.conf"
-      ],
+      "paths": ["overrides/server/config/bluemap/webserver.conf"],
       "review": "reviewed",
       "reason": "Serve the server-only webmap on TCP 8100; public routing remains an operator decision.",
       "reference": "docs/development/build.md#server-webmap",
@@ -286,25 +250,19 @@
       "family": "host-settings"
     },
     {
-      "paths": [
-        "resource-patches/data/sable/tags/block/light.json"
-      ],
+      "paths": ["resource-patches/data/sable/tags/block/light.json"],
       "review": "reviewed",
       "reason": "Extend existing Sable mass conventions to unclassified equivalent building, decoration and machine variants. Preserve upstream assignments, zero-collision states, cargo and non-mass properties. Carved stone lantern parts and narrow pillars follow the finished partial-stone tier.",
       "reference": "docs/development/weights.md"
     },
     {
-      "paths": [
-        "resource-patches/data/sable/tags/block/super_light.json"
-      ],
+      "paths": ["resource-patches/data/sable/tags/block/super_light.json"],
       "review": "reviewed",
       "reason": "Extend existing Sable mass conventions to unclassified equivalent building, decoration and machine variants. Preserve upstream assignments, zero-collision states, cargo and non-mass properties. Miniature stone lanterns follow small decorative lanterns.",
       "reference": "docs/development/weights.md"
     },
     {
-      "paths": [
-        "resource-patches/data/sable/tags/block/super_heavy.json"
-      ],
+      "paths": ["resource-patches/data/sable/tags/block/super_heavy.json"],
       "review": "reviewed",
       "reason": "Match recolored DnD flywheels to Create flywheel mass; optional entries exclude large fans and preserve upstream physics definitions.",
       "reference": "docs/development/weights.md"
@@ -318,36 +276,28 @@
       "reference": "docs/development/compatibility.md#carry-on-machinery"
     },
     {
-      "paths": [
-        "overrides/common/config/guardvillagers-common.toml"
-      ],
+      "paths": ["overrides/common/config/guardvillagers-common.toml"],
       "review": "reviewed",
       "reason": "Retain native Guard Villagers gameplay defaults as the review baseline. Generation creates six guards per configured iron-golem template, not per measured village population; density and curated-template coverage still need qualification. No dynamic patrol workload is enabled.",
       "reference": "docs/development/encounters.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/guardvillagers-startup.toml"
-      ],
+      "paths": ["overrides/common/config/guardvillagers-startup.toml"],
       "review": "reviewed",
       "reason": "Retain native guard base attributes: 20 health, 0.5 movement speed and 20 follow range. These are startup entity-attribute rules, not player UI preferences.",
       "reference": "docs/development/encounters.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/illagerinvasion-server.toml"
-      ],
+      "paths": ["overrides/common/config/illagerinvasion-server.toml"],
       "review": "reviewed",
       "reason": "Retain native raid participation for nine new roles with Invoker participation off, native boss bar and platinum-trim behavior. This file does not disable Marauder patrol substitution or authored structure enemies; generation rarity remains data-driven.",
       "reference": "docs/development/encounters.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/variantsandventures.json"
-      ],
+      "paths": ["overrides/common/config/variantsandventures.json"],
       "review": "reviewed",
       "reason": "Keep 30-percent ordinary natural/structure replacement, Murk weight 4/group 1 and all trial additions. Disable all six native dungeon-type conversion chances so Compat PER_EMISSION makes one 5-percent roll per eligible ordinary block-spawner attempt. Preserve the -128 ordinary replacement floor; Murk depth and swimming use the independently optional loaded local-water adapter.",
       "reference": "docs/development/encounters.md",
@@ -363,63 +313,49 @@
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/visualworkbench-server.toml"
-      ],
+      "paths": ["overrides/common/config/visualworkbench-server.toml"],
       "review": "reviewed",
       "reason": "Convert existing vanilla crafting tables on interaction so their native persistent inventories and model aliases apply consistently.",
       "reference": "docs/development/patches.md#workstation-models-and-resource-options",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/artifacts/general.toml"
-      ],
+      "paths": ["overrides/common/config/artifacts/general.toml"],
       "review": "reviewed",
       "reason": "Equipment-only Artifacts introduction: disable campsite generation with campsiteCount=0 while retaining native rarity1.0, mob-equipment0.0015, archaeology0.0625 and item/slot defaults. Campsite/mimic encounter design is separate; do not introduce native global-Y sites into island terrain implicitly. Native NightConfig output is byte-stable across two isolated dedicated boots.",
       "reference": "docs/development/equipment.md#artifacts",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/grapplemod-properties.json"
-      ],
+      "paths": ["overrides/common/config/grapplemod-properties.json"],
       "review": "reviewed",
       "reason": "Owner-selected Skybound default rope length of 64 blocks. Preserve native throw physics, movement, upgrades and explicit per-hook customization; the native customization ceiling remains 255.",
       "reference": "docs/players/movement-combat.md#grappling",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/kaleidoscope_tavern-common.toml"
-      ],
+      "paths": ["overrides/common/config/kaleidoscope_tavern-common.toml"],
       "review": "reviewed",
       "reason": "Disable Tavern tap duplication of lava into empty cauldrons; retain native bottle/Molotov behavior and all other defaults.",
       "reference": "docs/development/compatibility.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/simulated-server.toml"
-      ],
+      "paths": ["overrides/common/config/simulated-server.toml"],
       "review": "reviewed",
       "reason": "Set the Simulated rope-connection ceiling to 255 blocks (native allowed maximum 1000). Throwable connector hand/launcher/mounted firing limits remain separate and unchanged at 10/20/40; no physics, force or chunk-loading limits are changed.",
       "reference": "docs/development/progression.md#ropes-and-connection-limits",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/jrftl-common.toml"
-      ],
+      "paths": ["overrides/common/config/jrftl-common.toml"],
       "review": "reviewed",
       "reason": "Enable JRFTL hard mode: four rotten flesh craft one prepared flesh, then furnace or smoker processing yields one leather. Resource Patches adds campfire processing of that same intermediate; no direct rotten-flesh cooking bypass.",
       "reference": "docs/development/progression.md#leather",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/create-server.toml"
-      ],
+      "paths": ["overrides/common/config/create-server.toml"],
       "review": "reviewed",
       "reason": "Owner-selected weighted-ejector maximum distance of 64 blocks and vertical rope-pulley travel ceiling of 512 blocks for tall islands. Preserve belt20, chain32, and other native/inherited settings; this review does not qualify every setting in the file or safe player landings.",
       "reference": "docs/development/progression.md#ropes-and-connection-limits",
@@ -435,9 +371,7 @@
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/euphoria_patcher/settings.toml"
-      ],
+      "paths": ["overrides/common/config/euphoria_patcher/settings.toml"],
       "review": "reviewed",
       "reason": "Disable Euphoria update checking for the curated pack. Retain existing shader messages, popup logging, support prompt behavior, shader maintenance and other preferences. Native dismissal history remains installation-local.",
       "reference": "docs/development/client-messages.md",
@@ -454,27 +388,21 @@
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/snowrealmagic-common.yaml"
-      ],
+      "paths": ["overrides/common/config/snowrealmagic-common.yaml"],
       "review": "reviewed",
       "reason": "Keep Snow Real Magic 12.2.7 and Kiwi installed for snowlogging. Disable accumulation in ordinary snowfall and thunderstorms, and disable snow gravity. Retain water-to-ice conversion, fall cushioning and the eight-layer covered-block spawn limit by explicit owner choice; retain the other native QoL, collision, step, grass-preservation, melting and overlay defaults. With gravity off, falling-snow conversion normally has no automatic falling snow to act on. Full native-writer YAML avoids omission-only rewrites; common gameplay policy is managed.",
       "reference": "docs/development/compatibility.md#snow-and-ground-cover",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/kaleidoscope_cookery-common.toml"
-      ],
+      "paths": ["overrides/common/config/kaleidoscope_cookery-common.toml"],
       "review": "reviewed",
       "reason": "Keep native Satiated Shield enabled with its current nine common settings for gameplay review; these are managed pack combat policy, not player preferences. Other Cookery effects remain native.",
       "reference": "docs/development/culinary.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/defaultconfigs/parachutist-server.toml"
-      ],
+      "paths": ["overrides/common/defaultconfigs/parachutist-server.toml"],
       "review": "reviewed",
       "reason": "Open eligible canopies immediately through native deploymentTicks=0. Other native flight, durability, cooldown, collision, and fall rules remain unchanged; this template initializes new world server configs.",
       "reference": "docs/development/equipment.md#parachutist-wingsuits-and-canopies",
@@ -493,12 +421,38 @@
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/rightclickharvest.json5"
-      ],
+      "paths": ["overrides/common/config/rightclickharvest.json5"],
       "review": "reviewed",
       "reason": "Use the owner-selected RightClickHarvest policy: no hoe requirement or hunger cost, radius harvesting enabled, and native REWARD XP. Retain generated warning defaults. Gameplay policy is managed; installation conflicts still require reconciliation.",
       "reference": "docs/development/culinary.md#harvesting-and-sickle-acquisition",
+      "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "overrides/common/config/handson_fishing-server.toml",
+        "overrides/common/config/starcatcher-server.toml",
+        "overrides/common/config/tide/tide_server.json",
+        "resource-patches/data/skyweave_compat/fishing_populations/default.json"
+      ],
+      "review": "reviewed",
+      "reason": "Use Hands-On rods and native fight/landing, with Starcatcher collection and retained Tide content. Disable the competing Tide rod override and both foreign minigames. Suppress automatic duplicate guide/rod grants and Tide discovery toasts; retain Starcatcher guide key access/crafting and Hands-On journal progression. Preserve native void heights, measurements, collection records, team sharing, golden rules, tackle, difficulty, fish life, and effects. Exact generated defaults and affected native qualification are tracked by the selected fishing integration. Keep Tide’s native JSON formatting without a final newline so unchanged startup saves preserve managed-file integrity. Declare the initial deterministic 512-block fishing populations with 35% species residency and 0.03 native-weight visitor multiplier; these are configurable playtest defaults, not measured balance.",
+      "reference": "docs/development/culinary.md#fishing",
+      "family": "pack-rules"
+    },
+    {
+      "paths": ["resource-patches/data/c/tags/item/raw_fishes.json"],
+      "review": "reviewed",
+      "reason": "Connect the providers’ standard edible raw-fish classification to Cookery’s legacy raw-fishes recipe tag. Retain existing vanilla entries and native exclusions; optional forwarding admits no missing item or live-fish bucket. Ordinary cooking keeps its native fixed output and does not copy trophy measurements into meals. No golden, reward, effect, mass-scaling, or automation rules are replaced.",
+      "reference": "docs/development/culinary.md#fishing",
+      "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "resource-patches/data/skyweave_compat/fishing_measurements/default.json"
+      ],
+      "review": "reviewed",
+      "reason": "Declare initial physical-only fish estimates with editable body types and native item-ID overrides. Retain native Tide size starting points, authored non-Tide paired profiles, the Cloudfin massless exception, and individual Bedrock Bug/Bluegill/Manta estimates. Values are first-playtest calibration, not empirical biology or accepted balance. Preserve HOF handling weight, native grades/rewards/fillets, and saved catches; no replacement fish storage schema.",
+      "reference": "docs/development/culinary.md#fishing",
       "family": "pack-rules"
     }
   ]

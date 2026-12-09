@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "id": "bsl-colorwheel",
-  "version": "0.3.1",
-  "output": "BSL_v10.1.8 + Clrwl_1.0.5 + Skyweave_0.3.1.zip",
+  "version": "0.3.2",
+  "output": "BSL_v10.1.9 + Clrwl_1.0.5 + Skyweave_0.3.2.zip",
   "base": "bsl",
   "inputs": {
     "bsl": {
-      "path": "shader-inputs/BSL_v10.1.8.zip",
-      "sha256": "36b0a50ff7918bf10e9422c401d93779f9d0088a26acea975b435243f96930b5"
+      "path": "shader-inputs/BSL_v10.1.9.zip",
+      "sha256": "0bea021966f5762306285c41234e1edb6e096ec0423a4ec5b99307df77a31d16"
     },
     "colorwheel": {
       "path": "shader-inputs/colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar",
@@ -19,7 +19,7 @@
       "type": "overlay",
       "input": "colorwheel",
       "member": "patches/BSL.zip",
-      "before": "7e8d9a8d645c1cf9d51da9a3d1822c4ab8aa8a8675b59fc99be9327cb24c640c"
+      "before": "57587a87ea237b8216b8ce2774299092ef447ed78d6a7e9afbd4c5578a7f9ed7"
     },
     {
       "type": "text",
@@ -48,7 +48,7 @@
     {
       "type": "text",
       "path": "shaders/lib/atmospherics/clouds.glsl",
-      "sha256": "c0e21ee39082d8154f6aa8792a77f8a60c7fd3967614d56b1abaa06887256750",
+      "sha256": "820f731ad19ce00fcee1c568638ad8c2a77d2d6d599199f05f08979f75c57aa6",
       "find": "#ifdef OVERWORLD\r\n\r\nfloat CloudSampleBasePerlin(vec2 coord) {\r\n",
       "replace": "#include \"/lib/skyweaveEnvironment.glsl\"\n#ifdef OVERWORLD\r\n\r\nfloat CloudSampleBasePerlin(vec2 coord) {\r\n",
       "count": 1
@@ -56,7 +56,7 @@
     {
       "type": "text",
       "path": "shaders/lib/atmospherics/clouds.glsl",
-      "sha256": "6377ec38b249f9d280625c08032cdabeab1ab22d052e434db1cdeff18dffa414",
+      "sha256": "b1c7290b037773c9e9e8bef16d8b1e88283849b4394092479e37a074d99cc85c",
       "find": "clamp((cameraPosition.y - bedrockLevel + 6.0) / 8.0, 0.0, 1.0)",
       "replace": "(skyweaveVoidVisuals ? 1.0 : clamp((cameraPosition.y - bedrockLevel + 6.0) / 8.0, 0.0, 1.0))",
       "count": 4
@@ -130,7 +130,7 @@
       "path": "SKYWEAVE.txt",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "find": "",
-      "replace": "Skyweave 0.3.1: local recipient-generated shader adaptations.\nInputs: BSL 10.1.8 and Colorwheel Patcher 1.0.5.\nEnvironment correction: scoped Skyweave-world cave/void fades through Compat environment uniforms.\nNative shader shadow behavior is retained; no Skyweave DH shadow program is supplied.\nUpstream notices and licenses remain authoritative. Report adaptation issues to Skyweave.\n",
+      "replace": "Skyweave 0.3.2: local recipient-generated shader adaptations.\nInputs: BSL 10.1.9 and Colorwheel Patcher 1.0.5.\nEnvironment correction: scoped Skyweave-world cave/void fades through Compat environment uniforms.\nNative shader shadow behavior is retained; no Skyweave DH shadow program is supplied.\nUpstream notices and licenses remain authoritative. Report adaptation issues to Skyweave.\n",
       "count": 0
     }
   ],
@@ -142,5 +142,5 @@
     "compatible": true,
     "seedSha256": "6f76fd65f400a54d9098ef031f8221ecb8ab1a73b7b1a16a7e505e1a046c809e"
   },
-  "expected": "d4ed85a28edf75b4223da037eae9504823094e4d99fa9a16513cabdc8e189f9c"
+  "expected": "99d892614c81665c145a36d2ab4311cf031970388c5eebc3473c32d50a001398"
 }

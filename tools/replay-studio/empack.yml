@@ -167,14 +167,14 @@ dependencies:
     environment:
       client: required
       server: unsupported
-  cookery-stock-aid:
+  cooking-the-book:
     source:
       kind: url
       downloads:
-      - https://github.com/inherent-design/cookery-stock-aid/releases/download/v0.1.2/cookery-stock-aid-0.1.2.jar
+      - https://github.com/inherent-design/cooking-the-book/releases/download/v0.2.0/cooking-the-book-0.2.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: a3d3242de10379612b4ec878d75a2e4cbf824cc41dce53435282ed34fa5288fe
-      sha512: c171c137b91e7bc2ed1adfbb4125fc9dd68fce146e9d80765d0459bd8355ea09f31f785c81db1c59d558e8ea3cb056de99da7da901074e291942722f8118f1ed
+      sha256: 98a867baa90a98e6684ee7cca2927142ca02a318d3bf46d8c3a59dfdfff7bbfe
+      sha512: 07c86d0bdf3c5fd777a65d080dc7c133ef3b0fe00eacecd224c32c8fa0361ac11953b302c1cd81ef806c52b558389af745f5fb44f172895d04da0a4b08abcb89
     type: mod
     side: both
   cool-rain-reforged:
@@ -307,8 +307,7 @@ dependencies:
     side: client
     source: modrinth:kZvO1mDq
   diegesis-api:
-    source: modrinth:diegesis-api
-    releases: any
+    source: curseforge:1790227
     type: mod
     side: both
   distanthorizons:
@@ -362,6 +361,8 @@ dependencies:
     source: modrinth:4H6sumDB
   exposure:
     source: modrinth:hB899VmG
+  fancytabsections:
+    source: modrinth:fancytabsections
   flashback:
     side: client
     source:
@@ -374,7 +375,7 @@ dependencies:
   flashback-neoforge-fixed:
     side: client
     source: modrinth:QaOcZcLU
-    pin: riCakw9a
+    pin: e2zzM5fK
   flightspeed:
     side: client
     type: mod
@@ -466,6 +467,8 @@ dependencies:
       server: unsupported
   guard-villagers:
     source: modrinth:guard-villagers
+  hands-on-fishing:
+    source: curseforge:hands-on-fishing
   hoofprint:
     side: client
     source:
@@ -584,6 +587,8 @@ dependencies:
     environment:
       client: required
       server: unsupported
+  libtooltips:
+    source: modrinth:libtooltips
   linear-bearing:
     source: modrinth:linear-bearing
   linear-bearings-fix:
@@ -596,10 +601,10 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/mannie-exe/lootr-styled/releases/download/v0.4.0/lootr-styled-1.21.1-neoforge-0.4.0.jar
+      - https://github.com/inherent-design/lootr-styled/releases/download/v0.5.0/lootr-styled-0.5.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: 48f8a8976c656f90b3c6fc62dccb149780bad5b768baaf77f65957aece2f5e32
-      sha512: 1e0e60176368aa93ce299692547f41a60da4b87368702ee0f3ad9c52099213b4765ac0a24da4258fdedcb19d4fd84b7c922dab1e8cbea0dbfb3808e58a8b8b83
+      sha256: eb50c8a42ae63878cb60e395d4c20248304452669b334a180dc60f1bb5c93bd0
+      sha512: eaa1e33be476504d6f3b342b98d212297a00cb86ec61bba89020dbe84bd014c62d0169dffa0e2178d1f3f84ebcec63fc315be35ca708680dbc95db0897010726
     type: mod
     side: client
   low-on-fire:
@@ -735,6 +740,7 @@ dependencies:
     source: modrinth:punched-backpacks
     type: resource-pack
     side: client
+    pin: prexQWb0
   punchy-fpa:
     side: client
     source: modrinth:punchy-fpa
@@ -813,10 +819,10 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/inherent-design/reform/releases/download/v0.6.2/reform-0.6.2-mc1.21.1-neoforge.jar
+      - https://github.com/inherent-design/reform/releases/download/v0.8.0/reform-0.8.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: afcd3c884e9ca9bbbef2f9267179cec1c3e3622aa4d0cfcdfb6d77b18d45e2fd
-      sha512: 75b92b01877d5973a3aebf0d3bde56f2607bf8e3b6394705dd3d5352f4f0d517a272090e10b9718d7bd1f5dea5166e94972f2984bf52dc7d369866e98c4c510d
+      sha256: 75b5f4c7b526f3c1df150894ce14117b5de311693b4aef54e3cc2f1777c2b2c4
+      sha512: 05bcd49d9c3a62bbce6f8a3451b174650b25fb3f036bffdd261d54d668fe831962ec99053095192b14cec2bde6f8e743125749dab6925af7f5e7b536033fdb2a
     type: mod
     side: both
   reliable-emi:
@@ -845,6 +851,7 @@ dependencies:
       server: unsupported
   sable_beyond:
     source: modrinth:sable_beyond
+    releases: any
   searchables:
     source: modrinth:searchables
     environment:
@@ -873,10 +880,10 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/inherent-design/skyweave-compat/releases/download/v0.49.1/skyweave-compat-0.49.1-mc1.21.1-neoforge.jar
+      - https://github.com/inherent-design/skyweave-compat/releases/download/v0.50.0/skyweave-compat-0.50.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: 3b5fc74cd98ec93bbf30f0cdda1bcdbcdb0e866b62cc6d31ca388cb4824c70e2
-      sha512: e9e537abf1a0f6b4609f3ce1c43019556e2cf33035810007235daac48ed6903ae0ab7487b6a928b3078c2dacbba9b6ca2ad43cb32e8e07f431b1c56c6c8a8594
+      sha256: c4f28c3ec29831b4884efa01865e978e0fe082904ba0aa6f4ef0ab53f36973f0
+      sha512: 70c83deea4dd055a928912a32ba9631c18cc3ecf4f4eeb2b831c80c0194b57a77c2120c0f9528cd72818473b245aa04b4a15563548aabb2b657c021fc74033aa
     type: mod
     side: both
   snow-real-magic:
@@ -886,7 +893,7 @@ dependencies:
   sodium:
     side: client
     source: modrinth:AANobbMI
-    releases: any
+    pin: EC6PqiQw
   soft-weather:
     source: modrinth:soft-weather
     type: resource-pack
@@ -907,6 +914,8 @@ dependencies:
     digests:
       sha1: 0639b720f16bfc817724b029433b55acbfb76ce7
       sha512: d1f68fde1f8d1045dd7fd791a983b9bfd92aae9a7b427c2dcd55c31fbf75e33199c9be96f021d4ed97142c4e42672707572fad4ec8920624eca25d45b80411c0
+  starcatcher:
+    source: modrinth:starcatcher
   strut-your-stuff:
     source: modrinth:sHO3MhQx
   subtle-effects:
@@ -927,6 +936,8 @@ dependencies:
   sway:
     source: modrinth:sway
     side: client
+  tide:
+    source: modrinth:tide
   touch-n-motion:
     source:
       kind: url
@@ -953,10 +964,12 @@ dependencies:
     source: modrinth:variants-and-ventures
   veil:
     source: modrinth:veil
-    pin: 4NIx84Dr
+    pin: IpGnlNgK
     side: client
   visual-workbench:
     source: modrinth:visual-workbench
+  wds-selling-bin:
+    source: modrinth:wds-selling-bin
   yacl:
     source: modrinth:1eAoo2KR
   yigd:
@@ -989,3 +1002,5 @@ sources:
   - .packwizignore
   - '**/.DS_Store'
   - '**/*.mrpack'
+dependency-policy:
+  releases: stable-and-beta

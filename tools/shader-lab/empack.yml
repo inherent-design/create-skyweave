@@ -11,6 +11,8 @@ runtime:
     pin: "21.1.265"
   java:
     preferred: 21
+dependency-policy:
+  releases: stable-and-beta
 dependencies:
   bsl-shaders:
     source: modrinth:Q1vvjJYV
@@ -41,9 +43,9 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/inherent-design/skyweave-compat/releases/download/v0.49.1/skyweave-compat-0.49.1-mc1.21.1-neoforge.jar
+      - https://github.com/inherent-design/skyweave-compat/releases/download/v0.50.0/skyweave-compat-0.50.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: 3b5fc74cd98ec93bbf30f0cdda1bcdbcdb0e866b62cc6d31ca388cb4824c70e2
-      sha512: e9e537abf1a0f6b4609f3ce1c43019556e2cf33035810007235daac48ed6903ae0ab7487b6a928b3078c2dacbba9b6ca2ad43cb32e8e07f431b1c56c6c8a8594
+      sha256: c4f28c3ec29831b4884efa01865e978e0fe082904ba0aa6f4ef0ab53f36973f0
+      sha512: 70c83deea4dd055a928912a32ba9631c18cc3ecf4f4eeb2b831c80c0194b57a77c2120c0f9528cd72818473b245aa04b4a15563548aabb2b657c021fc74033aa
     type: other-file
     side: client
