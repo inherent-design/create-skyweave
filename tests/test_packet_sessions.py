@@ -88,6 +88,7 @@ class PacketSessionTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'regular JSON'):
                     _evidence_bytes(root)
 
+
     def test_preflight_error_retains_known_baseline_without_claiming_an_action(self):
         value = report()
         value['cases'][0].update(status='blocked', actionStarted=False, error='unsupported native subject',
