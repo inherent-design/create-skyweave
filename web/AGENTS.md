@@ -2,7 +2,7 @@
 
 Use **Create: Skyweave** for the modpack and **Create: Skyweave Atlas** for this application. Follow the parent [naming and artifact identity policy](../AGENTS.md#naming-and-artifact-identity), including **Skyweave: Compatibility Patches**, **Skyweave: Resource Patches**, and **Skyweave: Visual Patches**. Keep display labels separate from provider/source keys and provenance IDs; regenerate projections through their owners when an authorized identity changes.
 
-Maintain the internal Create: Skyweave progression map. Start with `../docs/development/web/README.md` and read only the setup, data or verification sections needed for the task.
+Maintain the internal Create: Skyweave progression map. Start with `../docs/developers/web/README.md` and read only the setup, data or verification sections needed for the task.
 
 ## Boundaries
 
@@ -34,8 +34,8 @@ Keep drafts, saved files, generated output and displayed snapshots distinguishab
 
 ## Verification
 
-Run `pnpm verify` for application changes and `pnpm test:python` for Python changes. Use browser tests for interaction changes. Runtime exporter or adapter changes need relevant snapshot checks; a static build does not validate game behavior. Record commands, tested source or artifact identifiers, and limitations in `../docs/development/web/verification.md`. Do not rerun expensive world scans for prose edits.
+Run `pnpm verify` for application changes and `pnpm test:python` for Python changes. Use browser tests for interaction changes. Runtime exporter or adapter changes need relevant snapshot checks; a static build does not validate game behavior. Record commands, tested source or artifact identifiers, and limitations in `../docs/developers/web/verification.md`. Do not rerun expensive world scans for prose edits.
 
 ## Documentation
 
-Follow the inherent.design prose reference when available. Web guides live in `../docs/development/web/`; pack schemas and release procedures stay in the parent development guides. Use direct prose and a single owner for each topic. README owns the entry point; setup owns commands; data owns evidence and projection semantics; workspace owns service authority and delivery; usage owns controls; verification owns dated evidence. Link between them instead of duplicating contracts. Consolidate completed reviews into these documents and remove temporary reports. Keep maintained tests and source tooling; remove disposable run output after checks.
+Follow the inherent.design prose reference when available. Web guides live in `../docs/developers/web/`; pack schemas and release procedures stay in the parent development guides. Use direct prose and a single owner for each topic. README owns the entry point; setup owns commands; data owns evidence and projection semantics; workspace owns service authority and delivery; usage owns controls; verification owns dated evidence. Link between them instead of duplicating contracts. Consolidate completed reviews into these documents and remove temporary reports. Keep maintained tests and source tooling; remove disposable run output after checks.

@@ -2,7 +2,7 @@
 
 Selections from `empack.yml` and `empack.lock`. Minecraft is 1.21.1 and NeoForge is 21.1.265. The manifest/lock are authoritative; this list excludes libraries bundled inside mods. Shader inputs are assembled on clients through the [shared shader engine](../tools/shader-lab/README.md). This inventory describes the selected source, which may be ahead of the latest [published pack notes](RELEASE_NOTES.md). Locked version IDs here identify content; they are not extra author pins.
 
-The [terrain and structure guide](development/worldgen-candidates.md) records selected content, exclusions and integration limits.
+The [terrain and structure guide](developers/worldgen-candidates.md) records selected content, exclusions and integration limits.
 
 | Project | Version | Source |
 | --- | --- | --- |
@@ -103,7 +103,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Create Confectionery | 1.1.3.b | [Exact version](https://modrinth.com/mod/create-confectionery/version/ndnETBEN) |
 | Create Deco | 2.1.3 | [Exact version](https://modrinth.com/mod/create-deco/version/qrcMVoBD) |
 | Create Propulsion: Simulated | 2.0 | [Original publisher JAR](https://cdn.modrinth.com/data/ApkoHNO9/versions/im6InMNC/createpropulsion-2.0.jar); documented provider-metadata exception |
-| Skyweave: Visual Patches | Generated from pinned inputs | [Recipe and generator](development/patches.md#visual-patch-boundaries) |
+| Skyweave: Visual Patches | Generated from pinned inputs | [Recipe and generator](developers/patches.md#visual-patch-boundaries) |
 | Skyweave: Resource Patches | 0.1.0 (local) | [Maintained sources](../resource-patches/) |
 | Create Touch-Ups | 1.0 | [Exact version](https://modrinth.com/version/aoJf3Iu6) |
 | Create | 6.0.10+mc1.21.1 | [Exact version](https://modrinth.com/mod/create/version/UjX6dr61) |

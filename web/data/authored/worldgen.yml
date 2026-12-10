@@ -7,7 +7,7 @@ records:
     sources:
       [
         'skyweave_compat:islands_v1',
-        'pack docs/development/worldgen.md',
+        'pack docs/developers/worldgen.md',
         'overrides/common/config/skyweave_compat-generation.json',
       ]
   - id: ores/pregen
@@ -19,7 +19,7 @@ records:
     title: Read ore heights against island geology
     evidence: implementation-and-saved-terrain
     detail: Ores use the host anchor’s geological frame, so the world-wide Y chart combines islands at different elevations. It does not define one mining level for every island. Companions share their host’s frame instead of receiving a complete compressed ore column. Area-weighted yields include void and incomplete chunks; observed ore does not establish exposure, mining access or enough material on the spawn island.
-    sources: ['pack docs/development/worldgen.md', 'data/generated/world.json']
+    sources: ['pack docs/developers/worldgen.md', 'data/generated/world.json']
   - id: structures/deferred
     title: Structure generation tuning is a separate pass
     evidence: decision
@@ -31,7 +31,7 @@ records:
     detail: One ordered foundation pass targets 0.025% diamond ore, 0.15% emerald ore and 20% diorite. Across 24 controlled villages on four seeds, diamond ore ranged 0–5 (median 2), emerald ore 5–33 (median 17). Crops and chest loot are unchanged. Before proximity filtering, natural Sky Archipelago checks found 74 valid starts in 100 candidate cells; eight fully generated villages had no shielded placement failures. Controlled counts exclude terrain; natural bounding-box counts do not. Fortune, multiplayer loot, safe approaches and completed deliveries need playtesting. See World & ores for the dated survey and per-village counts.
     sources:
       [
-        'pack docs/development/structures.md',
+        'pack docs/developers/structures.md',
         'Sky Villages 1.0.6 templates and house_processor',
         'Minecraft 1.21.1 RuleProcessor',
       ]
@@ -39,15 +39,14 @@ records:
     title: Island terrain and resource samples
     evidence: native-generation-samples
     detail: 'Skyweave: Compatibility Patches adds a -128 to 768 build envelope, deep large anchors, independently sized companions, relative geology and a scoped altitude-pressure curve. Published Compat 0.4.0’s historical five-seed density samples averaged 2335–2585 blocks between nearest anchors. These are center distances, not shoreline gaps. The current development resource survey separately samples three seed-42 anchors with caves, veins and local water enabled; it records geological depth and exposure as well as quantities. Exposure to air or fluid does not prove reachable mining access. Counts, estimates, descriptors and artifact hashes appear separately under World & ores. These are isolated development samples, not a survey of the personal server world or proof of survival balance.'
-    sources:
-      ['pack docs/development/worldgen.md', 'data/generated/islands.json']
+    sources: ['pack docs/developers/worldgen.md', 'data/generated/islands.json']
   - id: islands/interiors-water
     title: Interiors and local water
     evidence: implementation-and-native-samples
     detail: OVERLAP retains lower island bodies. Per-island noise and hollow cavities preserve native 1.4 exterior shaping and the geological frame; classic carvers remain enabled. Native rivers and lakes replace the custom basin generator. Native large iron and copper veins are enabled. Native ocean habitats and their coastal-outlet/falling-perimeter extensions remain disabled in pack defaults. Ancient Cities fit inside the body; normal/NOISE hosts require at least 90% sampled burial, with independent support checks; HOLLOW hosts require a suitable existing cavity. Bounded piece-aware city clearance retains the island shell, foundations and authored water beds. These settings require a fresh world and are recorded in generation identity; an older saved-world survey does not describe the new settings.
     sources:
       [
-        'pack docs/development/worldgen.md',
+        'pack docs/developers/worldgen.md',
         'overrides/common/config/skyweave_compat-interiors.json',
         'overrides/common/config/skyweave_compat-rivers.json',
         'overrides/common/config/skyweave_compat-oceans.json',

@@ -7,8 +7,8 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-SNAPSHOT = Path('docs/development/input-bindings.json')
-INDEX = Path('docs/development/keybind-inventory.md')
+SNAPSHOT = Path('docs/developers/input-bindings.json')
+INDEX = Path('docs/developers/keybind-inventory.md')
 SOURCES = (
     'empack.yml', 'empack.lock', 'empack.bindings.yml', 'overrides/client/options.txt',
     'authoring/visual-patches.json', 'authoring/resource-selections.json', 'tools/input-audit/KeybindAudit.java',

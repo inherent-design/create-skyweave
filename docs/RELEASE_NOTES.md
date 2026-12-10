@@ -28,4 +28,4 @@
 
 ## Verification limits
 
-The [verification guide](development/verification.md) records release-preparation checks and the producer controls carried with these exact public artifacts. Those controls do not establish every full-pack recipe, physical input, equipment transfer, remote session, shader, or performance case. Preparing these distributions does not publish a release or update installed instances. Experimental world-runtime and Parachutist work are excluded.
+The [verification guide](developers/verification.md) records release-preparation checks and the producer controls carried with these exact public artifacts. Those controls do not establish every full-pack recipe, physical input, equipment transfer, remote session, shader, or performance case. Preparing these distributions does not publish a release or update installed instances. Experimental world-runtime and Parachutist work are excluded.

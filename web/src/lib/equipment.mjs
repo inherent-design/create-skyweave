@@ -145,8 +145,8 @@ export function equipmentReview({ rules, items, blocks, versions, routes }) {
         ? 'potential-routes'
         : 'no-indexed-route',
       rendererReview: item.types.includes('artifacts.item.WearableArtifactItem')
-        ? 'Native equipped layer; compare the versioned default-pose/slot baseline in docs/development/equipment.md before claiming this snapshot qualified'
-        : 'Native/selected resource owners; client renderer and interaction require per-item review',
+        ? 'Equipped appearance needs review. Compare the pose and slot baseline in docs/developers/equipment.md before marking it verified.'
+        : 'Appearance and interaction need an in-game check for this item with the selected resources.',
       decision: rules.decision,
     })
   }

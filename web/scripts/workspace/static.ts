@@ -140,7 +140,9 @@ export async function materializeStatic(options: {
             !publicNames[namespace].test(logical) ||
             logical.split('/').some((part) => part === '..')
           )
-            throw new Error('Unadmitted file in public projection')
+            throw new Error(
+              `Unadmitted file in public projection: ${namespace}/${logical}. Export a generation containing only public files; keep local evidence outside the public snapshot.`,
+            )
           if (scopeKey(reference.scope) !== scopeKey(scope))
             throw new Error('Invalid public artifact scope')
           references.set(reference.url, reference)

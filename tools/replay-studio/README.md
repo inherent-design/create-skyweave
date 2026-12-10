@@ -6,7 +6,7 @@ The modpack release includes a separate Replay Studio Prism ZIP and its checksum
 
 ## Build a snapshot
 
-From the repository root, use the [pack build environment](../../docs/development/build.md#python-environment), including empack, Python, and PyYAML:
+From the repository root, use the [pack build environment](../../docs/developers/build.md#python-environment), including empack, Python, and PyYAML:
 
 ```sh
 empack sync --materialize --yes
@@ -34,7 +34,7 @@ The Prism export uses reference delivery and snapshot updates. Import the whole 
 
 ## Still-image capture
 
-Studio inherits Pixelshot and Isometric Renders from the parent selection, including their client-only placement, native preferences, and new-only shortcut seeds. See [screenshots and object renders](../../docs/players/filming.md#screenshots-and-object-renders). Pixelshot uses its native NeoForge build; Isometric Renders uses the reviewed Fabric/Connector route and the parent owo-lib. Do not install a second Fabric API or ship the disposable input collector. Startup/binding checks do not establish shader, replay, or moving-construct render correctness.
+Studio inherits Pixelshot and Isometric Renders from the parent selection, including their client-only placement, native preferences, and new-only shortcut seeds. See [screenshots and object renders](../../docs/filming.md#screenshots-and-object-renders). Pixelshot uses its native NeoForge build; Isometric Renders uses the reviewed Fabric/Connector route and the parent owo-lib. Do not install a second Fabric API or ship the disposable input collector. Startup/binding checks do not establish shader, replay, or moving-construct render correctness.
 
 ## Rendering choices
 

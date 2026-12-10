@@ -7,7 +7,7 @@
       ],
       "review": "reviewed",
       "reason": "Bookless journal access, native parchment/ink palette, and display defaults; generated quest content is checked separately.",
-      "reference": "docs/development/journal.md",
+      "reference": "docs/developers/journal.md",
       "family": "client-preferences"
     }
   ]

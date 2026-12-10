@@ -5,14 +5,14 @@
       "paths": ["overrides/common/config/yigd.json"],
       "review": "reviewed",
       "reason": "Owner-only inventory recovery with native vanilla dropped XP, no random loss, costs, expiry or teleport. Prefer native last-ground placement while retaining void graves and all recoverable items; Overworld minimum -127 leaves supporting-block space. Sable recovery still owns verified deck-relative placement.",
-      "reference": "docs/development/compatibility.md",
+      "reference": "docs/developers/compatibility.md",
       "family": "mixed-preferences"
     },
     {
       "paths": ["authoring/conditional-block-loot.json"],
       "review": "reviewed",
       "reason": "Condition only the 273 reviewed block self-drop tables on their actual item registration. Preserve native roll, explosion condition, and random-sequence semantics when present; absent optional or stale IDs produce no loot instead of failing resource decoding. The original native errors remain evidence, and full-pack/present-provider qualification stays separate.",
-      "reference": "docs/development/compatibility.md",
+      "reference": "docs/developers/compatibility.md",
       "family": "compatibility"
     }
   ]

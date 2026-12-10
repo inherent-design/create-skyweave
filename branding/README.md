@@ -34,14 +34,14 @@ python3 scripts/build-visual-patches.py
 python3 scripts/build-resource-patches.py
 ```
 
-Use the [documented Python/build environment](../docs/development/build.md#prepare-the-tools). The builders write:
+Use the [documented Python/build environment](../docs/developers/build.md#prepare-the-tools). The builders write:
 
 | Source destination | Built artifact | Icon location inside the artifact |
 | --- | --- | --- |
 | `authoring/visual-patches/pack.png` | `overrides/client/resourcepacks/skyweave-visual-patches-0.1.0.zip` | Root `pack.png` beside `pack.mcmeta` |
 | `resource-patches/pack.png` | `overrides/common/mods/skyweave-resource-patches-0.1.0.jar` | Root `pack.png`, also selected by `logoFile="pack.png"` in the mod metadata |
 
-Resource Patches contains both server data and supporting client resources, so its current container has one shared icon. Do not edit either built archive directly. These commands prepare development outputs; use the [release build procedure](../docs/development/releasing.md) for release-stamped distributions, then [sync stopped installations](../docs/development/installations.md). A resource reload and reopening the pack screen refresh resource-pack artwork; restarting the client may be needed for a cached mod-list logo.
+Resource Patches contains both server data and supporting client resources, so its current container has one shared icon. Do not edit either built archive directly. These commands prepare development outputs; use the [release build procedure](../docs/developers/releasing.md) for release-stamped distributions, then [sync stopped installations](../docs/developers/installations.md). A resource reload and reopening the pack screen refresh resource-pack artwork; restarting the client may be needed for a cached mod-list logo.
 
 For another ordinary standalone resource/data pack, put the appropriate export at its archive root as `pack.png`, beside `pack.mcmeta`. The existing Parachutist equipment, Red Bull, and canopy policy ZIPs are an exception: their exact archive digests are checked by both the policy builder and Compat. Adding an icon changes those digests and needs a coordinated admission update; copying a PNG into those sources alone is not sufficient. The canopy's white item texture is gameplay artwork, not a branding placeholder to replace.
 

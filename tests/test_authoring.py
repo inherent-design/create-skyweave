@@ -106,7 +106,7 @@ class ConfigurationAuditTests(unittest.TestCase):
         data['records'] = [r for r in data['records'] if source not in r['paths']]
         data['records'].append({'paths': [source], 'review': 'reviewed',
                                 'reason': 'Fixture with pack-authored initial JVM settings.',
-                                'reference': 'docs/players/server.md#garbage-collection', 'family': 'host-settings'})
+                                'reference': 'docs/server.md#garbage-collection', 'family': 'host-settings'})
         path.write_text(json.dumps(data))
         binding = self.root / 'empack.bindings.yml'
         stock = binding.read_text().replace('  user_jvm_args.txt: seed\n', '')
@@ -174,7 +174,7 @@ class ConfigurationAuditTests(unittest.TestCase):
         # This audit classifies ownership; only the generator checks these bytes.
         path = self.root / 'authoring/changes/structures.json'
         data = json.loads(path.read_text())
-        data['records'].append({'paths': [relative], 'review': 'reviewed', 'reason': 'Duplicated output review.', 'reference': 'docs/development/structures.md'})
+        data['records'].append({'paths': [relative], 'review': 'reviewed', 'reason': 'Duplicated output review.', 'reference': 'docs/developers/structures.md'})
         path.write_text(json.dumps(data))
         with self.assertRaisesRegex(ValueError, 'not generated outputs'):
             audit(self.root)

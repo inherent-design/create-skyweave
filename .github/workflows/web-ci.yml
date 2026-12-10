@@ -14,7 +14,7 @@ on:
       - "empack.lock"
       - "overrides/client/options.txt"
       - "overrides/common/config/skyweave/skyweave_compat-features.properties"
-      - "docs/development/web/**"
+      - "docs/developers/web/**"
       - ".github/workflows/web-ci.yml"
       - ".gitignore"
   pull_request:
@@ -30,7 +30,7 @@ on:
       - "empack.lock"
       - "overrides/client/options.txt"
       - "overrides/common/config/skyweave/skyweave_compat-features.properties"
-      - "docs/development/web/**"
+      - "docs/developers/web/**"
       - ".github/workflows/web-ci.yml"
       - ".gitignore"
   workflow_dispatch:

@@ -11,7 +11,7 @@
       ],
       "review": "reviewed",
       "reason": "Unify overlapping material variants; keep native ore generation and inspect tag/recipe consequences.",
-      "reference": "docs/development/progression.md",
+      "reference": "docs/developers/progression.md",
       "family": "pack-rules"
     },
     {
@@ -20,7 +20,7 @@
       ],
       "review": "reviewed",
       "reason": "Keep geological ore variants distinct so Create crushing yields and times retain their intended inputs; continue processed-material and zinc-sheet unification.",
-      "reference": "docs/development/progression.md",
+      "reference": "docs/developers/progression.md",
       "family": "pack-rules"
     },
     {
@@ -69,7 +69,7 @@
       ],
       "review": "reviewed",
       "reason": "Maintained resource correction; inspect the resource and progression reference for the affected recipe, tag or drop.",
-      "reference": "docs/development/progression.md"
+      "reference": "docs/developers/progression.md"
     },
     {
       "paths": [
@@ -79,7 +79,7 @@
       ],
       "review": "reviewed",
       "reason": "Keep Create shared platinum yields and XP; suppress overlapping Propulsion2.0 ore/raw-block alternatives. Restore the native Create recipe IDs separately because Propulsion2.0 replaces them.",
-      "reference": "docs/development/progression.md"
+      "reference": "docs/developers/progression.md"
     },
     {
       "paths": [
@@ -87,7 +87,7 @@
       ],
       "review": "reviewed",
       "reason": "Use the Create6 processing_time field for native spruce crushing; preserve the150-work duration and60% resin yield. Retired wing cutting is replaced by native2.0 zinc stonecutting.",
-      "reference": "docs/development/progression.md"
+      "reference": "docs/developers/progression.md"
     },
     {
       "paths": [
@@ -103,7 +103,7 @@
       ],
       "review": "reviewed",
       "reason": "Retain the native one-to-one Connected-to-Copycats+ conversion while the redundant Connected category is hidden. Respect the target Copycats+ feature selection.",
-      "reference": "docs/development/weights.md#copycat-selection"
+      "reference": "docs/developers/weights.md#copycat-selection"
     },
     {
       "paths": [
@@ -111,7 +111,7 @@
       ],
       "review": "reviewed",
       "reason": "Add 600-tick campfire cooking of JRFTL prepared flesh into one leather at the same 0.2 recipe XP value as its furnace/smoker recipes; condition on the item-provider mod. Keep native 4:1 preparation and other leather acquisition.",
-      "reference": "docs/development/progression.md#leather"
+      "reference": "docs/developers/progression.md#leather"
     },
     {
       "paths": [
@@ -123,7 +123,7 @@
       ],
       "review": "reviewed",
       "reason": "Replace the native pickaxe-plus-lead hook with two shaped recipes using the same diagonal layout: two iron pickaxes OR two iron sheets, a chain, a Simulated rope coupling, and one ordinary wheat dough OR leather binder. Never mix pickaxe and sheet head slots. Both yield one hook; only the original recipe ID is replaced. Replace the lead recipe slimeball with ordinary wheat dough, retaining four string, shape and two-lead output. Condition recipes on their item providers. Retain native initial hook discovery while unlocking both routes; lead discovery accepts either ordinary wheat dough instead of slime.",
-      "reference": "docs/development/progression.md#grappling-hooks-and-leads"
+      "reference": "docs/developers/progression.md#grappling-hooks-and-leads"
     },
     {
       "paths": [
@@ -181,7 +181,7 @@
       ],
       "review": "reviewed",
       "reason": "Bridge ordinary wheat flour and dough tags without cinder/flavored substitutions; prefer Cookery dough from Create processing and eight correctly named flour/bucket crafts. Preserve counts, water cost, bucket remainders, machine timings, and non-food dough consumers; retire duplicate/misnamed recipes and discovery rewards.",
-      "reference": "docs/development/culinary.md"
+      "reference": "docs/developers/culinary.md"
     },
     {
       "paths": [
@@ -189,7 +189,7 @@
       ],
       "review": "reviewed",
       "reason": "Disable the one-rotten-flesh leather drying shortcut; retain the JRFTL four-flesh prepared-flesh chain and other native tray recipes.",
-      "reference": "docs/development/culinary.md"
+      "reference": "docs/developers/culinary.md"
     },
     {
       "paths": [
@@ -197,7 +197,7 @@
       ],
       "review": "reviewed",
       "reason": "Stop new Screwdriver grants of Upside Down, which permanently renames mobs. Preserve the drink and every other Tavern effect for testing; existing serialized cocktail effects require the separately saved runtime repair.",
-      "reference": "docs/development/culinary.md"
+      "reference": "docs/developers/culinary.md"
     },
     {
       "paths": [
@@ -295,7 +295,7 @@
       ],
       "review": "reviewed",
       "reason": "Retire Cookery animal milling from fresh-survival acquisition: disable station crafting, all 85 original processing recipes and millstone discovery/milestone; keep noodle stretching parented to Cookery root. Migrate only seed-tag to one oil item and rice panicle to three rice into Create milling at 150 work units each. Preserve Create wheat yields and all other valid Create processing. Creative/existing mills retain native Create fallback; no runtime prohibition or migration.",
-      "reference": "docs/development/culinary.md#milling-decisions"
+      "reference": "docs/developers/culinary.md#milling-decisions"
     },
     {
       "paths": [
@@ -305,7 +305,7 @@
       ],
       "review": "reviewed",
       "reason": "Restore Create6 generic tag-based platinum crushing after Propulsion2.0 disables ore/raw-block routes and changes raw-item output. Preserve exact Create ingredients, metal/XP yields and400-work duration, including when Propulsion is absent.",
-      "reference": "docs/development/progression.md"
+      "reference": "docs/developers/progression.md"
     },
     {
       "paths": [
@@ -314,7 +314,7 @@
       ],
       "review": "reviewed",
       "reason": "Disable only Cookery sickle crafting and its recipe-book unlock while adopting RightClickHarvest. Preserve item registration, existing world/inventory stacks, and creative/testing access; runtime sickle interaction remains a separate Compat responsibility.",
-      "reference": "docs/development/culinary.md#harvesting-and-sickle-acquisition"
+      "reference": "docs/developers/culinary.md#harvesting-and-sickle-acquisition"
     },
     {
       "paths": [
@@ -323,7 +323,7 @@
       ],
       "review": "reviewed",
       "reason": "Remove the temporary Cookery tomato/chili/rice exclusions for Compat expanded-crop handling, preserving upstream and unrelated blacklist entries. Remove only cocoa, sugar cane, and cactus from the native radius blacklist through additive NeoForge removals so the selected shared hoe footprints apply. Grapes remain shear-only; disabling the adapter requires reviewing these accompanying tags. Order Resource Patches after RightClickHarvest so removals apply to its loaded tag entries.",
-      "reference": "docs/development/culinary.md#harvesting-and-sickle-acquisition"
+      "reference": "docs/developers/culinary.md#harvesting-and-sickle-acquisition"
     }
   ]
 }

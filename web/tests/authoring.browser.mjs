@@ -48,7 +48,7 @@ async function fixture(page, live = false) {
               review: 'inherited',
               policy: 'seed',
               reason: 'Preserve player preferences.',
-              reference: 'docs/development/authoring.md',
+              reference: 'docs/developers/authoring.md',
             },
           ],
           unregistered: ['overrides/client/config/new.toml'],

@@ -1,28 +1,63 @@
 # Create: Skyweave
 
-Create: Skyweave is a Minecraft modpack about exploring sky islands, building Create machinery, and transporting cargo by airship. Create Aeronautics, Sable, and Sky Archipelago provide its flight and island systems. Survival progression and ship interactions remain under playtest.
+A Minecraft modpack about sky islands, airships, and Create engineering.
+
+Explore floating islands, build production machinery, and move cargo by airship. Create Aeronautics, Sable, and Sky Archipelago provide the flight and island systems. Survival progression and ship interactions are under playtest; the pack does not simulate a civilization or economy.
 
 ## Install and play
 
-Use Minecraft **1.21.1**, the selected **NeoForge** release, and **Java 21**. Plan for the default 12 GiB game heap plus memory for the operating system, rendering, and other applications. [Launch requirements](docs/players/getting-started.md#memory-requirements) explain the client and server defaults.
+| Requirement | What to use |
+| --- | --- |
+| Minecraft | 1.21.1 |
+| Loader | The NeoForge version supplied by the chosen pack release |
+| Java | 21 |
+| Memory | The default game heap can use 12 GiB; leave additional memory for the operating system, graphics, and other applications |
 
-Download a [published release](https://github.com/inherent-design/create-skyweave/releases), then import its Prism reference ZIP into Prism Launcher or its `.mrpack` into a compatible launcher. Reference distributions download and verify their required files on first preparation; keep the complete launcher layout. [Installation and updates](docs/players/getting-started.md) covers setup, existing worlds, settings, and recovery.
+1. Download a [published release](https://github.com/inherent-design/create-skyweave/releases).
+2. Import the `-prism-references.zip` into Prism Launcher, or the `.mrpack` into a compatible launcher.
+3. Select Java 21 and launch. First preparation downloads and verifies the required files, so keep the complete imported launcher layout and allow network access.
+4. Create a **Skyweave Islands** world, or join a server running the same pack release.
 
-New worlds use Skyweave Islands. Distant Horizons displays distant terrain, and shaders are optional. [Graphics](docs/players/graphics.md) explains the supported shader choices and missing-terrain checks. Use the matching [server distribution](docs/players/server.md) for multiplayer.
+Use the matching [server distribution](docs/server.md) to host multiplayer. A global empack installation is unnecessary for an exported reference distribution. [Client installation](docs/getting-started.md) covers launch requirements, setup failures, existing worlds, and safe updates.
 
-## Find a guide
+Source documentation can describe work beyond a published release. The downloaded release’s notes and checksums identify its content; reading Main or building from source does not update an installed instance.
 
-- [Movement and combat](docs/players/movement-combat.md), [inventory controls](docs/players/inventory.md), and [quests](docs/players/journal.md).
-- [Harvesting and the cookbook](docs/players/cooking.md), [propulsion](docs/players/propulsion.md), and [filming](docs/players/filming.md).
-- [Included content](docs/MODLIST.md), [release notes](docs/RELEASE_NOTES.md), and the [documentation home](docs/README.md).
-- [Report a problem](docs/players/getting-started.md#issue-reports) with the installed pack version and relevant logs.
+<a id="find-a-guide"></a>
 
-Source documentation can describe work beyond a published release. Use that release's notes and checksums to identify downloaded content.
+## Explore, build, and configure
 
-## Build or author the pack
+New island worlds leave space for flight and construction. Resources and selected structures follow the island’s terrain rather than one universal mining level. Plan outward journeys, return routes, and cargo as well as your first machine. Existing worlds are preserved; changing a preset or saving a config does not convert them.
 
-Start with [building from source](docs/development/build.md), then use [dependency maintenance](docs/development/patches.md) for an integration change or [release preparation](docs/development/releasing.md) for distribution. The [Atlas](web/README.md) provides local recipe, progression, and resource authoring. [Developer documentation](docs/development/README.md) links to the relevant contracts and evidence.
+Open **Options → Controls → Key Binds** to find or change controls. Open **Mods → Skyweave: Compatibility Patches → Config** for grouped integration settings. Editing changes a draft; saving writes it, while some changes also need a reload, world reopen, or restart. Player-owned seeded preferences survive ordinary updates.
+
+| I want to… | Start here |
+| --- | --- |
+| Learn travel, combat, and equipment controls | [Movement and combat](docs/movement-combat.md) |
+| Sort, transfer, or refill inventory | [Inventory controls](docs/inventory.md) |
+| Follow quests and collect rewards | [Quests and journal](docs/journal.md) |
+| Harvest ingredients or use the cookbook | [Harvesting and cooking](docs/cooking.md) |
+| Assemble tackle and track catches | [Fishing](docs/fishing.md) |
+| Use flight machinery | [Propulsion](docs/propulsion.md) |
+| Choose shaders or troubleshoot distant terrain | [Graphics](docs/graphics.md) |
+| Record, edit, or export footage | [Filming](docs/filming.md) |
+| Host a server or use operator discovery tools | [Server guide](docs/server.md) and [operator tools](docs/operator-tools.md) |
+
+[Included content](docs/MODLIST.md) records the source selection. The [documentation home](docs/README.md) links all player guides. Shaders are optional; use the supported choices and setup in the graphics guide.
+
+## Updates, recovery, and help
+
+Back up worlds and local state, stop the client or server, then follow the target release’s update instructions. Keep matching client/server content and avoid leaving replaced JARs alongside their successors. Ordinary updates do not require regenerating a world or deleting DH caches. [Client updates](docs/getting-started.md#existing-installations) and [server updates](docs/server.md#updates) explain file ownership and recovery.
+
+On death, right-click your own YiGD grave to recover its contents. Authored defaults retain void graves and prefer the last grounded position; supported graves on Sable decks can move with the ship. If recovery remains pending, ask the operator. Existing installations retain their seeded settings until deliberately updated. [Death and recovery](docs/getting-started.md#death-and-recovery) explains the limits and equipped backpack behavior.
+
+[Report a problem](https://github.com/inherent-design/create-skyweave/issues) with the installed pack version, Java and operating system, failed action, changed mods/settings/shaders, and relevant logs. Remove credentials and private data before sharing. [Release notes](docs/RELEASE_NOTES.md) and the [changelog](CHANGELOG.md) retain version-specific changes.
 
 ## Credits and license
 
 Create: Skyweave is an inherent.design project by its contributors, including **mannie.exe** and **TimdoesLive**. Original project work uses [Apache-2.0](LICENSE). Third-party mods, shaders, artwork, and adaptations retain their own terms and credits in [NOTICE](NOTICE) and their source-specific notices. Personal worlds, accounts, and server lists are excluded from pack distributions.
+
+<a id="build-or-author-the-pack"></a>
+
+## Develop or contribute
+
+Use the [contribution guide](CONTRIBUTING.md) and [developer index](docs/developers/README.md) for source builds, integration maintenance, testing, and publishing. The [Atlas](web/README.md) is the local recipe, progression, and resource-authoring application. These tools are separate from installing and playing a published pack.

@@ -4,55 +4,55 @@
     "pots-20261023": {
       "date": "2026-10-23",
       "context": "Resource Review; shaders off. Composite prototype, not a current-pack verification.",
-      "evidence": "docs/development/web/verification.md#maintenance-checks-2026-10-23"
+      "evidence": "docs/developers/web/verification.md#maintenance-checks-2026-10-23"
     },
     "models-20261024": {
       "date": "2026-10-24",
       "context": "Resource Review revision 5; MC 1.21.1 / NeoForge 21.1.264. Archived model/animation comparison.",
-      "evidence": "docs/development/web/verification.md#native-model-checks-2026-10-24",
+      "evidence": "docs/developers/web/verification.md#native-model-checks-2026-10-24",
       "finalCombinedPatchSha256": "e44afbb31646a575f6e298f6acb29875cc1a4edea600b6fc9a41425211c43307"
     },
     "visual-20261024": {
       "date": "2026-10-24",
       "context": "Resource Review revision 6; Complementary/Euphoria on unless the caption says otherwise. Exact patch hash not separately recorded for these captures.",
-      "evidence": "docs/development/web/verification.md"
+      "evidence": "docs/developers/web/verification.md"
     },
     "compat-20261024": {
       "date": "2026-10-24",
       "context": "Create 6.0.10 / Copycats+ 3.0.9 / Create Deco 2.1.3. Complementary 5.9.3 + Euphoria 1.10.5 where enabled.",
-      "evidence": "docs/development/compatibility.md#visual-compatibility-pass",
+      "evidence": "docs/developers/compatibility.md#visual-compatibility-pass",
       "patchSha256": "edce4c4265ea017caf638821d8a4b857060ca261b2c870c9c5059b282ba0691e",
       "copycatSha256": "ba32ee265b9bcf838c9cc177398081759e870aadffdadee8bf41fd207bfb99eb"
     },
     "selective-20261101": {
       "date": "2026-11-01",
       "context": "Frozen Create Sky 0.1.30; Resource Review revision 9; MC 1.21.1 / NeoForge 21.1.264. Prototypes are unselected. Captions distinguish shader modes and Lootr states.",
-      "evidence": "docs/development/compatibility.md#selective-model-comparisons",
+      "evidence": "docs/developers/compatibility.md#selective-model-comparisons",
       "packRevision": "86752bdbefc182da1f63fc7539765fa87a57fe88",
       "compatRevision": "4fd5910230f05c33aa77cdf7a0988837341fa60e"
     },
     "selected-20261102": {
       "date": "2026-11-02",
       "context": "Resource Review revision 10; MC 1.21.1 / NeoForge 21.1.264; selected generated resource ZIP; shaders off. Static fixture verification, not gameplay or animation testing.",
-      "evidence": "docs/development/web/verification.md#selected-resources-and-fixture-2026-11-02",
+      "evidence": "docs/developers/web/verification.md#selected-resources-and-fixture-2026-11-02",
       "patchSha256": "f6a85f4069252c3e81755a40d1be9cea90dadb5fd22edec1dfa0d7e1d52c99e9"
     },
     "repairs-20261102": {
       "date": "2026-11-02",
       "context": "Create Sky 0.1.31 with uncommitted resource repairs; Minecraft 1.21.1 / NeoForge 21.1.264. Native fixture revisions 10 and 12; each matched pair uses the same fixture, camera and shader state. Rotation is a review-only treatment. Capture sidecars record effective packs and conditions.",
-      "evidence": "docs/development/compatibility.md#resource-rendering-repairs",
+      "evidence": "docs/developers/compatibility.md#resource-rendering-repairs",
       "packRevision": "06b5a3986ad24cad98ce0ab11857375d84020504"
     },
     "window-boundaries-20261103": {
       "date": "2026-11-03",
       "context": "Minecraft 1.21.1 / NeoForge 21.1.264, Fusion 1.3.16, shaders off. Matched native control, old unconditional workaround and conditional added-face prototype. The prototype restores native base models; only the three Create framed-glass variants receive conditional faces. Added-face CT remains unresolved.",
-      "evidence": "docs/development/web/verification.md#conditional-window-faces-2026-11-03",
+      "evidence": "docs/developers/web/verification.md#conditional-window-faces-2026-11-03",
       "packRevision": "06b5a3986ad24cad98ce0ab11857375d84020504"
     },
     "window-culling-20261103": {
       "date": "2026-11-03",
       "context": "Create Sky 0.1.31 with native window definitions; Compat 0.15.0 candidate 057777a29e61d58a8500c52cf19d29b51e6bbcaa99cc6a753eb50d5deb51107d. Same JAR and camera, adapters disabled/enabled, shaders off. Views are from inside the covering glass block.",
-      "evidence": "docs/development/web/verification.md#glass-culling-adapters-2026-11-03",
+      "evidence": "docs/developers/web/verification.md#glass-culling-adapters-2026-11-03",
       "packRevision": "06b5a3986ad24cad98ce0ab11857375d84020504"
     }
   },

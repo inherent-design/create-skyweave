@@ -10,7 +10,7 @@
       ],
       "review": "reviewed",
       "reason": "Retain bundled templates and empty entries only; optional compatibility templates are not installed. Preserve remaining weights and fallback.",
-      "reference": "docs/development/structures.md"
+      "reference": "docs/developers/structures.md"
     },
     {
       "paths": [
@@ -18,7 +18,7 @@
       ],
       "review": "reviewed",
       "reason": "Retain native absolute 150 plus WORLD_SURFACE_WG for foreign generators. The native mod metadata declares the owned band and requires Compat 0.42.0 for marked-generator 160..224 sampling and host anchoring; preserve jigsaw depth, radius, biome eligibility and spawn policy.",
-      "reference": "docs/development/structures.md"
+      "reference": "docs/developers/structures.md"
     },
     {
       "paths": [
@@ -26,7 +26,7 @@
       ],
       "review": "reviewed",
       "reason": "Standard village discovery includes the managed ground family and optional Sky Villages; authored profiles inherit discovery without another schedule.",
-      "reference": "docs/development/worldgen-candidates.md"
+      "reference": "docs/developers/worldgen-candidates.md"
     },
     {
       "paths": [
@@ -34,7 +34,7 @@
       ],
       "review": "reviewed",
       "reason": "Use one ordered stone replacement pass for aggregate diamond 0.025%, emerald 0.15% and diorite 20%; preserve crop rules and generated-jukebox repair.",
-      "reference": "docs/development/structures.md"
+      "reference": "docs/developers/structures.md"
     },
     {
       "paths": [
@@ -42,7 +42,7 @@
       ],
       "review": "reviewed",
       "reason": "Keep floating villages 64–128 blocks from a substantial same-cluster host; exact full-footprint clearance remains authoritative.",
-      "reference": "docs/development/structures.md",
+      "reference": "docs/developers/structures.md",
       "family": "pack-rules"
     },
     {
@@ -70,7 +70,7 @@
       ],
       "review": "reviewed",
       "reason": "Disable CTOV computer-lab injection with out-of-range template palette states; preserve other optional jobs.",
-      "reference": "docs/development/worldgen-candidates.md"
+      "reference": "docs/developers/worldgen-candidates.md"
     },
     {
       "paths": [
@@ -84,7 +84,7 @@
       ],
       "review": "reviewed",
       "reason": "Disable obsolete optional CTOV/Wares warehouse loot; no Wares integration is selected.",
-      "reference": "docs/development/worldgen-candidates.md"
+      "reference": "docs/developers/worldgen-candidates.md"
     },
     {
       "paths": [
@@ -94,7 +94,7 @@
       ],
       "review": "reviewed",
       "reason": "Resolve the missing regional villager pool with existing adult templates; no custom leader mechanics.",
-      "reference": "docs/development/worldgen-candidates.md"
+      "reference": "docs/developers/worldgen-candidates.md"
     },
     {
       "paths": [
@@ -102,7 +102,7 @@
       ],
       "review": "reviewed",
       "reason": "Resolve the missing population pool with native plains nitwit/baby/unemployed weights 1/1/10.",
-      "reference": "docs/development/worldgen-candidates.md"
+      "reference": "docs/developers/worldgen-candidates.md"
     },
     {
       "paths": [
@@ -111,7 +111,7 @@
       ],
       "review": "reviewed",
       "reason": "Admit the qualified native YUNG replacement to the existing island structure-family allowance.",
-      "reference": "docs/development/worldgen-candidates.md"
+      "reference": "docs/developers/worldgen-candidates.md"
     },
     {
       "paths": [
@@ -119,7 +119,7 @@
       ],
       "review": "reviewed",
       "reason": "Admit the thirteen qualified native Better Mineshaft variants to one shared island-family allowance.",
-      "reference": "docs/development/worldgen-candidates.md"
+      "reference": "docs/developers/worldgen-candidates.md"
     },
     {
       "paths": [
@@ -127,7 +127,7 @@
       ],
       "review": "reviewed",
       "reason": "Route native YUNG witch huts and circles through one shared encounter allowance, preserving eligible weighted alternatives.",
-      "reference": "docs/development/worldgen-candidates.md"
+      "reference": "docs/developers/worldgen-candidates.md"
     },
     {
       "paths": [
@@ -135,7 +135,7 @@
       ],
       "review": "reviewed",
       "reason": "Preserve family encounter rates and caps. Require complete shallow-support reach for centers, buildings and farms; keep separate road overhang and bounded fitting controls. Startup writes only absent defaults; explicit editor changes retain managed-file conflict detection.",
-      "reference": "docs/development/structures.md",
+      "reference": "docs/developers/structures.md",
       "family": "pack-rules"
     },
     {
@@ -144,7 +144,7 @@
       ],
       "review": "reviewed",
       "reason": "Replace the missing V&V1.0.29 slow-ranged murk template reference with its existing ranged template plus the pack-owned cadence processor. Preserve weight1, rigid projection and empty fallback. NeoForge mod-loaded condition removes this override without V&V; no third-party template is copied.",
-      "reference": "docs/development/encounters.md"
+      "reference": "docs/developers/encounters.md"
     },
     {
       "paths": [
@@ -152,7 +152,7 @@
       ],
       "review": "reviewed",
       "reason": "Replace the missing V&V1.0.29 slow-ranged verdant template reference with its existing ranged template plus the pack-owned cadence processor. Preserve weight1, rigid projection and empty fallback. NeoForge mod-loaded condition removes this override without V&V; no third-party template is copied.",
-      "reference": "docs/development/encounters.md"
+      "reference": "docs/developers/encounters.md"
     },
     {
       "paths": [
@@ -160,7 +160,7 @@
       ],
       "review": "reviewed",
       "reason": "Merge only slow-ranged native timing/scaling into both trial configurations:160ticks,4simultaneous,+2per extra player. TrialSpawnerBlockEntity merges normal into ominous; patch both explicit V&V configurations while retaining entity, equipment, reward and total-mob data. Native trial block state only; conditional on V&V.",
-      "reference": "docs/development/encounters.md"
+      "reference": "docs/developers/encounters.md"
     },
     {
       "paths": [
@@ -168,7 +168,7 @@
       ],
       "review": "inherited",
       "reason": "Author unified settlement schedules, bounded donor references and original templates here. Generated resources belong to generate-villages.py; native placement and progression require separate qualification.",
-      "reference": "docs/development/worldgen-candidates.md"
+      "reference": "docs/developers/worldgen-candidates.md"
     }
   ]
 }

@@ -703,7 +703,7 @@ records:
     sources:
       [
         'Redstone Additions 1.0.5 with Compat 0.14.0',
-        'docs/development/compatibility.md#redstone-control',
+        'docs/developers/compatibility.md#redstone-control',
       ]
 environment:
   context: dedicated

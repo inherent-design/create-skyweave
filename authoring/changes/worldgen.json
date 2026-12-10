@@ -7,7 +7,7 @@
       ],
       "review": "reviewed",
       "reason": "Default new worlds to Skyweave Islands; keep the world-type selector available.",
-      "reference": "docs/development/worldgen.md",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
     {
@@ -16,7 +16,7 @@
       ],
       "review": "reviewed",
       "reason": "Retain ordinary-preset tuning using native 1.4 keys; the marked Skyweave preset owns its own geometry and river settings.",
-      "reference": "docs/development/worldgen.md",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
     {
@@ -25,7 +25,7 @@
       ],
       "review": "reviewed",
       "reason": "Native diagnostics remain off; adaptive caches, crash shielding and serialized parallel structure placement retain their existing values.",
-      "reference": "docs/development/worldgen.md",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
     {
@@ -34,7 +34,7 @@
       ],
       "review": "reviewed",
       "reason": "Sky-island generation, consistent cluster spacing and biome redirect compatibility. Some unrelated inherited keys remain.",
-      "reference": "docs/development/worldgen.md",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
     {
@@ -43,7 +43,7 @@
       ],
       "review": "reviewed",
       "reason": "Retain the legacy ordinary preset with native rivers disabled; fresh Skyweave worlds use their separate Dynamic Waters adaptation.",
-      "reference": "docs/development/worldgen.md",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
     {
@@ -52,7 +52,7 @@
       ],
       "review": "reviewed",
       "reason": "Displaced sparse clusters retain native 1.4 exterior bodies and independent interior/geological ownership; changes require a fresh world.",
-      "reference": "docs/development/worldgen.md",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
     {
@@ -61,7 +61,7 @@
       ],
       "review": "reviewed",
       "reason": "Use canonical outline/fringe/fractures/deepDark groups: preserve island selection, add contributor-specific deepslate and coherent sculk, and bound natural devices independently. No Ancient City is required.",
-      "reference": "docs/development/worldgen.md",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
     {
@@ -70,7 +70,7 @@
       ],
       "review": "reviewed",
       "reason": "Independent NOISE/HOLLOW interiors retain planned water beds; selected HOLLOW skylights use bounded seeded outlines while side entrances remain independent.",
-      "reference": "docs/development/worldgen.md",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
     {
@@ -79,7 +79,7 @@
       ],
       "review": "reviewed",
       "reason": "Disable both native Sky Archipelago river and lake planners; the optional Dynamic Waters watershed owns local channels and lakes.",
-      "reference": "docs/development/worldgen.md",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
     {
@@ -88,7 +88,7 @@
       ],
       "review": "reviewed",
       "reason": "Admit 20% of ocean-biome opportunities with equal Lagoon/Broken Reef weights; retain 25% open-cove lagoons, disable falling-perimeter selection, preserve normal sizing and solid spire companions.",
-      "reference": "docs/development/worldgen.md",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
     {
@@ -97,7 +97,7 @@
       ],
       "review": "reviewed",
       "reason": "Interior Ancient Cities require at least 90% body burial plus independent core and floor support; HOLLOW hosts retain stricter fit.",
-      "reference": "docs/development/worldgen.md",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
     {
@@ -106,7 +106,7 @@
       ],
       "review": "reviewed",
       "reason": "Use island-aware mountain watersheds with VANILLA lowland mode and no tunnels; keep the pack title UI and hide upstream welcome/menu additions.",
-      "reference": "docs/development/terrain.md",
+      "reference": "docs/developers/terrain.md",
       "family": "pack-rules"
     },
     {
@@ -121,7 +121,7 @@
       ],
       "review": "inherited",
       "reason": "Stage native generated defaults for content review; island placement, scarcity and integration remain unqualified.",
-      "reference": "docs/development/worldgen-candidates.md",
+      "reference": "docs/developers/worldgen-candidates.md",
       "family": "pack-rules"
     },
     {
@@ -130,7 +130,7 @@
       ],
       "review": "reviewed",
       "reason": "Disable Better Villages placement replacement so native/Compat placement remains authoritative; retain generated values for review.",
-      "reference": "docs/development/worldgen-candidates.md",
+      "reference": "docs/developers/worldgen-candidates.md",
       "family": "pack-rules"
     },
     {
@@ -139,7 +139,7 @@
       ],
       "review": "reviewed",
       "reason": "Unified authored sets exclude ship profiles; keep Cristel Lib town/tower toggles inert to avoid rebuilding original schedules. Independent ocean wreckage stays disabled.",
-      "reference": "docs/development/worldgen-candidates.md",
+      "reference": "docs/developers/worldgen-candidates.md",
       "family": "pack-rules"
     },
     {
@@ -148,7 +148,7 @@
       ],
       "review": "reviewed",
       "reason": "Allow 600 wall seconds for operator structure discovery after 120-second searches exhausted their budget with 0–18 sites checked. Retain 65536 candidates, two native requests and 5ms per-tick bookkeeping. This is a temporary lifetime allowance, not a throughput or respawn repair; it does not change terrain identity.",
-      "reference": "docs/development/worldgen.md",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
     {
@@ -157,7 +157,7 @@
       ],
       "review": "reviewed",
       "reason": "Own island-relative altitude, bounded air association and native underground-depth policy. Immutable startup reader writes only a missing default; explicit editor changes retain managed-file conflict detection.",
-      "reference": "docs/development/worldgen.md",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     }
   ]

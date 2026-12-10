@@ -34,7 +34,7 @@ notes:
     sources:
       [
         'absolute_kinematics:hinge',
-        'docs/development/progression.md',
+        'docs/developers/progression.md',
         'Absolute Kinematics 1.0.1 native fixture',
       ]
   absolute_kinematics:ball_joint:
@@ -43,7 +43,7 @@ notes:
     sources:
       [
         'absolute_kinematics:ball_joint',
-        'docs/development/progression.md',
+        'docs/developers/progression.md',
         'Absolute Kinematics 1.0.1 native fixture',
       ]
   aeronautics_utility_objects:hydraulic_rod:
@@ -51,8 +51,8 @@ notes:
     status: runtime-checked
     sources:
       [
-        'docs/development/progression.md',
-        'https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/transmission-linkage.md',
+        'docs/developers/progression.md',
+        'https://github.com/mannie-exe/skyweave-compat/blob/main/docs/developers/transmission-linkage.md',
       ]
   aeronautics_utility_objects:brass_universal_joint:
     text: Both joint rod types use these craftable heads. Andesite rods reach farther and hold near their linked rest length; brass rods permit shorter elastic connections. Use an actual shaft source and load. The legacy andesite head is hidden and is not a missing required recipe.
@@ -60,21 +60,21 @@ notes:
     sources:
       [
         'aeronautics_utility_objects:brass_universal_joint',
-        'docs/development/progression.md',
+        'docs/developers/progression.md',
       ]
   aeronautics_utility_objects:damping_stress_bearing:
     text: Recovers physical rotation through a separate rear kinetic output. Native assembly, controlled external rotation and Jade output inspection were checked. This is distinct from the zero-SU angular-rate sensor. No self-powered loop or practical production balance is established by the controlled fixture.
     status: runtime-checked
     sources:
       [
-        'docs/development/progression.md',
-        'https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/verification.md',
+        'docs/developers/progression.md',
+        'https://github.com/mannie-exe/skyweave-compat/blob/main/docs/developers/verification.md',
       ]
   travelersbackpack:standard:
     text: Equipped backpack contents follow YiGD's grave recovery rather than separate backpack placement. Native death, cold reload and an owner claim preserved the equipped backpack and named contents. Loose-item protections remain enabled.
     status: runtime-checked
     sources:
-      - docs/development/compatibility.md#audio-and-death-recovery
+      - docs/developers/compatibility.md#audio-and-death-recovery
       - overrides/common/config/travelersbackpack-server.toml
   yigd:grave:
     text: A generated death marker, not a normal inventory progression item. Right-click your own grave to recover stored inventory and vanilla dropped XP. Claiming removes the marker without dropping a grave item; Carry On excludes YiGD blocks.
@@ -95,6 +95,6 @@ notes:
     status: runtime-checked
     sources:
       [
-        'docs/development/compatibility.md#redstone-control',
+        'docs/developers/compatibility.md#redstone-control',
         'Skyweave Compat 0.14.0 native scraping fixture',
       ]

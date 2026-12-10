@@ -15,7 +15,7 @@ records:
     evidence: decision
     detail: Map before gating. Keep natural resource, geography, travel and operating-cost constraints visible. Do not turn flywheel, gliding, ropes or combustion into arbitrary disposable stepping stones.
     sources:
-      ['user direction, 2026-10-21', 'skyweave/docs/development/vision.md']
+      ['user direction, 2026-10-21', 'skyweave/docs/developers/vision.md']
   - id: coverage
     title: Executable data is broad; arbitrary Java interactions need curated evidence
     evidence: limitation
@@ -74,14 +74,14 @@ records:
     sources:
       - runtime/journal.json
       - overrides/common/config/questlog
-      - docs/development/journal.md
+      - docs/developers/journal.md
   - id: fixes/biome-redirect
     title: Sky Archipelago biome projection
     evidence: isolated-server-verified
     detail: Zfastnoise's biome redirect conflicts with Sky Archipelago's Deep Dark projection. The pack disables mixin.perf.biome while retaining mixin.perf.noise; configured boots no longer report the redirect collision. This does not establish ancient-city availability. World and island surveys retain their own generation identity and capture date.
     sources:
       [
-        'pack docs/development/worldgen.md',
+        'pack docs/developers/worldgen.md',
         'zfastnoise.mixin.properties',
         'runtime diagnostics',
       ]
@@ -101,7 +101,7 @@ records:
     detail: Geological ores are excluded from Almost Unified replacement so stone, deepslate and Nether ore recipes retain distinct inputs. Processed-material unification and the zinc-sheet preference remain. Platinum uses one Create crushing family; conflicting Propulsion variants are disabled. Spruce resin and copycat-wing processing use the recognized duration field. Exact-input crushing conflict groups fell from nine to zero in the native recipe export.
     sources:
       [
-        'pack docs/development/progression.md',
+        'pack docs/developers/progression.md',
         'runtime/recipes.json',
         'config/almostunified/unification/materials.json',
       ]
@@ -111,8 +111,8 @@ records:
     evidence: native-client-verified
     detail: The shader lab merges Colorwheel Patcher 1.0.5’s embedded overlay into BSL 10.1.8 before the pack build. Only the complete patched shader and matching preset ship; plain BSL and the patcher remain author-only. Complementary r5.9.3, Euphoria 1.10.5 and Photon 1.4 support Colorwheel natively. Photon is selectable but unsupported on Apple GPUs by its author. Generated BSL and an assembled carriage rendered in the isolated client. Photon retains High lighting with machinery shadows and no macOS workaround; its preset is source-reviewed, without supported-platform GPU testing. Complementary/Euphoria remains the default.
     sources:
-      - docs/players/graphics.md
-      - docs/development/compatibility.md#shader-patching
+      - docs/graphics.md
+      - docs/developers/compatibility.md#shader-patching
       - https://modrinth.com/mod/colorwheel-patcher
       - https://modrinth.com/shader/photon-shader
   - id: gameplay/grave-recovery
@@ -122,7 +122,7 @@ records:
     sources:
       - overrides/common/config/yigd.json
       - overrides/common/config/travelersbackpack-server.toml
-      - docs/development/compatibility.md#audio-and-death-recovery
+      - docs/developers/compatibility.md#audio-and-death-recovery
   - id: gameplay/radio-playback
     title: Radio timing and range
     evidence: native-client-verified
@@ -130,4 +130,4 @@ records:
     sources:
       - overrides/common/config/analogaudio/analogaudio.server.toml
       - overrides/common/config/skyweave_compat-features.properties
-      - https://github.com/mannie-exe/skyweave-compat/blob/main/docs/development/audio.md
+      - https://github.com/mannie-exe/skyweave-compat/blob/main/docs/developers/audio.md

@@ -7,7 +7,7 @@
       ],
       "review": "reviewed",
       "reason": "Reduce sampler pressure and shadow distance while retaining the tested shader effects.",
-      "reference": "docs/development/compatibility.md"
+      "reference": "docs/developers/compatibility.md"
     },
     {
       "paths": [
@@ -15,20 +15,20 @@
       ],
       "review": "reviewed",
       "reason": "Retain the existing preset for the lab-generated shader with texture-aware window layers and opaque frame materials.",
-      "reference": "docs/development/compatibility.md"
+      "reference": "docs/developers/compatibility.md"
     },
     {
       "paths": ["overrides/common/config/iris-excluded.json"],
       "review": "inherited",
       "reason": "Retained from the imported pack. Individual setting intent has not been reviewed.",
-      "reference": "docs/development/decisions.md",
+      "reference": "docs/developers/decisions.md",
       "family": "client-preferences"
     },
     {
       "paths": ["overrides/common/config/iris.properties"],
       "review": "reviewed",
       "reason": "Select the generated Complementary/Euphoria/Skyweave shader; preserve shader enablement and player rendering policy.",
-      "reference": "docs/development/decisions.md",
+      "reference": "docs/developers/decisions.md",
       "family": "client-preferences"
     },
     {
@@ -37,7 +37,7 @@
       ],
       "review": "reviewed",
       "reason": "Retain native High lighting, add block-entity shadows for machinery, and use 128-block shadows without depth of field or motion blur. No macOS workaround or non-Apple GPU validation.",
-      "reference": "docs/development/compatibility.md#shader-patching"
+      "reference": "docs/developers/compatibility.md#shader-patching"
     },
     {
       "paths": [

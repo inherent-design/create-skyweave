@@ -34,7 +34,7 @@ class InstallationPoliciesTest(unittest.TestCase):
             register.parent.mkdir(parents=True)
             record = {'paths': [relative],
                       'review': 'reviewed', 'reason': 'A deliberate pack rule.',
-                      'reference': 'docs/development/authoring.md', 'family': 'pack-rules'}
+                      'reference': 'docs/developers/authoring.md', 'family': 'pack-rules'}
             source = json.dumps({'schema': 2, 'records': [record]})
             register.write_text(source)
             bindings = root / 'empack.bindings.yml'
