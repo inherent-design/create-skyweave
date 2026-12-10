@@ -32,7 +32,7 @@ dependencies:
   3dskinlayers:
     source: modrinth:3dskinlayers
     side: client
-    pin: GJTnQGfe
+    pin: OoBtZ9io
   absolute_kinematics-1.0.1:
     source:
       kind: url
@@ -423,13 +423,13 @@ dependencies:
     environment:
       client: required
       server: unsupported
-    pin: x3RJQhU6
+    pin: aGnXZLgh
   entitytexturefeatures:
     source: modrinth:entitytexturefeatures
     environment:
       client: required
       server: unsupported
-    pin: POS2TzMU
+    pin: ds8cqZB1
   escalated:
     source: modrinth:LyOBYG8Q
     pin: vJ49zRJl
@@ -600,7 +600,7 @@ dependencies:
     environment:
       client: required
       server: required
-    pin: lgjs8TXC
+    pin: 73TDIZ5U
   invmove:
     source: modrinth:invmove
     environment:
@@ -753,7 +753,7 @@ dependencies:
     environment:
       client: required
       server: unsupported
-    pin: S2z4ITQ6
+    pin: nMwRUjoE
   macaws-bridges:
     source: modrinth:macaws-bridges
     pin: aQ7rY7ng
@@ -778,7 +778,7 @@ dependencies:
   mc2-interactive-foliage:
     source: modrinth:mc2-interactive-foliage
     side: client
-    pin: oKmXJIL5
+    pin: t2Ou9hM1
   mcqoy:
     side: client
     source:
@@ -790,7 +790,7 @@ dependencies:
       sha512: 20c40e4bd4104069b65455065cbb9beac829efa314b6e9e960b269725727f0d4f9bed6946815e8b573223cd4a76feddd1e5fbfb17c7293fa6a25545299e1afbc
   mezzconfig:
     source: modrinth:7tEfOcA7
-    pin: V6oWFnxW
+    pin: 20M07wi0
   mezzconfiggui:
     source: modrinth:mezzconfiggui
     side: client
@@ -976,7 +976,7 @@ dependencies:
     environment:
       client: required
       server: unsupported
-    pin: 56FHonhE
+    pin: c42bW0LS
   reform:
     source:
       kind: url

@@ -8,9 +8,9 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | --- | --- | --- |
 | 3D crops Revamped | 3 | [Exact version](https://modrinth.com/resourcepack/3d-crops/version/iKYRZwnm) |
 | 3D Sugar Cane | 2.0 | [Exact version](https://modrinth.com/resourcepack/3d-sugar-cane/version/sU6FmyoH) |
-| 3D Skin Layers | 1.11.4 | [Exact version](https://modrinth.com/mod/3dskinlayers/version/GJTnQGfe) |
-| [EMF] Entity Model Features | 3.3.15-1.21-neoforge | [Exact version](https://modrinth.com/mod/entity-model-features/version/x3RJQhU6) |
-| [ETF] Entity Texture Features | 7.2.8-1.21-neoforge | [Exact version](https://modrinth.com/mod/entitytexturefeatures/version/POS2TzMU) |
+| 3D Skin Layers | 1.12.0 | [Exact version](https://modrinth.com/mod/3dskinlayers/version/OoBtZ9io) |
+| [EMF] Entity Model Features | 3.3.16-neoforge-1.21 | [Exact version](https://modrinth.com/mod/entity-model-features/version/aGnXZLgh) |
+| [ETF] Entity Texture Features | 7.2.9-neoforge-1.21 | [Exact version](https://modrinth.com/mod/entitytexturefeatures/version/ds8cqZB1) |
 | Absolute Kinematics | 1.0.1 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/absolute-kinematics/files/8511680) |
 | Accessories Compatibility Layer | 0.1.13 | [Exact version](https://modrinth.com/mod/accessories-compat-layer/version/UB8bxpVn) |
 | Accessories | 1.1.0-beta.54+1.21.1 | [Exact version](https://modrinth.com/mod/accessories/version/dy9BbDEy) |
@@ -67,7 +67,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Grassrise (client only) | 2.0.0+mc1.21.1-neoforge | [Exact version](https://modrinth.com/mod/grassrise-mod/version/dCoBnf1L) |
 | Illager Invasion | v21.1.6-1.21.1-NeoForge | [Exact version](https://modrinth.com/mod/illager-invasion/version/9bEpNrvK) |
 | Inventory Profiles Next | 2.2.5 | [Exact version](https://modrinth.com/mod/inventory-profiles-next/version/vjuNnHLv) |
-| Interactive Foliage | 2.2.1-neoforge+1.21.1 | [Exact version](https://modrinth.com/mod/mc2-interactive-foliage/version/oKmXJIL5) |
+| Interactive Foliage | 2.3.0-neoforge+1.21.1 | [Exact version](https://modrinth.com/mod/mc2-interactive-foliage/version/t2Ou9hM1) |
 | libIPN | 6.6.3 | [Exact version](https://modrinth.com/mod/libipn/version/BGe4KMlE) |
 | Just 3D Potions — Punchy backport | 1.0.0 | [Exact version](https://modrinth.com/resourcepack/just-3d-potions-punchy-1.21-backport/version/GkDN5SwX) |
 | Library Ferret | 4.0.0 | [Exact version](https://modrinth.com/mod/library-ferret/version/AKcIMUil) |
@@ -75,9 +75,9 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Mouse Tweaks | 2.26.1 | [Exact version](https://modrinth.com/mod/mouse-tweaks/version/9I21YYxf) |
 | Pixelshot | 21.1.2 | [Exact version](https://modrinth.com/mod/pixelshot/version/RGOFwLyB) |
 | Refined Tools | 3.0 | [Exact version](https://modrinth.com/resourcepack/refined-tools/version/ndAFoNmO) |
-| Refined Torches | 2.2 | [Exact version](https://modrinth.com/resourcepack/refined-torches/version/56FHonhE) |
+| Refined Torches | 2.2.1 | [Exact version](https://modrinth.com/resourcepack/refined-torches/version/c42bW0LS) |
 | Refined Buckets | 3.0 | [Exact version](https://modrinth.com/resourcepack/refined-buckets/version/3xfWCDi5) |
-| Luminous Lanterns x Punchy! | 1.1 | [Exact version](https://modrinth.com/resourcepack/luminous-lanterns/version/S2z4ITQ6) |
+| Luminous Lanterns x Punchy! | 1.1.1 | [Exact version](https://modrinth.com/resourcepack/luminous-lanterns/version/nMwRUjoE) |
 | Modefite - Item Definition Backport | 1.0.1+1.21.1 | [Exact version](https://modrinth.com/mod/modefite-item-definition-backport/version/cy8BkRZc) |
 | Respackopts | 4.14.0+1.21.1.forge.4 | [Exact version](https://modrinth.com/mod/respackopts/version/zVaOQTh5) |
 | LibJF | 3.17.7+forge | [Exact version](https://modrinth.com/mod/libjf/version/kCSwQJ9C) |
@@ -156,7 +156,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | HT's TreeChop | 0.19.3 | [Exact version](https://modrinth.com/mod/treechop/version/iLXWmfax) |
 | ImGuiMC (client only) | 2.0.5+mc1.21.1 | [Exact version](https://modrinth.com/mod/imguimc/version/A6qH2kAo) |
 | ImmediatelyFast | 1.6.15+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/immediatelyfast/version/EJzmEPZV) |
-| Inventory Totem | 1.21.1-3.6-fabric+forge+neo | [Exact version](https://modrinth.com/mod/inventory-totem/version/lgjs8TXC) |
+| Inventory Totem | 1.21.1-3.7-fabric+forge+neo | [Exact version](https://modrinth.com/mod/inventory-totem/version/73TDIZ5U) |
 | InvMove | 0.9.3+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/invmove/version/C7ePwvWW) |
 | InvMoveCompats | 0.5.0+1.21.8-neoforge | [Exact version](https://modrinth.com/mod/invmovecompats/version/GjTuFGdp) |
 | Iris Shaders | 1.8.14-beta.1+1.21.1-neoforge | [Original publisher JAR](https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar) |
@@ -187,7 +187,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Macaw's Trapdoors | 1.1.5 | [Exact version](https://modrinth.com/mod/macaws-trapdoors/version/StnP0RNi) |
 | Macaw's Windows | 2.4.2 | [Exact version](https://modrinth.com/mod/macaws-windows/version/rQUE4LCz) |
 | McQoy | 0.4.1+neo-1.21 | [Exact version](https://modrinth.com/mod/mcqoy/version/nfqfeKsL) |
-| MezzConfig | 0.7.1 | [Exact version](https://modrinth.com/version/V6oWFnxW) |
+| MezzConfig | 0.7.3 | [Exact version](https://modrinth.com/version/20M07wi0) |
 | MezzConfig GUI (client only) | 0.7.1 | [Exact version](https://modrinth.com/mod/mezzconfiggui/version/w3KJAJXs) |
 | Midnighttigger's Default Connected Textures | Fusion_1.3.0 | [Exact version](https://modrinth.com/version/UPBKvt5T) |
 | ModernFix | 5.28.0+mc1.21.1 | [Exact version](https://modrinth.com/mod/modernfix/version/bxqTIGhS) |

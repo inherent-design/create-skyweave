@@ -26,10 +26,10 @@
       "url": "https://cdn.modrinth.com/data/23O9JVMV/versions/AIGgXNdl/FA%2BObjects-v2.1.2.zip"
     },
     "entity-model-features": {
-      "version": "x3RJQhU6",
-      "path": "pack/mods/entity_model_features-3.3.15-1.21-neoforge.jar",
-      "sha512": "4701c1d5d94a766a649991f4563784567d2879b097c4373c0251af3e4aafaa9712ff7b25870385103216624094035f2de5f4b39455732af11fa0d138f510ceb3",
-      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/x3RJQhU6/entity_model_features-3.3.15-1.21-neoforge.jar"
+      "version": "aGnXZLgh",
+      "path": "pack/mods/entity_model_features-3.3.16-1.21-neoforge.jar",
+      "sha512": "5754078134f4dbcb3cc3eefaca206b43a7ebb0bd615c8cf9f40614354cca2151bdcb7a51431bf4017d3640d964b132ccc5e2a19c5260f49d75d27cd2af6d24a8",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/aGnXZLgh/entity_model_features-3.3.16-1.21-neoforge.jar"
     },
     "lootr": {
       "version": "SPOrIzX8",
@@ -191,16 +191,16 @@
       "selection": "build-only"
     },
     "luminous-lanterns": {
-      "version": "S2z4ITQ6",
+      "version": "nMwRUjoE",
       "path": "pack/resourcepacks/Luminous Lanterns.zip",
-      "url": "https://cdn.modrinth.com/data/9k8RMjsM/versions/S2z4ITQ6/Luminous%20Lanterns.zip",
-      "sha512": "7a480a3d77d636b42142d707414aff7ecb45d27ef7d6a77b26bd0da03f9c9f9ab6b4594ff7b99ef4498b7a2b20c3f6398e993453007c0db28e241e95665280f6"
+      "url": "https://cdn.modrinth.com/data/9k8RMjsM/versions/nMwRUjoE/Luminous%20Lanterns.zip",
+      "sha512": "df8aab3fd0f5c4b1e11349566b8b9b8c5dc68ced87b9bebfbc28a3a696a9c35c5e4856ad546cc8ba8b5e0462b97e6339868d8cc15e85441fbaa358e064820670"
     },
     "refined-torches": {
-      "version": "56FHonhE",
-      "path": "pack/resourcepacks/Refined Torches 2.2.zip",
-      "url": "https://cdn.modrinth.com/data/M6aa729D/versions/56FHonhE/Refined%20Torches%202.2.zip",
-      "sha512": "d6f37338b3fc5bce39cbc1e660445f5b30471f4021c64fef21bdd03da064b44e378a101556e327af465304021e40cd047ee3a40809473edecdd50558964ac2a3"
+      "version": "c42bW0LS",
+      "path": "pack/resourcepacks/Refined Torches 2.2.1.zip",
+      "url": "https://cdn.modrinth.com/data/M6aa729D/versions/c42bW0LS/Refined%20Torches%202.2.1.zip",
+      "sha512": "3389497c34423a7e0fc70ebcf7299e3233667971f23ed5964eae5f76b973111389307a4e1ea6b22b9c792114ff201e53a8ec16daaf032128a44afc5915e37a5e"
     },
     "create-fresh-items": {
       "version": "iqx9mmIr",
@@ -217,10 +217,10 @@
       "selection": "build-only"
     },
     "mc2-interactive-foliage": {
-      "version": "oKmXJIL5",
-      "path": "pack/mods/mc2_interactivefoliage-2.2.1-neoforge+1.21.1.jar",
-      "sha512": "020d877d0e266fc360ff0e0c2b9f3b471ca1a74acc11da34bc5707fe6d3eebd74048bf725314d204f71adc639e134b0b3f0ce9dfef9724fcb1c51f2f3e80ca82",
-      "url": "https://cdn.modrinth.com/data/ba5MV2CF/versions/oKmXJIL5/mc2_interactivefoliage-2.2.1-neoforge%2B1.21.1.jar"
+      "version": "t2Ou9hM1",
+      "path": "pack/mods/mc2_interactivefoliage-2.3.0-neoforge+1.21.1.jar",
+      "sha512": "0207653ea5ee700eb91812bfc7f7508a927e6a062644929a14275a09961fbd7f97d3981de21ba372fdb57429c358cfa8eab7d9e4edbc53ddd57e24765edb8286",
+      "url": "https://cdn.modrinth.com/data/ba5MV2CF/versions/t2Ou9hM1/mc2_interactivefoliage-2.3.0-neoforge%2B1.21.1.jar"
     },
     "kaleidoscopetavern": {
       "version": "W9ILsQt7",
@@ -236,7 +236,7 @@
     "native_item_handoffs": true,
     "flint_and_steel_backport": true,
     "configurable_visuals": true,
-    "foliage_veil_wind": true,
+    "foliage_veil_wind": false,
     "vanilla_chest_composition": true
   },
   "credits": [
@@ -273,11 +273,10 @@
     "Minecraft 1.21.1 water surface — Mojang/Microsoft; tinted with the pinned Propulsion client fluid colours for turpentine and oxidizer. Only the generated bucket surfaces are included; exact source input and ARGB values are recorded in SOURCES.json and held-items.json.",
     "Create Aeronautics: native Levitite Blend surface referenced from the exact nested Aeronautics JAR; original assets remain in the required mod. https://modrinth.com/mod/create-aeronautics (outer and nested identities recorded in SOURCES.json).",
     "Simple 3D Chain 1.1.1 — poqbox: https://modrinth.com/resourcepack/simple-3d-chain; selected chain geometry under BSD-3-Clause. Lantern/sign templates omitted; original resources retain their authors’ rights.",
-    "Refined Torches 2.2 — patovskiz: https://modrinth.com/resourcepack/refined-torches; selected original model definitions provide explicit A/B fallbacks; textures and animated geometry remain supplied by the required pack.",
-    "Luminous Lanterns 1.1 — tixul: https://modrinth.com/project/9k8RMjsM; selected model bodies retained and chain/handle silhouettes extruded by Create: Skyweave. Original assets retain upstream LicenseRef-All-Rights-Reserved terms; textures remain in the required pack.",
+    "Refined Torches 2.2.1 — patovskiz: https://modrinth.com/resourcepack/refined-torches; selected original model definitions provide explicit A/B fallbacks; textures and animated geometry remain supplied by the required pack.",
+    "Luminous Lanterns 1.1.1 — tixul: https://modrinth.com/project/9k8RMjsM; selected model bodies retained and chain/handle silhouettes extruded by Create: Skyweave. Original assets retain upstream LicenseRef-All-Rights-Reserved terms; textures remain in the required pack.",
     "Create: Fresh Items 1.2.2 — VidTDM_XD, cyber, and contributors credited upstream: https://modrinth.com/resourcepack/create-fresh-food. Selected item definitions/models/textures are namespaced and supplied under GPL-3.0-or-later; exact inputs and adaptations are recorded in SOURCES.json.",
     "3D Cave Vines — CRAFTINGC00KIE: https://modrinth.com/resourcepack/3d-cave-vines; selected berry/plain head and plant models with their texture closure, under MIT. Item textures and global OptiFine emission settings remain outside this block selection.",
-    "Interactive Foliage shader by KartO and contributors (https://github.com/Kart0/mc2-interactivefoliage), CC-BY-NC-SA-4.0. Create: Skyweave changes only the legacy wind-direction macro into an equivalent helper function to preserve grouping through Veil GLSL Processor 0.2.3. The modified shader retains CC-BY-NC-SA-4.0; see LICENSES/mc2-interactive-foliage.txt.",
     "Kaleidoscope Tavern: six native juice surfaces referenced by the Refined bucket bindings; original textures remain in the required mod. https://modrinth.com/mod/kaleidoscopetavern (exact input recorded in SOURCES.json)."
   ]
 }
