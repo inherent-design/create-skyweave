@@ -1,5 +1,6 @@
 """Exercise Studio's distinct snapshot identity and the shared release boundary."""
 import importlib.util
+from copy import deepcopy
 from io import BytesIO
 from hashlib import sha256
 import json
@@ -51,6 +52,18 @@ def snapshot(data):
 
 
 class ReplayStudioTests(unittest.TestCase):
+    def test_derived_lock_refuses_unselected_versions_bytes_and_closure(self):
+        parent = {'provider': {'selection': {'id': 'qualified'},
+                               'files': [{'expected': {'sha256': 'original'}}]}}
+        STUDIO.verify_locked_inputs(parent, deepcopy(parent), {'provider'}, {})
+        for changed in (
+                {'provider': {'selection': {'id': 'latest'}, 'files': parent['provider']['files']}},
+                {'provider': {'selection': {'id': 'qualified'},
+                              'files': [{'expected': {'sha256': 'changed'}}]}},
+                {}):
+            with self.subTest(changed=changed), self.assertRaisesRegex(ValueError, 'Studio locked'):
+                STUDIO.verify_locked_inputs(parent, changed, {'provider'}, {})
+
     def test_provider_files_do_not_become_duplicate_authored_inputs(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

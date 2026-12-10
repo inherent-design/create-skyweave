@@ -6207,24 +6207,24 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://edge.forgecdn.net/files/10180/160/handson_furniture-neoforge-1.21.1-1.3.1.jar
+          https://edge.forgecdn.net/files/10047/997/handson_furniture-neoforge-1.21.1-1.3.0.jar
         kind: provider
         pin:
           project:
             project: "1809763"
             provider: curseforge
           selection:
-            id: "10180160"
+            id: "10047997"
             provider: curseforge
-        slot: handson_furniture-neoforge-1.21.1-1.3.1.jar
+        slot: handson_furniture-neoforge-1.21.1-1.3.0.jar
       expected:
         accepted-observation: null
         digests:
-          md5: 888ffed7d61c872f3d450a1cab53adcc
-          sha1: 5588b418279fabdd9da1eb0c4bf2a4f183f0a6c4
-        size: 446210
+          md5: 4834f46fe5d9425b87c2a58a083a8e51
+          sha1: fd3acf7543392431fa771b8d9091edee24f4d2be
+        size: 440830
       placements:
-      - destination: mods/handson_furniture-neoforge-1.21.1-1.3.1.jar
+      - destination: mods/handson_furniture-neoforge-1.21.1-1.3.0.jar
         environment:
           client: required
           server: required
@@ -6232,8 +6232,8 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          md5: 888ffed7d61c872f3d450a1cab53adcc
-          sha1: 5588b418279fabdd9da1eb0c4bf2a4f183f0a6c4
+          md5: 4834f46fe5d9425b87c2a58a083a8e51
+          sha1: fd3acf7543392431fa771b8d9091edee24f4d2be
         location: "1809763"
         source: provider-catalog
       slot: primary
@@ -6248,7 +6248,7 @@ dependencies:
         project: "1809763"
         provider: curseforge
       selection:
-        id: "10180160"
+        id: "10047997"
         provider: curseforge
     source-selector: null
     title: Hands-On Furniture
@@ -13118,7 +13118,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 45dc4910fb2351a07e806b74e80462da282828fa1dbb2acb495bd913fba5babe
+intent-revision: 860a9db3d8ca1fa534954a8092a4f3dcd550e3aae75c52b1f8502ac6c5b76e38
 java-policy:
   historical-minimum: 21
   id: empack-java-1

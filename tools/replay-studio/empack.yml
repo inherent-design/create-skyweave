@@ -21,15 +21,18 @@ dependencies:
     environment:
       client: required
       server: unsupported
+    pin: iKYRZwnm
   3d-sugar-cane:
     source: modrinth:3d-sugar-cane
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: sU6FmyoH
   3dskinlayers:
     source: modrinth:3dskinlayers
     side: client
+    pin: GJTnQGfe
   absolute_kinematics-1.0.1:
     source:
       kind: url
@@ -46,15 +49,19 @@ dependencies:
     environment:
       client: required
       server: required
+    pin: dy9BbDEy
   accessories-compat-layer:
     source: modrinth:ySnjMzLg
     environment:
       client: required
       server: required
+    pin: UB8bxpVn
   aeronautics-delivery-quests:
     source: modrinth:aeronautics-delivery-quests
+    pin: GBzcF6Il
   almostunified:
     source: modrinth:sdaSaQEz
+    pin: e8iYxxI3
   analog-audio:
     source:
       kind: url
@@ -67,54 +74,69 @@ dependencies:
     side: both
   appleskin:
     source: modrinth:EsAfCjCV
+    pin: uAKA6Laj
   architectury-api:
     source: modrinth:lhGA9TYQ
+    pin: xGfBrBzj
   artifacts:
     source: modrinth:artifacts
+    pin: lMfuK0o7
   artifacts-3d:
     source: modrinth:artifacts-3d
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: kYgAZhY6
   azimuth-api:
     source: modrinth:RpH8tmT1
+    pin: dxtZVosY
   bellsandwhistles:
     source: modrinth:gJ5afkVv
+    pin: w0mifib8
   better-climbing:
     source: modrinth:better-climbing
     environment:
       client: required
       server: required
+    pin: RJgDIKSn
   better-combat:
     source: modrinth:better-combat
+    pin: VhIOvcXP
   better-leaves:
     source: modrinth:better-leaves
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: w4ReEpuG
   better-third-person:
     source: modrinth:better-third-person
     environment:
       client: required
       server: unsupported
+    pin: aG5y4JUQ
   better-village:
     source: modrinth:better-village
+    pin: 1IEc4yoG
   brays-zombie-overhaul-fresh-animations:
     source: modrinth:brays-zombie-overhaul-fresh-animations
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: 2YAVbBRq
   bsl-shaders:
     source: modrinth:Q1vvjJYV
     type: shader-pack
     side: client
+    pin: UOovZBcu
   cable-facades:
     source: modrinth:twipgzWx
+    pin: XWCAtdzJ
   carry-on:
     source: modrinth:joEfVgkn
+    pin: PV8oLZ1q
   carryon-animation-fix:
     side: client
     source:
@@ -126,23 +148,29 @@ dependencies:
       sha512: 3101b106371c5f349f6e78781677ba0329ba9bcd6a397a3c2de6376526e365bf17aad2b5a877a4e40fce0b0853b7ef9f804558ef35cd7d3b29a79cf8e277ac8b
   chalk-mod:
     source: modrinth:chalk-mod
+    pin: KaChwzyu
   chat-heads:
     source: modrinth:chat-heads
     environment:
       client: required
       server: unsupported
+    pin: ZPylso9i
   clean-tooltips:
     source: modrinth:clean-tooltips
     environment:
       client: required
       server: unsupported
+    pin: F8TicG1p
   cloth-config:
     source: modrinth:9s6osm5g
+    pin: izKINKFg
   clutternomore:
     source: modrinth:clutternomore
+    pin: NJqJV2Jb
   cmdcam:
     side: client
     source: modrinth:hZw3uqi3
+    pin: ZibX3UR8
   colorwheel:
     source:
       kind: url
@@ -158,17 +186,21 @@ dependencies:
   colorwheel-patcher:
     source: modrinth:colorwheel-patcher
     side: client
+    pin: dQqV3sci
   complementary-unbound:
     source: modrinth:R6NEzAwj
     type: shader-pack
     side: client
+    pin: 6R8q1g3h
   connector:
     source: modrinth:u58R1TMW
+    pin: IITF0PRC
   controlling:
     source: modrinth:controlling
     environment:
       client: required
       server: unsupported
+    pin: oxEkNE0l
   cooking-the-book:
     source:
       kind: url
@@ -184,6 +216,7 @@ dependencies:
     environment:
       client: required
       server: unsupported
+    pin: SwSSfJQQ
   copycat-bar-extrusion:
     side: client
     source:
@@ -195,18 +228,25 @@ dependencies:
       sha512: a8cc2bbeee0eef84e0180e146c17dcd320c8f0ad07afd530c500a87dd98014f6cce29cb07935098d1b13097705fb5fa3ef4fa2bbabae9ac3e07ef36ba0278083
   copycats:
     source: modrinth:UT2M39wf
+    pin: zLlVJXf0
   create:
     source: modrinth:LNytGWDc
+    pin: UjX6dr61
   create-accessories-compat:
     source: modrinth:2MhMVi7C
+    pin: 2r7hvkCQ
   create-aero-cables:
     source: modrinth:AHTfty0S
+    pin: Wn81ihHo
   create-aeronautics:
     source: modrinth:oWaK0Q19
+    pin: demX2roU
   create-aeronautics-climbable-rope:
     source: modrinth:jImqv1M5
+    pin: MQNJGin9
   create-aeronautics-covers:
     source: modrinth:eWrKPy9E
+    pin: R35biaZf
   create-aeronautics-rechiseled-compatibility:
     source:
       downloads:
@@ -225,24 +265,34 @@ dependencies:
       sha512: 0a1fc122e4c303a0903213192c32dbc6a0a819c101e70e508e989297e5e688855730a2f9e28f7107a92524cc3ee7349fc47615fd04902fda04b797a401a40c71
   create-aeronautics-transmission-linkage:
     source: modrinth:create-aeronautics-transmission-linkage
+    pin: WoUjC6d4
   create-aeroworks:
     source: modrinth:P26k79kP
+    pin: 6kk7ruR3
   create-ballast:
     source: modrinth:5ypXYrfG
+    pin: XzlV3NlT
   create-big-cannons:
     source: modrinth:GWp4jCJj
+    pin: bOiDu0LS
   create-bits-n-bobs:
     source: modrinth:T8bvmqVZ
+    pin: g9Lmjjc5
   create-confectionery:
     source: modrinth:WPE5gRs9
+    pin: ndnETBEN
   create-connected:
     source: modrinth:Vg5TIO6d
+    pin: nu0SRAzo
   create-deco:
     source: modrinth:sMvUb4Rb
+    pin: qrcMVoBD
   create-design-n-decor:
     source: modrinth:x49wilh8
+    pin: uQsIRky8
   create-factory:
     source: modrinth:j6Zt3N7W
+    pin: OA9Dvj5m
   create-hostile-skies:
     source:
       kind: url
@@ -253,6 +303,7 @@ dependencies:
       sha512: aacb60d2392aa2cf36417d60f95afd4ee334e5c4e3d0a426dfd3db1c5ff09ee012cc942995bd9f89c67b08ed19cf946c467431386e97dc893199804a817d9343
   create-power-loader:
     source: modrinth:wPQ6GgFE
+    pin: 3Y4r0ItR
   create-propulsion-simulated:
     source:
       kind: url
@@ -264,18 +315,23 @@ dependencies:
     type: mod
   create-radars:
     source: modrinth:BLu2Yqfq
+    pin: ayKJWhGv
   create-redstone-additions:
     source: modrinth:create-redstone-additions
+    pin: Hvlv9gb6
   create-redstone-link-gui:
     source: modrinth:create-redstone-link-gui
+    pin: s8Yw7I6l
   create-touch-ups:
     source: modrinth:create-touch-ups
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: aoJf3Iu6
   create-transmission:
     source: modrinth:QFCkBuIh
+    pin: dOsq88jX
   create-vibrant-vaults:
     source:
       downloads:
@@ -289,36 +345,45 @@ dependencies:
     environment:
       client: required
       server: required
+    pin: tL1Tayuh
   creativecore:
     side: client
     source: modrinth:OsZiaDHq
+    pin: LjSfJJpW
   ct-overhaul-village:
     source: modrinth:ct-overhaul-village
+    pin: hJfyJvWt
   cubic-sun-moon:
     source: modrinth:cubic-sun-moon
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: zHa4qeKn
   curios:
     source: modrinth:vvuO3ImH
     environment:
       client: required
       server: required
+    pin: 8lywiRts
   defaultworldtype:
     side: client
     source: modrinth:kZvO1mDq
+    pin: CCrwlupr
   diegesis-api:
     source: curseforge:1790227
     type: mod
     side: both
+    pin: '10047866'
   distanthorizons:
     source: modrinth:uCdwusMi
+    pin: NDESCE0g
   distraction-free-recipes:
     source: modrinth:gbJLUhZP
     environment:
       client: required
       server: unsupported
+    pin: H0rFJIiC
   dynamic-waters:
     source: modrinth:wL4lvEci
     pin: At4uOo4s
@@ -327,44 +392,57 @@ dependencies:
     environment:
       client: required
       server: required
+    pin: fSQSKhdF
   easy-magic:
     source: modrinth:easy-magic
     environment:
       client: required
       server: required
+    pin: MxbfrOEv
   effortless-building:
     source: modrinth:DYtfQEYj
+    pin: YxnBXtLv
   emf-compat-core:
     side: client
     source: modrinth:emf-compat-core
+    pin: upzqIWB0
   emi:
     source: modrinth:fRiHVvU7
+    pin: 5sIPA1To
   emi-loot:
     source: modrinth:qbbO7Jns
+    pin: kOwbrV11
   enchanted-fishing-line:
     source: modrinth:FtXZNeim
     environment:
       client: required
       server: unsupported
+    pin: HNRIgUFH
   entity-model-features:
     source: modrinth:entity-model-features
     environment:
       client: required
       server: unsupported
+    pin: x3RJQhU6
   entitytexturefeatures:
     source: modrinth:entitytexturefeatures
     environment:
       client: required
       server: unsupported
+    pin: POS2TzMU
   escalated:
     source: modrinth:LyOBYG8Q
+    pin: vJ49zRJl
   euphoria-patches:
     side: client
     source: modrinth:4H6sumDB
+    pin: yNsQKwpY
   exposure:
     source: modrinth:hB899VmG
+    pin: tjX0GpFW
   fancytabsections:
     source: modrinth:fancytabsections
+    pin: Nfh3zmbE
   flashback:
     side: client
     source:
@@ -390,42 +468,49 @@ dependencies:
       sha512: 4057fbff4e7e634d0e515505b69e3177084a168b29bbe946993d4a2e635733e02bc885acba866a9783568cf92f20fd74c5627d59a9bcaa422b1bafe8a2e0a86b
   forgified-fabric-api:
     source: modrinth:Aqlf1Shp
+    pin: C4eskNuR
   fresh-animations:
     source: modrinth:fresh-animations
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: HC1XRKGD
   fresh-animations-details:
     source: modrinth:fresh-animations-details
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: eqPgdlCz
   fresh-animations-objects:
     source: modrinth:fresh-animations-objects
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: AIGgXNdl
   fresh-animations-quivers:
     source: modrinth:fresh-animations-quivers
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: p6u9JdsO
   fresh-flower-pots:
     source: modrinth:fresh-flower-pots
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: YEM2pUsf
   fresh-vines:
     source: modrinth:fresh-vines
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: X7b3irib
   ftb-library:
     source:
       kind: url
@@ -453,30 +538,38 @@ dependencies:
   fusion-connected-textures:
     side: client
     source: modrinth:p19vrgc2
+    pin: bMsje0Q7
   fzzy-config:
     source: modrinth:hYykXjDp
     environment:
       client: required
       server: required
+    pin: jRuOkBAG
   geophilic:
     source: modrinth:geophilic
+    pin: 5kFV8CEz
   grapplemod-skybound:
     source: modrinth:grapplemod-skybound
+    pin: ejlIzfJ8
   grassrise-mod:
     source: modrinth:grassrise-mod
     environment:
       client: required
       server: unsupported
+    pin: dCoBnf1L
   guard-villagers:
     source: modrinth:guard-villagers
+    pin: zRqiO7Nj
   hands-on-fishing:
     source: curseforge:hands-on-fishing
+    pin: '10068461'
   hands-on-furniture:
     source:
       identity:
         project: '1809763'
         provider: curseforge
       kind: provider
+    pin: '10047997'
   hoofprint:
     side: client
     source:
@@ -488,31 +581,38 @@ dependencies:
       sha512: 68afc8c41407f2a421bf322e9b7bd71cf69285fa871f2dfd91a996f4822bac35ee20215d12d39ac91ddd6ab4d5e3a9ce6c735fd171b06edd71a817ed8bec5e17
   illager-invasion:
     source: modrinth:illager-invasion
+    pin: 9bEpNrvK
   imguimc:
     source: modrinth:imguimc
     side: client
+    pin: A6qH2kAo
   interiors:
     source: modrinth:r4Knci2k
+    pin: gBrfZy6S
   inventory-profiles-next:
     source: modrinth:inventory-profiles-next
     environment:
       client: required
       server: unsupported
+    pin: vjuNnHLv
   inventory-totem:
     source: modrinth:inventory-totem
     environment:
       client: required
       server: required
+    pin: lgjs8TXC
   invmove:
     source: modrinth:invmove
     environment:
       client: required
       server: unsupported
+    pin: C7ePwvWW
   invmovecompats:
     source: modrinth:invmovecompats
     environment:
       client: required
       server: unsupported
+    pin: GjTuFGdp
   iris:
     side: client
     source:
@@ -545,35 +645,46 @@ dependencies:
     side: client
   jade:
     source: modrinth:nvQzSEkH
+    pin: j3kLnyzH
   jade-addons-forge:
     source: modrinth:xuDOzCLy
+    pin: O3F6Dkle
   jade-sable-compat:
     side: client
     source: modrinth:jCrJ4iGH
+    pin: cxUohR7A
   jei:
     source: modrinth:u6dRKJwZ
+    pin: Eynzc0hl
   jrftl:
     source: modrinth:jrftl
+    pin: ZgbUilZH
   just-3d-potions-punchy-1.21-backport:
     source: modrinth:just-3d-potions-punchy-1.21-backport
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: GkDN5SwX
   kaleidoscope-cookery:
     source: modrinth:kaleidoscope-cookery
+    pin: COtTVhOl
   kaleidoscopetavern:
     source: modrinth:kaleidoscopetavern
+    pin: W9ILsQt7
   keybind-atlas:
     side: client
     source: modrinth:keybind-atlas
+    pin: r5GwaT7L
   kotlin-for-forge:
     source: modrinth:ordsPcFz
+    pin: 9ZlVvei8
   lamb-lanterns:
     source: modrinth:lamb-lanterns
     environment:
       client: required
       server: required
+    pin: H8iHSQhM
   lambdynamiclights:
     source:
       kind: url
@@ -590,21 +701,28 @@ dependencies:
     environment:
       client: required
       server: unsupported
+    pin: BGe4KMlE
   libjf:
     source: modrinth:WKwQAwke
     environment:
       client: required
       server: unsupported
+    pin: kCSwQJ9C
   libtooltips:
     source: modrinth:libtooltips
+    pin: iWg5mSSM
   linear-bearing:
     source: modrinth:linear-bearing
+    pin: 8SJdnoXS
   linear-bearings-fix:
     source: modrinth:linear-bearings-fix
+    pin: MQ6XuOMQ
   lithostitched:
     source: modrinth:lithostitched
+    pin: cZu4cHY3
   lootr:
     source: modrinth:EltpO5cN
+    pin: SPOrIzX8
   lootr-styled:
     source:
       kind: url
@@ -621,35 +739,46 @@ dependencies:
     environment:
       client: required
       server: unsupported
+    pin: yQdcUfnr
   low-shield-pack:
     source: modrinth:low-shield-pack
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: AV6Mwfm5
   luminous-lanterns:
     source: modrinth:9k8RMjsM
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: S2z4ITQ6
   macaws-bridges:
     source: modrinth:macaws-bridges
+    pin: aQ7rY7ng
   macaws-doors:
     source: modrinth:kNxa8z3e
+    pin: u7BRX44F
   macaws-fences-and-walls:
     source: modrinth:GmwLse2I
+    pin: jVdb0r4W
   macaws-paths-and-pavings:
     source: modrinth:VRLhWB91
+    pin: tlymsxUG
   macaws-stairs:
     source: modrinth:iP3wH1ha
+    pin: 4t8L0dGP
   macaws-trapdoors:
     source: modrinth:n2fvCDlM
+    pin: StnP0RNi
   macaws-windows:
     source: modrinth:C7I0BCni
+    pin: rQUE4LCz
   mc2-interactive-foliage:
     source: modrinth:mc2-interactive-foliage
     side: client
+    pin: oKmXJIL5
   mcqoy:
     side: client
     source:
@@ -661,30 +790,37 @@ dependencies:
       sha512: 20c40e4bd4104069b65455065cbb9beac829efa314b6e9e960b269725727f0d4f9bed6946815e8b573223cd4a76feddd1e5fbfb17c7293fa6a25545299e1afbc
   mezzconfig:
     source: modrinth:7tEfOcA7
+    pin: V6oWFnxW
   mezzconfiggui:
     source: modrinth:mezzconfiggui
     side: client
+    pin: w3KJAJXs
   modefite-item-definition-backport:
     source: modrinth:qjlkcVfy
     environment:
       client: required
       server: unsupported
+    pin: cy8BkRZc
   mouse-tweaks:
     source: modrinth:mouse-tweaks
     environment:
       client: required
       server: unsupported
+    pin: 9I21YYxf
   mt-ct-d:
     source: modrinth:mt-ct-d
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: UPBKvt5T
   offgrid:
     source: modrinth:offgrid
+    pin: LwHREOwC
   omnidirectional-movement:
     side: client
     source: modrinth:omnidirectional-movement
+    pin: BnnlX11f
   outline-effects:
     source:
       kind: url
@@ -701,6 +837,7 @@ dependencies:
     environment:
       client: required
       server: required
+    pin: wbdHEItB
   parachutist:
     source:
       kind: url
@@ -715,25 +852,31 @@ dependencies:
     side: client
     source: modrinth:photon-shader
     type: shader-pack
+    pin: BnGklH5y
   pick-up-notifier:
     source: modrinth:pick-up-notifier
     side: client
+    pin: 5NZounJc
   ping-wheel:
     source: modrinth:ping-wheel
     environment:
       client: required
       server: required
+    pin: Zrh2Fmn9
   pixelshot:
     source: modrinth:pixelshot
     type: mod
     side: client
+    pin: RGOFwLyB
   playeranimator:
     source: modrinth:gedNE4y2
+    pin: HJZB6bmA
   polymorph:
     source: modrinth:tagwiZkJ
     environment:
       client: required
       server: required
+    pin: 9yWvrF5o
   ponder:
     source:
       kind: url
@@ -744,6 +887,7 @@ dependencies:
       sha512: 2706cbc70e7800f13847d838ebbc2ac4f9776e0d979f60f94924336be2130e0f5790b145088158866cfdc37256bdf166d54169f047fbaaee7d260e8d630f9c40
   power-grid:
     source: modrinth:eWiBLJ9R
+    pin: jCkPHjmP
   punched-backpacks:
     source: modrinth:punched-backpacks
     type: resource-pack
@@ -752,23 +896,28 @@ dependencies:
   punchy-fpa:
     side: client
     source: modrinth:punchy-fpa
+    pin: UdhuOSin
   punchymoves:
     side: client
     source: modrinth:punchymoves
+    pin: v5lZ9SXt
   questlog:
     source: modrinth:questlog
+    pin: HvbaPAjq
   rays-3d-ladders:
     source: modrinth:rays-3d-ladders
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: 6ubKzVD3
   rays-3d-rails:
     source: modrinth:rays-3d-rails
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: 1kzNAKfd
   rechiseled:
     source:
       downloads:
@@ -787,18 +936,21 @@ dependencies:
       sha512: ca77dea4dd3276105176578855b0ffd9f48256bed58701a86171b05db1116a29592871ca7d6d5acc9a023270a45654feb4ab7153026eb751d567e7bf892ca560
   reddens-stone-lanterns:
     source: modrinth:plgWdsGJ
+    pin: uehlsDrT
   redstone-tweaks:
     source: modrinth:redstone-tweaks
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: acYT0fGm
   refined-buckets:
     source: modrinth:l2nl8HQJ
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: 3xfWCDi5
   refined-create-buckets:
     type: resource-pack
     source:
@@ -817,12 +969,14 @@ dependencies:
     environment:
       client: required
       server: unsupported
+    pin: ndAFoNmO
   refined-torches:
     source: modrinth:M6aa729D
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: 56FHonhE
   reform:
     source:
       kind: url
@@ -839,57 +993,72 @@ dependencies:
         project: '897116'
         provider: curseforge
       kind: provider
+    pin: '7473565'
   reliable-emi:
     side: client
     source: modrinth:N9WucjHL
+    pin: uPvI23Cq
   respackopts:
     source: modrinth:TiF5QWZY
     environment:
       client: required
       server: unsupported
+    pin: zVaOQTh5
   rightclickharvest:
     source: modrinth:rightclickharvest
+    pin: HyE2GtVg
   rpl:
     source: modrinth:B3pb093D
+    pin: hZ6B2Z0x
   sable:
     source: modrinth:T9PomCSv
+    pin: fg9dTRz9
   sable-cool-rain:
     source: modrinth:sable-cool-rain
     environment:
       client: required
       server: unsupported
+    pin: 3KLMffqk
   sable-dynamic-lights:
     source: modrinth:KKb9KQzX
     environment:
       client: required
       server: unsupported
+    pin: vjb0hAWB
   sable_beyond:
     source: modrinth:sable_beyond
-    releases: any
+    pin: BWQxgVOj
   searchables:
     source: modrinth:searchables
     environment:
       client: required
       server: unsupported
+    pin: iEE85X0w
   shulkerboxtooltip:
     source: modrinth:shulkerboxtooltip
     environment:
       client: required
       server: unsupported
+    pin: IuqNIoAi
   simple-3d-iron-bars:
     source: modrinth:simple-3d-iron-bars
     type: resource-pack
     environment:
       client: required
       server: unsupported
+    pin: harPhc3X
   simple-snowy-fix-forge-fabric:
     source: modrinth:simple-snowy-fix-forge-fabric
+    pin: UlwusT7e
   simulated-copycats:
     source: modrinth:NYBH9vVY
+    pin: 6zbD44Qe
   sky-archipelago:
     source: modrinth:sHFNUlBU
+    pin: XPc17YJD
   sky-villages:
     source: modrinth:sky-villages
+    pin: 3InSHTOp
   skyweave-compat:
     source:
       kind: local
@@ -901,8 +1070,10 @@ dependencies:
     side: both
   snow-real-magic:
     source: modrinth:snow-real-magic
+    pin: zzSKIpOy
   snow-under-trees:
     source: modrinth:snow-under-trees
+    pin: OYaUDns6
   sodium:
     side: client
     source: modrinth:AANobbMI
@@ -913,12 +1084,15 @@ dependencies:
     environment:
       client: required
       server: unsupported
+    pin: iAb7bpl5
   sound-physics-remastered:
     side: client
     source: modrinth:qyVF9oeo
+    pin: FzWntP3D
   spyglass-improvements:
     side: client
     source: modrinth:Z6ykjRlM
+    pin: F2s6rUr5
   ssrd:
     source:
       downloads:
@@ -929,15 +1103,20 @@ dependencies:
       sha512: d1f68fde1f8d1045dd7fd791a983b9bfd92aae9a7b427c2dcd55c31fbf75e33199c9be96f021d4ed97142c4e42672707572fad4ec8920624eca25d45b80411c0
   starcatcher:
     source: modrinth:starcatcher
+    pin: RUmcTvmP
   strut-your-stuff:
     source: modrinth:sHO3MhQx
+    pin: BOTN7zzN
   subtle-effects:
     source: modrinth:subtle-effects
     side: client
+    pin: 1Cj3QYAu
   supermartijn642s-config-lib:
     source: modrinth:LN9BxssP
+    pin: qKL9jM75
   supermartijn642s-core-lib:
     source: modrinth:rOUBggPv
+    pin: wKQxWsDV
   surveyor:
     source:
       downloads:
@@ -949,8 +1128,10 @@ dependencies:
   sway:
     source: modrinth:sway
     side: client
+    pin: uGTq42kW
   tide:
     source: modrinth:tide
+    pin: 1ki6UyqV
   touch-n-motion:
     source:
       kind: url
@@ -964,41 +1145,56 @@ dependencies:
       server: required
   towns-and-towers:
     source: modrinth:towns-and-towers
+    pin: DZxwgj6V
   travelersbackpack:
     source: modrinth:rlloIFEV
+    pin: 5LyI0fiz
   treechop:
     source: modrinth:gHoB7SHO
+    pin: iLXWmfax
   txnilib:
     source: modrinth:vBbPDuOs
     environment:
       client: required
       server: required
+    pin: M1CyD3Uu
   ultramarine:
     source: modrinth:ultramarine
+    pin: Us19e7Vp
   variants-and-ventures:
     source: modrinth:variants-and-ventures
+    pin: Efvt97uC
   veil:
     source: modrinth:veil
     pin: IpGnlNgK
     side: client
   visual-workbench:
     source: modrinth:visual-workbench
+    pin: 3646RfLS
   wds-selling-bin:
     source: modrinth:wds-selling-bin
+    pin: e5VBKVsh
   yacl:
     source: modrinth:1eAoo2KR
+    pin: 7TVdVtxF
   yigd:
     source: modrinth:yigd
+    pin: Axk4bfXT
   yungs-better-desert-temples:
     source: modrinth:yungs-better-desert-temples
+    pin: GQ9iNWkI
   yungs-better-jungle-temples:
     source: modrinth:yungs-better-jungle-temples
+    pin: P00i2hJn
   yungs-better-mineshafts:
     source: modrinth:yungs-better-mineshafts
+    pin: Go3nbneL
   yungs-better-ocean-monuments:
     source: modrinth:yungs-better-ocean-monuments
+    pin: yFjEcj2g
   yungs-better-witch-huts:
     source: modrinth:yungs-better-witch-huts
+    pin: AvedwcIe
 build:
   default:
   - prism

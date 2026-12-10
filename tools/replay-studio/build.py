@@ -45,6 +45,18 @@ def local_override(definition):
     return path, content
 
 
+def verify_locked_inputs(parent, derived, selected, overrides):
+    """A derived profile inherits qualified versions and bytes, not latest resolution."""
+    if set(derived) != set(selected):
+        raise ValueError('Studio locked dependency closure differs from its parent selection')
+    for key in sorted(set(selected) - set(overrides)):
+        original, actual = parent[key], derived[key]
+        if (original['selection'] != actual['selection'] or
+                [file['expected'] for file in original['files']] !=
+                [file['expected'] for file in actual['files']]):
+            raise ValueError(f'Studio locked input differs from parent: {key}')
+
+
 def feature_overrides(content, values):
     lines = content.decode().splitlines()
     for key, value in values.items():
@@ -153,6 +165,10 @@ def prepare(check=False, release_tag=None):
             dependency = {'source': f"{project['provider']}:{project['project']}", 'type': entry['content']}
         if isinstance(dependency, str):
             dependency = {'source': dependency}
+        # A fresh derived lock must not independently resolve newer provider versions.
+        if key not in overrides and entry['selection'] is not None:
+            dependency['pin'] = entry['selection']['selection']['id']
+            dependency.pop('releases', None)
         source = dependency.get('source')
         if isinstance(source, dict) and source.get('kind') == 'local':
             original = (ROOT / source['path']).resolve(strict=True)
@@ -261,8 +277,15 @@ def main():
     import yaml
 
     report = prepare(args.check, args.release_tag)
+    if args.check:
+        parent = yaml.safe_load((ROOT / 'empack.lock').read_text())['dependencies']
+        derived = yaml.safe_load((STUDIO / 'empack.lock').read_text())['dependencies']
+        verify_locked_inputs(parent, derived, report['selected'], report['dependencyOverrides'])
     if not args.check and not args.prepare_only:
         subprocess.run(['empack', '--workdir', str(STUDIO), '--yes', 'sync', '--materialize'], check=True)
+        parent = yaml.safe_load((ROOT / 'empack.lock').read_text())['dependencies']
+        derived = yaml.safe_load((STUDIO / 'empack.lock').read_text())['dependencies']
+        verify_locked_inputs(parent, derived, report['selected'], report['dependencyOverrides'])
         subprocess.run(['empack', '--workdir', str(STUDIO), 'build', '--yes', '--optional-defaults', 'prism'], check=True)
         output = json.loads(subprocess.check_output(
             ['empack', '--workdir', str(STUDIO), 'build', '--explain', '--json', '--profile', 'prism'], text=True))
