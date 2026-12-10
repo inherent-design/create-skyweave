@@ -2,9 +2,9 @@
   "id": "partials",
   "title": "Connections and partial blocks",
   "anchor": [
-    136,
+    -48,
     152,
-    248
+    168
   ],
   "color": "pink",
   "groups": [
@@ -182,6 +182,75 @@
           "bellsandwhistles:copper_bogie_steps",
           "bellsandwhistles:copper_door_step",
           "bellsandwhistles:copper_grab_rails"
+        ],
+        "optional": true
+      }
+    },
+    {
+      "id": "offset-custody",
+      "title": "Offset placement, drops and history",
+      "recipe": "placement",
+      "optional": true,
+      "cases": [
+        {
+          "block": "offgrid:mixed_slab",
+          "title": "Native placement and custody test bed",
+          "tools": [
+            "minecraft:glass_pane",
+            "minecraft:torch",
+            "minecraft:lantern",
+            "minecraft:oak_slab",
+            "minecraft:oak_stairs",
+            "rechiseled:chisel",
+            "chalk:chalk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "copycat-door-modes",
+      "title": "Sliding glass CT modes and opaque control",
+      "recipe": "door",
+      "optional": true,
+      "cases": [
+        {
+          "block": "copycats:copycat_sliding_door",
+          "material": "minecraft:glass",
+          "state": {
+            "ct": "true"
+          },
+          "variant": "ct-true"
+        },
+        {
+          "block": "copycats:copycat_sliding_door",
+          "material": "minecraft:glass",
+          "state": {
+            "ct": "false"
+          },
+          "variant": "ct-false"
+        },
+        {
+          "block": "copycats:copycat_sliding_door",
+          "material": "minecraft:stone",
+          "state": {
+            "ct": "true"
+          },
+          "variant": "ct-true"
+        }
+      ]
+    },
+    {
+      "id": "bridges",
+      "title": "Native bridge surfaces and supports",
+      "recipe": "block",
+      "selector": {
+        "ids": [
+          "mcwbridges:oak_log_bridge_middle",
+          "mcwbridges:oak_rail_bridge",
+          "mcwbridges:oak_bridge_pier",
+          "mcwbridges:rope_oak_bridge",
+          "mcwbridges:asian_red_bridge",
+          "mcwbridges:andesite_bridge"
         ],
         "optional": true
       }

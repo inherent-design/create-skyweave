@@ -2,9 +2,9 @@
   "id": "storage",
   "title": "Storage",
   "anchor": [
-    8,
+    184,
     168,
-    48
+    252
   ],
   "color": "purple",
   "groups": [
@@ -102,6 +102,19 @@
           "lootr:lootr_chest",
           "lootr:lootr_trapped_chest",
           "lootr:lootr_barrel"
+        ],
+        "optional": true
+      }
+    },
+    {
+      "id": "fishing-storage",
+      "title": "Fishing crates and display storage",
+      "recipe": "storage",
+      "selector": {
+        "ids": [
+          "tide:wooden_crate",
+          "tide:obsidian_crate",
+          "tide:purpur_crate"
         ],
         "optional": true
       }

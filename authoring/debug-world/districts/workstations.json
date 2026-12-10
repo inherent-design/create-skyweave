@@ -2,9 +2,9 @@
   "id": "workstations",
   "title": "Workstations",
   "anchor": [
-    8,
+    68,
     152,
-    296
+    305
   ],
   "color": "red",
   "groups": [
@@ -30,6 +30,24 @@
           "minecraft:enchanting_table"
         ],
         "optional": false
+      }
+    },
+    {
+      "id": "fishing",
+      "title": "Fishing workstations and display owners",
+      "recipe": "block",
+      "selector": {
+        "ids": [
+          "tide:angling_table",
+          "tide:fish_display",
+          "tide:lunar_calendar",
+          "tide:weather_radio",
+          "starcatcher:tackle_box",
+          "starcatcher:display",
+          "starcatcher:aquarium",
+          "selling_bin:selling_bin"
+        ],
+        "optional": true
       }
     }
   ]

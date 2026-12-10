@@ -2,9 +2,9 @@
   "id": "interactions",
   "title": "Interactions and states",
   "anchor": [
-    264,
+    -280,
     152,
-    120
+    431
   ],
   "color": "purple",
   "groups": [
@@ -127,6 +127,17 @@
         }
       ],
       "optional": true
+    },
+    {
+      "id": "native-use-materials",
+      "title": "Native bottles, dye and inventory owners",
+      "recipe": "block",
+      "selector": {
+        "ids": [
+          "minecraft:jukebox"
+        ],
+        "optional": true
+      }
     }
   ]
 }

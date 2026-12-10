@@ -90,6 +90,28 @@ def basic(s, case):
     s.block(0, 0, 0, case["block"], case.get("state"))
 
 
+def palette(s, case):
+    """Five adjacent 2×3 swatches, with native block IDs retained in the manifest."""
+    blocks = case["blocks"]
+    if not 1 <= len(blocks) <= 5 or case["block"] != blocks[0]:
+        raise ValueError("Palette needs one to five blocks and its first block as the case ID")
+    for index, id in enumerate(blocks):
+        for dx in range(2):
+            for dy in range(3):
+                s.block(-5 + index * 2 + dx, dy, 0, id)
+    s.notes.append("Left to right: " + ", ".join(blocks))
+
+
+def placement(s, case):
+    """Unmodified native hosts and supplies for manual offset/drop/history comparisons."""
+    s.block(-3, 0, 0, "minecraft:oak_slab", {"type": "bottom"})
+    s.block(0, 0, 0, "minecraft:oak_stairs", {"facing": "north"})
+    s.block(3, 0, 0, "minecraft:stone")
+    s.block(0, 0, 3, "minecraft:chest", {"facing": "north"})
+    s.items(0, 0, 3, case["tools"])
+    s.notes.append("Use native tools/placement. Compare offset panes, support, drops and history refusals; no fabricated Offgrid cell NBT.")
+
+
 def glass(s, case):
     id = case["block"]
     for x, z in [(x, 0) for x in range(-2, 3)] + [(2, 1), (2, 2)]:
@@ -472,11 +494,21 @@ def door(s, case):
     id = case["block"]
     props = s.registry.blocks[id]["properties"]
     for x, on in [(-3, False), (3, True)]:
-        state = {"facing": "south", "open": str(on).lower(), "powered": str(on).lower()}
+        state = {**case.get("state", {}), "facing": "south", "open": str(on).lower(), "powered": str(on).lower()}
+        material = case.get("material")
+        nbt = None
+        if material:
+            s.registry.state(material)
+            nbt = {"Material": {"Name": material}, "Item": {"id": material, "count": 1},
+                   "EnableCT": state.get("ct", "true") == "true"}
         if "half" in props and "upper" in props["half"]:
             state["half"] = "lower"
-            s.block(x, 0, 0, id, state)
-            s.block(x, 1, 0, id, {**state, "half": "upper"})
+            s.block(x, 0, 0, id, state, nbt)
+            s.block(x, 1, 0, id, {**state, "half": "upper"}, nbt)
+            if material:
+                for dy in (0, 1):
+                    s.tiles.append({"position": [s.case["position"][0] + x, s.case["position"][1] + dy, s.case["position"][2]],
+                                    "values": {"Material.Name": material}})
         else:
             state["half"] = "bottom"
             s.block(x, 0, 0, id, state)
@@ -640,6 +672,8 @@ RECIPES = {
         "kinetic",
         "samples",
         "circuit",
+        "palette",
+        "placement",
     }
 }
 RECIPES["block"] = basic

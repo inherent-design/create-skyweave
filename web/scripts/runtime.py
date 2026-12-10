@@ -15,6 +15,7 @@ from runtime_capture import run_capture, stage_configuration
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--worldgen", action="store_true", help="Read the configured world seed/settings for a chunk-free spacing comparison")
 parser.add_argument("--installed-mods", action="store_true", help="Capture the configured installation instead of the complete materialized pack selection")
+parser.add_argument("--debug-registry-only", action="store_true", help="Capture Debug World's registered content and mod versions without running Atlas gameplay/recipe probes")
 parser.add_argument('--output', type=Path, help='Write runtime JSON to this trusted staging directory')
 parser.add_argument('--work', type=Path, help='Use this private capture directory instead of the CLI cache')
 parser.add_argument('--libraries', type=Path, help='Read locked runtime libraries from an isolated installation without changing the configured server')
@@ -82,6 +83,10 @@ out = args_cli.output.resolve() if args_cli.output else ROOT / 'data/generated/r
 out.mkdir(parents=True, exist_ok=True)
 print('Starting isolated audit server; live world is never mounted.', flush=True)
 worldgen_args = ['-Datlas.worldgen.level='+str(p['server'] / 'world/level.dat')] if args_cli.worldgen else []
+if args_cli.debug_registry_only:
+    if args_cli.worldgen:
+        raise ValueError('Debug registry capture does not run world-generation probes')
+    worldgen_args.append('-Datlas.export.debugRegistryOnly=true')
 run_capture([tool('java', p.get('java', Path('.')) / 'java'), '-Xmx4G', *worldgen_args, '-Datlas.export.dir='+str(out), '-Datlas.environment.properties='+str(p['pack'] / 'templates/server/game/server.properties.template'), '@'+str(args), 'nogui'],
             cwd=audit, log=work / 'runtime.log', complete=out / 'complete.json',
             nested=bool(os.environ.get('ATLAS_WORKSPACE_CONTEXT')))

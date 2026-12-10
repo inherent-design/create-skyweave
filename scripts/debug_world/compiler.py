@@ -150,6 +150,8 @@ class Compiler:
         }
 
     def name(self, case):
+        if case.get("title"):
+            return case["title"]
         id = case.get(
             "block",
             case.get("entity", case.get("material", case.get("variant", "Specimen"))),
@@ -251,8 +253,25 @@ class Compiler:
         ]
         sx, sy, sz = settings["hub"]["spawn"]
         self.check_block([int(sx), int(sy) - 1, int(sz)], "minecraft:smooth_stone")
-        for i, d in enumerate(self.plan["districts"]):
-            bx, bz = x - 21 + (i % 4) * 14, z - 12 + (i // 4) * 12
+        districts = {d["id"]: d for d in self.plan["districts"]}
+        sections = [
+            (entry["title"], [districts[id] for id in entry["districts"] if id in districts])
+            for entry in settings.get("directory", [])
+        ]
+        sections = [(title, ds) for title, ds in sections if ds]
+        if sections:
+            ids = [d["id"] for _, ds in sections for d in ds]
+            if len(ids) != len(set(ids)) or set(ids) != set(districts) or len(sections) > 6 or any(len(ds) > 4 for _, ds in sections):
+                raise ValueError("Directory must assign each district once, with at most six concerns and four destinations each")
+            entries = []
+            for row, (title, ds) in enumerate(sections):
+                bz = z - 20 + row * 8
+                commands.append(self.label(x, y + 8, bz - 1, title, 1.5, "dwhub", 1))
+                entries.extend((x - 21 + col * 14, bz, d) for col, d in enumerate(ds))
+        else:
+            entries = [(x - 21 + (i % 4) * 14, z - 12 + (i // 4) * 12, d)
+                       for i, d in enumerate(self.plan["districts"])]
+        for bx, bz, d in entries:
             commands.append(
                 f"setblock {bx} {y + 1} {bz} minecraft:{d['color']}_concrete"
             )
@@ -306,14 +325,15 @@ class Compiler:
                 ],
             )
             for group in district["groups"]:
-                header = z + group["headerRow"] * size
-                cmds = self.floor(x, y, header, width, size, district["color"])
+                header = z + group.get("headerOffset", group["headerRow"] * size)
+                header_depth = layout.get("headerDepth", size)
+                cmds = self.floor(x, y, header, width, header_depth, district["color"])
                 cmds += [
-                    f"kill @e[tag={tag},x={x - 2},y={y},z={header},dx={width + 3},dy={height},dz={size - 1}]",
+                    f"kill @e[tag={tag},x={x - 2},y={y},z={header},dx={width + 3},dy={height},dz={header_depth - 1}]",
                     self.label(
                         x + width / 2,
                         y + 9,
-                        header + size / 2,
+                        header + header_depth / 2,
                         district["title"] + "\n" + group["title"],
                         layout["headingScale"],
                         tag,
@@ -344,7 +364,7 @@ class Compiler:
                         header,
                         x + width + 1,
                         y + height,
-                        header + size - 1,
+                        header + header_depth - 1,
                     ],
                     cmds,
                     [],
@@ -352,10 +372,10 @@ class Compiler:
                 )
                 rows = {}
                 for case in group["cases"]:
-                    row = (case["position"][2] - size // 2 - z) // size
+                    row = case["position"][2] - size // 2 - z
                     rows.setdefault(row, []).append(case)
                 for row, cases in sorted(rows.items()):
-                    zz = z + row * size
+                    zz = z + row
                     cmds = self.floor(x, y, zz, width, size, district["color"])
                     checks = []
                     for case in cases:

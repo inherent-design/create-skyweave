@@ -2,9 +2,9 @@
   "id": "glass",
   "title": "Glass",
   "anchor": [
-    -248,
+    -280,
     152,
-    -196
+    48
   ],
   "color": "light_blue",
   "groups": [
@@ -76,6 +76,30 @@
           "linearbearing:bubble_gum_block"
         ]
       }
+    },
+    {
+      "id": "copycat-exposed",
+      "title": "Copycat exposed and unlike materials",
+      "recipe": "copycat",
+      "optional": true,
+      "cases": [
+        {
+          "block": "copycats:copycat_block",
+          "material": "minecraft:glass"
+        },
+        {
+          "block": "copycats:copycat_block",
+          "material": "minecraft:stone"
+        },
+        {
+          "block": "create:copycat_panel",
+          "material": "minecraft:glass"
+        },
+        {
+          "block": "create:copycat_panel",
+          "material": "minecraft:stone"
+        }
+      ]
     }
   ]
 }

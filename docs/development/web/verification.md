@@ -2,6 +2,16 @@
 
 Each record applies to its named source, inputs, and exercised behavior. [Setup](setup.md) owns commands, [data](data.md) owns evidence meaning, and [the workspace reference](workspace.md) owns service and delivery contracts. Historical counts below are not a current application or game compatibility matrix.
 
+## Compact concern-based Debug World — 2026-12-09
+
+The generator refresh retains all 1,059 earlier case identities and adds 73 representative cases, for 1,132 across 19 independently resettable districts. Six concern headings organize the hub. New specimens include Cookery/Tavern and Refurbished/Hands-On Furniture, Ultramarine/Rechiseled palettes and workstations, Copycat glass/stone and sliding-door CT modes, native offset/drop/history supplies, bridge parts, fishing displays/crates, and four native Tide fish in water tanks. The layout uses 13-block cells and eight-block header bands; total district floor area falls from 368,648 to 324,432 blocks. [Debug World](../debug-world.md) owns current usage, recipes, and limits.
+
+The initial full Atlas capture writes the block registry but fails when an unregistered recipe type returns no registry key. That incomplete export remains a negative; no complete Atlas snapshot is claimed. The new `--debug-registry-only` route captures actual registered content and loaded mod versions without invoking unrelated recipe/gameplay probes. Its native server exits cleanly and records its scope and exact runtime snapshot: 13,941 blocks, 15,504 items, and 330 entity types. The displayed Atlas data is unchanged.
+
+On the construction task tree based on `9c02854`, seven Debug World tests pass, including compact-strip separation and refusal of cells too small for the recipe envelope. The 365-case pack suite and 40-case web Python suite pass, with one pre-existing native-prerequisite skip in the latter. No browser or application shell changes are involved. Native compilation and generation use Minecraft 1.21.1, NeoForge 21.1.265, and the qualified construction Compat candidate. Generated source identity is `7c017ff787642a74f3ab30b7d60ea81ac49ad18d120af91599687abb4a44cd7a`.
+
+The native server completes 264 bounded construction stages and exits normally. Closed-save verification passes 19,288 block checks, 1,764 connections, 73 entities, 31 inventory checks, and 28 block-entity checks, with zero errors, in 99.1 seconds including native startup/construction/verification. The save occupies approximately 44 MiB on the measured filesystem. This is a fixture result, not a performance comparison or proof of every rendered material, workstation operation, animation, fishing mechanic, or mod combination. Visual review and personal-instance installation/launch have separate outcomes.
+
 ## Latest recorded source checks
 
 [The 0.27.0 preparation](../verification.md#release-preparation-0270) records 199 Node cases under the maintained serial file runner, the 40-case Python suite with one native-prerequisite skip, formatting/unused-code/type checks, and a clean tracked-source shell build. It preserves the original watcher failures and the separate private-projection admission refusal. No application watcher logic changed to obtain those results.

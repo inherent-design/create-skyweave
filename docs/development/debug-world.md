@@ -2,11 +2,11 @@
 
 Debug World is a generated, empty-world fixture for inspecting registered blocks, entities and maintained resources. It uses colored floating districts at different heights, a teleport directory, enlarged labels and group reset buttons. Terrain and structure-generation surveys remain separate.
 
-Neighboring districts have approximately 12-block flight lanes and floors at Y 152, 160 or 168. Specimen spacing stays at 14 blocks. District headings, specimen names and directory destinations use platform-matched colors on black; IDs and neutral controls use black on white. Backgrounds are 96% opaque, with fully opaque text. Label colors use lighter shades of dark platform hues for contrast; these roles and colors are editable in `world.json`.
+Neighboring districts have at least eight-block flight lanes and floors at Y 152, 160 or 168. Specimen cells are 13 blocks wide, retaining the largest recipe’s ±6-block footprint without overlap. Group headers use an eight-block band rather than a full specimen row. Districts are packed into five columns, and the hub groups destinations under six inspection concerns. District headings, specimen names and directory destinations use platform-matched colors on black; IDs and neutral controls use black on white. Backgrounds are 96% opaque, with fully opaque text. Label colors use lighter shades of dark platform hues for contrast; these roles and colors are editable in `world.json`.
 
 Labels use native `text_display` brightness overrides of block 15 and sky 15. This keeps their lightmap full-bright without a renderer patch. Shaders can still apply fog, tone mapping and shadow-pass behavior; brightness does not exclude labels from casting shader shadows.
 
-Text scales are 2.5 for specimen names, 1.3 for IDs, 4.4 for headings and 1.7 for controls. Each line has an added space on both sides, approximately 0.4 em with the current game font. Labels wrap at 28 characters before padding so wrapped lines retain their inset. Minecraft's vertical background inset is fixed; its physical size grows with text scale, but its proportion cannot be configured.
+Text scales are 2.1 for specimen names, 1.1 for IDs, 3.4 for district headings and 1.4 for controls. Hub concern headings use a smaller directory scale. Each line has an added space on both sides, approximately 0.4 em with the current game font. Labels wrap at 28 characters before padding so wrapped lines retain their inset. Minecraft's vertical background inset is fixed; its physical size grows with text scale, but its proportion cannot be configured.
 
 ## Source and outputs
 
@@ -21,6 +21,8 @@ Text scales are 2.5 for specimen names, 1.3 for IDs, 4.4 for headings and 1.7 fo
 
 The manifest records stable case IDs, positions, source/config/compiler hashes, exact runtime JAR hashes, expected states and explicit omissions. Adding a case moves later layout rows when needed; its identity does not depend on coordinates. The datapack belongs only in marked debug saves, never normal pack overrides.
 
+The registry-only capture writes exact registered content, mod versions, and a scoped completion marker without running Atlas recipe, trade, or gameplay probes. It still requires a clean native server exit and an adjacent exact runtime snapshot. A partial registry left by a failed full export is not a completed capture.
+
 The profiles are `create_skyweave`, `smoke` and `vanilla`. Smoke exercises placement strategies in one compact district. Vanilla uses genuine Mojang reports and the original vanilla server, without NeoForge, Compat or a required client probe. A namespace filter on modpack metadata is not a vanilla-runtime check.
 
 ## Generate and install
@@ -34,7 +36,7 @@ SERVER="$HOME/production/mc/instances/create-skyweave-dev/game"
 REGISTRY=.cache/debug-world/runtime/debug_registry.json
 
 # Copies configuration into an isolated exporter; never mounts playing-world chunks.
-$PY web/scripts/runtime.py --output .cache/debug-world/runtime --work .cache/debug-world/capture
+$PY web/scripts/runtime.py --debug-registry-only --output .cache/debug-world/runtime --work .cache/debug-world/capture
 $PY scripts/debug-world.py plan --registry "$REGISTRY" --profile create_skyweave
 $PY scripts/debug-world.py compile --registry "$REGISTRY" --profile create_skyweave --output .cache/debug-world/compiled
 $PY scripts/debug-world.py generate --compiled .cache/debug-world/compiled --output .cache/debug-world/world --work .cache/debug-world/native --server "$SERVER" --java "$JAVA"
@@ -84,6 +86,8 @@ Add or adjust a group in its district JSON. Use explicit IDs for intentional com
 
 Recipes own support geometry, neighbor updates, NBT and saved-state checks. Reuse one before adding another. Plants use valid soil and hydration; tall plants have both halves. Two solid platform layers support replaced sand and soil. Random growth is disabled, while scheduled ticks, physics, container interaction and animations remain active. Entity pens have floors and walls, static specimens retain grounded/gravity semantics, and motion pens are explicit. Aquatic specimens have enclosed source-water tanks and are checked within that habitat rather than required to stand on the floor. Authored entity variants round-trip through saved NBT checks; fixture identity, persistence and safety fields cannot be overridden. Copycat panels, blocks and ladders receive and verify their actual materials. The powered Create reference is a bounded 32 RPM motor/shaft/cogwheel network.
 
+`palette` groups up to five adjacent 2×3 material swatches in one cell and retains their left-to-right IDs in the manifest. The native placement/custody test bed supplies ordinary slabs, stairs, panes, torches, lanterns, chisel, and chalk; use the actual mods to place offsets and exercise history. It does not fabricate Offgrid cell NBT. Materialized sliding-door comparisons set and verify both halves, including native CT on/off and opaque controls. These are inspection fixtures, not automatic operation or permission tests.
+
 `samples` makes up to six labeled state comparisons with explicit floor, wall or ceiling supports; it checks the requested properties after native updates. Wall-mounted bells face their support, unlike wall buttons. The `circuit` recipe uses native levers, wire, repeaters/comparators, lamps and pistons; no command block simulates their signal. Use the lever to operate a circuit and reset its group to restore the initial arrangement. Intentional player interactions can therefore change a later verification result without indicating a failed initial placement.
 
 Plan first, run the smoke profile for new placement strategies, then generate the full profile. Inspect native rendering with the existing desktop harness; saved block states do not prove correct textures, animation or ray selection. Exercise controls/reset, save/reopen and verify the closed save. Keep captures with their runtime/resource hashes and camera state. Current commands/check evidence lives in [verification](web/verification.md#debug-world).
@@ -96,26 +100,17 @@ The earlier `modpack-testing/projects/create-sky-resources/fixture.py` layout an
 
 ## Coverage
 
-The recorded Create: Skyweave profile contains 1,059 comparison cases in 65 groups across 17 districts. The generated manifest owns the exact cases for a particular registry/source revision; this table is not a fresh census after every dependency change. A case may contain a connected wall, several labeled states or a working circuit rather than one block. Coverage is curated from current registered content, selected resource subjects, maintained fixes and useful native comparisons.
+The refreshed Create: Skyweave profile contains **1,132 comparison cases in 19 districts**. Its six concern headings organize related destinations; districts remain independently resettable. All 1,059 earlier case identities are retained. The inferred earlier registry had 9,266 blocks; the current registry has 13,941. New coverage targets changed mechanisms and representative native content rather than expanding every generated shape, color, or furniture wood.
 
-| District | Cases | Purpose |
+Total district floor area falls from 368,648 to 324,432 blocks, about 12%, despite the 73 added cases. Layout changes require a newly generated debug save; they do not migrate a player world. The generated manifest owns exact cases, positions, input hashes, and omissions.
+
+| Concern | Cases | Destinations and additions |
 | --- | --: | --- |
-| Glass | 202 | Full blocks, mosaics, caramel, bubble gum, corners and material boundaries |
-| Window frames | 179 | Macaw window families |
-| Panes | 58 | Connected strips, corners and isolated panes |
-| Bars and mesh | 51 | Bars, grates, industrial grating, Rechiseled meshes and Copycat materials |
-| Crops and water plants | 63 | Growth stages, rooted/hanging plants, fruit stems and aquatics |
-| Pots and shrubs | 34 | Potted plants and pot models |
-| Lanterns and lamps | 53 | Standing/hanging lamps, rope/stone supports and chains |
-| Storage | 21 | Single/double storage, Lootr directions and reference containers |
-| Connections and partial blocks | 80 | Ladders, grab rails, stairs/slabs, all vanilla doors/trapdoors, tracks and waterlogging |
-| Entities and equipment | 69 | Grounded adults/young, variants, aquatic tanks, motion pens and armor |
-| Workstations | 14 | Workstation models and native interaction |
-| Props and materials | 18 | Selected surfaces, campfires, bulbs and material accents |
-| Fluids and effects | 10 | Contained falls, material boundaries, bubbles, smoke and fire |
-| Create mechanisms | 53 | Create/addon components, flight parts, Linear Bearing, linkage and bounded rotation |
-| Redstone and circuits | 57 | Buttons/lever mounts, plates, signal components, working circuits and modded gates |
-| Interactions and states | 18 | Use/inventory blocks, attachment/fill states and materialized Copycats |
-| Building materials | 79 | Masonry, wood, leaf transparency, copper weathering and Create finishes |
+| Transparency and connected surfaces | 494 | Glass, frames, panes, and mesh; exposed Copycat glass/stone controls |
+| Materials and placement | 179 | Construction materials, partial blocks, native offset/drop/history bed, Copycat door CT modes, bridge parts, and Ultramarine/Rechiseled wall palettes |
+| Furniture and acquisition | 97 | Storage, workstations, props, Cookery/Tavern and Refurbished/Hands-On Furniture, native power/crafting, and fishing displays/crates |
+| Interaction, signals and effects | 86 | Redstone, native use/fill states, jukebox, fluids, and effects |
+| Machines and transport | 53 | Create mechanisms, addons, flight parts, Linear Bearing, and linkage |
+| Living content and lighting | 223 | Crops, pots, lamps, equipment/entities, and four native Tide fish models in water tanks |
 
-This is not an exhaustive block/entity catalogue. It does not cover every wood, color, state combination, rare entity variant or animation. Flying-entity habitats, automatic moving-ship fixtures, structure/biome generation, and every modded machine's operation remain outside the profile. Create vaults and shipping containers are omitted because they do not provide the container interaction being compared. Interactive windows, doors and machinery are not evidence that all surfaces should use connected textures. Native rendering retains the selected pack's actual CT, culling and backface policies.
+This is not an exhaustive block/entity catalogue. It does not cover every wood, color, state combination, rare entity variant or animation. HOF’s generic LiveFish species initialization, fishing bites/landing, full aquarium stocking, internal CNM/Snow Real Magic wrapper blocks without native payloads, flying-entity habitats, automatic moving-ship fixtures, structure/biome generation, and every modded machine's operation remain outside the profile. Create vaults and shipping containers are omitted because they do not provide the container interaction being compared. Interactive windows, doors and machinery are not evidence that all surfaces should use connected textures. Native rendering retains the selected pack's actual CT, culling and backface policies.

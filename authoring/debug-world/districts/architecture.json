@@ -1,0 +1,100 @@
+{
+  "id": "architecture",
+  "title": "Architecture palettes",
+  "anchor": [
+    68,
+    160,
+    192
+  ],
+  "color": "orange",
+  "groups": [
+    {
+      "id": "roof-finishes",
+      "title": "Roof tile finishes",
+      "recipe": "palette",
+      "optional": true,
+      "cases": [
+        {
+          "block": "ultramarine:black_roof_tiles",
+          "blocks": [
+            "ultramarine:black_roof_tiles",
+            "ultramarine:blue_roof_tiles",
+            "ultramarine:cyan_roof_tiles",
+            "ultramarine:gray_roof_tiles",
+            "ultramarine:green_roof_tiles"
+          ],
+          "title": "Roof tile finishes"
+        }
+      ]
+    },
+    {
+      "id": "carved-wood",
+      "title": "Carved wood colors",
+      "recipe": "palette",
+      "optional": true,
+      "cases": [
+        {
+          "block": "ultramarine:blue_carved_wood",
+          "blocks": [
+            "ultramarine:blue_carved_wood",
+            "ultramarine:cyan_carved_wood",
+            "ultramarine:green_carved_wood",
+            "ultramarine:red_carved_wood"
+          ],
+          "title": "Carved wood colors"
+        }
+      ]
+    },
+    {
+      "id": "masonry",
+      "title": "Masonry and tile surfaces",
+      "recipe": "palette",
+      "optional": true,
+      "cases": [
+        {
+          "block": "ultramarine:black_bricks",
+          "blocks": [
+            "ultramarine:black_bricks",
+            "ultramarine:black_floor_tiles",
+            "ultramarine:chiseled_cyan_floor_tile"
+          ],
+          "title": "Masonry and tile surfaces"
+        }
+      ]
+    },
+    {
+      "id": "details",
+      "title": "Porcelain and architectural details",
+      "recipe": "block",
+      "selector": {
+        "ids": [
+          "ultramarine:blue_and_white_porcelain_vase",
+          "ultramarine:blue_and_white_porcelain_bowl",
+          "ultramarine:acacia_bracket",
+          "ultramarine:acacia_rafter",
+          "ultramarine:carved_stone_panel",
+          "ultramarine:glazed_tile_grid_window"
+        ],
+        "optional": true
+      }
+    },
+    {
+      "id": "rechiseled",
+      "title": "Rechiseled regular and connecting",
+      "recipe": "palette",
+      "optional": true,
+      "cases": [
+        {
+          "block": "rechiseledcreate:oak_window_bars",
+          "blocks": [
+            "rechiseledcreate:oak_window_bars",
+            "rechiseledcreate:oak_window_bars_connecting",
+            "rechiseledcreate:acacia_window_panes",
+            "rechiseledcreate:acacia_window_panes_connecting"
+          ],
+          "title": "Rechiseled regular and connecting"
+        }
+      ]
+    }
+  ]
+}

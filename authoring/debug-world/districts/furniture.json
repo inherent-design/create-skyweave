@@ -1,0 +1,95 @@
+{
+  "id": "furniture",
+  "title": "Furniture and kitchens",
+  "anchor": [
+    68,
+    160,
+    368
+  ],
+  "color": "brown",
+  "groups": [
+    {
+      "id": "refurbished-storage",
+      "title": "Cabinet, drawer and native storage",
+      "recipe": "block",
+      "selector": {
+        "ids": [
+          "refurbished_furniture:oak_storage_cabinet",
+          "refurbished_furniture:oak_kitchen_storage_cabinet",
+          "refurbished_furniture:oak_kitchen_cabinetry",
+          "refurbished_furniture:oak_kitchen_drawer",
+          "refurbished_furniture:oak_crate",
+          "refurbished_furniture:oak_storage_jar"
+        ],
+        "optional": true
+      }
+    },
+    {
+      "id": "refurbished-use",
+      "title": "Furniture and appliance models",
+      "recipe": "block",
+      "selector": {
+        "ids": [
+          "refurbished_furniture:oak_chair",
+          "refurbished_furniture:oak_table",
+          "refurbished_furniture:oak_desk",
+          "refurbished_furniture:oak_kitchen_sink",
+          "refurbished_furniture:white_sofa",
+          "refurbished_furniture:dark_microwave"
+        ],
+        "optional": true
+      }
+    },
+    {
+      "id": "cookery",
+      "title": "Cookery furniture and contents",
+      "recipe": "block",
+      "selector": {
+        "ids": [
+          "kaleidoscope_cookery:chair_oak",
+          "kaleidoscope_cookery:table_oak",
+          "kaleidoscope_cookery:cook_stool_oak",
+          "kaleidoscope_cookery:kitchen_shelf",
+          "kaleidoscope_cookery:chopping_board",
+          "kaleidoscope_cookery:pot",
+          "kaleidoscope_cookery:steamer",
+          "kaleidoscope_cookery:stove"
+        ],
+        "optional": true
+      }
+    },
+    {
+      "id": "power-and-crafting",
+      "title": "Power and acquisition workstations",
+      "recipe": "block",
+      "selector": {
+        "ids": [
+          "refurbished_furniture:workbench",
+          "refurbished_furniture:dark_electricity_generator",
+          "ultramarine:chisel_table",
+          "ultramarine:brick_kiln",
+          "ultramarine:woodworking_workbench"
+        ],
+        "optional": true
+      }
+    },
+    {
+      "id": "tavern",
+      "title": "Tavern furniture and glassware",
+      "recipe": "block",
+      "selector": {
+        "ids": [
+          "kaleidoscope_tavern:bar_cabinet",
+          "kaleidoscope_tavern:bar_counter",
+          "kaleidoscope_tavern:cellar_cabinet",
+          "kaleidoscope_tavern:glass_bar_cabinet",
+          "kaleidoscope_tavern:barrel",
+          "kaleidoscope_tavern:table",
+          "kaleidoscope_tavern:empty_glassware",
+          "kaleidoscope_tavern:glassware_holder"
+        ],
+        "optional": true
+      }
+    }
+  ]
+}

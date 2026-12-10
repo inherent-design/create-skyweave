@@ -2,9 +2,9 @@
   "id": "lighting",
   "title": "Lanterns and lamps",
   "anchor": [
-    -120,
+    -280,
     160,
-    -338
+    536
   ],
   "color": "orange",
   "groups": [

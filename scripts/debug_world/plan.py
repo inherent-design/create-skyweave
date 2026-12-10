@@ -37,8 +37,11 @@ def make_plan(config, registry, profile):
     ):
         raise ValueError("Profile and registry Minecraft/data-pack versions differ")
     layout = world["layout"]
-    if not 1 <= layout["columns"] <= 8 or not 14 <= layout["cellSize"] <= 20:
-        raise ValueError("Supported layout: 1 to 8 columns, 14 to 20 block cells")
+    if not 1 <= layout["columns"] <= 8 or not 13 <= layout["cellSize"] <= 20:
+        raise ValueError("Supported layout: 1 to 8 columns, 13 to 20 block cells")
+    header_depth = layout.get("headerDepth", layout["cellSize"])
+    if type(header_depth) is not int or not 8 <= header_depth <= layout["cellSize"]:
+        raise ValueError("headerDepth must be 8 blocks to one cell deep")
     if not 17 <= layout["clearHeight"] <= 24:
         raise ValueError("clearHeight must be 17 to 24 blocks")
     districts, omissions, case_ids, group_ids, source = (
@@ -79,6 +82,8 @@ def make_plan(config, registry, profile):
         "waterlogged",
         "samples",
         "circuit",
+        "palette",
+        "placement",
     }
     for district_id in selected["districts"]:
         if not re.fullmatch("[a-z][a-z0-9_-]{0,40}", district_id):
@@ -99,6 +104,7 @@ def make_plan(config, registry, profile):
         result = {k: district[k] for k in ("id", "title", "anchor", "color")}
         result["groups"] = []
         row = 0
+        depth = 0
         for group in district["groups"]:
             if not re.fullmatch("[a-z][a-z0-9_-]{0,40}", group["id"]):
                 raise ValueError("Invalid group ID")
@@ -183,9 +189,11 @@ def make_plan(config, registry, profile):
                 "title": group["title"],
                 "recipe": group["recipe"],
                 "headerRow": row,
+                "headerOffset": depth,
                 "cases": [],
             }
             row += 1
+            depth += header_depth
             for index, specimen in enumerate(expanded):
                 case_id = gid + "/" + fingerprint(specimen)[:16]
                 if case_id in case_ids:
@@ -195,7 +203,7 @@ def make_plan(config, registry, profile):
                 position = [
                     x + col * layout["cellSize"] + layout["cellSize"] // 2,
                     y + 1,
-                    z + (row + offset) * layout["cellSize"] + layout["cellSize"] // 2,
+                    z + depth + offset * layout["cellSize"] + layout["cellSize"] // 2,
                 ]
                 group_out["cases"].append(
                     {
@@ -206,6 +214,7 @@ def make_plan(config, registry, profile):
                     }
                 )
             row += (len(expanded) + layout["columns"] - 1) // layout["columns"]
+            depth += ((len(expanded) + layout["columns"] - 1) // layout["columns"]) * layout["cellSize"]
             result["groups"].append(group_out)
         if row:
             result["bounds"] = [
@@ -214,7 +223,7 @@ def make_plan(config, registry, profile):
                 z,
                 x + layout["columns"] * layout["cellSize"] + 1,
                 y + layout["clearHeight"],
-                z + row * layout["cellSize"] - 1,
+                z + depth - 1,
             ]
             districts.append(result)
     if len(case_ids) > layout["maxCases"]:

@@ -118,6 +118,28 @@ class DebugWorld(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Overlapping district"):
             make_plan(self.config, self.registry, "test")
 
+    def test_compact_cells_and_headers_do_not_overlap_specimen_strips(self):
+        path = self.config / "world.json"
+        settings = json.loads(path.read_text())
+        settings["layout"].update(cellSize=13, headerDepth=8)
+        path.write_text(json.dumps(settings))
+        self.district["groups"][0]["cases"] = [{"block": "minecraft:glass", "variant": str(i)} for i in range(9)]
+        self.district["groups"][0].pop("selector")
+        self.write_district()
+        plan = make_plan(self.config, self.registry, "test")
+        manifest = compile_pack(plan, self.registry, self.root / "compact")
+        strips = [s["bounds"] for s in manifest["stages"] if s["id"].startswith(("header/", "row/"))]
+        for i, a in enumerate(strips):
+            for b in strips[i + 1:]:
+                self.assertTrue(a[5] < b[2] or b[5] < a[2])
+        positions = plan["districts"][0]["groups"][0]["cases"]
+        self.assertEqual(positions[1]["position"][0] - positions[0]["position"][0], 13)
+        self.assertEqual(positions[8]["position"][2] - positions[0]["position"][2], 13)
+        settings["layout"]["cellSize"] = 12
+        path.write_text(json.dumps(settings))
+        with self.assertRaisesRegex(ValueError, "13 to 20"):
+            make_plan(self.config, self.registry, "test")
+
     def test_group_paths_and_duplicate_groups_are_rejected(self):
         self.district["groups"][0]["id"] = "../outside"
         self.write_district()

@@ -2,9 +2,9 @@
   "id": "entities",
   "title": "Entities and equipment",
   "anchor": [
-    -248,
+    184,
     160,
-    208
+    572
   ],
   "color": "brown",
   "groups": [
@@ -338,6 +338,30 @@
         }
       ],
       "optional": true
+    },
+    {
+      "id": "tide-native-fish",
+      "title": "Native Tide fish models in water",
+      "recipe": "entity",
+      "optional": true,
+      "cases": [
+        {
+          "entity": "tide:bluegill",
+          "aquatic": true
+        },
+        {
+          "entity": "tide:angelfish",
+          "aquatic": true
+        },
+        {
+          "entity": "tide:blue_neonfish",
+          "aquatic": true
+        },
+        {
+          "entity": "tide:rainbow_trout",
+          "aquatic": true
+        }
+      ]
     }
   ]
 }

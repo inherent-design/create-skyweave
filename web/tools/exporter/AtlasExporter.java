@@ -49,6 +49,12 @@ public final class AtlasExporter {
         versions.add(row);
       }
       Files.writeString(out.resolve("mod_versions.json"), GSON.toJson(versions));
+      if (Boolean.getBoolean("atlas.export.debugRegistryOnly")) {
+        Files.writeString(out.resolve("complete.json"), "{\"minecraft\":\"" + server.getServerVersion()
+            + "\",\"scope\":\"debug-registry\",\"time\":\"" + java.time.Instant.now() + "\"}");
+        System.out.println("ATLAS_DEBUG_REGISTRY_COMPLETE");
+        return;
+      }
       JsonArray items = new JsonArray(), blocks = new JsonArray(), recipes = new JsonArray(), entities = new JsonArray();
       JsonArray errors = new JsonArray();
       JsonArray interactions = new JsonArray(), hooks = new JsonArray(), fluids = new JsonArray();
