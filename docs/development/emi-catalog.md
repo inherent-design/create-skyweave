@@ -27,3 +27,9 @@ Pack groups use priority `100`, ahead of default-priority built-ins, because nat
 5. Use the existing bench for a compact baseline → changed sweep. Exercise name/mod/color/material search, expansion/collapse, member tooltip/components, recipes/uses, and affected transfer, favorites, drag, and permitted cheat contexts. Validate original/changed and native OFF/missing-member behavior, plus the reload/cache boundary changed. Record actual scope; parsing and catalog counts alone are not UI acceptance.
 
 Regenerate through the visual builder rather than editing its ZIP. Keep current source inputs, membership checks, and executed evidence separate. Client resource presence without REMI is harmless; it does not establish behavior with an unsupported REMI version.
+
+## Recipe viewer visibility
+
+Distraction Free Recipes (DFR) controls when the recipe viewer’s item list appears. The pack enables hiding the list until a search, keeps the search hint and visibility toggle button, and leaves reduced search-box opacity off. Reliable EMI’s families organize the entries inside that list; their membership and recipe semantics remain independent.
+
+DFR 2.0 is standalone, so TxniLib is no longer selected. Preferences now live in `config/distraction_free_recipes.json` as a client seed. The new native reader does not import the old TOML file. When upgrading an installation with customized settings, preserve any existing new JSON file; otherwise carry the four old values across before launch: `Enable Distraction-Free Mode` → `enabled`, `Lower Opacity ?` → `lowerOpacity`, `Show Help Text` → `showText`, and `Show Toggle Button` → `showToggleButton`. Retiring the old pack seed does not authorize deleting a player’s old configuration or overwriting their preferences. The authored JSON retains the previous pack defaults.

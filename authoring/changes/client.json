@@ -49,7 +49,7 @@
         "overrides/common/config/createbigcannons-client.toml",
         "overrides/common/config/createdynlight-client.toml",
         "overrides/common/config/curios-client.toml",
-        "overrides/common/config/distraction_free_recipes-client.toml",
+        "overrides/client/config/distraction_free_recipes.json",
         "overrides/common/config/emi.css",
         "overrides/common/config/emi_loot_config.toml",
         "overrides/common/config/emixx/emixx-client.toml",

@@ -243,15 +243,6 @@ bindings:
             client: required
             server: unsupported
           layer: client
-  txnilib:
-    placement:
-      files:
-        primary:
-        - destination: mods/txnilib.jar
-          environment:
-            client: required
-            server: required
-          layer: common
   iris:
     placement:
       files:
@@ -534,7 +525,7 @@ policies:
   config/curios-common.toml: managed
   config/curios-server.toml: managed
   config/defaultworldtype/client-config.toml: managed
-  config/distraction_free_recipes-client.toml: seed
+  config/distraction_free_recipes.json: seed
   config/dndecor-server.toml: managed
   config/dynamic_fps.json: seed
   config/dynamicwaters-common.toml: managed

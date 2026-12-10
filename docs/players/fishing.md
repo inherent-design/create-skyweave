@@ -1,6 +1,6 @@
 # Fishing
 
-Hands-On Fishing supplies the rod interaction. Assemble its rod and tackle through the native held interface, then cast with Use. After a bite, strike and reel with Use; let the reel rest when the drag slips. A larger fish can require better tackle and more angling progress. The native hints and Hands-On journal explain those mechanics.
+Hands-On Fishing supplies the rod interaction. Assemble its rod and tackle through the native held interface, then cast with Use. After a bite, strike and reel with Use; let the reel rest when the drag slips. A larger fish can require better tackle and more angling progress. The native hints and Hands-On journal explain those mechanics. A rod can also be upgraded with three iron ingots, gold ingots, or diamonds through its native crafting recipes; its parts and enchantments are retained.
 
 Starcatcher's guide is the main collection view. Craft a book with a cod or salmon to make it. Its guide binding is unassigned by default; assign it in Minecraft's Controls if you prefer opening the guide without the item. The pack does not automatically add duplicate guides or rods to your inventory. Tide's fish and collection data remain available, including supported void fishing; its separate minigame is disabled.
 

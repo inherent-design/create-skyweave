@@ -26,7 +26,8 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Better Climbing | 4-neoforge | [Exact version](https://modrinth.com/mod/better-climbing/version/RJgDIKSn) |
 | Better Combat | 2.4.0+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/better-combat/version/VhIOvcXP) |
 | Fancy Tab Sections | 6.2.1-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/version/Nfh3zmbE) |
-| Hands-On Fishing | 1.1.1 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/hands-on-fishing/files/10068461) |
+| Hands-On Fishing | 1.1.3 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/hands-on-fishing/files/10181763) |
+| Hands-On Furniture | 1.3.1 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/hands-on-furniture/files/10180160) |
 | Isometric Renders | 0.4.7+1.21 | [Publisher download](https://cdn.modrinth.com/data/M0aimenU/versions/KimpqFwb/isometric-renders-0.4.7%2B1.21.jar) |
 | Motschen’s Better Leaves (client only) | 9.6 | [Exact version](https://modrinth.com/resourcepack/better-leaves/version/w4ReEpuG) |
 | Better Third Person | 1.9.0 | [Exact version](https://modrinth.com/mod/better-third-person/version/aG5y4JUQ) |
@@ -47,7 +48,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | CreativeCore (client only) | 2.13.57 | [Exact version](https://modrinth.com/mod/creativecore/version/LjSfJJpW) |
 | Flashback (client only, through Connector) | 0.39.10 | [Exact version](https://modrinth.com/mod/flashback/version/nPzvTtsX) |
 | Flashback NeoForge Fixed (client only) | 1.0.24 | [Selected source](https://modrinth.com/mod/flashback-neoforge-fixed/version/e2zzM5fK) |
-| Collective | 1.21.1-8.65-fabric+forge+neo | [Exact version](https://modrinth.com/mod/collective/version/d78uVgbq) |
+| Collective | 1.21.1-8.92-fabric+forge+neo | [Exact version](https://modrinth.com/mod/collective/version/dJmFvXIg) |
 | Colorwheel | 1.3.2+mc1.21.1 | [Original publisher JAR](https://cdn.modrinth.com/data/BzHgFoGz/versions/lV874ox8/colorwheel-neoforge-1.3.2%2Bmc1.21.1.jar) |
 | Complementary Unbound (input) | r5.10.1 | [Exact version](https://modrinth.com/version/6R8q1g3h) |
 | Colorwheel Patcher (payload only) | 1.0.5 | [Exact version](https://modrinth.com/version/dQqV3sci) |
@@ -87,9 +88,9 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Punchy! | 3.2c | [Exact version](https://modrinth.com/mod/punchy-fpa/version/UdhuOSin) |
 | Punchy! Moves | 1.1 | [Exact version](https://modrinth.com/mod/punchymoves/version/v5lZ9SXt) |
 | re:form | 0.8.0 | [Published release](https://github.com/inherent-design/reform/releases/tag/v0.8.0) |
-| Skyweave: Compatibility Patches | 0.50.0 | [Published release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.50.0); public re:form 0.8.0 |
+| Skyweave: Compatibility Patches | 0.50.0-fishing-update-dev.1 | [Selected Main source](https://github.com/inherent-design/skyweave-compat/commit/82a18da3addc8277007e55d5c86776460c89fab0); local exact-byte build, public re:form 0.8.0 |
 | Cooking: The Book | 0.2.0 | [Published release](https://github.com/inherent-design/cooking-the-book/releases/tag/v0.2.0); requires Cookery, Diegesis, and public re:form 0.8.0 |
-| Diegesis | 1.0.0-beta.22 | Latest selected NeoForge 1.21.1 release; forward runtime attempt for Cooking |
+| Diegesis | 1.0.0-beta.23 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/diegesis/files/10180034) |
 | JamLib | 1.3.6+1.21.1 | [Exact version](https://modrinth.com/mod/jamlib/version/n6UM6TcS) |
 | RightClickHarvest | 4.7.2-1.21.1 | [Exact version](https://modrinth.com/mod/rightclickharvest/version/HyE2GtVg) |
 | Create Accessories Compat | 1.0 | [Exact version](https://modrinth.com/mod/create-accessories-compat/version/2r7hvkCQ) |
@@ -130,7 +131,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Curios API | 9.6.1+1.21.1 | [Selected source](https://modrinth.com/mod/curios/version/8lywiRts) |
 | Default World Type | 1.21-5.0.4 | [Exact version](https://modrinth.com/version/CCrwlupr) |
 | Distant Horizons | 3.4.0-1.21.1 | [Exact version](https://modrinth.com/mod/distanthorizons/version/NDESCE0g) |
-| Distraction Free Recipes (EMI / REI / JEI) | 1.2.1 | [Exact version](https://modrinth.com/mod/distraction-free-recipes/version/H0rFJIiC) |
+| Distraction Free Recipes (EMI / REI / JEI) | 2.0.0+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/distraction-free-recipes/version/291Nvkmw) |
 | Dynamic FPS | 3.11.4 | [Exact version](https://modrinth.com/mod/dynamic-fps/version/T238FZpQ) |
 | Dynamic Waters | 13.1.0 | [Exact version](https://modrinth.com/mod/wL4lvEci/version/At4uOo4s) |
 | Easy Anvils | v21.1.0-1.21.1-NeoForge | [Exact version](https://modrinth.com/mod/easy-anvils/version/fSQSKhdF) |
@@ -248,8 +249,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Surveyor Map Framework | 1.2.4+1.21 | [Exact version](https://modrinth.com/mod/surveyor/version/egJBsDTn) |
 | Towns and Towers | 1.13.11 | [Exact version](https://modrinth.com/mod/towns-and-towers/version/DZxwgj6V) |
 | Traveler's Backpack | 1.21.1-10.1.42 | [Exact version](https://modrinth.com/mod/travelersbackpack/version/5LyI0fiz) |
-| TxniLib | neoforge-1.21.1-1.0.24 | [Exact version](https://modrinth.com/mod/txnilib/version/M1CyD3Uu) |
-| wd’s Selling Bin | 1.6-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/version/e5VBKVsh) |
+| wd’s Selling Bin | 2.0-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/mod/wds-selling-bin/version/lJNLVw8K) |
 | wd’s Tooltips Library | 3.0-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/version/iWg5mSSM) |
 | YetAnotherConfigLib (YACL) | 3.8.2+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/yacl/version/7TVdVtxF) |
 | You're in Grave Danger | 2.0.13 | [Exact version](https://modrinth.com/mod/yigd/version/Axk4bfXT) |

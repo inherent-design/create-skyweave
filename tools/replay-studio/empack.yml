@@ -374,7 +374,7 @@ dependencies:
     source: curseforge:1790227
     type: mod
     side: both
-    pin: '10047866'
+    pin: '10180034'
   distanthorizons:
     source: modrinth:uCdwusMi
     pin: NDESCE0g
@@ -383,7 +383,7 @@ dependencies:
     environment:
       client: required
       server: unsupported
-    pin: H0rFJIiC
+    pin: 291Nvkmw
   dynamic-waters:
     source: modrinth:wL4lvEci
     pin: At4uOo4s
@@ -562,14 +562,14 @@ dependencies:
     pin: zRqiO7Nj
   hands-on-fishing:
     source: curseforge:hands-on-fishing
-    pin: '10068461'
+    pin: '10181763'
   hands-on-furniture:
     source:
       identity:
         project: '1809763'
         provider: curseforge
       kind: provider
-    pin: '10047997'
+    pin: '10180160'
   hoofprint:
     side: client
     source:
@@ -1062,10 +1062,10 @@ dependencies:
   skyweave-compat:
     source:
       kind: local
-      path: .local-artifacts/skyweave-compat-0.50.0-construction-dev.15-d0b15150053db8272fc3fa3c14ef1971b9c51cd561b0a3ab8ad72ce3f6cd4890.jar
+      path: .local-artifacts/skyweave-compat-0.50.0-fishing-update-dev.1-93ee76fb88818e1fcfaf1a082e9f92fa6d2e067077134fb01f8afa3eb319d2db.jar
     digests:
-      sha256: d0b15150053db8272fc3fa3c14ef1971b9c51cd561b0a3ab8ad72ce3f6cd4890
-      sha512: 1e990b79f7b66dbfaff81079a78ef0b9949abb6c41e811f1ffb997902a3c30b3ab295149a6bc7fdae495fd9104f77b1b7b7dedafe53de37f95169b94c6a5093e
+      sha256: 93ee76fb88818e1fcfaf1a082e9f92fa6d2e067077134fb01f8afa3eb319d2db
+      sha512: 9a88d69c32de1bf1f837138c9acbcd941daf5b916ba565c15037bf7609595a721e0b84f3ebb2a7ab9a4b96faefa8c41deb355f355e95257364cdb0e1dd96c15b
     type: mod
     side: both
   snow-real-magic:
@@ -1152,12 +1152,6 @@ dependencies:
   treechop:
     source: modrinth:gHoB7SHO
     pin: iLXWmfax
-  txnilib:
-    source: modrinth:vBbPDuOs
-    environment:
-      client: required
-      server: required
-    pin: M1CyD3Uu
   ultramarine:
     source: modrinth:ultramarine
     pin: Us19e7Vp
@@ -1173,7 +1167,7 @@ dependencies:
     pin: 3646RfLS
   wds-selling-bin:
     source: modrinth:wds-selling-bin
-    pin: e5VBKVsh
+    pin: lJNLVw8K
   yacl:
     source: modrinth:1eAoo2KR
     pin: 7TVdVtxF

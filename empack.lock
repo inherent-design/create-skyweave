@@ -242,7 +242,6 @@ coverage:
   towns-and-towers: complete
   travelersbackpack: complete
   treechop: complete
-  txnilib: complete
   ultramarine: complete
   variants-and-ventures: complete
   veil: complete
@@ -2020,23 +2019,23 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/e0M1UDsY/versions/d78uVgbq/collective-1.21.1-8.65.jar
+          https://cdn.modrinth.com/data/e0M1UDsY/versions/dJmFvXIg/collective-1.21.1-8.92.jar
         kind: provider
         pin:
           project:
             project: e0M1UDsY
             provider: modrinth
           selection:
-            id: d78uVgbq
+            id: dJmFvXIg
             provider: modrinth
-        slot: collective-1.21.1-8.65.jar
+        slot: collective-1.21.1-8.92.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: 1dae6347808f50485e281624260dbd9c8ee146eb
+          sha1: 8090b525607fe31cbb5b8f850f0025f7223c0691
           sha512: >-
-            30308b0db57475caaa5d60ac2d5e7b4438238a334e5ced81385587080e9626fb5d7b080f4c7fc9f40de9b5069a60ceed078c6289664ce09903123fe523ea6397
-        size: 1309960
+            afd3efc9de1287858ef64ec74496e129852ae774070817143572d29198e8de61def96eec75f4b7724b75491b12b7004263b65081e120adf85c30711f0a964665
+        size: 1704972
       placements:
       - destination: mods/collective-1.21.1-8.65.jar
         environment:
@@ -2046,9 +2045,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 1dae6347808f50485e281624260dbd9c8ee146eb
+          sha1: 8090b525607fe31cbb5b8f850f0025f7223c0691
           sha512: >-
-            30308b0db57475caaa5d60ac2d5e7b4438238a334e5ced81385587080e9626fb5d7b080f4c7fc9f40de9b5069a60ceed078c6289664ce09903123fe523ea6397
+            afd3efc9de1287858ef64ec74496e129852ae774070817143572d29198e8de61def96eec75f4b7724b75491b12b7004263b65081e120adf85c30711f0a964665
         location: e0M1UDsY
         source: provider-catalog
       slot: primary
@@ -2063,11 +2062,9 @@ dependencies:
         project: e0M1UDsY
         provider: modrinth
       selection:
-        id: d78uVgbq
+        id: dJmFvXIg
         provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: e0M1UDsY
+    source-selector: null
     title: Collective
   colorwheel:
     content: mod
@@ -4290,24 +4287,24 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://edge.forgecdn.net/files/10047/866/diegesis-neoforge-1.21.1-1.0.0-beta.22.jar
+          https://edge.forgecdn.net/files/10180/34/diegesis-neoforge-1.21.1-1.0.0-beta.23.jar
         kind: provider
         pin:
           project:
             project: "1790227"
             provider: curseforge
           selection:
-            id: "10047866"
+            id: "10180034"
             provider: curseforge
-        slot: diegesis-neoforge-1.21.1-1.0.0-beta.22.jar
+        slot: diegesis-neoforge-1.21.1-1.0.0-beta.23.jar
       expected:
         accepted-observation: null
         digests:
-          md5: 1143ed20bfcc804ae98e1571ae497870
-          sha1: 8a200afdbbe2415c93ab0424e7f8c46d2ae8738c
-        size: 1433711
+          md5: 3177fd2a403f3b8998c06b9074ba28f4
+          sha1: a4b56a68c3d342bbf35e3d5fe1ea1dad9c04d634
+        size: 1742696
       placements:
-      - destination: mods/diegesis-neoforge-1.21.1-1.0.0-beta.22.jar
+      - destination: mods/diegesis-neoforge-1.21.1-1.0.0-beta.23.jar
         environment:
           client: required
           server: required
@@ -4315,8 +4312,8 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          md5: 1143ed20bfcc804ae98e1571ae497870
-          sha1: 8a200afdbbe2415c93ab0424e7f8c46d2ae8738c
+          md5: 3177fd2a403f3b8998c06b9074ba28f4
+          sha1: a4b56a68c3d342bbf35e3d5fe1ea1dad9c04d634
         location: "1790227"
         source: provider-catalog
       slot: primary
@@ -4331,7 +4328,7 @@ dependencies:
         project: "1790227"
         provider: curseforge
       selection:
-        id: "10047866"
+        id: "10180034"
         provider: curseforge
     source-selector:
       provider: curseforge
@@ -4398,23 +4395,23 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/gbJLUhZP/versions/H0rFJIiC/distraction_free_recipes-neoforge-1.2.1-1.21.1.jar
+          https://cdn.modrinth.com/data/gbJLUhZP/versions/291Nvkmw/distraction_free_recipes-2.0.0%2B1.21.1-neoforge.jar
         kind: provider
         pin:
           project:
             project: gbJLUhZP
             provider: modrinth
           selection:
-            id: H0rFJIiC
+            id: 291Nvkmw
             provider: modrinth
-        slot: distraction_free_recipes-neoforge-1.2.1-1.21.1.jar
+        slot: distraction_free_recipes-2.0.0+1.21.1-neoforge.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: ece9588b8c0f1825bac33c915378af761b6101ae
+          sha1: cac9e37cbc625de9e622618c9e637aa9acd8c7b2
           sha512: >-
-            e32874486193ae21abe4b0afc03b8864a1e01173192bd26a1df258823ac27867101dcffa526e69a4370d008fe13755234ec18725a87bbe3c338173100f58d7ce
-        size: 58044
+            0931645670f914b93256cf61c39941fb3096e5a6e9cd03c3192bbccf11d045f092603a3e592b50f1aa14d413a40268fb535ad1470e0c65fa70fd22354b449f29
+        size: 53238
       placements:
       - destination: mods/distraction-free-recipes.jar
         environment:
@@ -4424,9 +4421,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: ece9588b8c0f1825bac33c915378af761b6101ae
+          sha1: cac9e37cbc625de9e622618c9e637aa9acd8c7b2
           sha512: >-
-            e32874486193ae21abe4b0afc03b8864a1e01173192bd26a1df258823ac27867101dcffa526e69a4370d008fe13755234ec18725a87bbe3c338173100f58d7ce
+            0931645670f914b93256cf61c39941fb3096e5a6e9cd03c3192bbccf11d045f092603a3e592b50f1aa14d413a40268fb535ad1470e0c65fa70fd22354b449f29
         location: gbJLUhZP
         source: provider-catalog
       slot: primary
@@ -4441,7 +4438,7 @@ dependencies:
         project: gbJLUhZP
         provider: modrinth
       selection:
-        id: H0rFJIiC
+        id: 291Nvkmw
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -6439,24 +6436,24 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://edge.forgecdn.net/files/10068/461/handson_fishing-neoforge-1.21.1-1.1.1.jar
+          https://edge.forgecdn.net/files/10181/763/handson_fishing-neoforge-1.21.1-1.1.3.jar
         kind: provider
         pin:
           project:
             project: "1845118"
             provider: curseforge
           selection:
-            id: "10068461"
+            id: "10181763"
             provider: curseforge
-        slot: handson_fishing-neoforge-1.21.1-1.1.1.jar
+        slot: handson_fishing-neoforge-1.21.1-1.1.3.jar
       expected:
         accepted-observation: null
         digests:
-          md5: d80147898f8e4c9155457cb2228848de
-          sha1: bb659cf3d1266db93d434895130d73de9ccbf44e
-        size: 1278988
+          md5: e10d3da1e8f76d00c8c7d7e709e56728
+          sha1: a94898425d010f7745fb2391c6710a7d621a0f10
+        size: 1322683
       placements:
-      - destination: mods/handson_fishing-neoforge-1.21.1-1.1.1.jar
+      - destination: mods/handson_fishing-neoforge-1.21.1-1.1.3.jar
         environment:
           client: required
           server: required
@@ -6464,8 +6461,8 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          md5: d80147898f8e4c9155457cb2228848de
-          sha1: bb659cf3d1266db93d434895130d73de9ccbf44e
+          md5: e10d3da1e8f76d00c8c7d7e709e56728
+          sha1: a94898425d010f7745fb2391c6710a7d621a0f10
         location: "1845118"
         source: provider-catalog
       slot: primary
@@ -6480,7 +6477,7 @@ dependencies:
         project: "1845118"
         provider: curseforge
       selection:
-        id: "10068461"
+        id: "10181763"
         provider: curseforge
     source-selector:
       provider: curseforge
@@ -6492,24 +6489,24 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://edge.forgecdn.net/files/10047/997/handson_furniture-neoforge-1.21.1-1.3.0.jar
+          https://edge.forgecdn.net/files/10180/160/handson_furniture-neoforge-1.21.1-1.3.1.jar
         kind: provider
         pin:
           project:
             project: "1809763"
             provider: curseforge
           selection:
-            id: "10047997"
+            id: "10180160"
             provider: curseforge
-        slot: handson_furniture-neoforge-1.21.1-1.3.0.jar
+        slot: handson_furniture-neoforge-1.21.1-1.3.1.jar
       expected:
         accepted-observation: null
         digests:
-          md5: 4834f46fe5d9425b87c2a58a083a8e51
-          sha1: fd3acf7543392431fa771b8d9091edee24f4d2be
-        size: 440830
+          md5: 888ffed7d61c872f3d450a1cab53adcc
+          sha1: 5588b418279fabdd9da1eb0c4bf2a4f183f0a6c4
+        size: 446210
       placements:
-      - destination: mods/handson_furniture-neoforge-1.21.1-1.3.0.jar
+      - destination: mods/handson_furniture-neoforge-1.21.1-1.3.1.jar
         environment:
           client: required
           server: required
@@ -6517,8 +6514,8 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          md5: 4834f46fe5d9425b87c2a58a083a8e51
-          sha1: fd3acf7543392431fa771b8d9091edee24f4d2be
+          md5: 888ffed7d61c872f3d450a1cab53adcc
+          sha1: 5588b418279fabdd9da1eb0c4bf2a4f183f0a6c4
         location: "1809763"
         source: provider-catalog
       slot: primary
@@ -6533,7 +6530,7 @@ dependencies:
         project: "1809763"
         provider: curseforge
       selection:
-        id: "10047997"
+        id: "10180160"
         provider: curseforge
     source-selector: null
     title: Hands-On Furniture
@@ -11824,13 +11821,13 @@ dependencies:
     - acquisition:
         kind: local
         path: >-
-          .local-artifacts/skyweave-compat-0.50.0-construction-dev.15-d0b15150053db8272fc3fa3c14ef1971b9c51cd561b0a3ab8ad72ce3f6cd4890.jar
+          .local-artifacts/skyweave-compat-0.50.0-fishing-update-dev.1-93ee76fb88818e1fcfaf1a082e9f92fa6d2e067077134fb01f8afa3eb319d2db.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: d0b15150053db8272fc3fa3c14ef1971b9c51cd561b0a3ab8ad72ce3f6cd4890
+          sha256: 93ee76fb88818e1fcfaf1a082e9f92fa6d2e067077134fb01f8afa3eb319d2db
           sha512: >-
-            1e990b79f7b66dbfaff81079a78ef0b9949abb6c41e811f1ffb997902a3c30b3ab295149a6bc7fdae495fd9104f77b1b7b7dedafe53de37f95169b94c6a5093e
+            9a88d69c32de1bf1f837138c9acbcd941daf5b916ba565c15037bf7609595a721e0b84f3ebb2a7ab9a4b96faefa8c41deb355f355e95257364cdb0e1dd96c15b
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11841,10 +11838,11 @@ dependencies:
       provenance:
         conversions:
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: d0b15150053db8272fc3fa3c14ef1971b9c51cd561b0a3ab8ad72ce3f6cd4890
+          sha256: 93ee76fb88818e1fcfaf1a082e9f92fa6d2e067077134fb01f8afa3eb319d2db
           sha512: >-
-            1e990b79f7b66dbfaff81079a78ef0b9949abb6c41e811f1ffb997902a3c30b3ab295149a6bc7fdae495fd9104f77b1b7b7dedafe53de37f95169b94c6a5093e
+            9a88d69c32de1bf1f837138c9acbcd941daf5b916ba565c15037bf7609595a721e0b84f3ebb2a7ab9a4b96faefa8c41deb355f355e95257364cdb0e1dd96c15b
         location: null
         source: local-file
       slot: primary
@@ -12900,61 +12898,6 @@ dependencies:
       provider: modrinth
       selector: gHoB7SHO
     title: HT's TreeChop
-  txnilib:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/vBbPDuOs/versions/M1CyD3Uu/txnilib-neoforge-1.0.24-1.21.1.jar
-        kind: provider
-        pin:
-          project:
-            project: vBbPDuOs
-            provider: modrinth
-          selection:
-            id: M1CyD3Uu
-            provider: modrinth
-        slot: txnilib-neoforge-1.0.24-1.21.1.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 17b1bbb96e922e683a1807a2e7bece603fdc491d
-          sha512: >-
-            656cd5746fe1b3a2cc7c516619d9f88556f37387e672bb0f362c8aecefc6f1d06705d3a84564c8779856fbbf69fee67b6038a24ffcf46f36f2c478a1aff43a57
-        size: 6276522
-      placements:
-      - destination: mods/txnilib.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 17b1bbb96e922e683a1807a2e7bece603fdc491d
-          sha512: >-
-            656cd5746fe1b3a2cc7c516619d9f88556f37387e672bb0f362c8aecefc6f1d06705d3a84564c8779856fbbf69fee67b6038a24ffcf46f36f2c478a1aff43a57
-        location: vBbPDuOs
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: vBbPDuOs
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: vBbPDuOs
-        provider: modrinth
-      selection:
-        id: M1CyD3Uu
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: vBbPDuOs
-    title: TxniLib
   ultramarine:
     content: mod
     files:
@@ -13189,23 +13132,23 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/niDbB1Li/versions/e5VBKVsh/selling_bin-1.6-NEOFORGE-1.21.1.jar
+          https://cdn.modrinth.com/data/niDbB1Li/versions/lJNLVw8K/selling_bin-2.0-NEOFORGE-1.21.1.jar
         kind: provider
         pin:
           project:
             project: niDbB1Li
             provider: modrinth
           selection:
-            id: e5VBKVsh
+            id: lJNLVw8K
             provider: modrinth
-        slot: selling_bin-1.6-NEOFORGE-1.21.1.jar
+        slot: selling_bin-2.0-NEOFORGE-1.21.1.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: 6c67b55385cb029e77b96144a0ed530896450c79
+          sha1: a704479c4cf8eed112bb8f6967da284300ef54f7
           sha512: >-
-            a53b3c6db647b1c9555b515df06b44ca1c5ae3a5182076ca5245bd52a4eb61173312412896fa5a3e17068cd9c6ea895ecd5bbaf294ee29c4932684a5bacfb040
-        size: 595102
+            01c77922d1da33620771586a56996f5e762698276c1cc1dacdd40422c7e2916272d162a1f148129ce7bd148b6c41a32ef5ef2c2398423b72ca5cb01a8cc93a34
+        size: 1101262
       placements:
       - destination: mods/selling-bin.jar
         environment:
@@ -13213,11 +13156,12 @@ dependencies:
           server: required
         layer: common
       provenance:
-        conversions: []
+        conversions:
+        - "Explicit placement and participation for provider file role: unknown"
         declared-digests:
-          sha1: 6c67b55385cb029e77b96144a0ed530896450c79
+          sha1: a704479c4cf8eed112bb8f6967da284300ef54f7
           sha512: >-
-            a53b3c6db647b1c9555b515df06b44ca1c5ae3a5182076ca5245bd52a4eb61173312412896fa5a3e17068cd9c6ea895ecd5bbaf294ee29c4932684a5bacfb040
+            01c77922d1da33620771586a56996f5e762698276c1cc1dacdd40422c7e2916272d162a1f148129ce7bd148b6c41a32ef5ef2c2398423b72ca5cb01a8cc93a34
         location: niDbB1Li
         source: provider-catalog
       slot: primary
@@ -13232,7 +13176,7 @@ dependencies:
         project: niDbB1Li
         provider: modrinth
       selection:
-        id: e5VBKVsh
+        id: lJNLVw8K
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -13678,7 +13622,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 2d5cfc964ec45678a966c76782eb36ce0d00dec15404e4122f55d6fabbb6f359
+intent-revision: e3c3309a2568ea8fa711895db6083f44a820350ba4b4c32b2d58fc8c37b2505e
 java-policy:
   historical-minimum: 21
   id: empack-java-1
@@ -13766,8 +13710,6 @@ required-edges:
   - cloth-config
   ct-overhaul-village:
   - lithostitched
-  distraction-free-recipes:
-  - txnilib
   easy-anvils:
   - puzzles-lib
   easy-magic:
