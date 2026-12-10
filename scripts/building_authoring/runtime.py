@@ -42,7 +42,7 @@ def prepare_runtime(pack, project, prepared_probe, output, *, full_pack=False, i
             if not file.is_file() or file.name.startswith('.'):
                 continue
             relative = file.relative_to(parent)
-            if relative.parts[0] not in ('mods', 'resourcepacks', 'shaderpacks', 'config', 'defaultconfigs'):
+            if relative.parts[0] not in ('mods', 'resourcepacks', 'shaderpacks', 'shader-inputs', 'config', 'defaultconfigs'):
                 continue
             # The derived project owns Mighty for editing, not for baked-template consumption.
             if fixture.get('placement') and relative.parts[0] == 'mods' and digest(file) == fixture['mightySha256']:
@@ -65,7 +65,7 @@ def prepare_runtime(pack, project, prepared_probe, output, *, full_pack=False, i
                 source = locked_path(pack, item)
                 for placement in choices:
                     relative = Path(placement['destination'])
-                    if relative.parts[0] not in ('mods', 'resourcepacks', 'shaderpacks'):
+                    if relative.parts[0] not in ('mods', 'resourcepacks', 'shaderpacks', 'shader-inputs'):
                         continue
                     destination = output / relative
                     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -146,7 +146,7 @@ def prepare_runtime(pack, project, prepared_probe, output, *, full_pack=False, i
               'resourceOrder': choices, 'shadersEnabled': False,
               'command': json.loads((output / 'launch.json').read_text()),
               'stagedFiles': {file.relative_to(output).as_posix(): digest(file)
-                              for folder in ('mods', 'resourcepacks', 'shaderpacks')
+                              for folder in ('mods', 'resourcepacks', 'shaderpacks', 'shader-inputs')
                               for file in sorted((output / folder).glob('*')) if file.is_file()}}
     (output / 'building-authoring-fixture.json').write_text(json.dumps(report, indent=2) + '\n')
     return {'root': str(output), 'mods': len(list((output / 'mods').glob('*.jar'))), 'resourcepacks': len(list((output / 'resourcepacks').glob('*.zip'))),

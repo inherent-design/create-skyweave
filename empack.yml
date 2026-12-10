@@ -715,12 +715,11 @@ dependencies:
       server: unsupported
   skyweave-compat:
     source:
-      kind: url
-      downloads:
-      - https://github.com/inherent-design/skyweave-compat/releases/download/v0.50.0/skyweave-compat-0.50.0-mc1.21.1-neoforge.jar
+      kind: local
+      path: .local-artifacts/skyweave-compat-0.50.0-construction-dev.15-d0b15150053db8272fc3fa3c14ef1971b9c51cd561b0a3ab8ad72ce3f6cd4890.jar
     digests:
-      sha256: c4f28c3ec29831b4884efa01865e978e0fe082904ba0aa6f4ef0ab53f36973f0
-      sha512: 70c83deea4dd055a928912a32ba9631c18cc3ecf4f4eeb2b831c80c0194b57a77c2120c0f9528cd72818473b245aa04b4a15563548aabb2b657c021fc74033aa
+      sha256: d0b15150053db8272fc3fa3c14ef1971b9c51cd561b0a3ab8ad72ce3f6cd4890
+      sha512: 1e990b79f7b66dbfaff81079a78ef0b9949abb6c41e811f1ffb997902a3c30b3ab295149a6bc7fdae495fd9104f77b1b7b7dedafe53de37f95169b94c6a5093e
     type: mod
     side: both
   reform:
@@ -1018,6 +1017,20 @@ dependencies:
   starcatcher: modrinth:starcatcher
   tide: modrinth:tide
   hands-on-fishing: curseforge:hands-on-fishing
+  clutternomore: modrinth:clutternomore
+  ultramarine: modrinth:ultramarine
+  hands-on-furniture:
+    source:
+      identity:
+        project: "1809763"
+        provider: curseforge
+      kind: provider
+  refurbished-furniture:
+    source:
+      identity:
+        project: "897116"
+        provider: curseforge
+      kind: provider
 
 build:
   default:

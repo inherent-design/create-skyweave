@@ -1,9 +1,9 @@
 #.
 #Migrate copycats to Create: Copycats+ when they receive a block update
-migrateCopycatsOnBlockUpdate = true
+migrateCopycatsOnBlockUpdate = false
 #.
 #Migrate copycats to Create: Copycats+ when their block entities are initialized
-migrateCopycatsOnInitialize = true
+migrateCopycatsOnInitialize = false
 
 #.
 #Enable/disable features. Values on server override clients

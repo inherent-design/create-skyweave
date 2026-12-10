@@ -129,7 +129,7 @@
     {
       "paths": ["overrides/common/config/create_connected-common.toml"],
       "review": "reviewed",
-      "reason": "Hide duplicate Connected Copycats through its native category switch. Preserve registry IDs, native saved-block migration and one-to-one conversion recipes; prefer Copycats+ for ordinary shapes.",
+      "reason": "Hide duplicate Connected Copycats through its native category switch while preserving registry IDs and one-to-one item recipes. Disable automatic initialization/update migration: the inspected native slab conversion replaced its material-bearing block entity with an empty Copycats+ block entity. Keep existing blocks and paid material data until lossless conversion is qualified; fresh native placement and ordinary Copycats+ shapes retain their owners.",
       "reference": "docs/development/weights.md#copycat-selection",
       "family": "pack-rules"
     },
@@ -453,6 +453,17 @@
       "review": "reviewed",
       "reason": "Declare initial physical-only fish estimates with editable body types and native item-ID overrides. Retain native Tide size starting points, authored non-Tide paired profiles, the Cloudfin massless exception, and individual Bedrock Bug/Bluegill/Manta estimates. Values are first-playtest calibration, not empirical biology or accepted balance. Preserve HOF handling weight, native grades/rewards/fillets, and saved catches; no replacement fish storage schema.",
       "reference": "docs/development/culinary.md#fishing",
+      "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "resource-patches/data/clutternomore/tags/item/shape_map_blacklist.json",
+        "resource-patches/data/offgrid/tags/block/blockloggable.json",
+        "resource-patches/data/skyweave_resource_patches/shape_map/rechiseled.json"
+      ],
+      "review": "reviewed",
+      "reason": "Keep Rechiseled regular and connecting families distinct in CNM material/shape selection. Admit reviewed ordinary slab/stair shapes through native Offgrid data; refuse special Copycat transformations that cannot preserve native part materials, consumed items, or physics identity. Optional Compat owns native conversion worth and runtime custody guards.",
+      "reference": "docs/development/construction.md#construction-candidate-contracts",
       "family": "pack-rules"
     }
   ]

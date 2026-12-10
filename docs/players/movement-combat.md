@@ -2,7 +2,7 @@
 
 Better Combat supplies melee combat. Omnidirectional Movement lets you sprint and sprint-jump sideways or backward. Use the ordinary attack, use, sprint, and movement controls.
 
-Open **Options → Controls → Key Binds** to change controls. Iris keeps K for shader toggling and F8 for reload. G opens Ping; operators use F12 for Wayfinder. Effortless Building keeps Left Alt for its radial and uses F4 for modifier settings; Right Alt groups Create tool menus and Copycat fill. CBC cannon pitch uses Comma, Power Grid editor rotation and the held Simulated tool use Period in their separate contexts. Backpack tool cycling uses = and the spyglass shortcut uses −. Existing installations retain seeded preferences.
+Open **Options → Controls → Key Binds** to change controls. Iris keeps K for shader toggling and F8 for reload. G opens Ping; operators use F12 for Wayfinder. Clutter No More uses Left Alt to choose block shapes. Effortless Building uses Mod+Left Alt for its radial (Command on macOS, Control on Windows/Linux) and F4 for modifier settings; Right Alt groups Create tool menus and Copycat fill. CBC cannon pitch uses Comma, Power Grid editor rotation and the held Simulated tool use Period in their separate contexts. Backpack tool cycling uses = and the spyglass shortcut uses −. Existing installations retain seeded preferences.
 
 ## Creative flight speed
 

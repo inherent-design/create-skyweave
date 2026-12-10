@@ -374,16 +374,15 @@ dependencies:
     content: other-file
     files:
     - acquisition:
-        downloads:
-        - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.50.0/skyweave-compat-0.50.0-mc1.21.1-neoforge.jar
-        kind: url
+        kind: local
+        path: >-
+          .local-artifacts/skyweave-compat-0.50.0-construction-dev.15-d0b15150053db8272fc3fa3c14ef1971b9c51cd561b0a3ab8ad72ce3f6cd4890.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: c4f28c3ec29831b4884efa01865e978e0fe082904ba0aa6f4ef0ab53f36973f0
+          sha256: d0b15150053db8272fc3fa3c14ef1971b9c51cd561b0a3ab8ad72ce3f6cd4890
           sha512: >-
-            70c83deea4dd055a928912a32ba9631c18cc3ecf4f4eeb2b831c80c0194b57a77c2120c0f9528cd72818473b245aa04b4a15563548aabb2b657c021fc74033aa
+            1e990b79f7b66dbfaff81079a78ef0b9949abb6c41e811f1ffb997902a3c30b3ab295149a6bc7fdae495fd9104f77b1b7b7dedafe53de37f95169b94c6a5093e
         size: null
       placements:
       - destination: shader-tools/runner.jar
@@ -392,22 +391,23 @@ dependencies:
           server: unsupported
         layer: common
       provenance:
-        conversions: []
+        conversions:
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: c4f28c3ec29831b4884efa01865e978e0fe082904ba0aa6f4ef0ab53f36973f0
+          sha256: d0b15150053db8272fc3fa3c14ef1971b9c51cd561b0a3ab8ad72ce3f6cd4890
           sha512: >-
-            70c83deea4dd055a928912a32ba9631c18cc3ecf4f4eeb2b831c80c0194b57a77c2120c0f9528cd72818473b245aa04b4a15563548aabb2b657c021fc74033aa
+            1e990b79f7b66dbfaff81079a78ef0b9949abb6c41e811f1ffb997902a3c30b3ab295149a6bc7fdae495fd9104f77b1b7b7dedafe53de37f95169b94c6a5093e
         location: null
-        source: url-file
+        source: local-file
       slot: content
     identity:
       key: shader-runner
-      kind: url
+      kind: local
     incompatibilities: []
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: d9b0f755ed5993ea21f1cde5c26c8e5397df9f768363e7ce6580167883ec7d8b
+intent-revision: 9562ff9b855542bf19d54cea52ebb98a5d051ab1d845d7f8e380db54f809257e
 java-policy:
   historical-minimum: 21
   id: empack-java-1

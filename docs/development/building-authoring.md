@@ -2,6 +2,8 @@
 
 The building workshop derives a Creative editing environment from Create: Skyweave's locked content. It keeps useful construction and decorative providers, their required dependencies, matching configurations, and visual resources. Mighty is an authoring tool; a baked village template must not require it at runtime.
 
+For an already prepared automated bench, [native review packets](native-review-packets.md) defines reusable numbered sessions, exact input admission, measured per-case cleanup, and bounded retained evidence. The ordinary interactive workshop and its exit status do not establish that qualification.
+
 The White Terrace freight kit has two appearance-approved variants: an 11×22 depot and a 17×27 hall. The smaller depot is selected for the first proposed entry. Both remain outside active village pools; the selected revision still needs current natural-island support, approach, and saved-reopen qualification. Candidate approval, placement qualification, and pool activation are separate decisions.
 
 ## Inputs and tools

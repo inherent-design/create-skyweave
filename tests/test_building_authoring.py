@@ -119,6 +119,37 @@ class BuildingAuthoringTest(unittest.TestCase):
                 arguments = (root / 'production-vm.args').read_text()
                 self.assertEqual('-Dskyweave.authoring.preview=true' in arguments, enabled)
 
+    def test_full_pack_keeps_shader_inputs_out_of_mods_and_binds_their_bytes(self):
+        from hashlib import sha256
+        import yaml
+        with tempfile.TemporaryDirectory() as folder:
+            base = Path(folder); pack, project, probe = [base / name for name in ('pack', 'project', 'probe')]
+            for path in (pack / 'scripts', pack / 'resource-patches', pack / 'overrides/client',
+                         pack / 'pack/shader-inputs', project, probe / 'resourcepacks'):
+                path.mkdir(parents=True, exist_ok=True)
+            (pack / 'scripts/build-resource-patches.py').write_bytes((ROOT / 'scripts/build-resource-patches.py').read_bytes())
+            for name in ('LICENSE', 'NOTICE'): (pack / name).write_text('fixture')
+            for root in (pack / 'overrides/client', probe):
+                (root / 'options.txt').write_text('resourcePacks:["vanilla","mod_resources"]\n')
+            (project / 'authoring-environment.json').write_text('{"source":{}}')
+            (project / 'empack.lock').write_text('{}')
+            dependencies = {}
+            for name, client in [('base.zip', 'required'), ('patcher.jar', 'required'), ('server.zip', 'unsupported')]:
+                data = jar({'input.txt': name}); (pack / 'pack/shader-inputs' / name).write_bytes(data)
+                dependencies[name] = {'files': [{'placements': [{'destination': 'shader-inputs/' + name,
+                    'environment': {'client': client}, 'layer': 'common'}], 'expected': {'digests': {'sha256': sha256(data).hexdigest()}}}]}
+            (pack / 'empack.lock').write_text(yaml.safe_dump({'dependencies': dependencies}))
+            (probe / 'building-authoring-fixture.json').write_text('{}')
+            (probe / 'launch.json').write_text('[]')
+            for name in ('classpath.args', 'vm.args', 'program.args', 'legacy-classpath.txt'): (probe / name).write_text(str(probe))
+            output = base / 'runtime'; prepare_runtime(pack, project, probe, output, full_pack=True)
+            self.assertEqual((output / 'shader-inputs/base.zip').read_bytes(), (pack / 'pack/shader-inputs/base.zip').read_bytes())
+            self.assertTrue((output / 'shader-inputs/patcher.jar').is_file())
+            self.assertFalse((output / 'mods/patcher.jar').exists())
+            self.assertFalse((output / 'shader-inputs/server.zip').exists())
+            marker = json.loads((output / 'building-authoring-fixture.json').read_text())
+            self.assertEqual(marker['stagedFiles']['shader-inputs/base.zip'], sha256((output / 'shader-inputs/base.zip').read_bytes()).hexdigest())
+
     def test_interactive_workshop_refuses_another_live_launcher(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

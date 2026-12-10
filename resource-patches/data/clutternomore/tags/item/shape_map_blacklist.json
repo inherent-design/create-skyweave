@@ -1,0 +1,197 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "clutternomore:sim_copycats/absurdly_heavy_copycat_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:sim_copycats/bouncy_copycat_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:sim_copycats/fragile_copycat_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:sim_copycats/heavy_copycat_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:sim_copycats/levitite_copycat_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:sim_copycats/light_copycat_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:sim_copycats/normal_copycat_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:sim_copycats/slippery_copycat_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:sim_copycats/sticky_copycat_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:sim_copycats/super_heavy_copycat_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:sim_copycats/super_light_copycat_step",
+      "required": false
+    },
+    {
+      "id": "clutternomore:sim_copycats/weightless_copycat_step",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:absurdly_heavy_copycat",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:absurdly_heavy_copycat_slab",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:absurdly_heavy_copycat_stairs",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:bouncy_copycat",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:bouncy_copycat_slab",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:bouncy_copycat_stairs",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:fragile_copycat",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:fragile_copycat_slab",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:fragile_copycat_stairs",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:heavy_copycat",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:heavy_copycat_slab",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:heavy_copycat_stairs",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:levitite_copycat",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:levitite_copycat_slab",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:levitite_copycat_stairs",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:light_copycat",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:light_copycat_slab",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:light_copycat_stairs",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:normal_copycat",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:normal_copycat_slab",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:normal_copycat_stairs",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:slippery_copycat",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:slippery_copycat_slab",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:slippery_copycat_stairs",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:sticky_copycat",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:sticky_copycat_slab",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:sticky_copycat_stairs",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:super_heavy_copycat",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:super_heavy_copycat_slab",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:super_heavy_copycat_stairs",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:super_light_copycat",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:super_light_copycat_slab",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:super_light_copycat_stairs",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:weightless_copycat",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:weightless_copycat_slab",
+      "required": false
+    },
+    {
+      "id": "sim_copycats:weightless_copycat_stairs",
+      "required": false
+    }
+  ]
+}

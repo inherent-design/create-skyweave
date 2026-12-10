@@ -17,11 +17,12 @@ from held_item_resources import buckets as build_buckets, flint_and_steel as bui
 from visual_variants import build as build_variants
 from visual_options import configure as configure_visuals
 from foliage_shader import build as build_foliage_shader
+from emi_groups import generate as build_emi_groups
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = ROOT / 'overrides/client/resourcepacks/skyweave-visual-patches-0.1.0.zip'
 PLANTS = {'brown_mushroom': 2, 'red_mushroom': 3, 'crimson_fungus': 3, 'warped_fungus': 2}
-INPUT_FILES = ('authoring/visual-patches.json', 'authoring/model-recipes.json',
+INPUT_FILES = ('authoring/visual-patches.json', 'authoring/model-recipes.json', 'authoring/emi-groups.json', 'scripts/emi_groups.py',
                'empack.yml', 'empack.lock', 'empack.bindings.yml', 'authoring/resource-selections.json',
                'LICENSE', 'NOTICE', 'authoring/resource-licenses/nautilus3d-AGPL-3.0.txt', 'authoring/texture-resources.json',
                'authoring/held-items.json',
@@ -106,7 +107,7 @@ def compose_azalea(fresh, plants, plant):
 
 
 def build(archives, recipes, config, selections=None, nautilus_license=None, textures=None, *, metadata, icon,
-          licenses=None, held_items=None, notices=None):
+          licenses=None, held_items=None, notices=None, emi_groups=None):
     require(metadata['pack']['pack_format'] == 34, 'Unsupported visual pack format')
     filters = model_part_filters(config.get('compatibility', {}).get('flint_and_steel_backport', False))
     if filters:
@@ -190,6 +191,10 @@ def build(archives, recipes, config, selections=None, nautilus_license=None, tex
         require(isinstance((licenses or {}).get('foliage'), bytes), 'Missing foliage shader license')
         entries.update(shader)
         entries['LICENSES/mc2-interactive-foliage.txt'] = licenses['foliage']
+    if emi_groups is not None:
+        groups = build_emi_groups(emi_groups)
+        require(not entries.keys() & groups.keys(), 'EMI group resources collide with an existing visual resource')
+        entries.update(groups)
     encoded = {path: value if isinstance(value, bytes) else json.dumps(value, ensure_ascii=False, sort_keys=True,
                                 separators=(',', ':')).encode() + b'\n'
                for path, value in entries.items()}
@@ -244,7 +249,8 @@ def generate_pack(root=ROOT, output=OUTPUT, check=False):
                                '3d-cave-vines': before['authoring/resource-licenses/3d-cave-vines-MIT.txt'],
                                'foliage': before['authoring/resource-licenses/mc2-interactive-foliage-CC-BY-NC-SA-4.0.txt']},
                      held_items=json.loads(before['authoring/held-items.json']),
-                     notices={name: before[name] for name in ('LICENSE', 'NOTICE')})
+                     notices={name: before[name] for name in ('LICENSE', 'NOTICE')},
+                     emi_groups=json.loads(before['authoring/emi-groups.json']))
     finally:
         for archive in archives.values():
             archive.close()

@@ -1,0 +1,357 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#rechiseled:acacia_planks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:acacia_planks_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:amethyst_block_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:amethyst_block_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:andesite_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:andesite_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:bamboo_planks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:bamboo_planks_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:basalt_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:basalt_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:birch_planks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:birch_planks_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:blackstone_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:blackstone_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:blue_ice_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:blue_ice_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:bone_block_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:bone_block_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:cherry_planks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:cherry_planks_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:coal_block_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:coal_block_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:cobbled_deepslate_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:cobbled_deepslate_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:cobblestone_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:cobblestone_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:copper_block_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:copper_block_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:crimson_planks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:crimson_planks_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:dark_oak_planks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:dark_oak_planks_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:dark_prismarine_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:dark_prismarine_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:diamond_block_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:diamond_block_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:diorite_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:diorite_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:dirt_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:dirt_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:emerald_block_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:emerald_block_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:end_stone_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:end_stone_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:glowstone_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:glowstone_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:gold_block_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:gold_block_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:granite_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:granite_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:iron_block_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:iron_block_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:jungle_planks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:jungle_planks_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:lapis_block_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:lapis_block_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:mangrove_planks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:mangrove_planks_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:nether_bricks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:nether_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:netherite_block_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:netherite_block_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:netherrack_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:netherrack_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:oak_planks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:oak_planks_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:obsidian_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:obsidian_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:prismarine_bricks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:prismarine_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:purpur_block_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:purpur_block_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:quartz_block_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:quartz_block_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:red_nether_bricks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:red_nether_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:red_sandstone_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:red_sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:redstone_block_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:redstone_block_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:sandstone_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:sandstone_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:spruce_planks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:spruce_planks_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:stone_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:stone_stairs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:warped_planks_slabs",
+      "required": false
+    },
+    {
+      "id": "#rechiseled:warped_planks_stairs",
+      "required": false
+    }
+  ]
+}

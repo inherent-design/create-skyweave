@@ -29,6 +29,7 @@ coverage:
   chat-heads: complete
   clean-tooltips: complete
   cloth-config: complete
+  clutternomore: complete
   cmdcam: complete
   collective: complete
   colorwheel: unknown
@@ -96,6 +97,7 @@ coverage:
   flightspeed: unknown
   fluid-foolish: complete
   forgified-fabric-api: complete
+  framework: complete
   fresh-animations: complete
   fresh-animations-details: complete
   fresh-animations-objects: complete
@@ -112,6 +114,7 @@ coverage:
   grassrise-mod: complete
   guard-villagers: complete
   hands-on-fishing: complete
+  hands-on-furniture: complete
   hoofprint: unknown
   illager-invasion: complete
   imguimc: complete
@@ -192,6 +195,7 @@ coverage:
   refined-tools: complete
   refined-torches: complete
   reform: unknown
+  refurbished-furniture: complete
   reliable-emi: complete
   resourceful-lib: complete
   respackopts: complete
@@ -229,6 +233,7 @@ coverage:
   travelersbackpack: complete
   treechop: complete
   txnilib: complete
+  ultramarine: complete
   variants-and-ventures: complete
   veil: complete
   visual-workbench: complete
@@ -1779,6 +1784,61 @@ dependencies:
       provider: modrinth
       selector: 9s6osm5g
     title: Cloth Config API
+  clutternomore:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/ewyjbmG4/versions/NJqJV2Jb/clutternomore-neoforge-3.1.5%2B1.21.1.jar
+        kind: provider
+        pin:
+          project:
+            project: ewyjbmG4
+            provider: modrinth
+          selection:
+            id: NJqJV2Jb
+            provider: modrinth
+        slot: clutternomore-neoforge-3.1.5+1.21.1.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: adcf7f9a411c5e170ba513f5e967013b387f17a9
+          sha512: >-
+            d80db775d0f7f6eb632e39ce85ac5b9b179dedf13be4b53bf759f171c939ba1a1d65665e8ef34173dda82b2a0d3594b4406adb942f436d3e70d7c8abd22f783f
+        size: 850415
+      placements:
+      - destination: mods/clutternomore-neoforge-3.1.5+1.21.1.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: adcf7f9a411c5e170ba513f5e967013b387f17a9
+          sha512: >-
+            d80db775d0f7f6eb632e39ce85ac5b9b179dedf13be4b53bf759f171c939ba1a1d65665e8ef34173dda82b2a0d3594b4406adb942f436d3e70d7c8abd22f783f
+        location: ewyjbmG4
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: ewyjbmG4
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: ewyjbmG4
+        provider: modrinth
+      selection:
+        id: NJqJV2Jb
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: clutternomore
+    title: Clutter No More
   cmdcam:
     content: mod
     files:
@@ -5274,6 +5334,56 @@ dependencies:
       provider: modrinth
       selector: Aqlf1Shp
     title: Forgified Fabric API
+  framework:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - https://edge.forgecdn.net/files/7530/361/framework-neoforge-1.21.1-0.13.11.jar
+        kind: provider
+        pin:
+          project:
+            project: "549225"
+            provider: curseforge
+          selection:
+            id: "7530361"
+            provider: curseforge
+        slot: framework-neoforge-1.21.1-0.13.11.jar
+      expected:
+        accepted-observation: null
+        digests:
+          md5: 06f94f31d9e0b59c8b42a5b0df7013d6
+          sha1: e46eb138fbb13a12f37154fb4ec407d64b326475
+        size: 387334
+      placements:
+      - destination: mods/framework-neoforge-1.21.1-0.13.11.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          md5: 06f94f31d9e0b59c8b42a5b0df7013d6
+          sha1: e46eb138fbb13a12f37154fb4ec407d64b326475
+        location: "549225"
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: "549225"
+        provider: curseforge
+    incompatibilities: []
+    selection:
+      project:
+        project: "549225"
+        provider: curseforge
+      selection:
+        id: "7530361"
+        provider: curseforge
+    source-selector: null
+    title: Framework
   fresh-animations:
     content: resource-pack
     files:
@@ -6091,6 +6201,57 @@ dependencies:
       provider: curseforge
       selector: hands-on-fishing
     title: Hands-On Fishing
+  hands-on-furniture:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://edge.forgecdn.net/files/10180/160/handson_furniture-neoforge-1.21.1-1.3.1.jar
+        kind: provider
+        pin:
+          project:
+            project: "1809763"
+            provider: curseforge
+          selection:
+            id: "10180160"
+            provider: curseforge
+        slot: handson_furniture-neoforge-1.21.1-1.3.1.jar
+      expected:
+        accepted-observation: null
+        digests:
+          md5: 888ffed7d61c872f3d450a1cab53adcc
+          sha1: 5588b418279fabdd9da1eb0c4bf2a4f183f0a6c4
+        size: 446210
+      placements:
+      - destination: mods/handson_furniture-neoforge-1.21.1-1.3.1.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          md5: 888ffed7d61c872f3d450a1cab53adcc
+          sha1: 5588b418279fabdd9da1eb0c4bf2a4f183f0a6c4
+        location: "1809763"
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: "1809763"
+        provider: curseforge
+    incompatibilities: []
+    selection:
+      project:
+        project: "1809763"
+        provider: curseforge
+      selection:
+        id: "10180160"
+        provider: curseforge
+    source-selector: null
+    title: Hands-On Furniture
   hoofprint:
     content: mod
     files:
@@ -10226,6 +10387,57 @@ dependencies:
     selection: null
     source-selector: null
     title: reform
+  refurbished-furniture:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://edge.forgecdn.net/files/7473/565/refurbished_furniture-neoforge-1.21.1-1.0.22.jar
+        kind: provider
+        pin:
+          project:
+            project: "897116"
+            provider: curseforge
+          selection:
+            id: "7473565"
+            provider: curseforge
+        slot: refurbished_furniture-neoforge-1.21.1-1.0.22.jar
+      expected:
+        accepted-observation: null
+        digests:
+          md5: 7379bc72b92f838949c073961dc72351
+          sha1: 6c209e6b755ff26218efd55aedf2dea49183d29b
+        size: 7133477
+      placements:
+      - destination: mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          md5: 7379bc72b92f838949c073961dc72351
+          sha1: 6c209e6b755ff26218efd55aedf2dea49183d29b
+        location: "897116"
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: "897116"
+        provider: curseforge
+    incompatibilities: []
+    selection:
+      project:
+        project: "897116"
+        provider: curseforge
+      selection:
+        id: "7473565"
+        provider: curseforge
+    source-selector: null
+    title: "MrCrayfish's Furniture Mod: Refurbished"
   reliable-emi:
     content: mod
     files:
@@ -11105,16 +11317,15 @@ dependencies:
     content: mod
     files:
     - acquisition:
-        downloads:
-        - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.50.0/skyweave-compat-0.50.0-mc1.21.1-neoforge.jar
-        kind: url
+        kind: local
+        path: >-
+          .local-artifacts/skyweave-compat-0.50.0-construction-dev.15-d0b15150053db8272fc3fa3c14ef1971b9c51cd561b0a3ab8ad72ce3f6cd4890.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: c4f28c3ec29831b4884efa01865e978e0fe082904ba0aa6f4ef0ab53f36973f0
+          sha256: d0b15150053db8272fc3fa3c14ef1971b9c51cd561b0a3ab8ad72ce3f6cd4890
           sha512: >-
-            70c83deea4dd055a928912a32ba9631c18cc3ecf4f4eeb2b831c80c0194b57a77c2120c0f9528cd72818473b245aa04b4a15563548aabb2b657c021fc74033aa
+            1e990b79f7b66dbfaff81079a78ef0b9949abb6c41e811f1ffb997902a3c30b3ab295149a6bc7fdae495fd9104f77b1b7b7dedafe53de37f95169b94c6a5093e
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11123,17 +11334,18 @@ dependencies:
           server: required
         layer: common
       provenance:
-        conversions: []
+        conversions:
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: c4f28c3ec29831b4884efa01865e978e0fe082904ba0aa6f4ef0ab53f36973f0
+          sha256: d0b15150053db8272fc3fa3c14ef1971b9c51cd561b0a3ab8ad72ce3f6cd4890
           sha512: >-
-            70c83deea4dd055a928912a32ba9631c18cc3ecf4f4eeb2b831c80c0194b57a77c2120c0f9528cd72818473b245aa04b4a15563548aabb2b657c021fc74033aa
+            1e990b79f7b66dbfaff81079a78ef0b9949abb6c41e811f1ffb997902a3c30b3ab295149a6bc7fdae495fd9104f77b1b7b7dedafe53de37f95169b94c6a5093e
         location: null
-        source: url-file
+        source: local-file
       slot: primary
     identity:
       key: skyweave-compat
-      kind: url
+      kind: local
     incompatibilities: []
     selection: null
     source-selector: null
@@ -12183,6 +12395,61 @@ dependencies:
       provider: modrinth
       selector: vBbPDuOs
     title: TxniLib
+  ultramarine:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/mlaQPFEe/versions/Us19e7Vp/ultramarine-1.21.1-0.7.jar
+        kind: provider
+        pin:
+          project:
+            project: mlaQPFEe
+            provider: modrinth
+          selection:
+            id: Us19e7Vp
+            provider: modrinth
+        slot: ultramarine-1.21.1-0.7.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: dc134240c56a9fa6a0ab8db9c0e92d859d03b876
+          sha512: >-
+            144f4bb33d1f679eeabe8c1bccbaa8f1dc094a42658da6e23730db1b7b481dd3d45a5debb004ef845e9fb38ad13b6f0c4c68ed68bab25aef9752c5ad65c7eee6
+        size: 4931591
+      placements:
+      - destination: mods/ultramarine-1.21.1-0.7.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: dc134240c56a9fa6a0ab8db9c0e92d859d03b876
+          sha512: >-
+            144f4bb33d1f679eeabe8c1bccbaa8f1dc094a42658da6e23730db1b7b481dd3d45a5debb004ef845e9fb38ad13b6f0c4c68ed68bab25aef9752c5ad65c7eee6
+        location: mlaQPFEe
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: mlaQPFEe
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: mlaQPFEe
+        provider: modrinth
+      selection:
+        id: Us19e7Vp
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: ultramarine
+    title: Ultramarine
   variants-and-ventures:
     content: mod
     files:
@@ -12851,7 +13118,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 9adc85d959b7e4b8ffa8d53481a12d88e5cde81606461999b3ed96522740cda1
+intent-revision: 45dc4910fb2351a07e806b74e80462da282828fa1dbb2acb495bd913fba5babe
 java-policy:
   historical-minimum: 21
   id: empack-java-1
@@ -12960,6 +13227,9 @@ required-edges:
   - kotlin-for-forge
   hands-on-fishing:
   - diegesis-api
+  hands-on-furniture:
+  - diegesis-api
+  - refurbished-furniture
   illager-invasion:
   - puzzles-lib
   inventory-profiles-next:
@@ -13004,6 +13274,8 @@ required-edges:
   - fluid-foolish
   questlog:
   - cloth-config
+  refurbished-furniture:
+  - framework
   reliable-emi:
   - emi
   - yacl

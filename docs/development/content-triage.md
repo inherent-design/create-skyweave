@@ -77,3 +77,7 @@ Choose checks from the boundaries the change actually touches. Start with the un
 Record exact artifact/resource/configuration identities, commands, results, and the supported combinations in the existing authoring record or owning development guide. Distinguish a native-qualified selection, a source-reviewed candidate, and a held change with a specific unresolved boundary. Do not create another manifest or duplicate the configuration, input, equipment, or resource indexes. Keep transient diagnostic history and large captures with their private evidence owner.
 
 Use the [dependency update sequence](patches.md#update-sequence), [authoring ownership](authoring.md), and [build/verification](build.md) for delivery. Rebuild through owning generators, inspect selected client/server exports, preserve explicit opt-outs and edited-file conflicts, and verify fresh defaults separately from retained seed preferences. Record coupled dependencies, target/resource preconditions, and the upstream behavior that would allow a repair to be retired. Confirm that behavior in the released artifact before removing a patch. Publication, personal sync, and world changes retain their separate authorization.
+
+## Recipe viewer grouping
+
+For new construction or furniture variants, follow [EMI catalog families](emi-catalog.md). Inspect effective native groups and visible/hidden/component entries, preserve native recipe/functional distinctions, and extend a reviewed family through client resource data when useful. Grouping and CNM conversion are separate decisions.

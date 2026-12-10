@@ -10,6 +10,9 @@ from .environment import digest
 def run(root):
     root = Path(root).resolve(strict=True)
     marker = json.loads((root / 'building-authoring-fixture.json').read_text())
+    if marker.get('packet'):
+        from .packet import run_packet
+        return run_packet(root, marker)
     if not marker.get('interactive'):
         return _execute(root, marker)
     # A reusable editing session keeps its worlds and history; only one launcher may own it.

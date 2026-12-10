@@ -1,0 +1,31 @@
+{
+  "priority": 1100,
+  "add": {
+    "/rechiseled:(?<stem>.+?)(?<connected>_connecting|)/": {
+      "shapes": [
+        "rechiseled:${stem}_slab${connected}",
+        "rechiseled:${stem}_stairs${connected}"
+      ],
+      "conditions": {
+        "is_blockitem": true,
+        "exists": [
+          "rechiseled:${stem}_slab${connected}",
+          "rechiseled:${stem}_stairs${connected}"
+        ]
+      }
+    },
+    "/rechiseledcreate:(?<stem>.+?)(?<connected>_connecting|)/": {
+      "shapes": [
+        "rechiseledcreate:${stem}_slab${connected}",
+        "rechiseledcreate:${stem}_stairs${connected}"
+      ],
+      "conditions": {
+        "is_blockitem": true,
+        "exists": [
+          "rechiseledcreate:${stem}_slab${connected}",
+          "rechiseledcreate:${stem}_stairs${connected}"
+        ]
+      }
+    }
+  }
+}
