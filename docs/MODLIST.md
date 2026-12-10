@@ -89,7 +89,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Punchy! Moves | 1.1 | [Exact version](https://modrinth.com/mod/punchymoves/version/v5lZ9SXt) |
 | re:form | 0.8.0 | [Published release](https://github.com/inherent-design/reform/releases/tag/v0.8.0) |
 | Skyweave: Compatibility Patches | 0.50.0-fishing-update-dev.1 | [Selected Main source](https://github.com/inherent-design/skyweave-compat/commit/82a18da3addc8277007e55d5c86776460c89fab0); local exact-byte build, public re:form 0.8.0 |
-| Cooking: The Book | 0.2.0 | [Published release](https://github.com/inherent-design/cooking-the-book/releases/tag/v0.2.0); requires Cookery, Diegesis, and public re:form 0.8.0 |
+| Cooking: The Book | 0.2.1 | [Published release](https://github.com/inherent-design/cooking-the-book/releases/tag/v0.2.1); requires Cookery, Diegesis beta.23+, and public re:form 0.8.0 |
 | Diegesis | 1.0.0-beta.23 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/diegesis/files/10180034) |
 | JamLib | 1.3.6+1.21.1 | [Exact version](https://modrinth.com/mod/jamlib/version/n6UM6TcS) |
 | RightClickHarvest | 4.7.2-1.21.1 | [Exact version](https://modrinth.com/mod/rightclickharvest/version/HyE2GtVg) |

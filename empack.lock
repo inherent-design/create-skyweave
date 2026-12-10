@@ -2329,17 +2329,17 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/cooking-the-book/releases/download/v0.2.0/cooking-the-book-0.2.0-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/cooking-the-book/releases/download/v0.2.1/cooking-the-book-0.2.1-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 98a867baa90a98e6684ee7cca2927142ca02a318d3bf46d8c3a59dfdfff7bbfe
+          sha256: 1aa2f92759fdab75a3e0d182e4c8e9621cdd67a33cd22da04cb3229738146dbd
           sha512: >-
-            07c86d0bdf3c5fd777a65d080dc7c133ef3b0fe00eacecd224c32c8fa0361ac11953b302c1cd81ef806c52b558389af745f5fb44f172895d04da0a4b08abcb89
+            806a888f1978c7bf39458d87f0cf34334e1c10d6665c3e7b04601f03a02ac42be38f23e6dec721a73c2894c2107bdc27090fdc9db5d50484c963b79bcfcd2076
         size: null
       placements:
-      - destination: mods/cooking-the-book-0.2.0-mc1.21.1-neoforge.jar
+      - destination: mods/cooking-the-book-0.2.1-mc1.21.1-neoforge.jar
         environment:
           client: required
           server: required
@@ -2347,9 +2347,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 98a867baa90a98e6684ee7cca2927142ca02a318d3bf46d8c3a59dfdfff7bbfe
+          sha256: 1aa2f92759fdab75a3e0d182e4c8e9621cdd67a33cd22da04cb3229738146dbd
           sha512: >-
-            07c86d0bdf3c5fd777a65d080dc7c133ef3b0fe00eacecd224c32c8fa0361ac11953b302c1cd81ef806c52b558389af745f5fb44f172895d04da0a4b08abcb89
+            806a888f1978c7bf39458d87f0cf34334e1c10d6665c3e7b04601f03a02ac42be38f23e6dec721a73c2894c2107bdc27090fdc9db5d50484c963b79bcfcd2076
         location: null
         source: url-file
       slot: primary
@@ -13622,7 +13622,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: e3c3309a2568ea8fa711895db6083f44a820350ba4b4c32b2d58fc8c37b2505e
+intent-revision: 42f8462063ad2597bf380188b8f3ec52593d4bb2b55fd455e6800b1b9bfa7741
 java-policy:
   historical-minimum: 21
   id: empack-java-1
