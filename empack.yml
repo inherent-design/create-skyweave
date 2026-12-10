@@ -711,10 +711,10 @@ dependencies:
   skyweave-compat:
     source:
       kind: local
-      path: .local-artifacts/skyweave-compat-0.50.0-fishing-update-dev.1-93ee76fb88818e1fcfaf1a082e9f92fa6d2e067077134fb01f8afa3eb319d2db.jar
+      path: .local-artifacts/skyweave-compat-0.50.0-dh341-questlog360-dev.1-52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc.jar
     digests:
-      sha256: 93ee76fb88818e1fcfaf1a082e9f92fa6d2e067077134fb01f8afa3eb319d2db
-      sha512: 9a88d69c32de1bf1f837138c9acbcd941daf5b916ba565c15037bf7609595a721e0b84f3ebb2a7ab9a4b96faefa8c41deb355f355e95257364cdb0e1dd96c15b
+      sha256: 52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc
+      sha512: b21cce001f54ecd63c176db5eda6e1b418bb32244b0c4c065473685955906abe953303bc095d06cc56e893fe1507cf39c4b4297fe7efbe48693163078a70f96b
     type: mod
     side: both
   reform:

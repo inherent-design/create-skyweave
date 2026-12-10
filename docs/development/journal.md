@@ -169,3 +169,7 @@ Skyweave: Compatibility Patches' Questlog adaptations own wrapped rows, reward p
 Compiler tests cover stable IDs, native types, supported properties, dependency cycles, sparse locale fallback and generated-file conflicts. Native checks must also cover decoding, save/reopen byte stability, early progress, actual triggers, manual/team claims, repeat rejection and overflow. Source tests and advancement grants do not establish a physical machine action or a complete survival route.
 
 Atlas service/browser tests cover coordinated source writes, chapter/quest moves, rollback, external edits, localized/shared text, drafts, layout editing and responsive controls. Refresh native runtime exports separately when definitions or dependencies change. Keep compact artifact/version receipts in private captures and current procedures in the owning development guides.
+
+## Native Questlog update policy
+
+Questlog remains during the FTB authoring trial. Its native completed-last and uncollected-first preferences, hidden-empty chapter option, Auto Claim editor exposure, and editor fixes stay with Questlog. The dependency update does not enable those options across existing definitions, change reward budgets or progress identities, or replace FTB Quests as the active authoring owner. Client preference files remain seeds. Compat retains its independently controlled details, notifications, and manual reward validation; native additions do not replace those repairs.

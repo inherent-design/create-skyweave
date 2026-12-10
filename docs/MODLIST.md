@@ -88,7 +88,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Punchy! | 3.2c | [Exact version](https://modrinth.com/mod/punchy-fpa/version/UdhuOSin) |
 | Punchy! Moves | 1.1 | [Exact version](https://modrinth.com/mod/punchymoves/version/v5lZ9SXt) |
 | re:form | 0.8.0 | [Published release](https://github.com/inherent-design/reform/releases/tag/v0.8.0) |
-| Skyweave: Compatibility Patches | 0.50.0-fishing-update-dev.1 | [Selected Main source](https://github.com/inherent-design/skyweave-compat/commit/82a18da3addc8277007e55d5c86776460c89fab0); local exact-byte build, public re:form 0.8.0 |
+| Skyweave: Compatibility Patches | 0.50.0-dh341-questlog360-dev.1 | [Selected Main source](https://github.com/inherent-design/skyweave-compat/commit/9b0f3c6c513cf8869bce8ceb0a31a49bb4286abe); local exact-byte build, public re:form 0.8.0 |
 | Cooking: The Book | 0.2.1 | [Published release](https://github.com/inherent-design/cooking-the-book/releases/tag/v0.2.1); requires Cookery, Diegesis beta.23+, and public re:form 0.8.0 |
 | Diegesis | 1.0.0-beta.23 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/diegesis/files/10180034) |
 | JamLib | 1.3.6+1.21.1 | [Exact version](https://modrinth.com/mod/jamlib/version/n6UM6TcS) |
@@ -130,7 +130,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Cubic Sun & Moon | 1.8.5 | [Exact version](https://modrinth.com/version/zHa4qeKn) |
 | Curios API | 9.6.1+1.21.1 | [Selected source](https://modrinth.com/mod/curios/version/8lywiRts) |
 | Default World Type | 1.21-5.0.4 | [Exact version](https://modrinth.com/version/CCrwlupr) |
-| Distant Horizons | 3.4.0-1.21.1 | [Exact version](https://modrinth.com/mod/distanthorizons/version/NDESCE0g) |
+| Distant Horizons | 3.4.1-1.21.1 | [Exact version](https://modrinth.com/mod/distanthorizons/version/BoqqUsRP) |
 | Distraction Free Recipes (EMI / REI / JEI) | 2.0.0+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/distraction-free-recipes/version/291Nvkmw) |
 | Dynamic FPS | 3.11.4 | [Exact version](https://modrinth.com/mod/dynamic-fps/version/T238FZpQ) |
 | Dynamic Waters | 13.1.0 | [Exact version](https://modrinth.com/mod/wL4lvEci/version/At4uOo4s) |
@@ -204,7 +204,7 @@ The [terrain and structure guide](development/worldgen-candidates.md) records se
 | Omnidirectional Movement | 1.2-OVERHAUL+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/omnidirectional-movement/version/BnnlX11f) |
 | Offgrid | 1.0.7+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/offgrid/version/LwHREOwC) |
 | Outline Effects | 2.2 (runtime 2.4.0) | [Exact artifact](https://modrinth.com/mod/outline-effects/version/4Scic1zd) |
-| Questlog | 3.5.5-1.21.1-neoforge | [Exact version](https://modrinth.com/mod/questlog/version/HvbaPAjq) |
+| Questlog | 3.6.0-1.21.1-neoforge | [Exact version](https://modrinth.com/mod/questlog/version/hL0zIzdh) |
 | RAY's 3D Ladders | 2.5 | [Exact version](https://modrinth.com/version/6ubKzVD3) |
 | RAY's 3D Rails | 3.8 | [Exact version](https://modrinth.com/version/1kzNAKfd) |
 | Rechiseled | 1.2.6-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/rechiseled/version/6muGRqvu) |

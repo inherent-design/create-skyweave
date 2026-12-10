@@ -4220,25 +4220,25 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar
+          https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar
         kind: provider
         pin:
           project:
             project: uCdwusMi
             provider: modrinth
           selection:
-            id: NDESCE0g
+            id: BoqqUsRP
             provider: modrinth
-        slot: DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar
+        slot: DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: 2975f421a148cc2bee70db15ca97ed2bbde07126
+          sha1: 6646ca07ee59ceb2545d3301e396a100401f4537
           sha512: >-
-            e2b075a4f5279c15bd221ec4ed146b62e1c71977af653706a6891dddd3644864779603cafda6f93be97ec9d7e274b6dcc224e5b0a9ba8774b55ad0ae58e281a6
-        size: 31246038
+            42c3f6ccb2b29f32e6c11d148dc5c2dae1e88df5571968807d089187ba765eee01b20d201bb0771054a731011c680820b29865ad38a7a57c77c0a04fcc236935
+        size: 30175105
       placements:
-      - destination: mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar
+      - destination: mods/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar
         environment:
           client: required
           server: required
@@ -4246,9 +4246,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 2975f421a148cc2bee70db15ca97ed2bbde07126
+          sha1: 6646ca07ee59ceb2545d3301e396a100401f4537
           sha512: >-
-            e2b075a4f5279c15bd221ec4ed146b62e1c71977af653706a6891dddd3644864779603cafda6f93be97ec9d7e274b6dcc224e5b0a9ba8774b55ad0ae58e281a6
+            42c3f6ccb2b29f32e6c11d148dc5c2dae1e88df5571968807d089187ba765eee01b20d201bb0771054a731011c680820b29865ad38a7a57c77c0a04fcc236935
         location: uCdwusMi
         source: provider-catalog
       slot: primary
@@ -4263,7 +4263,7 @@ dependencies:
         project: uCdwusMi
         provider: modrinth
       selection:
-        id: NDESCE0g
+        id: BoqqUsRP
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -9803,25 +9803,25 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/ufQYCY6N/versions/HvbaPAjq/questlog-neoforge-1.21.1-3.5.5.jar
+          https://cdn.modrinth.com/data/ufQYCY6N/versions/hL0zIzdh/questlog-neoforge-1.21.1-3.6.0.jar
         kind: provider
         pin:
           project:
             project: ufQYCY6N
             provider: modrinth
           selection:
-            id: HvbaPAjq
+            id: hL0zIzdh
             provider: modrinth
-        slot: questlog-neoforge-1.21.1-3.5.5.jar
+        slot: questlog-neoforge-1.21.1-3.6.0.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: 21703e7c649862df12b4f5555b6ec021e9b086c5
+          sha1: 849e6c2370d5b8bf70438b5ba93aa215df42d867
           sha512: >-
-            1c1710fe299bf6727f8b72567a1a0804435840094f8df6de0a6db696efd316ceed8f6af528770467f6b3147969b7d6cbeeed3d185bcd80dd1b70cdbf91e10a8d
-        size: 522386
+            9c2189fa8b31289c502a7ce6dbe90d1e8ab879b51cd7900db6cf148b9ffcb4ad68da883aeeba2f93661a7f087f4dc9bc28709b97529baf6734ef3d3f2ede20f9
+        size: 524510
       placements:
-      - destination: mods/questlog-neoforge-1.21.1-3.5.5.jar
+      - destination: mods/questlog-neoforge-1.21.1-3.6.0.jar
         environment:
           client: required
           server: required
@@ -9829,9 +9829,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 21703e7c649862df12b4f5555b6ec021e9b086c5
+          sha1: 849e6c2370d5b8bf70438b5ba93aa215df42d867
           sha512: >-
-            1c1710fe299bf6727f8b72567a1a0804435840094f8df6de0a6db696efd316ceed8f6af528770467f6b3147969b7d6cbeeed3d185bcd80dd1b70cdbf91e10a8d
+            9c2189fa8b31289c502a7ce6dbe90d1e8ab879b51cd7900db6cf148b9ffcb4ad68da883aeeba2f93661a7f087f4dc9bc28709b97529baf6734ef3d3f2ede20f9
         location: ufQYCY6N
         source: provider-catalog
       slot: primary
@@ -9846,7 +9846,7 @@ dependencies:
         project: ufQYCY6N
         provider: modrinth
       selection:
-        id: HvbaPAjq
+        id: hL0zIzdh
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -11316,13 +11316,13 @@ dependencies:
     - acquisition:
         kind: local
         path: >-
-          .local-artifacts/skyweave-compat-0.50.0-fishing-update-dev.1-93ee76fb88818e1fcfaf1a082e9f92fa6d2e067077134fb01f8afa3eb319d2db.jar
+          .local-artifacts/skyweave-compat-0.50.0-dh341-questlog360-dev.1-52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 93ee76fb88818e1fcfaf1a082e9f92fa6d2e067077134fb01f8afa3eb319d2db
+          sha256: 52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc
           sha512: >-
-            9a88d69c32de1bf1f837138c9acbcd941daf5b916ba565c15037bf7609595a721e0b84f3ebb2a7ab9a4b96faefa8c41deb355f355e95257364cdb0e1dd96c15b
+            b21cce001f54ecd63c176db5eda6e1b418bb32244b0c4c065473685955906abe953303bc095d06cc56e893fe1507cf39c4b4297fe7efbe48693163078a70f96b
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11334,10 +11334,11 @@ dependencies:
         conversions:
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 93ee76fb88818e1fcfaf1a082e9f92fa6d2e067077134fb01f8afa3eb319d2db
+          sha256: 52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc
           sha512: >-
-            9a88d69c32de1bf1f837138c9acbcd941daf5b916ba565c15037bf7609595a721e0b84f3ebb2a7ab9a4b96faefa8c41deb355f355e95257364cdb0e1dd96c15b
+            b21cce001f54ecd63c176db5eda6e1b418bb32244b0c4c065473685955906abe953303bc095d06cc56e893fe1507cf39c4b4297fe7efbe48693163078a70f96b
         location: null
         source: local-file
       slot: primary
@@ -13062,7 +13063,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: ba199769543a83435a6e1dd95897e5b39ab7ea8487329bc2e02e7d731e5daa31
+intent-revision: fed3aba9bda68ff20c8dfcb2c99dc0f97f7f592192ad1de3a906a24253acc786
 java-policy:
   historical-minimum: 21
   id: empack-java-1

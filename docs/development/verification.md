@@ -292,3 +292,9 @@ Local file/anchor and current-main cross-repository reference checks pass. Histo
 ## Earlier artifacts
 
 The [published 0.10.0 reference](https://github.com/mannie-exe/create-skyweave/blob/v0.10.0/docs/development/compatibility.md) retains earlier release checks and native observations. Use its named sections when tracing an old result. Rerun affected checks against the candidate being reviewed; do not copy historical pass counts into a new release claim.
+
+## DH 3.4.1 and Questlog 3.6 DEV adoption
+
+The Main candidate selects DH 3.4.1 and Questlog 3.6.0 with unreleased Compat `0.50.0-dh341-questlog360-dev.1` from source `9b0f3c6c513cf8869bce8ceb0a31a49bb4286abe`, runtime SHA-256 `52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc`, and public re:form 0.8.0. Cooking: The Book 0.2.1 and all unrelated selected updates are preserved. This is a source/DEV assembly, not a release or installed-instance update.
+
+The producer checks include 811 Java tests, 43 tool tests, both probe compiles, real DH transformations on both storage layouts, controlled execution of the cropped observer, a native 3.4.0 saved-store writer and independent 3.4.1 reader, dedicated worker retirement, and actual native client uploads/reopen/reload. The minimal DH client omits the Sable/SSRD coverage feature; its new cropped observation has separate transformed-method/window evidence. Questlog native controls retain thirteen original claim violations under explicit opt-out, repaired grants/refusals/persistence/overflow, rendered component reload/synchronization, and main-list settings return with native sort preferences. Full-pack moving-frame occlusion, every editor option, authenticated TCP claims, and performance remain outside these producer checks.
