@@ -343,16 +343,6 @@
 			# Range: 0 ~ 10000
 			burnRate = 150
 
-		[fuels.fuelProperties.minecraft_lava]
-			#Fuel efficiency percentage for minecraft:lava.
-			# Default: 75
-			# Range: 0 ~ 10000
-			efficiency = 75
-			#Fuel burn rate percentage for minecraft:lava.
-			# Default: 100
-			# Range: 0 ~ 10000
-			burnRate = 100
-
 		[fuels.fuelProperties.ad_astra_cryo_fuel]
 			#Fuel efficiency percentage for ad_astra:cryo_fuel.
 			# Default: 230
@@ -1716,3 +1706,16 @@
 	#Coral generator fuels. Each key is a fluid id and each value is the FE produced per millibucket.
 	[fuels.coralFuelConversionRates]
 		createpropulsion_coral = "500"
+
+	#Lava as a fluid fuel for thrusters and liquid burners.
+	[fuels.lava]
+		#If false, lava cannot be used as fuel, even if a datapack, script or additionalThrusterFuelLines defines it.
+		enabled = true
+		#Fuel efficiency percentage for lava.
+		# Default: 75
+		# Range: 0 ~ 10000
+		efficiency = 75
+		#Fuel burn rate percentage for lava.
+		# Default: 100
+		# Range: 0 ~ 10000
+		burnRate = 100

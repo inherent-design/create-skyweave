@@ -7,7 +7,7 @@ Use this procedure to turn reviewed source into a verified distribution. Prepari
 1. Review changes since the latest published tag, the [dependency exceptions](patches.md#dependency-selection), and affected runtime evidence. Source/API inspection does not replace a changed integration's behavior checks.
 2. Set the intended `pack.version` in `empack.yml`. Reconcile through empack and inspect the selected files, digests, placement, and installation policies. Keep the manifest, lock, and Shader Lab/Studio inputs coherent.
 3. Archive the previous published summary under `docs/releases/`. Write `docs/RELEASE_NOTES.md` for the proposed version with concrete changes, defaults, removals, migrations, and user actions. Design notes and local operations are not shipped gameplay.
-4. Run the affected tests and generators. Record exact subjects, commands, outcomes, and limitations with the [verification owner](verification.md). Update decisions only when policy changes.
+4. Run the affected tests and generators. For changed dependencies, complete the [native configuration round trip](authoring.md#installation-file-policies) before release: first load, no-value-change save, and repeated launcher preparation after native writes. Record exact subjects, commands, outcomes, and limitations with the [verification owner](verification.md). Update decisions only when policy changes.
 
 Prefer provider selection; retain an exact author override only for a documented compatibility, metadata, resolution, or acquisition problem. Publishing an adapter precedes promoting its public URL/digests into the pack. Do not release local candidate sources or silently broaden a runtime range.
 
