@@ -18,17 +18,13 @@ dependency-policy:
 dependencies:
   amendments:
     source: modrinth:amendments
-    pin: DrinyXMY
   fwa:
     side: client
     source: modrinth:fwa
-    pin: hLXAMrG5
   swinging-lanterns:
     source: modrinth:swinging-lanterns
-    pin: WtcN35WK
   moonlight:
     source: modrinth:moonlight
-    pin: 8J2Epu7B
   # Fabric-only upstream is intentionally loaded through the existing Connector/FFAPI stack.
   flightspeed:
     side: client
@@ -718,10 +714,10 @@ dependencies:
   skyweave-compat:
     source:
       kind: local
-      path: .local-artifacts/skyweave-compat-0.50.0-animation-dev.59-7f5c5135f874c052415e38b213209186be27422db15b8a6e176ab39ef50ba129.jar
+      path: .local-artifacts/skyweave-compat-0.50.0-animation-dev.60-a6890425bee842be1f39abae823a60cc2d132d88dc257fe322e85980fd9806f0.jar
     digests:
-      sha256: 7f5c5135f874c052415e38b213209186be27422db15b8a6e176ab39ef50ba129
-      sha512: 6111ad7000c8f31d706d960786a3c1f3e70c747262e502d0c46b95e02b9633de140667e4a1192700c711ba5a8005508da39443cfb0373aad463dec32be576ce4
+      sha256: a6890425bee842be1f39abae823a60cc2d132d88dc257fe322e85980fd9806f0
+      sha512: 085b06d2c05cc74879f7259c3f6f20a1e98e438a089f6546ee7cccf0af97378526eae8945d4f20e3655bf009a971552647ef7fb8996f9bd9bb970b6787a5ef53
     type: mod
     side: both
   reform:
