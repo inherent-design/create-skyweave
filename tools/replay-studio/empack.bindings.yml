@@ -84,8 +84,8 @@ bindings:
   create-aeronautics-throwable-rope-connector:
     placement:
       files:
-        content:
-        - destination: mods/create_aeronautics_throwable_rope_connector-0.4.3.jar
+        primary:
+        - destination: mods/create_aeronautics_throwable_rope_connector.jar
           environment:
             client: required
             server: required
@@ -373,8 +373,8 @@ bindings:
   irissearch:
     placement:
       files:
-        IrisSearch-1.8.4-neoforge.jar:
-        - destination: mods/IrisSearch-1.8.4-neoforge.jar
+        primary:
+        - destination: mods/IrisSearch.jar
           environment:
             client: required
             server: unsupported
@@ -418,8 +418,8 @@ bindings:
   fwa:
     placement:
       files:
-        fwa+1.21.1-neoforge-1.3.10.jar:
-        - destination: mods/fwa+1.21.1-neoforge-1.3.10.jar
+        primary:
+        - destination: mods/fwa.jar
           environment:
             client: required
             server: unsupported
@@ -737,7 +737,7 @@ policies:
   icon.png: seed
   options.txt: seed
   shaderpacks/BSL_v10.1.9 + Clrwl_1.0.5 + Skyweave_0.3.2.zip.txt: seed
-  shaderpacks/Complementary Unbound r5.10.1 + Euphoria 1.11.6 + Skyweave 0.4.3.zip.txt: seed
+  shaderpacks/Complementary Unbound r5.10.1 + Euphoria 1.11.7 + Skyweave 0.4.4.zip.txt: seed
   shaderpacks/Photon v1.4 + Skyweave 0.3.1.zip.txt: seed
   config/guardvillagers-common.toml: managed
   config/guardvillagers-startup.toml: managed

@@ -34,6 +34,12 @@ Vanilla resource filters affect every matching lower-priority path, not one name
 
 The 2026-10-24 review found explicit add-on terms in Fresh Flower Pots and remix terms in [Fresh Objects](https://modrinth.com/resourcepack/fresh-animations-objects). [3D Crops](https://modrinth.com/resourcepack/3d-crops) is listed as all rights reserved; no explicit adaptation grant was found in the archive or linked project material. Publication of the full compatibility patch was authorized by the pack owner with this uncertainty acknowledged; that is not permission from the upstream authors. Retain original attribution and revisit affected outputs if terms change or an author objects. Only selected adapted resources are embedded; complete upstream packs remain external.
 
+## Fresh Flower Pots 3D fitting review
+
+[Fresh Flower Pots 3D 1.1.0](https://modrinth.com/resourcepack/fresh-flower-pots-3d/version/3SE2evLY) remains an audit-only candidate. Its 16 model resources cover brown/red mushrooms and crimson/warped fungi, with canonical and three rotated variants for each. Compared with the selected 3D Crops models, brown/red plant bounds are unchanged; the add-on substitutes Fresh's tapered pot, rim, and mycelium, while the Nether fungi gain one model unit of stem height and raised caps over native nylium. This is a specific pot/plant composition improvement, not evidence that the whole resource stack needs replacement.
+
+The add-on contains no textures. The selected Crops archive supplies its referenced `*_dfx` textures, including the crimson cap, while Fresh supplies its pot materials. Keep that closure when comparing candidates. The current generated pot compositions do not select these four mushroom/fungus roots. Check actual resource priority, rotated variants, soil/rim seams, and Complementary/Iris before selecting an override; source geometry alone does not establish the rendered result. No new source pack or generated mushroom override is selected by this review.
+
 ## Workstation models and resource options
 
 Visual Patches uses the pinned RespackOpts and LibJF client libraries for its resource-pack configuration button. `visual_options.py` generates typed choices, grouped switches, labels, reload behavior and a resource ownership manifest from the selected models. The modpack defaults remain in the generated pack; RespackOpts retains installation preferences separately. These are client visual choices. Shared gameplay data, server rules, parser repairs and required dependency bridges remain with their existing owners.

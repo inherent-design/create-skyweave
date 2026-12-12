@@ -1,7 +1,7 @@
 schema: 6
 pack:
   name: Create - Skyweave
-  version: 0.29.0
+  version: 0.30.0
   id: create_skyweave
   description: Sky islands, airships and engineering. Java 21 and at least 12 GiB of system memory. Allow additional host memory for the default 12 GiB Prism heap or a comparable server heap.
   authors:
@@ -89,10 +89,10 @@ dependencies:
     source:
       kind: url
       downloads:
-        - https://cdn.modrinth.com/data/78hqRjWm/versions/HaZ4GxKd/hostile_skies-0.2.6.jar
+      - https://cdn.modrinth.com/data/78hqRjWm/versions/4ksgKq8K/hostile_skies-0.3.0.jar
     digests:
-      sha1: 25eadcdcf4db40b5e5e33f3aa7080f71fe4033ee
-      sha512: aacb60d2392aa2cf36417d60f95afd4ee334e5c4e3d0a426dfd3db1c5ff09ee012cc942995bd9f89c67b08ed19cf946c467431386e97dc893199804a817d9343
+      sha1: f2c7af75a34a3bf6b522e684a26e109e1374ba0f
+      sha512: 5bf3b5f3e42a03f4b67dbda49394b3629029fe611bbed9277afa995f1bca5dc22cf25ee0dd82c8ee313a614eb664a371ce5a7841c7e6abc6ea0d842f5077e400
   accessories:
     source: modrinth:jtmvUHXj
     environment:
@@ -173,12 +173,12 @@ dependencies:
       sha512: 0a0cc1a51602b59a49fc5b316c8b7356bd307b4e0ed33d1485e22cae51b9bcc9ac1637067fd4c833699b7f3785d6f156723bccabc90f85c4044c37e8efe96db4
   create-aeronautics-throwable-rope-connector:
     source:
-      downloads:
-        - https://cdn.modrinth.com/data/9xiCbKmM/versions/EDzeTV17/create_aeronautics_throwable_rope_connector-0.4.3.jar
       kind: url
+      downloads:
+      - https://cdn.modrinth.com/data/9xiCbKmM/versions/appTe0Pt/create_aeronautics_throwable_rope_connector-0.5.1.jar
     digests:
-      sha1: 63fcbbc960461d42a59b417665fb938c79919514
-      sha512: 0a1fc122e4c303a0903213192c32dbc6a0a819c101e70e508e989297e5e688855730a2f9e28f7107a92524cc3ee7349fc47615fd04902fda04b797a401a40c71
+      sha1: b84718582f70486f350f74a40bf7d48918c206d5
+      sha512: 23573e4b4ffd36851d76627cf8069751c0a6ea43d34b4eaea57204731f1ce8171049baf90839995f83be25ec382f41fc5daaa66bc432ee7bf5fa083f2ed6808d
   create-aeroworks:
     source: modrinth:P26k79kP
   create-ballast:
@@ -307,10 +307,10 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/inherent-design/lootr-styled/releases/download/v0.5.0/lootr-styled-0.5.0-mc1.21.1-neoforge.jar
+      - https://github.com/inherent-design/lootr-styled/releases/download/v0.6.0/lootr-styled-0.6.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: eb50c8a42ae63878cb60e395d4c20248304452669b334a180dc60f1bb5c93bd0
-      sha512: eaa1e33be476504d6f3b342b98d212297a00cb86ec61bba89020dbe84bd014c62d0169dffa0e2178d1f3f84ebcec63fc315be35ca708680dbc95db0897010726
+      sha256: 6396464874c25ef57640740e8651866d22e7ca10e86cf50f5df8e37c400ba212
+      sha512: 29e9d02cec22b3fdcffe1681d75a8f93cb4c44dd0b5bb8ca8c316df3c6ad9bd4102dca721db1771d9e0081ec85cdc72fd1abfa71a2206ac85f7fd6d12409b5f7
     type: mod
     side: client
   macaws-doors:
@@ -438,15 +438,6 @@ dependencies:
     side: both
   aeronautics-delivery-quests:
     source: modrinth:aeronautics-delivery-quests
-  create-propulsion-simulated:
-    source:
-      kind: url
-      downloads:
-        - https://cdn.modrinth.com/data/ApkoHNO9/versions/im6InMNC/createpropulsion-2.0.jar
-    digests:
-      sha256: 881fa6d74baf6e3309eeeff911a5dac54b279462a43a793f1aebfac57ed81f1f
-      sha512: dfdd3e4a86698de0901f87dfbad9cdc4b25b5825b15d8d77b96cff387b19600d40c198c426a4e537400d380c8cf2f4cb5f40f6012ac2a198274632bbcce63dec
-    type: mod
   questlog:
     source: modrinth:questlog
   sky-villages:
@@ -713,11 +704,12 @@ dependencies:
       server: unsupported
   skyweave-compat:
     source:
-      kind: local
-      path: .local-artifacts/skyweave-compat-0.50.0-animation-dev.60-a6890425bee842be1f39abae823a60cc2d132d88dc257fe322e85980fd9806f0.jar
+      kind: url
+      downloads:
+      - https://github.com/inherent-design/skyweave-compat/releases/download/v0.51.0/skyweave-compat-0.51.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: a6890425bee842be1f39abae823a60cc2d132d88dc257fe322e85980fd9806f0
-      sha512: 085b06d2c05cc74879f7259c3f6f20a1e98e438a089f6546ee7cccf0af97378526eae8945d4f20e3655bf009a971552647ef7fb8996f9bd9bb970b6787a5ef53
+      sha256: 2a0841ba098092518f6d6fffa8186d7ae7eb37ba0125215512a54414a83b8edb
+      sha512: abf492a68756f0629288c863373d74a0e78918e63d992d794a69292e5f45c67ab506cb8b0da06e4bd74dbb1f4241380301c1bedbca6a420ad192dac58dcd9256
     type: mod
     side: both
   reform:
@@ -954,14 +946,14 @@ dependencies:
       client: required
       server: unsupported
   irissearch:
-    side: client
     source:
       kind: url
       downloads:
-      - https://cdn.modrinth.com/data/bkAgg84v/versions/CSSRafns/IrisSearch-1.8.4-neoforge.jar
+      - https://cdn.modrinth.com/data/bkAgg84v/versions/uYPbTQFS/IrisSearch-1.9.0-neoforge.jar
     digests:
-      sha1: 9db118b12f4bf1a20221d054b8ed57bd1603993b
-      sha512: 787f177ede95dfa71b88abee82f03a0181023e3fb5de1e9ed31a21197b78db0e00b902e16d58a3bcca84851c8b2e34915928860e0610f13514c7a5477c8ae977
+      sha1: 0528c6931d9c46ef1bc2f3c130f458e9f32b53f7
+      sha512: 97b33d651fe0f11154af1df1cabc88f14309a8fb15b38b3e7eaf7c397629e308c633ecf2f47c32367716868f640d9ff853c46a81246dac8c204e3e3d2116568e
+    side: client
     type: mod
   chalk-mod:
     source: modrinth:chalk-mod
@@ -1010,10 +1002,13 @@ dependencies:
     type: mod
     side: client
   fancytabsections: modrinth:fancytabsections
-  libtooltips: modrinth:libtooltips
+  libtooltips:
+    source: modrinth:libtooltips
   wds-selling-bin:
     source: modrinth:wds-selling-bin
-  starcatcher: modrinth:starcatcher
+  starcatcher:
+    pin: RUmcTvmP
+    source: modrinth:starcatcher
   tide: modrinth:tide
   hands-on-fishing:
     source: curseforge:hands-on-fishing
@@ -1031,6 +1026,7 @@ dependencies:
         project: "897116"
         provider: curseforge
       kind: provider
+  create-propulsion-simulated: modrinth:ApkoHNO9
 
 build:
   default:

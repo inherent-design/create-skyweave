@@ -1,31 +1,33 @@
-# Create: Skyweave 0.29.0
+# Create: Skyweave 0.30.0
 
-## Cooking and acquisition
+## Fishing and cooking
 
-- Update Cookery: Stock-Aid from 0.1.0 to public 0.1.2. **Cooking: The Book** is craftable from one ordinary book and one bowl. An alternative normal wok recipe cooks one book with oil and heat, 200 ticks, and three stirs; sneak-use a kitchen shovel to collect it.
-- Add compact normal/flexible wok and stockpot ingredient grids, separate Base and Vessel rows, wrapped suggestions, inline Search, and right-edge actions. Quantity variants share cards while retaining their actual recipe IDs and requirements.
-- Show hunger and saturation as two unit icons with exact numeric gains by default. The saved Nutrition numbers option can retain the proportional icon row. Missing ingredients, base/vessel requirements, and food tooltips use the revised layout.
-- Preserve existing book identities, contents, favorites, source modes, and settings. Book-acquisition recipes are excluded from meal suggestions and favorites; browsing still does not cook or consume ingredients.
+- Add Hands-On Fishing 1.1.4, Hands-On Furniture 1.3.1, Starcatcher 4.4, Tide 2.1.1, and wd’s Selling Bin 2.0. Retain native catching, challenge, processing, and reward ownership; Starcatcher 5 is not included.
+- Add coherent physical fish length and mass, specimen identity through supported release and recapture, per-species size rank, catch feedback, and a searchable collection screen. The Giant band describes relative specimen size, not a new catch chance. Existing items and unknown future specimen data retain their custody rules.
+- Replace Cookery: Stock-Aid with public Cooking: The Book 0.2.1 and select Diegesis beta.25. Existing books retain their identity, contents, and settings. The Compat update also corrects Diegesis’s initial EMF detection timer.
 
-## Repairs and equipment
+## Construction and inventory
 
-- Set Easy Anvils' matching-item durability bonus to 25% of maximum durability, added to the two inputs' remaining durability and capped at full. The donor is consumed; material repair quantities remain unchanged.
-- Set both repair level fees to zero and retain free renaming. Existing enchantment charges, including the selected book-cost policy, remain in effect.
-- Update Skyweave: Compatibility Patches from public 0.49.0 to public 0.49.1 (prerelease). Its independently optional, default-on anvil adaptation retains valid zero-cost durability repairs that the original Easy Anvils guard could clear. Invalid/no-op combinations and paid enchantment transfers retain their rules.
-- Fix the selected Accessories/Sodium preview interface mismatch through Compat's optional client adaptation. Producer controls cover both Accessories screens with backpack and lantern previews and returning to inventory. This is not a claim that every inventory or equipment issue is resolved.
+- Add Clutter No More and Ultramarine. Expand EMI’s collapsible groups across related materials, shapes, and styles, including the Macaw families, while retaining access to individual entries.
+- Integrate Offgrid, CNM, Copycats, and Effortless Building through the qualified native placement, material, history, modifier, and focus adapters. Keep CNM’s shape chooser on Left Alt and seed Effortless’s radial menu on Mod+Left Alt: Command on macOS, Control on Windows/Linux. Preserve saved bindings.
+- Update Distraction Free Recipes to 2.0 and remove its obsolete TxniLib dependency. Update Rope Connector to 0.5.1 and Propulsion to 2.1; retain the configured-range repair and selected processing overrides. Hostile Skies 0.3.0 beta remains configured with automatic raids disabled.
 
-## Dependencies and maintenance
+## Visuals and compatibility
 
-- Update re:form from 0.6.1 to public 0.6.2. The selected NeoForge 1.21.1 runtime classes are unchanged; this target receives a loader-version metadata update.
-- Align Shader Lab's public Compat runner and derived Replay Studio with the playable pack. Retain the existing renderer betas, Flashback Fixed 1.0.21, Diegesis beta.21, Lootr: Styled 0.4.0, and other dependency selections.
-- Add blank Aseprite branding sources and an export/placement guide for pack authors. Existing distributed icons are unchanged.
+- Adopt public Skyweave: Compatibility Patches 0.51.0 and re:form 0.8.0. The compatibility release includes the completed fishing work, construction adapters, selected animation integrations, and the diagnostics metadata repair.
+- Add Amendments 2.3.6, Freshly Updated Animations, and Swinging Lanterns 2.1.3, with their selected Moonlight and supporting resources. Remove Redstone Tweaks while preserving the independent lantern geometry and texture inputs.
+- Update Lootr: Styled to public 0.6.0, including wider texture coverage, relit pot/shulker trims, and independent pot-artwork Auto/Off behavior. Update the selected EMF, ETF, Skin Layers, and Luminous Lanterns resources; their exact versions remain in the inventory and lock.
+- Select Distant Horizons 3.4.1 and Questlog 3.6 with their adapted coverage, lifecycle, journal, and screen-return integration. Keep existing generation identity and the separate FTB quest/team direction.
+- Update Euphoria Patches to 1.11.7 and Skyweave’s Complementary integration to 0.4.4. Replay Studio and Shader Lab use the same public Compat runtime as the playable pack. IrisSearch 1.9.0 improves shader-screen search entry and focus behavior.
 
 ## Update instructions
 
-- Update client and server together to receive the common anvil behavior and cookbook recipes. Preserve books containing ingredients, worlds, and player settings; no world reset is required.
-- Pack-authored Easy Anvils settings remain subject to the installer's edited-file conflict checks. Preserve deliberate opt-outs from optional Compat adaptations; they take effect after restart.
-- Existing cookbook preferences are preserved. Select Auto once in an older book if its saved manual source mode should change; Save settings and reopen the book where instructed.
+- Update client and server together. Preserve worlds, seeds, player/team progress, books, settings, access lists, LOD state, and backups. This release does not require a world reset or authorize rewriting saved generation markers.
+- Managed files still use the installer’s edited-file conflict checks. Seeded preferences and deliberate optional-feature opt-outs remain local; restart to apply startup choices. A new seeded keybinding does not overwrite a saved binding.
+- Use the matching public Compat build and complete release payload. Do not substitute the earlier private candidate or mix versions between Root, Replay Studio, and Shader Lab.
 
-## Verification limits
+## Verification and deferred work
 
-The [verification guide](developers/verification.md) records release-preparation checks and the producer controls carried with these exact public artifacts. Those controls do not establish every full-pack recipe, physical input, equipment transfer, remote session, shader, or performance case. Preparing these distributions does not publish a release or update installed instances. Experimental world-runtime and Parachutist work are excluded.
+The maintained verification guides retain the exact automated checks, native fishing recapture and fresh-reader controls, dedicated startup, renderer/resource work, and their limits. Those controls do not establish every full-pack recipe, natural bite rate, sky/void reachability, balance, remote latency, animation fitting, shader/GPU path, or performance case.
+
+The separate SSRD, Parachutist, Colorwheel, LambDynamicLights, Outline Effects, Ponder, and FTB Library/Quests upgrades remain deferred. Ancient Remnants and the other pending content reviews are not additions in this release. Further fishing UI/UX and post-MVP presentation work remain separate.

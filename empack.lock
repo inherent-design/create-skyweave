@@ -64,7 +64,7 @@ coverage:
   create-factory: complete
   create-hostile-skies: unknown
   create-power-loader: complete
-  create-propulsion-simulated: unknown
+  create-propulsion-simulated: complete
   create-radars: complete
   create-redstone-additions: complete
   create-redstone-link-gui: complete
@@ -2937,17 +2937,17 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/9xiCbKmM/versions/EDzeTV17/create_aeronautics_throwable_rope_connector-0.4.3.jar
+          https://cdn.modrinth.com/data/9xiCbKmM/versions/appTe0Pt/create_aeronautics_throwable_rope_connector-0.5.1.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha1: 63fcbbc960461d42a59b417665fb938c79919514
+          sha1: b84718582f70486f350f74a40bf7d48918c206d5
           sha512: >-
-            0a1fc122e4c303a0903213192c32dbc6a0a819c101e70e508e989297e5e688855730a2f9e28f7107a92524cc3ee7349fc47615fd04902fda04b797a401a40c71
+            23573e4b4ffd36851d76627cf8069751c0a6ea43d34b4eaea57204731f1ce8171049baf90839995f83be25ec382f41fc5daaa66bc432ee7bf5fa083f2ed6808d
         size: null
       placements:
-      - destination: mods/create_aeronautics_throwable_rope_connector-0.4.3.jar
+      - destination: mods/create_aeronautics_throwable_rope_connector.jar
         environment:
           client: required
           server: required
@@ -2955,12 +2955,12 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 63fcbbc960461d42a59b417665fb938c79919514
+          sha1: b84718582f70486f350f74a40bf7d48918c206d5
           sha512: >-
-            0a1fc122e4c303a0903213192c32dbc6a0a819c101e70e508e989297e5e688855730a2f9e28f7107a92524cc3ee7349fc47615fd04902fda04b797a401a40c71
+            23573e4b4ffd36851d76627cf8069751c0a6ea43d34b4eaea57204731f1ce8171049baf90839995f83be25ec382f41fc5daaa66bc432ee7bf5fa083f2ed6808d
         location: null
         source: url-file
-      slot: content
+      slot: primary
     identity:
       key: create-aeronautics-throwable-rope-connector
       kind: url
@@ -3519,17 +3519,17 @@ dependencies:
     files:
     - acquisition:
         downloads:
-        - https://cdn.modrinth.com/data/78hqRjWm/versions/HaZ4GxKd/hostile_skies-0.2.6.jar
+        - https://cdn.modrinth.com/data/78hqRjWm/versions/4ksgKq8K/hostile_skies-0.3.0.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha1: 25eadcdcf4db40b5e5e33f3aa7080f71fe4033ee
+          sha1: f2c7af75a34a3bf6b522e684a26e109e1374ba0f
           sha512: >-
-            aacb60d2392aa2cf36417d60f95afd4ee334e5c4e3d0a426dfd3db1c5ff09ee012cc942995bd9f89c67b08ed19cf946c467431386e97dc893199804a817d9343
+            5bf3b5f3e42a03f4b67dbda49394b3629029fe611bbed9277afa995f1bca5dc22cf25ee0dd82c8ee313a614eb664a371ce5a7841c7e6abc6ea0d842f5077e400
         size: null
       placements:
-      - destination: mods/hostile_skies-0.2.6.jar
+      - destination: mods/hostile_skies-0.3.0.jar
         environment:
           client: required
           server: required
@@ -3537,9 +3537,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 25eadcdcf4db40b5e5e33f3aa7080f71fe4033ee
+          sha1: f2c7af75a34a3bf6b522e684a26e109e1374ba0f
           sha512: >-
-            aacb60d2392aa2cf36417d60f95afd4ee334e5c4e3d0a426dfd3db1c5ff09ee012cc942995bd9f89c67b08ed19cf946c467431386e97dc893199804a817d9343
+            5bf3b5f3e42a03f4b67dbda49394b3629029fe611bbed9277afa995f1bca5dc22cf25ee0dd82c8ee313a614eb664a371ce5a7841c7e6abc6ea0d842f5077e400
         location: null
         source: url-file
       slot: primary
@@ -3611,17 +3611,25 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/ApkoHNO9/versions/im6InMNC/createpropulsion-2.0.jar
-        kind: url
+          https://cdn.modrinth.com/data/ApkoHNO9/versions/wejNGLcX/createpropulsion-2.1.jar
+        kind: provider
+        pin:
+          project:
+            project: ApkoHNO9
+            provider: modrinth
+          selection:
+            id: wejNGLcX
+            provider: modrinth
+        slot: createpropulsion-2.1.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 881fa6d74baf6e3309eeeff911a5dac54b279462a43a793f1aebfac57ed81f1f
+          sha1: 102e89bb34be37f7e856d8f27903bcb67d08dc8e
           sha512: >-
-            dfdd3e4a86698de0901f87dfbad9cdc4b25b5825b15d8d77b96cff387b19600d40c198c426a4e537400d380c8cf2f4cb5f40f6012ac2a198274632bbcce63dec
-        size: null
+            a5f71c53f3e030084f9e6362ce325524bc5c78e7e8fe8a66783fb4ead9a641f7f14d5b9ef88b70e2ba12b4974e48e0f0cbcfa09df04b717d7162184531e4ed2c
+        size: 2185379
       placements:
-      - destination: mods/createpropulsion-2.0.jar
+      - destination: mods/createpropulsion-2.1.jar
         environment:
           client: required
           server: required
@@ -3629,18 +3637,28 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 881fa6d74baf6e3309eeeff911a5dac54b279462a43a793f1aebfac57ed81f1f
+          sha1: 102e89bb34be37f7e856d8f27903bcb67d08dc8e
           sha512: >-
-            dfdd3e4a86698de0901f87dfbad9cdc4b25b5825b15d8d77b96cff387b19600d40c198c426a4e537400d380c8cf2f4cb5f40f6012ac2a198274632bbcce63dec
-        location: null
-        source: url-file
+            a5f71c53f3e030084f9e6362ce325524bc5c78e7e8fe8a66783fb4ead9a641f7f14d5b9ef88b70e2ba12b4974e48e0f0cbcfa09df04b717d7162184531e4ed2c
+        location: ApkoHNO9
+        source: provider-catalog
       slot: primary
     identity:
-      key: create-propulsion-simulated
-      kind: url
+      kind: provider
+      project:
+        project: ApkoHNO9
+        provider: modrinth
     incompatibilities: []
-    selection: null
-    source-selector: null
+    selection:
+      project:
+        project: ApkoHNO9
+        provider: modrinth
+      selection:
+        id: wejNGLcX
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: ApkoHNO9
     title: "Create Propulsion: Simulated"
   create-radars:
     content: mod
@@ -4015,23 +4033,23 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/OsZiaDHq/versions/LjSfJJpW/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar
+          https://cdn.modrinth.com/data/OsZiaDHq/versions/7vkRUaIC/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar
         kind: provider
         pin:
           project:
             project: OsZiaDHq
             provider: modrinth
           selection:
-            id: LjSfJJpW
+            id: 7vkRUaIC
             provider: modrinth
-        slot: CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar
+        slot: CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: 52d236cd4c7756544578e1a1e439f088a0d3837c
+          sha1: 2ca5500e5dfb66a074dd80a7569fdfe866c18b24
           sha512: >-
-            e1c766c221132a5ccadd4a6b6edbef1d2181eed799029cd73a7bf36a42bf55d94f228008fb15d6a28c16b955627002ddf20fa08bee2354f54a0012a5c756e5f1
-        size: 1240330
+            1fe17027412d408241c834e42254077502b15aa85d48459e8193a93b79a49b8f5fb182be61b4d73a0a9c907778d0971ed483f214f37733080eebd788f3bf99a0
+        size: 1245564
       placements:
       - destination: mods/creativecore.jar
         environment:
@@ -4041,9 +4059,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 52d236cd4c7756544578e1a1e439f088a0d3837c
+          sha1: 2ca5500e5dfb66a074dd80a7569fdfe866c18b24
           sha512: >-
-            e1c766c221132a5ccadd4a6b6edbef1d2181eed799029cd73a7bf36a42bf55d94f228008fb15d6a28c16b955627002ddf20fa08bee2354f54a0012a5c756e5f1
+            1fe17027412d408241c834e42254077502b15aa85d48459e8193a93b79a49b8f5fb182be61b4d73a0a9c907778d0971ed483f214f37733080eebd788f3bf99a0
         location: OsZiaDHq
         source: provider-catalog
       slot: primary
@@ -4058,7 +4076,7 @@ dependencies:
         project: OsZiaDHq
         provider: modrinth
       selection:
-        id: LjSfJJpW
+        id: 7vkRUaIC
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -4345,24 +4363,24 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://edge.forgecdn.net/files/10180/34/diegesis-neoforge-1.21.1-1.0.0-beta.23.jar
+          https://edge.forgecdn.net/files/10237/194/diegesis-neoforge-1.21.1-1.0.0-beta.25.jar
         kind: provider
         pin:
           project:
             project: "1790227"
             provider: curseforge
           selection:
-            id: "10180034"
+            id: "10237194"
             provider: curseforge
-        slot: diegesis-neoforge-1.21.1-1.0.0-beta.23.jar
+        slot: diegesis-neoforge-1.21.1-1.0.0-beta.25.jar
       expected:
         accepted-observation: null
         digests:
-          md5: 3177fd2a403f3b8998c06b9074ba28f4
-          sha1: a4b56a68c3d342bbf35e3d5fe1ea1dad9c04d634
-        size: 1742696
+          md5: 8adb6b146cf7bd5730b2e27c0a4e0ebc
+          sha1: 352e90596857ac2ce9c8fa2a93c3eb4fa6f1086c
+        size: 1936186
       placements:
-      - destination: mods/diegesis-neoforge-1.21.1-1.0.0-beta.23.jar
+      - destination: mods/diegesis-neoforge-1.21.1-1.0.0-beta.25.jar
         environment:
           client: required
           server: required
@@ -4370,8 +4388,8 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          md5: 3177fd2a403f3b8998c06b9074ba28f4
-          sha1: a4b56a68c3d342bbf35e3d5fe1ea1dad9c04d634
+          md5: 8adb6b146cf7bd5730b2e27c0a4e0ebc
+          sha1: 352e90596857ac2ce9c8fa2a93c3eb4fa6f1086c
         location: "1790227"
         source: provider-catalog
       slot: primary
@@ -4386,7 +4404,7 @@ dependencies:
         project: "1790227"
         provider: curseforge
       selection:
-        id: "10180034"
+        id: "10237194"
         provider: curseforge
     source-selector:
       provider: curseforge
@@ -5223,25 +5241,25 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/4H6sumDB/versions/yNsQKwpY/EuphoriaPatcher-1.11.6-r5.10.1-neoforge.jar
+          https://cdn.modrinth.com/data/4H6sumDB/versions/f3XBhmT4/EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar
         kind: provider
         pin:
           project:
             project: 4H6sumDB
             provider: modrinth
           selection:
-            id: yNsQKwpY
+            id: f3XBhmT4
             provider: modrinth
-        slot: EuphoriaPatcher-1.11.6-r5.10.1-neoforge.jar
+        slot: EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: dd514c74859bb7eaddf0ccc21a5828ba758c8654
+          sha1: 3fba01a41d084248dd77c7f38a01804000b389b1
           sha512: >-
-            2681f69f7d60013ec37d316e06a8229a8257c1f16dd82684b7de774aa525df8216daf2c0fc5d58b7b740a4f8b1f7e54a4b59e4d29c98f71052244d6def1f553e
-        size: 4078564
+            1f37f9920fc76581b94a50bc810e3cf88239c865a5e38596d32c94519f4b7171354eb43d26853dce8e446d511654b280ad0dfd0c1762baf7b4be9bf2207db208
+        size: 4077885
       placements:
-      - destination: mods/EuphoriaPatcher-1.11.6-r5.10.1-neoforge.jar
+      - destination: mods/EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar
         environment:
           client: required
           server: unsupported
@@ -5249,9 +5267,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: dd514c74859bb7eaddf0ccc21a5828ba758c8654
+          sha1: 3fba01a41d084248dd77c7f38a01804000b389b1
           sha512: >-
-            2681f69f7d60013ec37d316e06a8229a8257c1f16dd82684b7de774aa525df8216daf2c0fc5d58b7b740a4f8b1f7e54a4b59e4d29c98f71052244d6def1f553e
+            1f37f9920fc76581b94a50bc810e3cf88239c865a5e38596d32c94519f4b7171354eb43d26853dce8e446d511654b280ad0dfd0c1762baf7b4be9bf2207db208
         location: 4H6sumDB
         source: provider-catalog
       slot: primary
@@ -5266,7 +5284,7 @@ dependencies:
         project: 4H6sumDB
         provider: modrinth
       selection:
-        id: yNsQKwpY
+        id: f3XBhmT4
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -6219,25 +6237,25 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/IAzUFvS6/versions/hLXAMrG5/fwa%2B1.21.1-neoforge-1.3.10.jar
+          https://cdn.modrinth.com/data/IAzUFvS6/versions/tlrGex4w/fwa%2B1.21.1-neoforge-1.3.10-patch.1.jar
         kind: provider
         pin:
           project:
             project: IAzUFvS6
             provider: modrinth
           selection:
-            id: hLXAMrG5
+            id: tlrGex4w
             provider: modrinth
-        slot: fwa+1.21.1-neoforge-1.3.10.jar
+        slot: fwa+1.21.1-neoforge-1.3.10-patch.1.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: cce4dcc01733228ca300aa0a4243caee8e1ee15a
+          sha1: afce0356abdcbd2911ff52c12e5426fa7fff2290
           sha512: >-
-            a4d4cbb6fead5586f536ab54a4ae2c8a7d8c55d9144dbf2fd19224b9abb010af1fe93e1150ceb45c8a9f34e58743a6b46650bae12d7cd917f51203c7283f3260
-        size: 410968
+            a5f7a4c5a5b7b7e2d3b1721009deff63c1b4ceafaeb4bed865d95a022946de1a7233c3679b83c149e17d855a70200caf29767ca1afe3474817b482d9d50e2d58
+        size: 412260
       placements:
-      - destination: mods/fwa+1.21.1-neoforge-1.3.10.jar
+      - destination: mods/fwa.jar
         environment:
           client: required
           server: unsupported
@@ -6245,12 +6263,12 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: cce4dcc01733228ca300aa0a4243caee8e1ee15a
+          sha1: afce0356abdcbd2911ff52c12e5426fa7fff2290
           sha512: >-
-            a4d4cbb6fead5586f536ab54a4ae2c8a7d8c55d9144dbf2fd19224b9abb010af1fe93e1150ceb45c8a9f34e58743a6b46650bae12d7cd917f51203c7283f3260
+            a5f7a4c5a5b7b7e2d3b1721009deff63c1b4ceafaeb4bed865d95a022946de1a7233c3679b83c149e17d855a70200caf29767ca1afe3474817b482d9d50e2d58
         location: IAzUFvS6
         source: provider-catalog
-      slot: fwa+1.21.1-neoforge-1.3.10.jar
+      slot: primary
     identity:
       kind: provider
       project:
@@ -6262,7 +6280,7 @@ dependencies:
         project: IAzUFvS6
         provider: modrinth
       selection:
-        id: hLXAMrG5
+        id: tlrGex4w
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -6549,24 +6567,24 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://edge.forgecdn.net/files/10181/763/handson_fishing-neoforge-1.21.1-1.1.3.jar
+          https://edge.forgecdn.net/files/10237/359/handson_fishing-neoforge-1.21.1-1.1.4.jar
         kind: provider
         pin:
           project:
             project: "1845118"
             provider: curseforge
           selection:
-            id: "10181763"
+            id: "10237359"
             provider: curseforge
-        slot: handson_fishing-neoforge-1.21.1-1.1.3.jar
+        slot: handson_fishing-neoforge-1.21.1-1.1.4.jar
       expected:
         accepted-observation: null
         digests:
-          md5: e10d3da1e8f76d00c8c7d7e709e56728
-          sha1: a94898425d010f7745fb2391c6710a7d621a0f10
-        size: 1322683
+          md5: 8b0eb6167a5a79d4f1886159b9501fbb
+          sha1: 528d2375d433a97feaf51159474b52df60f50e7c
+        size: 1334337
       placements:
-      - destination: mods/handson_fishing-neoforge-1.21.1-1.1.3.jar
+      - destination: mods/handson_fishing-neoforge-1.21.1-1.1.4.jar
         environment:
           client: required
           server: required
@@ -6574,8 +6592,8 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          md5: e10d3da1e8f76d00c8c7d7e709e56728
-          sha1: a94898425d010f7745fb2391c6710a7d621a0f10
+          md5: 8b0eb6167a5a79d4f1886159b9501fbb
+          sha1: 528d2375d433a97feaf51159474b52df60f50e7c
         location: "1845118"
         source: provider-catalog
       slot: primary
@@ -6590,7 +6608,7 @@ dependencies:
         project: "1845118"
         provider: curseforge
       selection:
-        id: "10181763"
+        id: "10237359"
         provider: curseforge
     source-selector:
       provider: curseforge
@@ -7167,17 +7185,17 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/bkAgg84v/versions/CSSRafns/IrisSearch-1.8.4-neoforge.jar
+          https://cdn.modrinth.com/data/bkAgg84v/versions/uYPbTQFS/IrisSearch-1.9.0-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha1: 9db118b12f4bf1a20221d054b8ed57bd1603993b
+          sha1: 0528c6931d9c46ef1bc2f3c130f458e9f32b53f7
           sha512: >-
-            787f177ede95dfa71b88abee82f03a0181023e3fb5de1e9ed31a21197b78db0e00b902e16d58a3bcca84851c8b2e34915928860e0610f13514c7a5477c8ae977
+            97b33d651fe0f11154af1df1cabc88f14309a8fb15b38b3e7eaf7c397629e308c633ecf2f47c32367716868f640d9ff853c46a81246dac8c204e3e3d2116568e
         size: null
       placements:
-      - destination: mods/IrisSearch-1.8.4-neoforge.jar
+      - destination: mods/IrisSearch.jar
         environment:
           client: required
           server: unsupported
@@ -7185,12 +7203,12 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 9db118b12f4bf1a20221d054b8ed57bd1603993b
+          sha1: 0528c6931d9c46ef1bc2f3c130f458e9f32b53f7
           sha512: >-
-            787f177ede95dfa71b88abee82f03a0181023e3fb5de1e9ed31a21197b78db0e00b902e16d58a3bcca84851c8b2e34915928860e0610f13514c7a5477c8ae977
+            97b33d651fe0f11154af1df1cabc88f14309a8fb15b38b3e7eaf7c397629e308c633ecf2f47c32367716868f640d9ff853c46a81246dac8c204e3e3d2116568e
         location: null
         source: url-file
-      slot: IrisSearch-1.8.4-neoforge.jar
+      slot: primary
     identity:
       key: irissearch
       kind: url
@@ -8152,23 +8170,23 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/L95W3cqk/versions/iWg5mSSM/libtooltips-3.0-NEOFORGE-1.21.1.jar
+          https://cdn.modrinth.com/data/L95W3cqk/versions/I0DS6GN6/libtooltips-4.0-NEOFORGE-1.21.1.jar
         kind: provider
         pin:
           project:
             project: L95W3cqk
             provider: modrinth
           selection:
-            id: iWg5mSSM
+            id: I0DS6GN6
             provider: modrinth
-        slot: libtooltips-3.0-NEOFORGE-1.21.1.jar
+        slot: libtooltips-4.0-NEOFORGE-1.21.1.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: f01ff07f0182cac0bfcc7b08ab7703d3a3c16c91
+          sha1: a1234d5dc1b35fad9bfeea8b66b114d46825504d
           sha512: >-
-            5ad5f5ea5615ee99596b8799c6a7cfb3069a2309cf0a8131de18619f46dd36e4f1f333a431178754e1c1ba1848530fe28643e2d0dee6286cf31679e45c12c5c2
-        size: 90657
+            efb55fabc2a0a8ecaa3600e1b8057c555b0a0baa2f2e3e2835672ec815cb10f8ce7a50d6be76c5a4b22b35765af03aad98704eaa4e0cbd035c1e68a021b01c5a
+        size: 99033
       placements:
       - destination: mods/libtooltips.jar
         environment:
@@ -8176,11 +8194,12 @@ dependencies:
           server: required
         layer: common
       provenance:
-        conversions: []
+        conversions:
+        - "Explicit placement and participation for provider file role: unknown"
         declared-digests:
-          sha1: f01ff07f0182cac0bfcc7b08ab7703d3a3c16c91
+          sha1: a1234d5dc1b35fad9bfeea8b66b114d46825504d
           sha512: >-
-            5ad5f5ea5615ee99596b8799c6a7cfb3069a2309cf0a8131de18619f46dd36e4f1f333a431178754e1c1ba1848530fe28643e2d0dee6286cf31679e45c12c5c2
+            efb55fabc2a0a8ecaa3600e1b8057c555b0a0baa2f2e3e2835672ec815cb10f8ce7a50d6be76c5a4b22b35765af03aad98704eaa4e0cbd035c1e68a021b01c5a
         location: L95W3cqk
         source: provider-catalog
       slot: primary
@@ -8195,7 +8214,7 @@ dependencies:
         project: L95W3cqk
         provider: modrinth
       selection:
-        id: iWg5mSSM
+        id: I0DS6GN6
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -8481,14 +8500,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/lootr-styled/releases/download/v0.5.0/lootr-styled-0.5.0-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/lootr-styled/releases/download/v0.6.0/lootr-styled-0.6.0-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: eb50c8a42ae63878cb60e395d4c20248304452669b334a180dc60f1bb5c93bd0
+          sha256: 6396464874c25ef57640740e8651866d22e7ca10e86cf50f5df8e37c400ba212
           sha512: >-
-            eaa1e33be476504d6f3b342b98d212297a00cb86ec61bba89020dbe84bd014c62d0169dffa0e2178d1f3f84ebcec63fc315be35ca708680dbc95db0897010726
+            29e9d02cec22b3fdcffe1681d75a8f93cb4c44dd0b5bb8ca8c316df3c6ad9bd4102dca721db1771d9e0081ec85cdc72fd1abfa71a2206ac85f7fd6d12409b5f7
         size: null
       placements:
       - destination: mods/lootr-styled.jar
@@ -8499,9 +8518,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: eb50c8a42ae63878cb60e395d4c20248304452669b334a180dc60f1bb5c93bd0
+          sha256: 6396464874c25ef57640740e8651866d22e7ca10e86cf50f5df8e37c400ba212
           sha512: >-
-            eaa1e33be476504d6f3b342b98d212297a00cb86ec61bba89020dbe84bd014c62d0169dffa0e2178d1f3f84ebcec63fc315be35ca708680dbc95db0897010726
+            29e9d02cec22b3fdcffe1681d75a8f93cb4c44dd0b5bb8ca8c316df3c6ad9bd4102dca721db1771d9e0081ec85cdc72fd1abfa71a2206ac85f7fd6d12409b5f7
         location: null
         source: url-file
       slot: primary
@@ -9378,25 +9397,25 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/twkfQtEc/versions/8J2Epu7B/moonlight-1.21.1-3.9.4-neoforge.jar
+          https://cdn.modrinth.com/data/twkfQtEc/versions/CJGi0ZRg/moonlight-1.21.1-3.9.5-neoforge.jar
         kind: provider
         pin:
           project:
             project: twkfQtEc
             provider: modrinth
           selection:
-            id: 8J2Epu7B
+            id: CJGi0ZRg
             provider: modrinth
-        slot: moonlight-1.21.1-3.9.4-neoforge.jar
+        slot: moonlight-1.21.1-3.9.5-neoforge.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: 8766052578f0159305a8e99b88c2d2c888d2333d
+          sha1: d9162d7b1f102188a253c91a38ad30395fe364ff
           sha512: >-
-            adcde64578ad7260716c4135a8ca5f2dbf4f5d912a2cfbeed2e6ad3eec278371a13c6e15607b4c9872522ecfd8ed5b9944355218eaf8864dbe273a9ff4673e9a
-        size: 2394277
+            0b64125eb3d3fbb314e79bf52ffd04140dd9d6418468b9165696e29ba51a15eadb96996ccd55d6d626456676134a30b7ebc887dc307766ddbbe800dedbe81ced
+        size: 2394414
       placements:
-      - destination: mods/moonlight-1.21.1-3.9.4-neoforge.jar
+      - destination: mods/moonlight-1.21.1-3.9.5-neoforge.jar
         environment:
           client: required
           server: required
@@ -9404,9 +9423,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 8766052578f0159305a8e99b88c2d2c888d2333d
+          sha1: d9162d7b1f102188a253c91a38ad30395fe364ff
           sha512: >-
-            adcde64578ad7260716c4135a8ca5f2dbf4f5d912a2cfbeed2e6ad3eec278371a13c6e15607b4c9872522ecfd8ed5b9944355218eaf8864dbe273a9ff4673e9a
+            0b64125eb3d3fbb314e79bf52ffd04140dd9d6418468b9165696e29ba51a15eadb96996ccd55d6d626456676134a30b7ebc887dc307766ddbbe800dedbe81ced
         location: twkfQtEc
         source: provider-catalog
       slot: primary
@@ -9421,7 +9440,7 @@ dependencies:
         project: twkfQtEc
         provider: modrinth
       selection:
-        id: 8J2Epu7B
+        id: CJGi0ZRg
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -11059,25 +11078,25 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/N9WucjHL/versions/uPvI23Cq/remi-neoforge-1.21.1-4.9.2.jar
+          https://cdn.modrinth.com/data/N9WucjHL/versions/wARx7ChX/remi-neoforge-1.21.1-4.9.3.jar
         kind: provider
         pin:
           project:
             project: N9WucjHL
             provider: modrinth
           selection:
-            id: uPvI23Cq
+            id: wARx7ChX
             provider: modrinth
-        slot: remi-neoforge-1.21.1-4.9.2.jar
+        slot: remi-neoforge-1.21.1-4.9.3.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: 7ab9921819562a74724a31580978306e3c68b462
+          sha1: 04a91fec776e7241bc93a6f258960882f2933a57
           sha512: >-
-            eb10f350aa2a86ac4d8b77d8236989801f2f6fe752ef3c34db56db2a83aadaae29d6f82f65c08cc2dfd3cc952bb41af8872f67a4a553ec6fb6d01dc3bafcc06e
-        size: 324973
+            3a16ba3a7295f6110ff78289856a799581ddc4a9fac8ddf112849b02587fa2166326f06fe7285ad6be53358aeb96d39707f7c3ba9bce391fe508fa91eb2e9583
+        size: 324989
       placements:
-      - destination: mods/remi-neoforge-1.21.1-4.9.2.jar
+      - destination: mods/remi-neoforge-1.21.1-4.9.3.jar
         environment:
           client: required
           server: unsupported
@@ -11085,9 +11104,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 7ab9921819562a74724a31580978306e3c68b462
+          sha1: 04a91fec776e7241bc93a6f258960882f2933a57
           sha512: >-
-            eb10f350aa2a86ac4d8b77d8236989801f2f6fe752ef3c34db56db2a83aadaae29d6f82f65c08cc2dfd3cc952bb41af8872f67a4a553ec6fb6d01dc3bafcc06e
+            3a16ba3a7295f6110ff78289856a799581ddc4a9fac8ddf112849b02587fa2166326f06fe7285ad6be53358aeb96d39707f7c3ba9bce391fe508fa91eb2e9583
         location: N9WucjHL
         source: provider-catalog
       slot: primary
@@ -11102,7 +11121,7 @@ dependencies:
         project: N9WucjHL
         provider: modrinth
       selection:
-        id: uPvI23Cq
+        id: wARx7ChX
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -11932,15 +11951,16 @@ dependencies:
     content: mod
     files:
     - acquisition:
-        kind: local
-        path: >-
-          .local-artifacts/skyweave-compat-0.50.0-animation-dev.60-a6890425bee842be1f39abae823a60cc2d132d88dc257fe322e85980fd9806f0.jar
+        downloads:
+        - >-
+          https://github.com/inherent-design/skyweave-compat/releases/download/v0.51.0/skyweave-compat-0.51.0-mc1.21.1-neoforge.jar
+        kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: a6890425bee842be1f39abae823a60cc2d132d88dc257fe322e85980fd9806f0
+          sha256: 2a0841ba098092518f6d6fffa8186d7ae7eb37ba0125215512a54414a83b8edb
           sha512: >-
-            085b06d2c05cc74879f7259c3f6f20a1e98e438a089f6546ee7cccf0af97378526eae8945d4f20e3655bf009a971552647ef7fb8996f9bd9bb970b6787a5ef53
+            abf492a68756f0629288c863373d74a0e78918e63d992d794a69292e5f45c67ab506cb8b0da06e4bd74dbb1f4241380301c1bedbca6a420ad192dac58dcd9256
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11949,22 +11969,17 @@ dependencies:
           server: required
         layer: common
       provenance:
-        conversions:
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
+        conversions: []
         declared-digests:
-          sha256: a6890425bee842be1f39abae823a60cc2d132d88dc257fe322e85980fd9806f0
+          sha256: 2a0841ba098092518f6d6fffa8186d7ae7eb37ba0125215512a54414a83b8edb
           sha512: >-
-            085b06d2c05cc74879f7259c3f6f20a1e98e438a089f6546ee7cccf0af97378526eae8945d4f20e3655bf009a971552647ef7fb8996f9bd9bb970b6787a5ef53
+            abf492a68756f0629288c863373d74a0e78918e63d992d794a69292e5f45c67ab506cb8b0da06e4bd74dbb1f4241380301c1bedbca6a420ad192dac58dcd9256
         location: null
-        source: local-file
+        source: url-file
       slot: primary
     identity:
       key: skyweave-compat
-      kind: local
+      kind: url
     incompatibilities: []
     selection: null
     source-selector: null
@@ -12763,25 +12778,25 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/3IOcW74j/versions/WtcN35WK/swinginglanterns-neoforge-1.21.1-2.1.2.jar
+          https://cdn.modrinth.com/data/3IOcW74j/versions/Ac4BStmH/swinginglanterns-neoforge-1.21.1-2.1.3.jar
         kind: provider
         pin:
           project:
             project: 3IOcW74j
             provider: modrinth
           selection:
-            id: WtcN35WK
+            id: Ac4BStmH
             provider: modrinth
-        slot: swinginglanterns-neoforge-1.21.1-2.1.2.jar
+        slot: swinginglanterns-neoforge-1.21.1-2.1.3.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: d6a90d3f19e3440ba2a53c6b86c792b7a4d97218
+          sha1: 36da73f6516c77b324317fd85bb52c793c24988e
           sha512: >-
-            6449fc20e21f40eb3a52894146ef69d429337979e1779bbe54abdd7d96443befbf3751260c4375bcab5b459b886a6de454aaac3574e8589d79ebc4b60e41dfa8
-        size: 2121324
+            8e5b6c2b4d69f0079b848cc7a9c02e7c2b824d1e34f824f6c90784db86ed1f9c4710869205c7cbd2a3e6cf01b623a885855e470050c5a8b92ae02f877d7f364b
+        size: 2123707
       placements:
-      - destination: mods/swinginglanterns-neoforge-1.21.1-2.1.2.jar
+      - destination: mods/swinginglanterns-neoforge-1.21.1-2.1.3.jar
         environment:
           client: required
           server: required
@@ -12789,9 +12804,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: d6a90d3f19e3440ba2a53c6b86c792b7a4d97218
+          sha1: 36da73f6516c77b324317fd85bb52c793c24988e
           sha512: >-
-            6449fc20e21f40eb3a52894146ef69d429337979e1779bbe54abdd7d96443befbf3751260c4375bcab5b459b886a6de454aaac3574e8589d79ebc4b60e41dfa8
+            8e5b6c2b4d69f0079b848cc7a9c02e7c2b824d1e34f824f6c90784db86ed1f9c4710869205c7cbd2a3e6cf01b623a885855e470050c5a8b92ae02f877d7f364b
         location: 3IOcW74j
         source: provider-catalog
       slot: primary
@@ -12806,7 +12821,7 @@ dependencies:
         project: 3IOcW74j
         provider: modrinth
       selection:
-        id: WtcN35WK
+        id: Ac4BStmH
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -13793,7 +13808,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: e12193cfdcb9db9e2fccce65afe46710baae450f243bcc66e41673f093deb9ff
+intent-revision: 8272c7aa0f2ea04e782a102cbba608fcfbca7420e8772109c14d1c2dd6bd6c2f
 java-policy:
   historical-minimum: 21
   id: empack-java-1
@@ -13869,6 +13884,9 @@ required-edges:
   - create
   create-power-loader:
   - create
+  create-propulsion-simulated:
+  - create-aeronautics
+  - sable
   create-radars:
   - create
   - create-big-cannons

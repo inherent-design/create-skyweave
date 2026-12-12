@@ -26,6 +26,14 @@ Keep a largely vanilla material and gameplay vocabulary while improving explorat
 
 YUNG's API, Cristel Lib and Library Ferret are required by the selected content. Lithostitched includes Apollib. Keep libraries separate from content choices and retain exact version/side qualification.
 
+## Ancient Remnants intake
+
+[Ancient Remnants 1.5.2 for NeoForge 1.21.1](https://modrinth.com/mod/ancient-remnants/version/R7lHZHzN) is a review candidate, not a selected provider. It requires Fragmentum 5.2.0 or newer and adds six biome-bound jigsaw structures, Elderheart cores, persistent player blessings, and a research-scrap/Codex system. Its ordinary Breeze spawners and proximity-based blessing grants change exploration rewards; acquiring a blessing does not require completed research or a coded enemy-clear check. Only one blessing is active, but it survives leaving the structure, saving, and respawning.
+
+The inspected 1.21.1 binary reads `MobEffectInstance.getEffect()` as a holder and tests that holder directly against `BlessingEffect` without unwrapping it. The Hunter/Warrior damage and Sentinel armor hooks therefore appear ineffective with ordinary registered holders; source and bytecode establish this defect candidate, not a native reproduction or qualified repair. Reach, regeneration, and crop drops use separate paths. Bountiful Harvest's extra loot hooks mature crop breaking and Nether wart, not a shared RightClickHarvest completion event; do not claim equivalent bonuses for all pack harvesting routes or livestock.
+
+Generation uses a custom `RandomSpreadStructurePlacement` subclass and native surface-projected jigsaws, with configured spacing 100 producing a 101-chunk cell. Monoliths start 20 blocks above `WORLD_SURFACE_WG`; the other monuments start 24 below it. Current Compat encounter families do not include these IDs, and Sky Archipelago has no specific Ancient Remnants placement adapter. Native fallback is not island-fit qualification: verify eligible island biomes, vertical extent, buried rooms, void exposure, Breeze spawners, and retained cores before selecting an adapter or changing spacing. Any adoption must account for the saved generation contract and existing chunks; installing the mod does not authorize a generation-identity bypass or promise retroactive structures.
+
 ## Village composition
 
 A **template** stores blocks, entities and connectors for a piece. A **pool** is a weighted menu of pieces. A **structure** defines an encounter's starting pool, biome eligibility, reach and height rules; a **structure set** schedules opportunities and chooses among structures. **Processors** modify native placement. Sets distribute settlements; pools assemble them. Adding a template neither schedules a village nor makes its connectors compatible.

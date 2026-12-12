@@ -13,7 +13,7 @@ description='''Gameplay data, resource repairs, and journal assets for Create: S
 [[dependencies.skyweave_resource_patches]]
 modId="skyweave_compat"
 type="required"
-versionRange="[0.46.0,)"
+versionRange="[0.51.0,)"
 ordering="AFTER"
 side="BOTH"
 [[dependencies.skyweave_resource_patches]]
@@ -112,7 +112,7 @@ side="BOTH"
 [[dependencies.skyweave_resource_patches]]
 modId="createpropulsion"
 type="optional"
-versionRange="[2.0]"
+versionRange="[2.0,3.0)"
 ordering="AFTER"
 side="BOTH"
 
