@@ -2,6 +2,132 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.30.0 · 2026-12-12
+
+### Features
+
+- **pack:** Integrate fishing and public mod updates ([9c02854](https://github.com/inherent-design/create-skyweave/commit/9c02854ebd23fff179d12d91d28b33c2677fc518))
+
+- **construction:** Integrate content and cohesive EMI families ([631d807](https://github.com/inherent-design/create-skyweave/commit/631d8073fb0d456442855eb3d81aff5cea2a9db0))
+
+- **debug-world:** Compact concern-based construction exhibits ([25a3155](https://github.com/inherent-design/create-skyweave/commit/25a315597b797841c819af75f5666ffacd56d47b))
+
+- **animation:** Prepare partial adoption resources ([54d9d3a](https://github.com/inherent-design/create-skyweave/commit/54d9d3a0eb1740028ac3249d29ee48d45c2680b3))
+
+- **pack:** Select partial animation integration ([c4e617b](https://github.com/inherent-design/create-skyweave/commit/c4e617b7810ccf9cf5ae90f18c2b12bd6fec5082))
+
+- **pack:** Deliver construction and fishing integration ([51e9486](https://github.com/inherent-design/create-skyweave/commit/51e9486c6d9c694cd1b916b1f515efd297f30c24))
+
+### Fixes
+
+- **studio:** Retain parent-locked provider inputs ([246785d](https://github.com/inherent-design/create-skyweave/commit/246785d657a6e8770380ea641b3157df46e689aa))
+
+- **pack:** Adopt reviewed rendering and resource updates ([c8ec360](https://github.com/inherent-design/create-skyweave/commit/c8ec360b7cf8c7f06a04409e6edfaad8f0966cb2))
+
+- **flashback:** Retain disabled tip preference ([a8e4d7e](https://github.com/inherent-design/create-skyweave/commit/a8e4d7ea709ff5bb9cd32e45aea97cfbc39f6309))
+
+- **resources:** Preserve faces beside Cookery tables ([67e4691](https://github.com/inherent-design/create-skyweave/commit/67e4691679f59579d48d17d909e89ae05af1e930))
+
+- **test:** Preserve native packet errors ([23edd37](https://github.com/inherent-design/create-skyweave/commit/23edd37c74750f0d2c34b0f9c92459e5d481b024))
+
+- **pack:** Adopt corrected animation candidate 60 ([bf1ffe9](https://github.com/inherent-design/create-skyweave/commit/bf1ffe9e88c0999c0a77496a6cc60dfe7b42ed7f))
+
+### Documentation
+
+- Organize player guides and clarify Atlas feedback ([b27f7cf](https://github.com/inherent-design/create-skyweave/commit/b27f7cf042e58bf83f012a6675364b7514b133e4))
+
+- Record animation qualification boundaries ([0d42ddc](https://github.com/inherent-design/create-skyweave/commit/0d42ddc7bacfc27c0eb7b85ca6d0c7139cd4f11d))
+
+- Update cauldron qualification scope ([7a1e13b](https://github.com/inherent-design/create-skyweave/commit/7a1e13b7d6b9fdba0ae2d55c38f3a65829f49eaa))
+
+- Distinguish native fluid policy and bindings ([bb0c5d1](https://github.com/inherent-design/create-skyweave/commit/bb0c5d1424c9a8fcf47e6996111a0495019cf888))
+
+- Qualify native contact pose ownership ([ff6a739](https://github.com/inherent-design/create-skyweave/commit/ff6a739e813207e53738f8c024c045795366c42e))
+
+- Preserve native fluid gesture semantics ([6c78d77](https://github.com/inherent-design/create-skyweave/commit/6c78d77cd2417174290d45ab8daf7a7a072d7549))
+
+- Distinguish native dye and first-person owners ([9b5c013](https://github.com/inherent-design/create-skyweave/commit/9b5c0138e497093dce5b9f058844cd7ce098419f))
+
+- Identify first-person draws by native owner ([4b6f588](https://github.com/inherent-design/create-skyweave/commit/4b6f588f49caca87fc3b5922a96f53cbcf92a0a2))
+
+- Qualify both native first-person hands ([2016c2b](https://github.com/inherent-design/create-skyweave/commit/2016c2bb117c2f2464da19d9abcc1930b9469137))
+
+- **animation:** Record offhand cauldron controls ([524d2f8](https://github.com/inherent-design/create-skyweave/commit/524d2f8be53ab70c8e4d585898e62be687b3fd07))
+
+- **animation:** Clarify native reach and context ([9297fc3](https://github.com/inherent-design/create-skyweave/commit/9297fc3f9b2508ce5cdcc402e14734a2025dc2b4))
+
+- **animation:** Qualify consumed offhand dye ([6c208dd](https://github.com/inherent-design/create-skyweave/commit/6c208dd3b4244e69e690a799ee1334c414b2698d))
+
+- Record native cauldron bucket variants ([d835d0c](https://github.com/inherent-design/create-skyweave/commit/d835d0cef2f73c78a9a77d8d3e9cafd3e58b6ce4))
+
+- Enumerate pinned FWA animation families ([b038ace](https://github.com/inherent-design/create-skyweave/commit/b038ace55301f7daeed63a43d8b2668a77c0f46f))
+
+- Distinguish native jukebox state owners ([6f393bb](https://github.com/inherent-design/create-skyweave/commit/6f393bb7d676d20f3f5ebd1c6328b21ffeb63f65))
+
+- Account for native disc pickup ([6c07002](https://github.com/inherent-design/create-skyweave/commit/6c070024fa7055b1a7177627262a9fd212e5b938))
+
+- **animation:** Record native jukebox data readiness ([7ab1799](https://github.com/inherent-design/create-skyweave/commit/7ab17992447ff202e267aa6776054edc61f9a38e))
+
+- **animation:** Bound experimental jukebox controls ([ecbf8cd](https://github.com/inherent-design/create-skyweave/commit/ecbf8cd308365cd939ca8aadc9e72237caf26824))
+
+- **animation:** Record jukebox opt-outs and recovery ([cac2830](https://github.com/inherent-design/create-skyweave/commit/cac2830b3b15ea95e4373fba3d95ccca44ceb90a))
+
+- **animation:** Qualify active jukebox replacement ([eddd159](https://github.com/inherent-design/create-skyweave/commit/eddd159387e930d23487a07bb520d2390ff576ac))
+
+- **animation:** Record minimum startup binding ([8dfe7dd](https://github.com/inherent-design/create-skyweave/commit/8dfe7dd46fc8e6f9e5141155643cd29719680c70))
+
+- **animation:** Qualify chunk source readiness and reload ([bbba922](https://github.com/inherent-design/create-skyweave/commit/bbba92242c337e4c1f8349bc6d6ca311126ae397))
+
+- **animation:** Qualify finite and saved-world lifetimes ([6218903](https://github.com/inherent-design/create-skyweave/commit/6218903ecff7a7fb75fff2f928f76712ae722f05))
+
+- Retain native jukebox culling failure ([44d50a0](https://github.com/inherent-design/create-skyweave/commit/44d50a08379264c7bf4fa8e1f8108ba19606778d))
+
+- Qualify managed jukebox visibility ([efe9146](https://github.com/inherent-design/create-skyweave/commit/efe9146e17de142f1cbe0ae317320747e9b8696a))
+
+- Record jukebox section and pixel controls ([e6defe9](https://github.com/inherent-design/create-skyweave/commit/e6defe9ce5691c351ad43b01691c1bb3518e76c3))
+
+- Record jukebox visibility cache reload ([25500c2](https://github.com/inherent-design/create-skyweave/commit/25500c242951a7cee74de64bc4094dc7bb0b5c84))
+
+- **animation:** Map source-led comparison families ([8f28e26](https://github.com/inherent-design/create-skyweave/commit/8f28e26cfd4d4377465bdeb9bd05da953f75a718))
+
+- **animation:** Record grouped comparison limits ([5df4674](https://github.com/inherent-design/create-skyweave/commit/5df4674936891f68effa4342db9b54f02ed00a6a))
+
+- **animation:** Map candidate modules and ownership ([f35c693](https://github.com/inherent-design/create-skyweave/commit/f35c693ebd995c8224fa4fccc60a3f39b2439305))
+
+- **animation:** Record hand-view comparison boundaries ([84c5b1d](https://github.com/inherent-design/create-skyweave/commit/84c5b1d2ecb416be07671c5b3ee4406e2e838830))
+
+- **animation:** Record staged startup controls ([054eeb2](https://github.com/inherent-design/create-skyweave/commit/054eeb20f494f70069b0839cee6f194fa1840a87))
+
+- **animation:** Distinguish native furniture actions ([a1b4e2d](https://github.com/inherent-design/create-skyweave/commit/a1b4e2d4226d2bfe263365b97eb79ec315c54d43))
+
+- **animation:** Record native furniture baseline ([33969e7](https://github.com/inherent-design/create-skyweave/commit/33969e7b70fb63bec56cff0307b6b517abcd4171))
+
+- **animations:** Map held-item renderer ownership ([4bed980](https://github.com/inherent-design/create-skyweave/commit/4bed9800dce20de0d116e61d3e4655fc1c82b3e8))
+
+- **animations:** Record native holding comparison ([ea6b13f](https://github.com/inherent-design/create-skyweave/commit/ea6b13fd520d0f55d0ac37c580492f464b130fd9))
+
+- **animations:** Select native hanging-hold direction ([7c072e2](https://github.com/inherent-design/create-skyweave/commit/7c072e234cabcb550dd375cf6dda7a16c28adbdb))
+
+- **animations:** Reuse retained fixture inputs ([274ad9d](https://github.com/inherent-design/create-skyweave/commit/274ad9d80256bf9c71f7323664b51ef1c34e561d))
+
+- **animation:** Record holding and furniture review findings ([39f50be](https://github.com/inherent-design/create-skyweave/commit/39f50bea7b8139d22141ff0704ccb7e908127d82))
+
+- **animation:** Retain selected effects and tint findings ([4f4acb4](https://github.com/inherent-design/create-skyweave/commit/4f4acb4f8e471df7674a517132b4eb332ff54875))
+
+- **animation:** Record native culling and ripple findings ([a433cac](https://github.com/inherent-design/create-skyweave/commit/a433cacbf6a3010753cc26cd9069456e0ad270e0))
+
+- **animation:** Reconcile audit guide ownership ([6334c64](https://github.com/inherent-design/create-skyweave/commit/6334c645e248e0130ad988d5e2bf51c78bd4450f))
+
+### Build and verification
+
+- **pack:** Adopt DH 3.4.1 and Questlog 3.6 ([abae086](https://github.com/inherent-design/create-skyweave/commit/abae0865ae9180d39fc2719c13c2e354191d7cbc))
+
+### Maintenance
+
+- **pack:** Adopt selected fishing and recipe-viewer updates ([cddd1c0](https://github.com/inherent-design/create-skyweave/commit/cddd1c0501d69941991c2f039fd6f53684a4948c))
+
+- **pack:** Pin Cooking The Book 0.2.1 ([70c4acc](https://github.com/inherent-design/create-skyweave/commit/70c4acc262c24a2817e5301a6ff72d3ce583f912))
+
 ## v0.29.0 · 2026-12-06
 
 ### Features
