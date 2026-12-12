@@ -2,6 +2,16 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.31.0 · 2026-12-12
+
+### Features
+
+- **furniture:** Curate passive furniture content ([b788aae](https://github.com/inherent-design/create-skyweave/commit/b788aaebc21f0bac73b57722320fd01c844bdc0a))
+
+### Fixes
+
+- **config:** Retain native configuration normalization ([6260802](https://github.com/inherent-design/create-skyweave/commit/6260802ad2ee3371ac33fd3bc63101ae518d9574))
+
 ## v0.30.0 · 2026-12-12
 
 ### Features

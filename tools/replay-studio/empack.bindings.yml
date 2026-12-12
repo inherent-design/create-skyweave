@@ -425,6 +425,7 @@ bindings:
             server: unsupported
           layer: common
 policies:
+  config/refurbished_furniture.server.toml: managed
   config/amendments-common.toml: managed
   config/amendments-client.toml: managed
   config/fwa.json: managed
