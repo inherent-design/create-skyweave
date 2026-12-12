@@ -2,6 +2,8 @@
 
 The selected Cookery 1.7.0 and Tavern 1.2.0 retain their cooking, farming, brewing, furniture, and food-effect systems. Resource Patches owns the selected recipe, ingredient, and drink-data changes. Visual Patches owns held bucket bindings. The native configuration files own their supported gameplay switches; optional Compat adaptations own behavior that resources cannot express.
 
+The selected [furniture policy](construction.md#furniture-policy) retires Refurbished cooking/cutting stations, its food line, and all freezing recipes. Cookery and Create retain their existing culinary roles; no replacement furniture recipes are introduced. The [original audit](refurbished-furniture-review.md) remains comparative research.
+
 ## Fishing
 
 Hands-On Fishing owns the selected rod assembly, cast, fight, and landing. Starcatcher supplies the preferred collection interface; Tide retains its fish, equipment, journal data, and void-fishing rules. Diegesis and the declared native dependencies remain required. Starcatcher's Delight and inventory bundling are deferred.

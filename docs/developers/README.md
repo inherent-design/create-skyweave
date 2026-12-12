@@ -48,6 +48,7 @@ Read [contributing](contributing.md) for setup, source ownership, checks, and su
 | [Encounters and settlement population](encounters.md) | Illager, guard and biome-variant settings, spawn paths and integration limits |
 | [Building weights](weights.md) | Classification policy, multipart decisions and native verification |
 | [Construction and markings](construction.md) | Selected Offgrid placement, Chalk defaults, and integration ownership |
+| [Refurbished Furniture review](refurbished-furniture-review.md) | Pending keep/adapt/drop proposals for decorative overlap, power, mail, processing, and storage costs |
 | [Construction candidates](construction-candidates.md) | Amendments, Supplementaries, and FWA feature overlap and proposed trials |
 
 ## Rendering, filming, and runtime

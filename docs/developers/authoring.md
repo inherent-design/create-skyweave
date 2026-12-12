@@ -6,6 +6,10 @@ The [Debug World guide](debug-world.md) owns curated native displays, profile co
 
 The [shader lab](../../tools/shader-lab/README.md) owns BSL/Colorwheel, Complementary/Euphoria and Photon shader generation, including texture-based Create window material changes. Its builder produces review ZIPs using the same Java engine as recipients. Published pack exports carry original inputs and managed recipes; clients assemble the complete shader choices before Iris opens them. Do not ship the lab’s merged review ZIPs as ordinary authored overrides.
 
+## Furniture restriction sources
+
+`authoring/refurbished-furniture.json` records the reviewed provider artifact and exact item, block, and recipe identities. `scripts/build-resource-patches.py` validates the selected artifact and compiles the optional restriction tags and retired recipes; edit the authoring source rather than generated JAR entries. The [construction policy](construction.md#furniture-policy) owns the selected behavior, and `authoring/emi-groups.json` keeps the retained furniture families together.
+
 ## Quest source
 
 FTB Quests is the sole authoring target. The [quest design reference](journal.md) owns capability progression, completion evidence and reward budgets. The Atlas edits the same files as the compiler; it has no separate quest database. Questlog runtime definitions and language resources remain frozen during the trial.

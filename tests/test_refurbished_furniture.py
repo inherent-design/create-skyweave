@@ -1,0 +1,76 @@
+"""Guard the actual retired catalogue and station resources, not an invented replacement economy."""
+import copy
+import json
+from pathlib import Path
+import sys
+import unittest
+from zipfile import ZipFile
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+from refurbished_furniture import entries, add_to, verify_selected, DISABLED
+
+
+class RefurbishedFurnitureTests(unittest.TestCase):
+    def setUp(self):
+        self.policy = json.loads((ROOT / 'authoring/refurbished-furniture.json').read_text())
+
+    def test_station_and_disabled_item_closure_matches_actual_native_resources(self):
+        jar = ROOT / 'pack/mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar'
+        if not jar.is_file():
+            self.skipTest('Materialized provider is unavailable; lock contract remains required by the builder')
+        verify_selected(ROOT, self.policy)
+        disabled = set(self.policy['disabled_items'])
+        def mentions(value):
+            if isinstance(value, str): return value in disabled
+            if isinstance(value, list): return any(mentions(v) for v in value)
+            if isinstance(value, dict): return any(mentions(v) for v in value.values())
+            return False
+        expected = set()
+        construction = set()
+        with ZipFile(jar) as archive:
+            for name in archive.namelist():
+                if not name.startswith('data/refurbished_furniture/recipe/') or not name.endswith('.json'): continue
+                recipe = json.loads(archive.read(name))
+                if recipe.get('type') == 'refurbished_furniture:workbench_constructing':
+                    construction.add('refurbished_furniture:' + name.split('/recipe/')[1][:-5])
+                station = recipe.get('type', '').startswith('refurbished_furniture:') and recipe['type'] != 'refurbished_furniture:crafting_special_door_mat_copy'
+                if station or mentions(recipe):
+                    expected.add('refurbished_furniture:' + name.split('/recipe/')[1][:-5])
+        self.assertEqual(expected, set(self.policy['disabled_recipes']))
+        self.assertEqual(len(expected), 562)
+        self.assertTrue(all('refurbished_furniture:freezing/' + name in expected for name in ['ice', 'packed_ice', 'blue_ice']))
+        self.assertEqual(len(construction), 444)
+        self.assertTrue(construction.issubset(expected))
+
+    def test_generated_restrictions_preserve_optional_saved_identities(self):
+        output = entries(self.policy)
+        self.assertEqual(len(output), 564)
+        for path, value in output.items():
+            if '/recipe/' in path: self.assertEqual(value, DISABLED)
+            else:
+                self.assertFalse(value['replace'])
+                self.assertTrue(all(member['required'] is False for member in value['values']))
+        blocks = self.policy['disabled_blocks']
+        self.assertIn('refurbished_furniture:light_freezer', blocks)
+        self.assertNotIn('refurbished_furniture:light_freezer', self.policy['disabled_items'])
+        for kept in ['oak_storage_cabinet', 'oak_mail_box', 'post_box', 'oak_kitchen_sink', 'white_trampoline']:
+            self.assertNotIn('refurbished_furniture:' + kept, blocks)
+        self.assertFalse(any('loot_table' in path for path in output), 'Native contents recovery is not an acquisition purge')
+
+    def test_policy_rejects_ambiguous_members_and_competing_resource_owners(self):
+        for bad in ['minecraft:stone', '../escape', 'refurbished_furniture:../escape']:
+            value = copy.deepcopy(self.policy); value['disabled_items'] = [bad]
+            with self.assertRaises(ValueError): entries(value)
+        value = copy.deepcopy(self.policy); value['disabled_items'].append(value['disabled_items'][0])
+        with self.assertRaises(ValueError): entries(value)
+        output = {}; add_to(output, self.policy)
+        with self.assertRaises(ValueError): add_to(output, self.policy)
+
+    def test_emi_source_removes_disabled_families_without_moving_retained_variants(self):
+        groups = json.loads((ROOT / 'authoring/emi-groups.json').read_text())['groups']
+        disabled = set(self.policy['disabled_items'])
+        self.assertFalse(any(disabled.intersection(g['members']) for g in groups))
+        self.assertEqual(sum(g['id'].startswith('refurbished_furniture/') for g in groups), 23)
+        cabinet = next(g for g in groups if g['id'] == 'refurbished_furniture/forms/storage_cabinet')
+        self.assertEqual(len(cabinet['members']), 10)

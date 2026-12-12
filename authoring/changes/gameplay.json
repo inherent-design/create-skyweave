@@ -143,7 +143,7 @@
     {
       "paths": ["overrides/common/config/createpropulsion-common.toml"],
       "review": "reviewed",
-      "reason": "Use Propulsion2.0 native configuration defaults for the alpha trial, including fuel-free RCS and optional hydrazine; retire the old1.x schema and533.333333333 thrust tuning rather than carrying obsolete balance assumptions.",
+      "reason": "Use Propulsion 2.1 native configuration for the alpha trial, including fuel-free RCS and optional hydrazine. Keep lava enabled at efficiency 75 and burn rate 100 in its native fuels.lava section. Retire the old 1.x schema and 533.333333333 thrust tuning rather than carrying obsolete balance assumptions.",
       "reference": "docs/developers/progression.md",
       "family": "pack-rules"
     },
@@ -464,6 +464,16 @@
       "review": "reviewed",
       "reason": "Keep Rechiseled regular and connecting families distinct in CNM material/shape selection. Admit reviewed ordinary slab/stair shapes through native Offgrid data; refuse special Copycat transformations that cannot preserve native part materials, consumed items, or physics identity. Optional Compat owns native conversion worth and runtime custody guards.",
       "reference": "docs/developers/construction.md#construction-candidate-contracts",
+      "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "overrides/common/config/refurbished_furniture.server.toml",
+        "authoring/refurbished-furniture.json"
+      ],
+      "review": "reviewed",
+      "reason": "Retire Refurbished generators and powered consumers, selected cooking/tools/electronics and all workbench/station recipes. Keep saved identities and passive storage; no replacement recipes selected. Native zero mail queue, no free water, no campfire fallback and zero recycle XP accompany the optional data-tagged content policy. Existing contents remain recoverable.",
+      "reference": "docs/developers/construction.md",
       "family": "pack-rules"
     }
   ]

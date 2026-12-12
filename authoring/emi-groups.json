@@ -2684,7 +2684,10 @@
     {
       "id": "macaw/openings/metal",
       "label": "Macaw's metal openings",
-      "members": ["mcwdoors:metal_door", "mcwtrpdoors:metal_trapdoor"]
+      "members": [
+        "mcwdoors:metal_door",
+        "mcwtrpdoors:metal_trapdoor"
+      ]
     },
     {
       "id": "macaw/openings/metal_warning",
@@ -6182,70 +6185,6 @@
       ]
     },
     {
-      "id": "refurbished_furniture/appliances/ceiling_light",
-      "label": "Refurbished ceiling light",
-      "members": [
-        "refurbished_furniture:dark_ceiling_light",
-        "refurbished_furniture:light_ceiling_light"
-      ]
-    },
-    {
-      "id": "refurbished_furniture/appliances/electricity_generator",
-      "label": "Refurbished electricity generator",
-      "members": [
-        "refurbished_furniture:dark_electricity_generator",
-        "refurbished_furniture:light_electricity_generator"
-      ]
-    },
-    {
-      "id": "refurbished_furniture/appliances/fridge",
-      "label": "Refurbished fridge",
-      "members": [
-        "refurbished_furniture:dark_fridge",
-        "refurbished_furniture:light_fridge"
-      ]
-    },
-    {
-      "id": "refurbished_furniture/appliances/lightswitch",
-      "label": "Refurbished lightswitch",
-      "members": [
-        "refurbished_furniture:dark_lightswitch",
-        "refurbished_furniture:light_lightswitch"
-      ]
-    },
-    {
-      "id": "refurbished_furniture/appliances/microwave",
-      "label": "Refurbished microwave",
-      "members": [
-        "refurbished_furniture:dark_microwave",
-        "refurbished_furniture:light_microwave"
-      ]
-    },
-    {
-      "id": "refurbished_furniture/appliances/range_hood",
-      "label": "Refurbished range hood",
-      "members": [
-        "refurbished_furniture:dark_range_hood",
-        "refurbished_furniture:light_range_hood"
-      ]
-    },
-    {
-      "id": "refurbished_furniture/appliances/stove",
-      "label": "Refurbished stove",
-      "members": [
-        "refurbished_furniture:dark_stove",
-        "refurbished_furniture:light_stove"
-      ]
-    },
-    {
-      "id": "refurbished_furniture/appliances/toaster",
-      "label": "Refurbished toaster",
-      "members": [
-        "refurbished_furniture:dark_toaster",
-        "refurbished_furniture:light_toaster"
-      ]
-    },
-    {
       "id": "refurbished_furniture/forms/basin",
       "label": "Refurbished basin",
       "members": [
@@ -6364,38 +6303,6 @@
       ]
     },
     {
-      "id": "refurbished_furniture/forms/cutting_board",
-      "label": "Refurbished cutting board",
-      "members": [
-        "refurbished_furniture:acacia_cutting_board",
-        "refurbished_furniture:birch_cutting_board",
-        "refurbished_furniture:cherry_cutting_board",
-        "refurbished_furniture:crimson_cutting_board",
-        "refurbished_furniture:dark_oak_cutting_board",
-        "refurbished_furniture:jungle_cutting_board",
-        "refurbished_furniture:mangrove_cutting_board",
-        "refurbished_furniture:oak_cutting_board",
-        "refurbished_furniture:spruce_cutting_board",
-        "refurbished_furniture:warped_cutting_board"
-      ]
-    },
-    {
-      "id": "refurbished_furniture/forms/dark_ceiling_fan",
-      "label": "Refurbished dark ceiling fan",
-      "members": [
-        "refurbished_furniture:acacia_dark_ceiling_fan",
-        "refurbished_furniture:birch_dark_ceiling_fan",
-        "refurbished_furniture:cherry_dark_ceiling_fan",
-        "refurbished_furniture:crimson_dark_ceiling_fan",
-        "refurbished_furniture:dark_oak_dark_ceiling_fan",
-        "refurbished_furniture:jungle_dark_ceiling_fan",
-        "refurbished_furniture:mangrove_dark_ceiling_fan",
-        "refurbished_furniture:oak_dark_ceiling_fan",
-        "refurbished_furniture:spruce_dark_ceiling_fan",
-        "refurbished_furniture:warped_dark_ceiling_fan"
-      ]
-    },
-    {
       "id": "refurbished_furniture/forms/desk",
       "label": "Refurbished desk",
       "members": [
@@ -6425,28 +6332,6 @@
         "refurbished_furniture:oak_drawer",
         "refurbished_furniture:spruce_drawer",
         "refurbished_furniture:warped_drawer"
-      ]
-    },
-    {
-      "id": "refurbished_furniture/forms/grill",
-      "label": "Refurbished grill",
-      "members": [
-        "refurbished_furniture:black_grill",
-        "refurbished_furniture:blue_grill",
-        "refurbished_furniture:brown_grill",
-        "refurbished_furniture:cyan_grill",
-        "refurbished_furniture:gray_grill",
-        "refurbished_furniture:green_grill",
-        "refurbished_furniture:light_blue_grill",
-        "refurbished_furniture:light_gray_grill",
-        "refurbished_furniture:lime_grill",
-        "refurbished_furniture:magenta_grill",
-        "refurbished_furniture:orange_grill",
-        "refurbished_furniture:pink_grill",
-        "refurbished_furniture:purple_grill",
-        "refurbished_furniture:red_grill",
-        "refurbished_furniture:white_grill",
-        "refurbished_furniture:yellow_grill"
       ]
     },
     {
@@ -6592,28 +6477,6 @@
       ]
     },
     {
-      "id": "refurbished_furniture/forms/lamp",
-      "label": "Refurbished lamp",
-      "members": [
-        "refurbished_furniture:black_lamp",
-        "refurbished_furniture:blue_lamp",
-        "refurbished_furniture:brown_lamp",
-        "refurbished_furniture:cyan_lamp",
-        "refurbished_furniture:gray_lamp",
-        "refurbished_furniture:green_lamp",
-        "refurbished_furniture:light_blue_lamp",
-        "refurbished_furniture:light_gray_lamp",
-        "refurbished_furniture:lime_lamp",
-        "refurbished_furniture:magenta_lamp",
-        "refurbished_furniture:orange_lamp",
-        "refurbished_furniture:pink_lamp",
-        "refurbished_furniture:purple_lamp",
-        "refurbished_furniture:red_lamp",
-        "refurbished_furniture:white_lamp",
-        "refurbished_furniture:yellow_lamp"
-      ]
-    },
-    {
       "id": "refurbished_furniture/forms/lattice_fence",
       "label": "Refurbished lattice fence",
       "members": [
@@ -6643,22 +6506,6 @@
         "refurbished_furniture:oak_lattice_fence_gate",
         "refurbished_furniture:spruce_lattice_fence_gate",
         "refurbished_furniture:warped_lattice_fence_gate"
-      ]
-    },
-    {
-      "id": "refurbished_furniture/forms/light_ceiling_fan",
-      "label": "Refurbished light ceiling fan",
-      "members": [
-        "refurbished_furniture:acacia_light_ceiling_fan",
-        "refurbished_furniture:birch_light_ceiling_fan",
-        "refurbished_furniture:cherry_light_ceiling_fan",
-        "refurbished_furniture:crimson_light_ceiling_fan",
-        "refurbished_furniture:dark_oak_light_ceiling_fan",
-        "refurbished_furniture:jungle_light_ceiling_fan",
-        "refurbished_furniture:mangrove_light_ceiling_fan",
-        "refurbished_furniture:oak_light_ceiling_fan",
-        "refurbished_furniture:spruce_light_ceiling_fan",
-        "refurbished_furniture:warped_light_ceiling_fan"
       ]
     },
     {
@@ -7310,7 +7157,10 @@
     {
       "id": "ultramarine/details/bookshelves",
       "label": "Ultramarine bookshelf styles",
-      "members": ["ultramarine:bookshelf", "ultramarine:bookshelf_variant"]
+      "members": [
+        "ultramarine:bookshelf",
+        "ultramarine:bookshelf_variant"
+      ]
     },
     {
       "id": "ultramarine/details/brick_ingredients",
@@ -7325,7 +7175,10 @@
     {
       "id": "ultramarine/details/censers",
       "label": "Ultramarine censers",
-      "members": ["ultramarine:bronze_censer", "ultramarine:royal_censer"]
+      "members": [
+        "ultramarine:bronze_censer",
+        "ultramarine:royal_censer"
+      ]
     },
     {
       "id": "ultramarine/details/chisel_templates",
@@ -7346,7 +7199,10 @@
     {
       "id": "ultramarine/details/clay_dolls",
       "label": "Ultramarine clay dolls",
-      "members": ["ultramarine:clay_doll_male", "ultramarine:clay_doll_female"]
+      "members": [
+        "ultramarine:clay_doll_male",
+        "ultramarine:clay_doll_female"
+      ]
     },
     {
       "id": "ultramarine/details/decorative_doors",
@@ -7392,7 +7248,10 @@
     {
       "id": "ultramarine/details/icicles",
       "label": "Ultramarine icicle sizes",
-      "members": ["ultramarine:icicle", "ultramarine:large_icicle"]
+      "members": [
+        "ultramarine:icicle",
+        "ultramarine:large_icicle"
+      ]
     },
     {
       "id": "ultramarine/details/palace_lanterns",
@@ -7733,7 +7592,10 @@
     {
       "id": "ultramarine/wood/bed",
       "label": "Ultramarine bed",
-      "members": ["ultramarine:ebony_bed", "ultramarine:oak_bed"]
+      "members": [
+        "ultramarine:ebony_bed",
+        "ultramarine:oak_bed"
+      ]
     },
     {
       "id": "ultramarine/wood/bracket",
