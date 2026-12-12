@@ -718,10 +718,10 @@ dependencies:
   skyweave-compat:
     source:
       kind: local
-      path: .local-artifacts/skyweave-compat-0.50.0-dh341-questlog360-dev.1-52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc.jar
+      path: .local-artifacts/skyweave-compat-0.50.0-animation-dev.59-7f5c5135f874c052415e38b213209186be27422db15b8a6e176ab39ef50ba129.jar
     digests:
-      sha256: 52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc
-      sha512: b21cce001f54ecd63c176db5eda6e1b418bb32244b0c4c065473685955906abe953303bc095d06cc56e893fe1507cf39c4b4297fe7efbe48693163078a70f96b
+      sha256: 7f5c5135f874c052415e38b213209186be27422db15b8a6e176ab39ef50ba129
+      sha512: 6111ad7000c8f31d706d960786a3c1f3e70c747262e502d0c46b95e02b9633de140667e4a1192700c711ba5a8005508da39443cfb0373aad463dec32be576ce4
     type: mod
     side: both
   reform:

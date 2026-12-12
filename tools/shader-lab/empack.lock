@@ -376,13 +376,13 @@ dependencies:
     - acquisition:
         kind: local
         path: >-
-          .local-artifacts/skyweave-compat-0.50.0-dh341-questlog360-dev.1-52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc.jar
+          .local-artifacts/skyweave-compat-0.50.0-animation-dev.59-7f5c5135f874c052415e38b213209186be27422db15b8a6e176ab39ef50ba129.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc
+          sha256: 7f5c5135f874c052415e38b213209186be27422db15b8a6e176ab39ef50ba129
           sha512: >-
-            b21cce001f54ecd63c176db5eda6e1b418bb32244b0c4c065473685955906abe953303bc095d06cc56e893fe1507cf39c4b4297fe7efbe48693163078a70f96b
+            6111ad7000c8f31d706d960786a3c1f3e70c747262e502d0c46b95e02b9633de140667e4a1192700c711ba5a8005508da39443cfb0373aad463dec32be576ce4
         size: null
       placements:
       - destination: shader-tools/runner.jar
@@ -395,10 +395,11 @@ dependencies:
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc
+          sha256: 7f5c5135f874c052415e38b213209186be27422db15b8a6e176ab39ef50ba129
           sha512: >-
-            b21cce001f54ecd63c176db5eda6e1b418bb32244b0c4c065473685955906abe953303bc095d06cc56e893fe1507cf39c4b4297fe7efbe48693163078a70f96b
+            6111ad7000c8f31d706d960786a3c1f3e70c747262e502d0c46b95e02b9633de140667e4a1192700c711ba5a8005508da39443cfb0373aad463dec32be576ce4
         location: null
         source: local-file
       slot: content
@@ -409,7 +410,7 @@ dependencies:
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: d160b48e11cf3ac85b5b5503982278a7c0c9b20639abf784852a49037fa96171
+intent-revision: 2b060dee1c1d50550f8e12bc8eb466560d16f0bc46f5354bb4e408c1a99e037a
 java-policy:
   historical-minimum: 21
   id: empack-java-1

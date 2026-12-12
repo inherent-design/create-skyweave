@@ -8,6 +8,7 @@ coverage:
   accessories-compat-layer: complete
   aeronautics-delivery-quests: complete
   almostunified: complete
+  amendments: complete
   analog-audio: unknown
   appleskin: complete
   architectury-api: complete
@@ -113,6 +114,7 @@ coverage:
   ftb-quests: unknown
   ftb-teams: unknown
   fusion-connected-textures: complete
+  fwa: complete
   fzzy-config: complete
   geophilic: complete
   grapplemod-skybound: complete
@@ -172,6 +174,7 @@ coverage:
   mezzconfiggui: complete
   modefite-item-definition-backport: complete
   modernfix: complete
+  moonlight: complete
   moreculling: complete
   mouse-tweaks: complete
   mt-ct-d: complete
@@ -198,7 +201,6 @@ coverage:
   rechiseled: unknown
   rechiseled-create: unknown
   reddens-stone-lanterns: complete
-  redstone-tweaks: complete
   refined-buckets: complete
   refined-create-buckets: unknown
   refined-tools: complete
@@ -237,6 +239,7 @@ coverage:
   supermartijn642s-core-lib: complete
   surveyor: unknown
   sway: complete
+  swinging-lanterns: complete
   tide: complete
   touch-n-motion: unknown
   towns-and-towers: complete
@@ -679,6 +682,61 @@ dependencies:
       provider: modrinth
       selector: sdaSaQEz
     title: Almost Unified
+  amendments:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/6iTJugQR/versions/DrinyXMY/amendments-1.21-2.3.6-neoforge.jar
+        kind: provider
+        pin:
+          project:
+            project: 6iTJugQR
+            provider: modrinth
+          selection:
+            id: DrinyXMY
+            provider: modrinth
+        slot: amendments-1.21-2.3.6-neoforge.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: c48dd5fccabf4089ac43767b5efc0575456c35d5
+          sha512: >-
+            483b35d05e978ebcad16d9e524fea6cde221665e2c260af690003159fed3802e4b6a8ada564a2ca0c8ce33b2a9beb9ec3878766f83ffcfe4f63523fd32e4d1c1
+        size: 1252869
+      placements:
+      - destination: mods/amendments-1.21-2.3.6-neoforge.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: c48dd5fccabf4089ac43767b5efc0575456c35d5
+          sha512: >-
+            483b35d05e978ebcad16d9e524fea6cde221665e2c260af690003159fed3802e4b6a8ada564a2ca0c8ce33b2a9beb9ec3878766f83ffcfe4f63523fd32e4d1c1
+        location: 6iTJugQR
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: 6iTJugQR
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: 6iTJugQR
+        provider: modrinth
+      selection:
+        id: DrinyXMY
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: amendments
+    title: Amendments
   analog-audio:
     content: mod
     files:
@@ -6155,6 +6213,61 @@ dependencies:
       provider: modrinth
       selector: p19vrgc2
     title: Fusion (Connected Textures)
+  fwa:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/IAzUFvS6/versions/hLXAMrG5/fwa%2B1.21.1-neoforge-1.3.10.jar
+        kind: provider
+        pin:
+          project:
+            project: IAzUFvS6
+            provider: modrinth
+          selection:
+            id: hLXAMrG5
+            provider: modrinth
+        slot: fwa+1.21.1-neoforge-1.3.10.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: cce4dcc01733228ca300aa0a4243caee8e1ee15a
+          sha512: >-
+            a4d4cbb6fead5586f536ab54a4ae2c8a7d8c55d9144dbf2fd19224b9abb010af1fe93e1150ceb45c8a9f34e58743a6b46650bae12d7cd917f51203c7283f3260
+        size: 410968
+      placements:
+      - destination: mods/fwa+1.21.1-neoforge-1.3.10.jar
+        environment:
+          client: required
+          server: unsupported
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: cce4dcc01733228ca300aa0a4243caee8e1ee15a
+          sha512: >-
+            a4d4cbb6fead5586f536ab54a4ae2c8a7d8c55d9144dbf2fd19224b9abb010af1fe93e1150ceb45c8a9f34e58743a6b46650bae12d7cd917f51203c7283f3260
+        location: IAzUFvS6
+        source: provider-catalog
+      slot: fwa+1.21.1-neoforge-1.3.10.jar
+    identity:
+      kind: provider
+      project:
+        project: IAzUFvS6
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: IAzUFvS6
+        provider: modrinth
+      selection:
+        id: hLXAMrG5
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: fwa
+    title: Fancy World Animations [FWA]
   fzzy-config:
     content: mod
     files:
@@ -9259,6 +9372,61 @@ dependencies:
       provider: modrinth
       selector: nmDcB62a
     title: ModernFix
+  moonlight:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/twkfQtEc/versions/8J2Epu7B/moonlight-1.21.1-3.9.4-neoforge.jar
+        kind: provider
+        pin:
+          project:
+            project: twkfQtEc
+            provider: modrinth
+          selection:
+            id: 8J2Epu7B
+            provider: modrinth
+        slot: moonlight-1.21.1-3.9.4-neoforge.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: 8766052578f0159305a8e99b88c2d2c888d2333d
+          sha512: >-
+            adcde64578ad7260716c4135a8ca5f2dbf4f5d912a2cfbeed2e6ad3eec278371a13c6e15607b4c9872522ecfd8ed5b9944355218eaf8864dbe273a9ff4673e9a
+        size: 2394277
+      placements:
+      - destination: mods/moonlight-1.21.1-3.9.4-neoforge.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: 8766052578f0159305a8e99b88c2d2c888d2333d
+          sha512: >-
+            adcde64578ad7260716c4135a8ca5f2dbf4f5d912a2cfbeed2e6ad3eec278371a13c6e15607b4c9872522ecfd8ed5b9944355218eaf8864dbe273a9ff4673e9a
+        location: twkfQtEc
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: twkfQtEc
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: twkfQtEc
+        provider: modrinth
+      selection:
+        id: 8J2Epu7B
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: moonlight
+    title: Moonlight Lib
   moreculling:
     content: mod
     files:
@@ -10595,61 +10763,6 @@ dependencies:
       provider: modrinth
       selector: plgWdsGJ
     title: Redden's Stone Lanterns
-  redstone-tweaks:
-    content: resource-pack
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/RvfAlf4Z/versions/acYT0fGm/Redstone%20Tweaks%202.4.5.zip
-        kind: provider
-        pin:
-          project:
-            project: RvfAlf4Z
-            provider: modrinth
-          selection:
-            id: acYT0fGm
-            provider: modrinth
-        slot: Redstone Tweaks 2.4.5.zip
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 97d2f15baec689366899ee50f7d206e2e013fd94
-          sha512: >-
-            794b11827b6f8b60e519ab9abc853d2d1d39e3f453bff728c49b6f9abf0a413a959f4ad496340f802d9f90eb64de6c2efb138ad0871fa916dc6067d162376499
-        size: 985370
-      placements:
-      - destination: resourcepacks/Redstone Tweaks 2.4.5.zip
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 97d2f15baec689366899ee50f7d206e2e013fd94
-          sha512: >-
-            794b11827b6f8b60e519ab9abc853d2d1d39e3f453bff728c49b6f9abf0a413a959f4ad496340f802d9f90eb64de6c2efb138ad0871fa916dc6067d162376499
-        location: RvfAlf4Z
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: RvfAlf4Z
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: RvfAlf4Z
-        provider: modrinth
-      selection:
-        id: acYT0fGm
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: redstone-tweaks
-    title: Redstone Tweaks
   refined-buckets:
     content: resource-pack
     files:
@@ -11821,13 +11934,13 @@ dependencies:
     - acquisition:
         kind: local
         path: >-
-          .local-artifacts/skyweave-compat-0.50.0-dh341-questlog360-dev.1-52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc.jar
+          .local-artifacts/skyweave-compat-0.50.0-animation-dev.59-7f5c5135f874c052415e38b213209186be27422db15b8a6e176ab39ef50ba129.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc
+          sha256: 7f5c5135f874c052415e38b213209186be27422db15b8a6e176ab39ef50ba129
           sha512: >-
-            b21cce001f54ecd63c176db5eda6e1b418bb32244b0c4c065473685955906abe953303bc095d06cc56e893fe1507cf39c4b4297fe7efbe48693163078a70f96b
+            6111ad7000c8f31d706d960786a3c1f3e70c747262e502d0c46b95e02b9633de140667e4a1192700c711ba5a8005508da39443cfb0373aad463dec32be576ce4
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11840,10 +11953,11 @@ dependencies:
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc
+          sha256: 7f5c5135f874c052415e38b213209186be27422db15b8a6e176ab39ef50ba129
           sha512: >-
-            b21cce001f54ecd63c176db5eda6e1b418bb32244b0c4c065473685955906abe953303bc095d06cc56e893fe1507cf39c4b4297fe7efbe48693163078a70f96b
+            6111ad7000c8f31d706d960786a3c1f3e70c747262e502d0c46b95e02b9633de140667e4a1192700c711ba5a8005508da39443cfb0373aad463dec32be576ce4
         location: null
         source: local-file
       slot: primary
@@ -12642,6 +12756,61 @@ dependencies:
       provider: modrinth
       selector: sway
     title: SWAY API
+  swinging-lanterns:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/3IOcW74j/versions/WtcN35WK/swinginglanterns-neoforge-1.21.1-2.1.2.jar
+        kind: provider
+        pin:
+          project:
+            project: 3IOcW74j
+            provider: modrinth
+          selection:
+            id: WtcN35WK
+            provider: modrinth
+        slot: swinginglanterns-neoforge-1.21.1-2.1.2.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: d6a90d3f19e3440ba2a53c6b86c792b7a4d97218
+          sha512: >-
+            6449fc20e21f40eb3a52894146ef69d429337979e1779bbe54abdd7d96443befbf3751260c4375bcab5b459b886a6de454aaac3574e8589d79ebc4b60e41dfa8
+        size: 2121324
+      placements:
+      - destination: mods/swinginglanterns-neoforge-1.21.1-2.1.2.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: d6a90d3f19e3440ba2a53c6b86c792b7a4d97218
+          sha512: >-
+            6449fc20e21f40eb3a52894146ef69d429337979e1779bbe54abdd7d96443befbf3751260c4375bcab5b459b886a6de454aaac3574e8589d79ebc4b60e41dfa8
+        location: 3IOcW74j
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: 3IOcW74j
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: 3IOcW74j
+        provider: modrinth
+      selection:
+        id: WtcN35WK
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: swinging-lanterns
+    title: Swinging Lanterns
   tide:
     content: mod
     files:
@@ -13623,7 +13792,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 02d0efe45ab33e5849e434ebb03919e4c452265a8bf1477dfe8a51016c05fd78
+intent-revision: f36fb7079e01b87afbe74369780c7002ad0a8ec5796dda62004899b871fb5f22
 java-policy:
   historical-minimum: 21
   id: empack-java-1
@@ -13642,6 +13811,8 @@ required-edges:
   aeronautics-delivery-quests:
   - create
   - create-aeronautics
+  amendments:
+  - moonlight
   azimuth-api:
   - create
   bellsandwhistles:

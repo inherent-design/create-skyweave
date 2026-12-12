@@ -19,7 +19,6 @@ Start with [client installation](getting-started.md), or choose the task below. 
 | Use flight machinery | [Propulsion](propulsion.md) |
 | Record gameplay, edit cameras, or export footage | [Filming](filming.md) |
 
-
 [Included content](MODLIST.md) identifies source selections. [Release notes](RELEASE_NOTES.md) describe their named release; neither page proves which files an existing installation is running.
 
 ## For contributors

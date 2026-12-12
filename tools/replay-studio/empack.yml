@@ -62,6 +62,9 @@ dependencies:
   almostunified:
     source: modrinth:sdaSaQEz
     pin: e8iYxxI3
+  amendments:
+    source: modrinth:amendments
+    pin: DrinyXMY
   analog-audio:
     source:
       kind: url
@@ -539,6 +542,10 @@ dependencies:
     side: client
     source: modrinth:p19vrgc2
     pin: bMsje0Q7
+  fwa:
+    side: client
+    source: modrinth:fwa
+    pin: hLXAMrG5
   fzzy-config:
     source: modrinth:hYykXjDp
     environment:
@@ -801,6 +808,9 @@ dependencies:
       client: required
       server: unsupported
     pin: cy8BkRZc
+  moonlight:
+    source: modrinth:moonlight
+    pin: 8J2Epu7B
   mouse-tweaks:
     source: modrinth:mouse-tweaks
     environment:
@@ -937,13 +947,6 @@ dependencies:
   reddens-stone-lanterns:
     source: modrinth:plgWdsGJ
     pin: uehlsDrT
-  redstone-tweaks:
-    source: modrinth:redstone-tweaks
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-    pin: acYT0fGm
   refined-buckets:
     source: modrinth:l2nl8HQJ
     type: resource-pack
@@ -1062,10 +1065,10 @@ dependencies:
   skyweave-compat:
     source:
       kind: local
-      path: .local-artifacts/skyweave-compat-0.50.0-dh341-questlog360-dev.1-52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc.jar
+      path: .local-artifacts/skyweave-compat-0.50.0-animation-dev.59-7f5c5135f874c052415e38b213209186be27422db15b8a6e176ab39ef50ba129.jar
     digests:
-      sha256: 52ea98653d86503922171c88117d1aa19c99fafcb01545fbb299a4ddee74a1dc
-      sha512: b21cce001f54ecd63c176db5eda6e1b418bb32244b0c4c065473685955906abe953303bc095d06cc56e893fe1507cf39c4b4297fe7efbe48693163078a70f96b
+      sha256: 7f5c5135f874c052415e38b213209186be27422db15b8a6e176ab39ef50ba129
+      sha512: 6111ad7000c8f31d706d960786a3c1f3e70c747262e502d0c46b95e02b9633de140667e4a1192700c711ba5a8005508da39443cfb0373aad463dec32be576ce4
     type: mod
     side: both
   snow-real-magic:
@@ -1129,6 +1132,9 @@ dependencies:
     source: modrinth:sway
     side: client
     pin: uGTq42kW
+  swinging-lanterns:
+    source: modrinth:swinging-lanterns
+    pin: WtcN35WK
   tide:
     source: modrinth:tide
     pin: 1ki6UyqV

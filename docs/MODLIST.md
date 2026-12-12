@@ -17,6 +17,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Aeronautics Delivery Quests | 1.1.1 | [Exact version](https://modrinth.com/mod/aeronautics-delivery-quests/version/GBzcF6Il) |
 | Aeronautics: simulated copycats | 1.3.2 | [Exact version](https://modrinth.com/mod/simulated-copycats/version/6zbD44Qe) |
 | Almost Unified | 1.21.1-1.4.2+neoforge | [Exact version](https://modrinth.com/mod/almostunified/version/e8iYxxI3) |
+| Amendments | 2.3.6 | [Exact version](https://modrinth.com/mod/amendments/version/DrinyXMY) |
 | Analog Audio | 0.1.6+1.21.1 | [Exact version](https://modrinth.com/mod/analog-audio/version/DSp3lee6) |
 | AppleSkin | 3.0.9+mc1.21 | [Exact version](https://modrinth.com/version/uAKA6Laj) |
 | Architectury API | 13.0.12+neoforge | [Exact version](https://modrinth.com/mod/architectury-api/version/xGfBrBzj) |
@@ -25,10 +26,12 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Azimuth API | 1.4.10 | [Exact version](https://modrinth.com/mod/azimuth-api/version/dxtZVosY) |
 | Better Climbing | 4-neoforge | [Exact version](https://modrinth.com/mod/better-climbing/version/RJgDIKSn) |
 | Better Combat | 2.4.0+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/better-combat/version/VhIOvcXP) |
+| Fancy World Animations (client only) | 1.3.10 | [Exact version](https://modrinth.com/mod/fwa/version/hLXAMrG5) |
 | Fancy Tab Sections | 6.2.1-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/version/Nfh3zmbE) |
 | Hands-On Fishing | 1.1.3 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/hands-on-fishing/files/10181763) |
 | Hands-On Furniture | 1.3.1 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/hands-on-furniture/files/10180160) |
 | Isometric Renders | 0.4.7+1.21 | [Publisher download](https://cdn.modrinth.com/data/M0aimenU/versions/KimpqFwb/isometric-renders-0.4.7%2B1.21.jar) |
+| Moonlight Lib | 3.9.4 | [Exact version](https://modrinth.com/mod/moonlight/version/8J2Epu7B) |
 | Motschen’s Better Leaves (client only) | 9.6 | [Exact version](https://modrinth.com/resourcepack/better-leaves/version/w4ReEpuG) |
 | Better Third Person | 1.9.0 | [Exact version](https://modrinth.com/mod/better-third-person/version/aG5y4JUQ) |
 | Better Villages | 3.3.1 | [Exact version](https://modrinth.com/mod/better-village/version/1IEc4yoG) |
@@ -236,6 +239,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Starcatcher | 4.4-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/version/RUmcTvmP) |
 | Subtle Effects | 1.15.3 | [Exact version](https://modrinth.com/mod/subtle-effects/version/1Cj3QYAu) |
 | SWAY API | 2.4.5-neoforge+1.21.1 | [Exact version](https://modrinth.com/mod/sway/version/uGTq42kW) |
+| Swinging Lanterns | 2.1.2 | [Exact version](https://modrinth.com/mod/swinging-lanterns/version/WtcN35WK) |
 | Tide | 2.1.1 | [Exact version](https://modrinth.com/version/1ki6UyqV) |
 | Touch’n Motion | 1.0.5 | [Exact version](https://www.curseforge.com/minecraft/mc-mods/touch-and-motion/files/9524859) |
 | Variants & Ventures | neoforge-1.0.30+mc1.21.1 | [Exact version](https://modrinth.com/mod/variants-and-ventures/version/Efvt97uC) |
