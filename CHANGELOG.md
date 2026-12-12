@@ -32,6 +32,8 @@ Generated from Git history. Player-facing release summaries are in [release note
 
 - **pack:** Adopt corrected animation candidate 60 ([bf1ffe9](https://github.com/inherent-design/create-skyweave/commit/bf1ffe9e88c0999c0a77496a6cc60dfe7b42ed7f))
 
+- **ci:** Generate selected bundles before config audit ([0bf18e3](https://github.com/inherent-design/create-skyweave/commit/0bf18e32299b6cb2308b03c5e430421b261c2b14))
+
 ### Documentation
 
 - Organize player guides and clarify Atlas feedback ([b27f7cf](https://github.com/inherent-design/create-skyweave/commit/b27f7cf042e58bf83f012a6675364b7514b133e4))
