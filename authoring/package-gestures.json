@@ -1,0 +1,563 @@
+{
+  "schema": 1,
+  "sha256": "77198019fcfa40e8c0222029ea520128e750476c78318e37e65e64ea5aa4b6bf",
+  "provenance": "Independently authored package cradle/charge/release keyframes, Apache-2.0; no upstream animations/assets copied. Native providers retain item actions, clocks, inventory, throw and animation state ownership.",
+  "items": [
+    "create:cardboard_package_10x12",
+    "create:cardboard_package_10x8",
+    "create:cardboard_package_12x10",
+    "create:cardboard_package_12x12"
+  ],
+  "body_bindings": {
+    "format_version": 2,
+    "items": {
+      "create:cardboard_package_12x12": {
+        "sequence": {
+          "behavior": "bow",
+          "charge_ticks": 20,
+          "minimum_charge_ticks": 0,
+          "defaults": {
+            "transition_seconds": 0.12,
+            "locomotion_retain": 0,
+            "legs_locomotion_retain": 1
+          }
+        },
+        "animations": {
+          "charge": {
+            "clip": "skyweave_package_charge_charge",
+            "one_handed": "skyweave_package_charge_charge_one"
+          },
+          "hold": {
+            "clip": "skyweave_package_charge_hold",
+            "one_handed": "skyweave_package_charge_hold_one"
+          },
+          "release": {
+            "clip": "skyweave_package_charge_release",
+            "one_handed": "skyweave_package_charge_release_one"
+          },
+          "idle": {
+            "clip": "skyweave_package_carry",
+            "one_handed": "skyweave_package_carry_one"
+          }
+        }
+      },
+      "create:cardboard_package_10x8": {
+        "sequence": {
+          "behavior": "bow",
+          "charge_ticks": 20,
+          "minimum_charge_ticks": 0,
+          "defaults": {
+            "transition_seconds": 0.12,
+            "locomotion_retain": 0,
+            "legs_locomotion_retain": 1
+          }
+        },
+        "animations": {
+          "charge": {
+            "clip": "skyweave_package_charge_charge",
+            "one_handed": "skyweave_package_charge_charge_one"
+          },
+          "hold": {
+            "clip": "skyweave_package_charge_hold",
+            "one_handed": "skyweave_package_charge_hold_one"
+          },
+          "release": {
+            "clip": "skyweave_package_charge_release",
+            "one_handed": "skyweave_package_charge_release_one"
+          },
+          "idle": {
+            "clip": "skyweave_package_carry",
+            "one_handed": "skyweave_package_carry_one"
+          }
+        }
+      },
+      "create:cardboard_package_10x12": {
+        "sequence": {
+          "behavior": "bow",
+          "charge_ticks": 20,
+          "minimum_charge_ticks": 0,
+          "defaults": {
+            "transition_seconds": 0.12,
+            "locomotion_retain": 0,
+            "legs_locomotion_retain": 1
+          }
+        },
+        "animations": {
+          "charge": {
+            "clip": "skyweave_package_charge_charge",
+            "one_handed": "skyweave_package_charge_charge_one"
+          },
+          "hold": {
+            "clip": "skyweave_package_charge_hold",
+            "one_handed": "skyweave_package_charge_hold_one"
+          },
+          "release": {
+            "clip": "skyweave_package_charge_release",
+            "one_handed": "skyweave_package_charge_release_one"
+          },
+          "idle": {
+            "clip": "skyweave_package_carry",
+            "one_handed": "skyweave_package_carry_one"
+          }
+        }
+      },
+      "create:cardboard_package_12x10": {
+        "sequence": {
+          "behavior": "bow",
+          "charge_ticks": 20,
+          "minimum_charge_ticks": 0,
+          "defaults": {
+            "transition_seconds": 0.12,
+            "locomotion_retain": 0,
+            "legs_locomotion_retain": 1
+          }
+        },
+        "animations": {
+          "charge": {
+            "clip": "skyweave_package_charge_charge",
+            "one_handed": "skyweave_package_charge_charge_one"
+          },
+          "hold": {
+            "clip": "skyweave_package_charge_hold",
+            "one_handed": "skyweave_package_charge_hold_one"
+          },
+          "release": {
+            "clip": "skyweave_package_charge_release",
+            "one_handed": "skyweave_package_charge_release_one"
+          },
+          "idle": {
+            "clip": "skyweave_package_carry",
+            "one_handed": "skyweave_package_carry_one"
+          }
+        }
+      }
+    }
+  },
+  "body_animations": {
+    "format_version": "1.8.0",
+    "animations": {
+      "skyweave_package_charge_charge": {
+        "animation_length": 1.0,
+        "loop": false,
+        "bones": {
+          "right_arm": {
+            "rotation": {
+              "0.0": [
+                -20,
+                0,
+                15
+              ],
+              "1.0": [
+                -35,
+                -12,
+                20
+              ]
+            }
+          },
+          "left_arm": {
+            "rotation": {
+              "0.0": [
+                -40,
+                65,
+                -10
+              ],
+              "1.0": [
+                -45,
+                60,
+                -10
+              ]
+            }
+          }
+        }
+      },
+      "skyweave_package_charge_hold": {
+        "animation_length": 1,
+        "loop": true,
+        "bones": {
+          "right_arm": {
+            "rotation": [
+              -35,
+              -12,
+              20
+            ]
+          },
+          "left_arm": {
+            "rotation": [
+              -45,
+              60,
+              -10
+            ]
+          }
+        }
+      },
+      "skyweave_package_charge_release": {
+        "animation_length": 0.25,
+        "loop": false,
+        "bones": {
+          "right_arm": {
+            "rotation": {
+              "0.0": [
+                -35,
+                -12,
+                20
+              ],
+              ".12": [
+                -60,
+                0,
+                15
+              ],
+              ".25": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "left_arm": {
+            "rotation": {
+              "0.0": [
+                -45,
+                60,
+                -10
+              ],
+              ".12": [
+                -30,
+                40,
+                -10
+              ],
+              ".25": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "skyweave_package_charge_charge_one": {
+        "animation_length": 1.0,
+        "loop": false,
+        "bones": {
+          "right_arm": {
+            "rotation": {
+              "0.0": [
+                -20,
+                0,
+                15
+              ],
+              "1.0": [
+                -35,
+                -12,
+                20
+              ]
+            }
+          }
+        }
+      },
+      "skyweave_package_charge_hold_one": {
+        "animation_length": 1,
+        "loop": true,
+        "bones": {
+          "right_arm": {
+            "rotation": [
+              -35,
+              -12,
+              20
+            ]
+          }
+        }
+      },
+      "skyweave_package_charge_release_one": {
+        "animation_length": 0.25,
+        "loop": false,
+        "bones": {
+          "right_arm": {
+            "rotation": {
+              "0.0": [
+                -35,
+                -12,
+                20
+              ],
+              ".12": [
+                -60,
+                0,
+                15
+              ],
+              ".25": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "skyweave_package_carry": {
+        "animation_length": 1,
+        "loop": true,
+        "bones": {
+          "right_arm": {
+            "rotation": [
+              -20,
+              0,
+              15
+            ]
+          },
+          "left_arm": {
+            "rotation": [
+              -40,
+              65,
+              -10
+            ]
+          }
+        }
+      },
+      "skyweave_package_carry_one": {
+        "animation_length": 1,
+        "loop": true,
+        "bones": {
+          "right_arm": {
+            "rotation": [
+              -20,
+              0,
+              15
+            ]
+          }
+        }
+      }
+    }
+  },
+  "first_person_animations": {
+    "format_version": "1.8.0",
+    "animations": {
+      "skyweave_package_fp_charge": {
+        "animation_length": 1,
+        "loop": "hold_on_last_frame",
+        "bones": {
+          "right_arm": {
+            "position": {
+              "0": [
+                4,
+                -2,
+                -4
+              ],
+              "1": [
+                3,
+                -1,
+                -5
+              ]
+            },
+            "rotation": {
+              "0": [
+                10,
+                0,
+                -10
+              ],
+              "1": [
+                -5,
+                -8,
+                -10
+              ]
+            }
+          },
+          "left_arm": {
+            "position": {
+              "0": [
+                -4,
+                -2,
+                -4
+              ],
+              "1": [
+                -3,
+                -1,
+                -5
+              ]
+            },
+            "rotation": {
+              "0": [
+                10,
+                0,
+                10
+              ],
+              "1": [
+                -5,
+                8,
+                10
+              ]
+            }
+          }
+        }
+      },
+      "skyweave_package_fp_release": {
+        "animation_length": 0.25,
+        "loop": false,
+        "bones": {
+          "right_arm": {
+            "position": {
+              "0": [
+                3,
+                -1,
+                -5
+              ],
+              ".16": [
+                2,
+                -2,
+                -6
+              ],
+              ".25": [
+                0,
+                0,
+                0
+              ]
+            },
+            "rotation": {
+              "0": [
+                -5,
+                -8,
+                -10
+              ],
+              ".16": [
+                10,
+                0,
+                -10
+              ],
+              ".25": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          "left_arm": {
+            "position": {
+              "0": [
+                -3,
+                -1,
+                -5
+              ],
+              ".16": [
+                -2,
+                -2,
+                -6
+              ],
+              ".25": [
+                0,
+                0,
+                0
+              ]
+            },
+            "rotation": {
+              "0": [
+                -5,
+                8,
+                10
+              ],
+              ".16": [
+                10,
+                0,
+                10
+              ],
+              ".25": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "native_profiles": {
+    "itemSpecific": {
+      "create:cardboard_package_10x8": {
+        "kind": "FULL_BLOCK",
+        "armKind": "FULL_BLOCK",
+        "transforms": {
+          "right": {
+            "scale": 1.0
+          },
+          "left": {
+            "scale": 1.0
+          }
+        },
+        "customAnimation": [
+          {
+            "type": "use_trident",
+            "name": "skyweave_package_fp_charge"
+          },
+          {
+            "type": "use_trident_throw",
+            "name": "skyweave_package_fp_release"
+          }
+        ]
+      },
+      "create:cardboard_package_10x12": {
+        "kind": "FULL_BLOCK",
+        "armKind": "FULL_BLOCK",
+        "transforms": {
+          "right": {
+            "scale": 1.0
+          },
+          "left": {
+            "scale": 1.0
+          }
+        },
+        "customAnimation": [
+          {
+            "type": "use_trident",
+            "name": "skyweave_package_fp_charge"
+          },
+          {
+            "type": "use_trident_throw",
+            "name": "skyweave_package_fp_release"
+          }
+        ]
+      },
+      "create:cardboard_package_12x10": {
+        "kind": "FULL_BLOCK",
+        "armKind": "FULL_BLOCK",
+        "transforms": {
+          "right": {
+            "scale": 1.0
+          },
+          "left": {
+            "scale": 1.0
+          }
+        },
+        "customAnimation": [
+          {
+            "type": "use_trident",
+            "name": "skyweave_package_fp_charge"
+          },
+          {
+            "type": "use_trident_throw",
+            "name": "skyweave_package_fp_release"
+          }
+        ]
+      },
+      "create:cardboard_package_12x12": {
+        "kind": "FULL_BLOCK",
+        "armKind": "FULL_BLOCK",
+        "transforms": {
+          "right": {
+            "scale": 1.0
+          },
+          "left": {
+            "scale": 1.0
+          }
+        },
+        "customAnimation": [
+          {
+            "type": "use_trident",
+            "name": "skyweave_package_fp_charge"
+          },
+          {
+            "type": "use_trident_throw",
+            "name": "skyweave_package_fp_release"
+          }
+        ]
+      }
+    }
+  }
+}

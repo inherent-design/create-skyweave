@@ -3,7 +3,9 @@
   "native_handoffs": [
     "exposure:aged_photograph",
     "kaleidoscope_tavern:shaker",
-    "kaleidoscope_cookery:cold_cut_ham_slices"
+    "kaleidoscope_cookery:cold_cut_ham_slices",
+    "kaleidoscope_cookery:stockpot_lid",
+    "artifacts:umbrella"
   ],
   "buckets": [
     {

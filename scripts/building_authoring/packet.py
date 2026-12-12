@@ -74,6 +74,9 @@ def _absent_process(record):
         os.kill(pid, 0)
     except ProcessLookupError:
         return
+    except PermissionError:
+        # A protected PID is present; the same positive birth proof below is required.
+        pass
     ended = record.get('ended')
     if (record.get('retired') is True and type(record.get('exit')) is int
             and type(ended) in (int, float) and math.isfinite(ended) and ended > 0):

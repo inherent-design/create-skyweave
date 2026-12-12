@@ -6,8 +6,9 @@
         "overrides/common/config/skyweave/skyweave_compat-features.properties"
       ],
       "review": "reviewed",
-      "reason": "Enable reviewed terrain, machinery, journal, rendering and recovery adapters. Explicitly enable qualified IPN text ownership and Moves/Effortless/Power Grid native modifier consumers for the authored post-fix keymap; retain exact optional-provider admission. Glass corrections preserve material and axis boundaries after native Create/Fusion processing and finalize qualified Create/Copycats+ glass after shape assembly. Independent Copycat switches default on in Compat as well as this pack selection. Keep text displays and nametags readable with neutral Iris lighting and independent cast-shadow exclusions. DH caches use per-world identity. Independently enable the server-owned patrol probability, V&V ordinary per-emission mode and active-preset Murk local-water correction. Normalize Lithostitched\u2019s two trial extension slots before V&V\u2019s own updater, preserving its native switches and five-choice families. Opt into the Curios 9.6.0 slot-binding bridge for the pinned Accessories stack. Aeronautics 1.3.3 owns hot-air effect suppression with active Iris shaders; no Compat balloon switch is authored. Enable the three independently admitted Parachutist equipment/backpack/Red Bull adaptations for the selected canopy policy; retain all other explicit feature choices.",
+      "reason": "Enable reviewed terrain, machinery, journal, rendering and recovery adapters. Explicitly enable qualified IPN text ownership and Moves/Effortless/Power Grid native modifier consumers for the authored post-fix keymap; retain exact optional-provider admission. Glass corrections preserve material and axis boundaries after native Create/Fusion processing and finalize qualified Create/Copycats+ glass after shape assembly. Independent Copycat switches default on in Compat as well as this pack selection. Keep text displays and nametags readable with neutral Iris lighting and independent cast-shadow exclusions. DH caches use per-world identity. Independently enable the server-owned patrol probability, V&V ordinary per-emission mode and active-preset Murk local-water correction. Normalize Lithostitched’s two trial extension slots before V&V’s own updater, preserving its native switches and five-choice families. Opt into the Curios 9.6.0 slot-binding bridge for the pinned Accessories stack. Aeronautics 1.3.3 owns hot-air effect suppression with active Iris shaders; no Compat balloon switch is authored. Enable the three independently admitted Parachutist equipment/backpack/Red Bull adaptations for the selected canopy policy; retain all other explicit feature choices. Select the independently controlled FWA/Amendments cauldron and jukebox, Touch contact, Subtle particle handoff, and common dye-heat refresh for the reviewed cohort. Their shipped experimental defaults remain off in Compat; this pack opts in explicitly. The retired Redstone Tweaks model repair is not enabled.",
       "reference": "docs/developers/compatibility.md",
+
       "family": "pack-rules"
     },
     {
@@ -30,11 +31,41 @@
     },
     {
       "paths": [
+        "overrides/client/config/skyweave/animation-packs/package-gestures.zip"
+      ],
+      "review": "reviewed",
+      "reason": "Build independently authored package body/first-person gestures and unit-scale native grip profiles from authoring/package-gestures.json. Exact optional client admission requires matching Compat and provider metadata; explicit opt-out or missing/mismatched bundle preserves native presentation. Punchy retains its original charged-throw controller, item actions, clocks, contents, and cost. No new input, copied upstream assets, textures, geometry, recipes, or gameplay procedures.",
+      "reference": "docs/developers/animation-compatibility.md#dough-and-package-gesture-experiment",
+      "family": "pack-rules"
+    },
+    {
+      "paths": [
         "resource-patches/data/moreculling/tags/block/dont_cull.json"
       ],
       "review": "reviewed",
       "reason": "Retain neighboring block faces beside the eleven regular Cookery tables through MoreCulling’s supported dont_cull tag. Native table noOcclusion remains unchanged; the independent full-cube cull-shape fallback otherwise hides the stone face below. Optional exact IDs preserve Cookery absence, merge existing tag entries, and exclude the distinct Eight Immortals table. Selection, collision, table storage, and other culling stay native.",
-      "reference": "docs/development/patches.md#cookery-table-neighbor-faces",
+      "reference": "docs/developers/patches.md#cookery-table-neighbor-faces",
+      "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "overrides/common/config/amendments-common.toml",
+        "overrides/client/config/amendments-client.toml"
+      ],
+      "review": "reviewed",
+      "reason": "Keep native surface swimming with automatic floating enabled and Sneak to dive, retain thrown fire-charge gravity, and preserve the selected native held-lantern posture. The swim keys belong under misc.treading_water_swim. Other Amendments features use upstream defaults until an explicit selection changes them; the held-item resource and optional grip adapter retain their own ownership. These are pack-owned behavior choices, not imported installation state. Retain the selected cohort’s native default-filled serialization, verified stable on subsequent fixture startups, so a first-load default fill does not manufacture a managed-file edit conflict. No host identity or player runtime state is imported.",
+      "reference": "docs/developers/animation-compatibility.md",
+      "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "overrides/client/config/fwa.json",
+        "overrides/client/config/swinginglanterns/swinginglanterns.json",
+        "overrides/server/config/swinginglanterns/swinginglanterns.json"
+      ],
+      "review": "reviewed",
+      "reason": "Select Swinging Lanterns for supported hanging-lantern and attached-chain motion, reactive physics, and native player pass-through collision policy on both sides. Disable only FWA lantern and chain channels; retain the remaining FWA features and its native FA Objects mitigation. Preserve Amendments held-lantern and wall-lantern owners. Swinging Lanterns stores only schemaVersion and playerPassThroughLanternColliders on a dedicated server, so server and client recipes provide separate native files at the same logical path. Retain native default-filled client tuning and the native two-field dedicated-server serialization; this avoids a first-load config expansion manufacturing a managed-file edit conflict. No host identity or player runtime state is imported. These compatibility and gameplay selections are managed; edited-file conflicts and explicit installation opt-outs remain authoritative.",
+      "reference": "docs/developers/animation-compatibility.md",
       "family": "pack-rules"
     }
   ]

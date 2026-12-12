@@ -48,24 +48,6 @@ class ResourcePackRepairs(unittest.TestCase):
                 entries[directory + name + '.json.rpo'] = b'{"condition":"polytone.particlesOnThirdPerson"}'
         return entries
 
-    def lamp_entries(self):
-        entries = dict(RETAINED)
-        for directory in ('blockstates', 'models/item'):
-            path = f'assets/minecraft/{directory}/redstone_lamp.json'
-            fallback = f'assets/minecraft/{directory}/disabled_features/redstone_lamp.json'
-            entries[path] = b'{"native":"appearance"}'
-            entries[fallback] = b'{"custom":"appearance"}'
-            entries[path + '.rpo'] = json.dumps({
-                'condition': '!redstone.redstone_lamp', 'fallback': fallback}).encode()
-        for name in ('off', 'on'):
-            path = 'assets/minecraft/textures/block/redstone_lamp/' + name
-            entries[path + '.png'] = b'native texture'
-            entries[path + '.rpo'] = json.dumps({
-                'condition': 'redstone.redstone_lamp',
-                'fallback': 'assets/minecraft/textures/block/redstone_lamp'
-                            + ('_on' if name == 'on' else '') + '.png'}).encode()
-        return entries
-
     def lantern_entries(self):
         entries = dict(RETAINED)
         for name in ('lantern', 'soul_lantern', 'copper_lantern', 'exposed_copper_lantern',
@@ -182,35 +164,6 @@ class ResourcePackRepairs(unittest.TestCase):
             entries[path] = json.dumps(model).encode()
             with self.subTest(change=change), fixture(entries) as source:
                 with self.assertRaises(ValueError): repair('refined-tools', source, SOURCE)
-
-    def test_lamp_appearance_switches_survive_without_missing_texture_fallbacks(self):
-        entries = self.lamp_entries()
-        with fixture(entries) as source: output = repair('redstone-tweaks', source, SOURCE)
-        with ZipFile(io.BytesIO(output)) as result:
-            removed = set()
-            for variant in ('off', 'on'):
-                path = 'assets/minecraft/textures/block/redstone_lamp/' + variant
-                self.assertNotIn(path + '.rpo', result.namelist())
-                self.assertNotIn(path + '.png.rpo', result.namelist())
-                self.assertEqual(result.read(path + '.png'), entries[path + '.png'])
-                removed.add(path + '.rpo')
-            for path, value in entries.items():
-                if path not in removed: self.assertEqual(result.read(path), value)
-            for enabled in (False, True):
-                for directory in ('blockstates', 'models/item'):
-                    path = f'assets/minecraft/{directory}/redstone_lamp.json'
-                    selector = json.loads(result.read(path + '.rpo'))
-                    self.assertEqual(selector['condition'], '!redstone.redstone_lamp')
-                    selected = selector['fallback'] if enabled else path
-                    self.assertEqual(json.loads(result.read(selected)),
-                                     {'custom' if enabled else 'native': 'appearance'})
-
-    def test_changed_or_already_corrected_lamp_contract_refuses(self):
-        for extra in ({'assets/minecraft/textures/block/redstone_lamp/off.png.rpo': b'{}'},
-                      {'assets/minecraft/textures/block/redstone_lamp/off.rpo': b'{"condition":"changed"}'},
-                      {'assets/minecraft/blockstates/redstone_lamp.json.rpo': b'{"condition":"changed"}'}):
-            with fixture({**self.lamp_entries(), **extra}) as source:
-                with self.assertRaises(ValueError): repair('redstone-tweaks', source, SOURCE)
 
     def test_lantern_schema_preserves_every_other_model_and_resource_value(self):
         entries = self.lantern_entries()

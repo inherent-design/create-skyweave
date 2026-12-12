@@ -112,6 +112,8 @@ coverage.xml
 /overrides/common/mods/*.jar
 /overrides/client/resourcepacks/*.zip
 /overrides/client/config/skyweave/animation-packs/lantern-grip.zip
+/overrides/client/config/skyweave/animation-packs/package-gestures.zip
+/overrides/client/config/skyweave/animation-packs/dough-gestures.zip
 /overrides/client/config/skyweave/data-packs/canopy-assembly-icons.zip
 /overrides/common/config/skyweave/data-packs/parachutist-equipment.zip
 /overrides/common/config/skyweave/data-packs/parachutist-red-bull-removal.zip

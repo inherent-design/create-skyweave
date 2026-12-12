@@ -171,6 +171,23 @@ for row in out['cases'][1:]: row['status']='not_run'
                 with self.assertRaises(RuntimeError):
                     _absent_process(old)
 
+    def test_permission_denied_pid_still_requires_positive_reuse(self):
+        old = {'retired': True, 'pid': 14101, 'exit': 0, 'ended': 1796818577.210644}
+        with patch('building_authoring.packet.os.kill', side_effect=PermissionError(1, 'protected process')):
+            with patch('building_authoring.packet.subprocess.check_output', return_value='Fri Dec 11 10:22:05 2026\n'):
+                _absent_process(old)
+            for birth in ('Wed Dec  9 12:16:17 2026', '', 'unknown'):
+                with self.subTest(birth=birth), patch('building_authoring.packet.subprocess.check_output', return_value=birth):
+                    with self.assertRaises(RuntimeError):
+                        _absent_process(old)
+            for changes in ({'retired': False}, {'exit': None}, {'ended': float('nan')}):
+                with self.subTest(changes=changes), patch('building_authoring.packet.subprocess.check_output', return_value='Fri Dec 11 10:22:05 2026'):
+                    with self.assertRaises(RuntimeError):
+                        _absent_process({**old, **changes})
+            with patch('building_authoring.packet.subprocess.check_output', side_effect=FileNotFoundError()):
+                with self.assertRaises(RuntimeError):
+                    _absent_process(old)
+
     def test_unknown_limit_fields_refuse_before_launch(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder); marker = fixture(root)

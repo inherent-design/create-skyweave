@@ -210,7 +210,6 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Rechiseled | 1.2.6-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/rechiseled/version/6muGRqvu) |
 | Rechiseled: Create | 1.1.1-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/rechiseled-create/version/VnOezhJR) |
 | Redden's Stone Lanterns | 1.0.4 | [Exact version](https://modrinth.com/mod/reddens-stone-lanterns/version/uehlsDrT) |
-| Redstone Tweaks | 2.4.5 | [Exact version](https://modrinth.com/resourcepack/redstone-tweaks/version/acYT0fGm) |
 | Reliable EMI (REMI) | 4.9.2-1.21.1-neoforge | [Exact version](https://modrinth.com/mod/reliable-emi/version/uPvI23Cq) |
 | Parachutist | 1.1.0 | [Exact artifact](https://edge.forgecdn.net/files/9365/528/parachutist-neoforge-1.21.1-1.1.0.jar) |
 | Resourceful Lib | 3.0.12 | [Exact version](https://modrinth.com/mod/resourceful-lib/version/x99nCLTm) |

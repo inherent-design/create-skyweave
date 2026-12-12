@@ -16,6 +16,19 @@ runtime:
 dependency-policy:
   releases: stable-and-beta
 dependencies:
+  amendments:
+    source: modrinth:amendments
+    pin: DrinyXMY
+  fwa:
+    side: client
+    source: modrinth:fwa
+    pin: hLXAMrG5
+  swinging-lanterns:
+    source: modrinth:swinging-lanterns
+    pin: WtcN35WK
+  moonlight:
+    source: modrinth:moonlight
+    pin: 8J2Epu7B
   # Fabric-only upstream is intentionally loaded through the existing Connector/FFAPI stack.
   flightspeed:
     side: client
@@ -526,12 +539,6 @@ dependencies:
       server: unsupported
   fresh-animations:
     source: modrinth:fresh-animations
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-  redstone-tweaks:
-    source: modrinth:redstone-tweaks
     type: resource-pack
     environment:
       client: required

@@ -54,7 +54,7 @@ F8 reloads the selected shader. R remains available for recipe lookup and Power 
 
 The selected client resources change plants, machinery, held items, mobs, and decorative objects. The [content list](MODLIST.md) owns the complete pack inventory and exact dependencies; the ordering and options below explain how to use them.
 
-Dedicated Sugar Cane and RAY's Rails sit above 3D Crops and Redstone Tweaks respectively. Keep 3D Crops above Fresh Flower Pots for the four shared potted mushrooms and fungi as a fallback. **Skyweave: Visual Patches** sits above both and combines the 3D plants with Fresh pots and approved model compositions. Keep the patch at highest priority. Objects owns trapped-chest textures, reducing the front-face distinction from normal chests. Lootr retains its own opened/unopened appearance.
+Dedicated Sugar Cane sits above 3D Crops; RAY's Rails owns its selected rail models. Keep 3D Crops above Fresh Flower Pots for the four shared potted mushrooms and fungi as a fallback. **Skyweave: Visual Patches** sits above both and combines the 3D plants with Fresh pots and approved model compositions. Keep the patch at highest priority. Objects owns trapped-chest textures, reducing the front-face distinction from normal chests. Lootr retains its own opened/unopened appearance.
 
 Motschen’s Better Leaves 9.6 adds bushy leaf geometry and supplies its own leaf textures. MoreCulling uses `CHECK` for leaves; no additional leaf-culling mod is required by this selection. Interactive Foliage’s ambient leaf waving remains off. The pack uses ordinary 1.21.1 model geometry, but shader appearance and foliage interactions still need an in-game comparison. Existing players can enable `Better-Leaves-9.6.zip` in Resource Packs; new instances select it by default.
 
@@ -89,6 +89,8 @@ Local profiles live under `config/lootr_styled/`. Export makes an editable copy 
 ## Player and world effects
 
 3D Skin Layers adds depth to the outer skin layer without changing player collision or movement. Its preferences live in `config/skinlayers.json`. Punchy owns first-person animation; Moves owns the selected player and cape animation direction. Compat’s `punchy_moves.touch_n_motion` startup adaptation connects the pinned Touch’n Motion body/contact and pose-copy API without another cape engine.
+
+For eye detection, manual marking, ordinary-skin fallback, and exporting a skin with face marks, see [animated faces and your skin](animated-faces.md).
 
 Interactive Foliage reacts to nearby entities through SWAY. Its supplied defaults use the GPU renderer and disable ambient foliage/leaves waving and weather wind, leaving ambient wind to shaders. Entity interactions remain available with shaders off. Use `config/mc2_interactivefoliage.json` to change these preferences; the CPU renderer remains a fallback for rendering issues. Shader and resource-model compatibility still needs qualification on the selected stack.
 

@@ -5238,10 +5238,57 @@
     },
     {
       "id": "luminous-chain-lantern-hanging",
-      "label": "Luminous lantern hanging chain",
+      "label": "Matched lantern hanging chain",
       "kind": "extrusion",
       "enabled": true,
       "output": "create_skyweave:block/chains/lantern_hanging",
+      "texture": {
+        "source": "minecraft",
+        "id": "minecraft:block/chain"
+      },
+      "depth": 1.0,
+      "threshold": 128,
+      "parts": [
+        {
+          "axis": "z",
+          "center": 8,
+          "uv": [
+            0,
+            0,
+            3,
+            5
+          ],
+          "span": [
+            6.5,
+            11,
+            9.5,
+            16
+          ]
+        },
+        {
+          "axis": "x",
+          "center": 8,
+          "uv": [
+            3,
+            0,
+            6,
+            5
+          ],
+          "span": [
+            6.5,
+            11,
+            9.5,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luminous-chain-lantern-hanging-luminous",
+      "label": "Luminous lantern hanging chain (Luminous fallback)",
+      "kind": "extrusion",
+      "enabled": true,
+      "output": "create_skyweave:block/chains/lantern_hanging_luminous",
       "texture": {
         "source": "luminous-lanterns",
         "id": "minecraft:block/lantern"
@@ -5370,10 +5417,57 @@
     },
     {
       "id": "luminous-chain-soul-lantern-hanging",
-      "label": "Luminous soul lantern hanging chain",
+      "label": "Matched soul lantern hanging chain",
       "kind": "extrusion",
       "enabled": true,
       "output": "create_skyweave:block/chains/soul_lantern_hanging",
+      "texture": {
+        "source": "minecraft",
+        "id": "minecraft:block/chain"
+      },
+      "depth": 1.0,
+      "threshold": 128,
+      "parts": [
+        {
+          "axis": "z",
+          "center": 8,
+          "uv": [
+            0,
+            0,
+            3,
+            5
+          ],
+          "span": [
+            6.5,
+            11,
+            9.5,
+            16
+          ]
+        },
+        {
+          "axis": "x",
+          "center": 8,
+          "uv": [
+            3,
+            0,
+            6,
+            5
+          ],
+          "span": [
+            6.5,
+            11,
+            9.5,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luminous-chain-soul-lantern-hanging-luminous",
+      "label": "Luminous soul lantern hanging chain (Luminous fallback)",
+      "kind": "extrusion",
+      "enabled": true,
+      "output": "create_skyweave:block/chains/soul_lantern_hanging_luminous",
       "texture": {
         "source": "luminous-lanterns",
         "id": "minecraft:block/soul_lantern"

@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "status": "provisional-native-components",
+  "sha256": "9a4d53b7de404c9d5d37ae5a8db25e794bb812c954a3f669e825c2d3402a5cab",
+  "provenance": "Independently authored Skyweave gesture data. Native Cookery model textures/pull predicates/conversion remain referenced from its installed artifact; no upstream assets or clips are bundled.",
+  "items": [
+    "kaleidoscope_cookery:raw_dough"
+  ],
+  "native_contract": {
+    "artifact_sha256": "49f61b54e38298d90bccd22d23af4ae2a43a5c260c97f2c90941845f11bd0aff",
+    "release_minimum_ticks": 30,
+    "model_pull_divisor": 10,
+    "predicate_thresholds": [
+      0,
+      0.1,
+      1,
+      2,
+      3
+    ]
+  },
+  "body_bindings": {
+    "format_version": 2,
+    "items": {
+      "kaleidoscope_cookery:raw_dough": {
+        "sequence": {
+          "behavior": "bow",
+          "charge_ticks": 30,
+          "minimum_charge_ticks": 30,
+          "defaults": {
+            "transition_seconds": 0.12,
+            "locomotion_retain": 0,
+            "legs_locomotion_retain": 1
+          }
+        },
+        "animations": {
+          "charge": {
+            "clip": "skyweave_dough_pull_charge",
+            "one_handed": "skyweave_dough_pull_charge_one"
+          },
+          "hold": {
+            "clip": "skyweave_dough_pull_hold",
+            "one_handed": "skyweave_dough_pull_hold_one"
+          },
+          "release": {
+            "clip": "skyweave_dough_pull_release",
+            "one_handed": "skyweave_dough_pull_release_one"
+          }
+        }
+      }
+    }
+  },
+  "body_animations": {
+    "format_version": "1.8.0",
+    "animations": {
+      "skyweave_dough_pull_charge": {
+        "animation_length": 1.5,
+        "loop": false,
+        "bones": {
+          "right_arm": {
+            "rotation": {
+              "0": [
+                -82,
+                2,
+                3
+              ],
+              "1.5": [
+                -75,
+                15,
+                8
+              ]
+            }
+          },
+          "left_arm": {
+            "rotation": {
+              "0": [
+                -82,
+                -2,
+                -3
+              ],
+              "1.5": [
+                -75,
+                -15,
+                -8
+              ]
+            }
+          }
+        }
+      },
+      "skyweave_dough_pull_charge_one": {
+        "animation_length": 1.5,
+        "loop": false,
+        "bones": {
+          "right_arm": {
+            "rotation": {
+              "0": [
+                -82,
+                2,
+                3
+              ],
+              "1.5": [
+                -75,
+                15,
+                8
+              ]
+            }
+          }
+        }
+      },
+      "skyweave_dough_pull_hold": {
+        "animation_length": 1,
+        "loop": true,
+        "bones": {
+          "right_arm": {
+            "rotation": [
+              -75,
+              15,
+              8
+            ]
+          },
+          "left_arm": {
+            "rotation": [
+              -75,
+              -15,
+              -8
+            ]
+          }
+        }
+      },
+      "skyweave_dough_pull_hold_one": {
+        "animation_length": 1,
+        "loop": true,
+        "bones": {
+          "right_arm": {
+            "rotation": [
+              -75,
+              15,
+              8
+            ]
+          }
+        }
+      },
+      "skyweave_dough_pull_release": {
+        "animation_length": 0.25,
+        "loop": false,
+        "bones": {
+          "right_arm": {
+            "rotation": {
+              "0": [
+                -75,
+                15,
+                8
+              ],
+              ".25": [
+                -82,
+                2,
+                3
+              ]
+            }
+          },
+          "left_arm": {
+            "rotation": {
+              "0": [
+                -75,
+                -15,
+                -8
+              ],
+              ".25": [
+                -82,
+                -2,
+                -3
+              ]
+            }
+          }
+        }
+      },
+      "skyweave_dough_pull_release_one": {
+        "animation_length": 0.25,
+        "loop": false,
+        "bones": {
+          "right_arm": {
+            "rotation": {
+              "0": [
+                -75,
+                15,
+                8
+              ],
+              ".25": [
+                -82,
+                2,
+                3
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "first_person_animations": {
+    "format_version": "1.8.0",
+    "animations": {
+      "skyweave_dough_fp_charge": {
+        "animation_length": 1.5,
+        "loop": "hold_on_last_frame",
+        "bones": {
+          "right_arm": {
+            "position": {
+              "0": [
+                6,
+                -1,
+                -4
+              ],
+              "1.5": [
+                4,
+                -2,
+                -4
+              ]
+            },
+            "rotation": {
+              "0": [
+                -8,
+                -15,
+                -15
+              ],
+              "1.5": [
+                -5,
+                -8,
+                -10
+              ]
+            }
+          },
+          "left_arm": {
+            "position": {
+              "0": [
+                -6,
+                -1,
+                -4
+              ],
+              "1.5": [
+                -4,
+                -2,
+                -4
+              ]
+            },
+            "rotation": {
+              "0": [
+                -8,
+                15,
+                15
+              ],
+              "1.5": [
+                -5,
+                8,
+                10
+              ]
+            }
+          }
+        }
+      },
+      "skyweave_dough_fp_charge_one": {
+        "animation_length": 1.5,
+        "loop": "hold_on_last_frame",
+        "bones": {
+          "right_arm": {
+            "position": {
+              "0": [
+                6,
+                -1,
+                -4
+              ],
+              "1.5": [
+                4,
+                -2,
+                -4
+              ]
+            },
+            "rotation": {
+              "0": [
+                -8,
+                -15,
+                -15
+              ],
+              "1.5": [
+                -5,
+                -8,
+                -10
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "native_profiles": {
+    "itemSpecific": {
+      "kaleidoscope_cookery:raw_dough": {
+        "kind": "FULL_BLOCK",
+        "armKind": "FULL_BLOCK",
+        "transforms": {
+          "right": {
+            "scale": 1.0
+          },
+          "left": {
+            "scale": 1.0
+          }
+        }
+      }
+    }
+  }
+}

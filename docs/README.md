@@ -10,6 +10,7 @@ Start with [client installation](getting-started.md), or choose the task below. 
 | Host, back up, update, or pregenerate a server | [Server maintenance](server.md) |
 | Find islands/structures or use operator travel | [Operator tools](operator-tools.md) |
 | Change graphics, shaders, or distant terrain | [Graphics](graphics.md) |
+| Check animated eyes or mark a skin's face | [Animated faces and your skin](animated-faces.md) |
 | Learn movement, combat, and equipment controls | [Movement and combat](movement-combat.md) |
 | Sort, transfer, refill, or inspect inventory | [Inventory controls](inventory.md) |
 | Harvest crops or plan Cookery ingredients | [Harvesting and the cookbook](cooking.md) |
@@ -17,6 +18,7 @@ Start with [client installation](getting-started.md), or choose the task below. 
 | Follow quests and claim rewards | [Quests and legacy journal](journal.md) |
 | Use flight machinery | [Propulsion](propulsion.md) |
 | Record gameplay, edit cameras, or export footage | [Filming](filming.md) |
+
 
 [Included content](MODLIST.md) identifies source selections. [Release notes](RELEASE_NOTES.md) describe their named release; neither page proves which files an existing installation is running.
 

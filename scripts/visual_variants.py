@@ -95,7 +95,7 @@ def build(entries, archives):
     nautilus_item['model']['fallback'] = {'type': 'minecraft:model', 'model': 'create_skyweave:item/redstone_torch_nautilus'}
     native_item = {'model': {'type': 'minecraft:model', 'model': 'create_skyweave:item/redstone_torch_vanilla'}}
     entries[item] = copy.deepcopy(refined_item)
-    lantern_roots = []
+    lantern_roots, lantern_chain_fallbacks = [], {}
     for model, chain_model in LUMINOUS_CHAIN_MODELS.items():
         path = resource(model, 'models', '.json')
         original = json.loads(archives['luminous-lanterns'].read(path))
@@ -110,6 +110,11 @@ def build(entries, archives):
                          'textures': copy.deepcopy(original['textures']),
                          'loader': 'neoforge:composite', 'render_type': 'minecraft:cutout',
                          'children': {'body': body, 'chain': copy.deepcopy(entries[chain])}}
+        if model.endswith('_hanging'):
+            fallback = resource(chain_model + '_luminous', 'models', '.json')
+            require(fallback in entries, 'Missing Luminous-chain option fallback')
+            lantern_chain_fallbacks[path] = copy.deepcopy(entries[path])
+            lantern_chain_fallbacks[path]['children']['chain'] = copy.deepcopy(entries[fallback])
         lantern_roots.append(path)
     # Native item rendering should use the same selected chain geometry in every context.
     entries['assets/minecraft/models/item/chain.json'] = {'parent': 'minecraft:block/chain'}
@@ -119,4 +124,5 @@ def build(entries, archives):
             'redstoneRefined': {p: json.loads(refined[p]) for p in entries
                                if p.startswith('assets/minecraft/models/block/redstone_') and p in refined},
             'redstoneHeld': {'Refined': {item: refined_item}, 'Nautilus': {item: nautilus_item},
-                             'Vanilla': {item: native_item}}, 'lanternRoots': lantern_roots}
+                             'Vanilla': {item: native_item}}, 'lanternRoots': lantern_roots,
+            'lanternChainFallbacks': lantern_chain_fallbacks}

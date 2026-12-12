@@ -157,7 +157,7 @@ def configure(entries, recipes, selections, report, variants):
         'lighting.cageLamps': ('Create Deco cage lamp', 'Uses the authored cage and corner connectors.', ('deco-cage-',)),
         'lighting.dndLamps': ('Design n’ Decor lamps', 'Changes the matching lamp top and rotated variants together.', ('dnd-frontlight-',)),
         'chains.dnd': ('Design n’ Decor large chains', 'Extrudes all eight decorative materials; native axes and item transforms remain.', ('dnd-chain-',)),
-        'chains.lanternLoops': ('Luminous lantern chains and handles', 'Adds thickness to the chain and handle only; retains Luminous’ body.', ('luminous-chain-',)),
+        'chains.lanternLoops': ('Luminous lantern chains and handles', 'Matches hanging links to selected 3D chains; retains Luminous’ body and standing handles.', ('luminous-chain-',)),
         'props.hay': ('Hay bales', 'Uses closed authored bands on all hay axes.', ('hay-bale-',)),
     }
     for key, (label, description, prefixes) in families.items():
@@ -170,6 +170,13 @@ def configure(entries, recipes, selections, report, variants):
                  for output in [r['output'], *[target['output'] for target in r.get('targets', [])]]}
         if key == 'chains.lanternLoops':
             paths = set(variants['lanternRoots'])
+            hanging = variants['lanternChainFallbacks']
+            options.choose(entries, hanging, key,
+                           {'Matched': {p: entries[p] for p in hanging}, 'Luminous': hanging},
+                           conditions={'Matched': 'chains.lanternLoops & chains.vanilla',
+                                       'Luminous': 'chains.lanternLoops & !chains.vanilla'},
+                           default_variant='Matched')
+            paths -= hanging.keys()
         options.gate(entries, paths, key)
     # Authored potted compositions have no single lower donor selection.
     potted = [p for p in entries if p.startswith('assets/minecraft/models/block/potted_')]

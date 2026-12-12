@@ -21,6 +21,10 @@ def build(root, report, release_tag=None, delivery=None):
                    cwd=root, check=True)
     subprocess.run([sys.executable, str(root / 'scripts/build-animation-packs.py')],
                    cwd=root, check=True)
+    subprocess.run([sys.executable, str(root / 'scripts/build_package_gestures.py')],
+                   cwd=root, check=True)
+    subprocess.run([sys.executable, str(root / 'scripts/build_dough_gestures.py')],
+                   cwd=root, check=True)
     command = ['empack', 'build', '--yes', '--optional-defaults']
     if delivery is not None:
         command += ['--delivery', delivery]

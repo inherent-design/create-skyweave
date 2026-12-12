@@ -415,7 +415,20 @@ bindings:
             client: required
             server: required
           layer: common
+  fwa:
+    placement:
+      files:
+        fwa+1.21.1-neoforge-1.3.10.jar:
+        - destination: mods/fwa+1.21.1-neoforge-1.3.10.jar
+          environment:
+            client: required
+            server: unsupported
+          layer: common
 policies:
+  config/amendments-common.toml: managed
+  config/amendments-client.toml: managed
+  config/fwa.json: managed
+  config/swinginglanterns/swinginglanterns.json: managed
   defaultconfigs/parachutist-server.toml: managed
   config/skyweave/data-packs/canopy-assembly-icons.zip: managed
   config/skyweave/data-packs/parachutist-red-bull-removal.zip: managed
@@ -675,6 +688,7 @@ policies:
   config/sky_archipelago/default-preset.toml: managed
   config/sky_archipelago/presets/eee.json: managed
   config/skyweave/animation-packs/lantern-grip.zip: managed
+  config/skyweave/animation-packs/package-gestures.zip: managed
   config/skyweave/shaders/recipes/bsl-colorwheel.json: managed
   config/skyweave/shaders/recipes/photon-skyweave.json: managed
   config/skyweave/shaders/recipes/complementary-euphoria-skyweave.json: managed

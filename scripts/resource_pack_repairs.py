@@ -9,7 +9,7 @@ from resource_inputs import inputs
 
 
 TIMESTAMP = (2026, 11, 17, 0, 0, 0)
-KEYS = {'refined-tools', 'refined-torches', 'redstone-tweaks', 'luminous-lanterns'}
+KEYS = {'refined-tools', 'refined-torches', 'luminous-lanterns'}
 NOTICE = 'SKYWEAVE-REPAIRS.json'
 BOW_DIRECTORY = 'assets/minecraft/models/item/alternative/bow/deletar/'
 BOW_ORPHANS = {BOW_DIRECTORY + f'bow_old_arrow_{index}.json.rpo' for index in (1, 2)}
@@ -123,30 +123,6 @@ def repair(key, archive, source):
         for name in sorted(REFINED_LANTERN_FILES):
             del entries[name]
             changes.append({'remove': name})
-    elif key == 'redstone-tweaks':
-        # Respackopts fallback reads stay inside this pack. The blockstate/item
-        # selectors already switch the appearance; texture-level gates are redundant.
-        for directory in ('blockstates', 'models/item'):
-            selector = f'assets/minecraft/{directory}/redstone_lamp.json.rpo'
-            fallback = f'assets/minecraft/{directory}/disabled_features/redstone_lamp.json'
-            require(json.loads(entries[selector]) == {
-                'condition': '!redstone.redstone_lamp', 'fallback': fallback},
-                'Lamp appearance selector changed; review texture removal')
-            require(fallback in entries, 'Lamp appearance fallback is missing')
-        for variant in ('off', 'on'):
-            original = f'assets/minecraft/textures/block/redstone_lamp/{variant}.rpo'
-            target = original.removesuffix('.rpo') + '.png.rpo'
-            require(target not in entries, 'Lamp sidecar already corrected; review removal')
-            require(target.removesuffix('.rpo') in entries, 'Lamp texture is missing')
-            require(json.loads(entries[original]) == {
-                'condition': 'redstone.redstone_lamp',
-                'fallback': 'assets/minecraft/textures/block/redstone_lamp'
-                            + ('_on' if variant == 'on' else '') + '.png'},
-                'Lamp sidecar contract changed')
-            require(json.loads(entries[original])['fallback'] not in entries,
-                    'Lamp fallback is now supplied; review removal')
-            del entries[original]
-            changes.append({'remove': original})
     else:
         candidates = {}
         for name, data in entries.items():

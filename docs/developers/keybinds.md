@@ -16,6 +16,8 @@ The audit captures the exact packaged modpack after resource reload in a disposa
 
 The Controls menu does not enumerate every input system. IPN/libIPN uses its own chord/state dispatcher; EMI has its own alternatives and registered JEI bridge mappings; several tools poll keys or interpret modifiers and scrolling. Conversely, native conflict counts include deliberately shared mouse buttons and disjoint screens. `UNIVERSAL` in registration does not prove an action runs in chat. An unassigned mapping is not necessarily disabled: Skybound falls back to existing semantic actions.
 
+Action probes must preserve native modifier and context eligibility. Grouping mappings by physical key alone falsely rejects vanilla F when inactive Control+F search mappings are registered. Inspect `KeyMapping.isActiveAndMatches` and record the candidates before invoking the original channel; refuse an actual active overlap rather than rebinding unrelated actions. Native semantic-key tests and physical keyboard/raw-input tests establish different facts. The [combat transition checks](verification/animation.md#attack-pitch-and-animation-ownership) retain the original probe refusal and corrected native observation.
+
 The independent IPN text-input protection work owns reproduction and its optional Compat repair. Its reviewed exact 2.2.5/libIPN 6.6.3 paths include an ANY-context R+Y reload, a world/player-only admission check, direct-child focus checks for some inventory input, and separate state bookkeeping. The owner's original gesture is not a reproduced witness here. Keep the IPN defaults/refill design separate, and share ownership decisions before changing its config.
 
 ## Interaction index
@@ -48,7 +50,7 @@ The table records cross-mod context and known constraints. Exact IDs, alternativ
 | Isometric Renders | Apostrophe area selection; `/isorender` client commands | The bridged Fabric mapping registers as UNIVERSAL; that label alone does not qualify text focus or every event path. Selection uses the native player/crouch and area state. No server mod is added. |
 | Punchy settings | F9 | Settings/menu action. Editing or binding capture owns its own keys. |
 | Accessories and backpack | Y and B | Open their respective inventory screens. `Open Backpack` in authored options is an absent legacy ID, not a second registered B action. |
-| Backpack tool cycle | = | Native equipped/tool-slot state and queued click consumer. Mod+= belongs to CMDCam; qualify native precedence and screen transitions. |
+| Backpack tool cycle | = | Hold to open the native tool/hose radial, point, and release. The current hose mode/tank path is qualified; ordinary tool swapping remains separate. Mod+= belongs to CMDCam; preserve its modifier context. |
 | Spyglass Improvements / Radar binoculars | − / Mod+V; Radar fire uses Attack | Held optical equipment and target state remain authoritative; test both hands and competing action admission. |
 | Clutter No More | Left Alt shape chooser | Native material/shape eligibility and input mode apply. Mod+Left Alt belongs to Effortless; focused text retains input ownership. |
 | Effortless Building | Mod+Left Alt radial; F4 modifiers; Mod+Z/Y undo/redo | History uses explicit native CONTROL modifiers. The qualified radial repair retains fresh hold/release ownership across native screen resets; unmodified history bindings retain the upstream physical-Control fallback. |

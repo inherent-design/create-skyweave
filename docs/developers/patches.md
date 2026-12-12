@@ -14,6 +14,8 @@ Update coupled components together, then verify the behavior the patch protects.
 
 ## Dependency selection
 
+The unpublished animation candidate uses an exact native local Compat source because the public artifact lacks the selected experimental integrations and refreshed provider admission. Keep its matching immutable artifact with the private candidate and select it coherently in derived tools. This is a development selection, not a public download. Replace it only with an actual qualified published combined artifact after the separate integration/publication work; do not invent a release URL or silently substitute the current public JAR.
+
 Use automatic provider resolution unless a documented compatibility or provider-metadata problem requires an override. `empack.lock` retains the exact selected files and digests; removing an author pin does not upgrade or replace those files. Preview changes with `empack update --all` and qualify affected integrations before applying an upgrade.
 
 The pack, Shader Lab, and Replay Studio use `stable-and-beta`: choose the newest eligible stable or beta artifact, excluding alpha releases. C2ME and Sable Beyond retain explicit `any` exceptions because their selected lines are alpha-only; this allows discovery, not automatic approval of future alpha versions. Existing exact pins and direct-source exceptions remain authoritative. Studio's generator inherits the parent policy. Changing a preference and running `sync` preserves valid locked content; it does not install the update proposals.

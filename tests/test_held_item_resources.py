@@ -28,7 +28,8 @@ class HeldItemResources(unittest.TestCase):
         self.assertEqual(set(resource), {'assets/create_skyweave/punchy_rules/native_handoffs.json'})
         self.assertEqual(resource[next(iter(resource))]['rules'], [
             {'leave_to_minecraft': {'items': ['exposure:aged_photograph', 'kaleidoscope_tavern:shaker',
-                                               'kaleidoscope_cookery:cold_cut_ham_slices']}}])
+                                               'kaleidoscope_cookery:cold_cut_ham_slices',
+                                               'kaleidoscope_cookery:stockpot_lid', 'artifacts:umbrella']}}])
 
     def test_native_handoff_refuses_broad_or_duplicate_exclusions(self):
         for items in [['exposure:*'], ['#exposure:photographs'], ['aged_photograph'],
