@@ -6,6 +6,8 @@ Start with the first failed action in the launcher or server log. Preparation in
 
 Keep `.empack-tools/`, the consumer payload, and the generated launcher commands from the same reference distribution. Confirm Java 21 is selected and first installation has network access. Reimport a complete distribution if those files are missing rather than mixing launcher files from different releases.
 
+On Windows, managed preparation can bind Prism’s selected Java executable and request one relaunch. Relaunch the same instance after that message; selecting a different Java executable later can require another binding update. Keep the complete current distribution’s bootstrap, invocation files, and launcher commands together.
+
 The bootstrap selects the exact engine requested by the distribution. Adding a different empack version to `PATH` does not change that selection. If acquisition or cache publication fails, include the bootstrap message and both paths in the report; it does not establish a Minecraft, mod, or world failure.
 
 A supported advanced workaround is a matching official `empack.exe` on Windows, or `empack` on macOS/Linux, beside `.empack-tools/empack-bootstrap.jar`. Obtain the exact version and platform from the [official releases](https://github.com/inherent-design/empack/releases), verify its published digest, and retain the normal preparation and wrapper commands. This avoids cache acquisition; it does not bypass version/protocol checks or guarantee a remedy for every filesystem failure.

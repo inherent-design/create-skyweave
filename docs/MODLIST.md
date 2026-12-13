@@ -93,7 +93,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Punchy! | 3.2c | [Exact version](https://modrinth.com/mod/punchy-fpa/version/UdhuOSin) |
 | Punchy! Moves | 1.1 | [Exact version](https://modrinth.com/mod/punchymoves/version/v5lZ9SXt) |
 | re:form | 0.8.0 | [Published release](https://github.com/inherent-design/reform/releases/tag/v0.8.0) |
-| Skyweave: Compatibility Patches | 0.53.0-animation-p2-dev.2 (local) | [Development inputs](developers/build.md#build-a-client-snapshot); public re:form 0.8.0 |
+| Skyweave: Compatibility Patches | 0.53.0 | [Public release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.53.0); public re:form 0.8.0 |
 | Cooking: The Book | 0.2.1 | [Published release](https://github.com/inherent-design/cooking-the-book/releases/tag/v0.2.1); requires Cookery, Diegesis beta.23+, and public re:form 0.8.0 |
 | Diegesis | 1.0.0-beta.25 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/diegesis/files/10237194) |
 | JamLib | 1.3.6+1.21.1 | [Exact version](https://modrinth.com/mod/jamlib/version/n6UM6TcS) |
