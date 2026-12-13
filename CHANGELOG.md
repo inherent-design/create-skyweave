@@ -2,6 +2,38 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.32.0 · 2026-12-13
+
+### Features
+
+- **pack:** Adopt public Compat and launcher hotfix ([396c141](https://github.com/inherent-design/create-skyweave/commit/396c141d1ed3e82286c3388a9100322c7e715758))
+
+### Fixes
+
+- **atlas:** Report unavailable preview evidence ([b3e78b6](https://github.com/inherent-design/create-skyweave/commit/b3e78b60e6c4f63380fa8b7565f761a20c147527))
+
+- **atlas:** Explain read-only preview recovery ([78f96f8](https://github.com/inherent-design/create-skyweave/commit/78f96f8d86e3e8f20b00770e26074658a0c9c3ee))
+
+- **pack:** Restore Macaw's Bridges exclusion ([d362680](https://github.com/inherent-design/create-skyweave/commit/d36268022b408b6df8ee369a9384a516b8595b7d))
+
+- **compat:** Adopt qualified Carry On development candidate ([a1d8b90](https://github.com/inherent-design/create-skyweave/commit/a1d8b9050ccb4a212535223578539216b2ffd2b8))
+
+- **compat:** Adopt copied material candidate ([fecd8f8](https://github.com/inherent-design/create-skyweave/commit/fecd8f82adb4ee2989cf678487ef36cc15c50f04))
+
+### Documentation
+
+- **project:** Rewrite reader and authoring journeys ([72220b4](https://github.com/inherent-design/create-skyweave/commit/72220b41ed9c61439c3dff271a18574e3951ab78))
+
+- Expand public project description ([e22fb2b](https://github.com/inherent-design/create-skyweave/commit/e22fb2baec96959b8ef217c2dee66d31f9a5aeb7))
+
+- Record combined candidate coverage ([df13772](https://github.com/inherent-design/create-skyweave/commit/df1377232d1b3fe4f1584c37039cd8ac4a81e15a))
+
+- **release:** Prepare first delivery summary ([8f65319](https://github.com/inherent-design/create-skyweave/commit/8f6531940f86875489f1b9c1dbd094b226d2536e))
+
+### Maintenance
+
+- **dependencies:** Adopt qualified renderer and equipment inputs ([bf73f48](https://github.com/inherent-design/create-skyweave/commit/bf73f480b57c7f6b46300c6def9b0b98ee0cf908))
+
 ## v0.31.0 · 2026-12-12
 
 ### Features
