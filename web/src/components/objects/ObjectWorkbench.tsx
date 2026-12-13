@@ -434,6 +434,12 @@ export default function ObjectWorkbench() {
               ? 'No registered object previews. Refresh previews to build the catalogue.'
               : 'Loading resource objects…')}
         </Feedback>
+        {readOnly && (error || catalogue) && (
+          <p className="scope">
+            Preview generation requires the local Atlas workspace. This static
+            snapshot cannot refresh previews.
+          </p>
+        )}
         {(error || catalogue) && (
           <div className="action-row">
             <Button

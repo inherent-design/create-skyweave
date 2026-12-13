@@ -1,6 +1,31 @@
 import { test, expect } from '@playwright/test'
 import { createHash } from 'node:crypto'
 
+test('missing static previews explain the local-workspace requirement', async ({
+  page,
+}) => {
+  await page.route('**/generated/objects/index.json', (route) =>
+    route.fulfill({
+      contentType: 'application/json',
+      body: JSON.stringify({
+        schema: 1,
+        objects: [],
+        layers: [],
+        unassigned: [],
+      }),
+    }),
+  )
+  await page.goto('/resource-authoring')
+  await expect(
+    page.getByText(
+      'Preview generation requires the local Atlas workspace. This static snapshot cannot refresh previews.',
+    ),
+  ).toBeVisible()
+  await expect(
+    page.getByRole('button', { name: 'Refresh previews', exact: true }),
+  ).toBeDisabled()
+})
+
 test('built map and posed resources use checked static assets without a workspace connection', async ({
   page,
   request,

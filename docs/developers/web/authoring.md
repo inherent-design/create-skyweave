@@ -12,6 +12,8 @@ Tasks distinguish inventory detection/submission, native advancements, block int
 
 Quest, Shared text and Localization views share one draft. **Save quests** validates and saves all changed quest sources together. **Generate FTB Quests files** uses saved source and lists writes/deletions. Neither operation builds resources, refreshes the mapper or installs into Minecraft.
 
+Loading source also requests a comparison when no current generation preview is available. That preview can run validation and appears in Activity, but it does not write the FTB output files. A failed or missing comparison is reported as unavailable; reload source to request another comparison rather than treating missing evidence as matching files.
+
 ## Shared text and localization
 
 Shared text owns reusable paragraph keys and shows their references. Create a key with English text, select it from a description paragraph and translate it in Localization. Deletion is blocked while any locale references it. Keys use lowercase letters, digits and underscores. Switching views does not flatten references to copies.
