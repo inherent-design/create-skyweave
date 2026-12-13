@@ -185,7 +185,6 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Lootr: Styled | 0.6.0 | [Published release](https://github.com/inherent-design/lootr-styled/releases/tag/v0.6.0); public re:form 0.8.0, GitHub publication; no published provider release |
 | Low On Fire | 26.3 | [Exact version](https://modrinth.com/version/yQdcUfnr) |
 | Low Shield | 3.0.0 | [Exact version](https://modrinth.com/version/AV6Mwfm5) |
-| Macaw’s Bridges | 3.1.2 | [Exact version](https://modrinth.com/mod/macaws-bridges/version/aQ7rY7ng) |
 | Macaw's Doors | 1.1.5 | [Exact version](https://modrinth.com/mod/macaws-doors/version/u7BRX44F) |
 | Macaw's Fences and Walls | 1.2.1 | [Exact version](https://modrinth.com/mod/macaws-fences-and-walls/version/jVdb0r4W) |
 | Macaw's Paths and Pavings | 1.1.1 | [Exact version](https://modrinth.com/mod/macaws-paths-and-pavings/version/tlymsxUG) |

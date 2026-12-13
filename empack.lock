@@ -161,7 +161,6 @@ coverage:
   low-on-fire: complete
   low-shield-pack: complete
   luminous-lanterns: complete
-  macaws-bridges: complete
   macaws-doors: complete
   macaws-fences-and-walls: complete
   macaws-paths-and-pavings: complete
@@ -8694,61 +8693,6 @@ dependencies:
       provider: modrinth
       selector: 9k8RMjsM
     title: Luminous Lanterns x Punchy!
-  macaws-bridges:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/GURcjz8O/versions/aQ7rY7ng/mcw-bridges-3.1.2-mc1.21.1neoforge.jar
-        kind: provider
-        pin:
-          project:
-            project: GURcjz8O
-            provider: modrinth
-          selection:
-            id: aQ7rY7ng
-            provider: modrinth
-        slot: mcw-bridges-3.1.2-mc1.21.1neoforge.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 71ece28129789a2123cf07e79938f488d8675bb2
-          sha512: >-
-            e98e476324229564132288f0a59bfcc897cff4cda7d12fe218563ca48d382d880662375687c69d1b4619144262ae09cbef130f4330474d8eacd37a21e8e9afb4
-        size: 661387
-      placements:
-      - destination: mods/mcw-bridges-3.1.2-mc1.21.1neoforge.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 71ece28129789a2123cf07e79938f488d8675bb2
-          sha512: >-
-            e98e476324229564132288f0a59bfcc897cff4cda7d12fe218563ca48d382d880662375687c69d1b4619144262ae09cbef130f4330474d8eacd37a21e8e9afb4
-        location: GURcjz8O
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: GURcjz8O
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: GURcjz8O
-        provider: modrinth
-      selection:
-        id: aQ7rY7ng
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: macaws-bridges
-    title: Macaw's Bridges
   macaws-doors:
     content: mod
     files:
@@ -13808,7 +13752,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 811333c7e8c7faa669bcab24bb48cc7f15cea60d0f1971e316f1e9c82fd4861e
+intent-revision: 97615ad4386d1dbf9c68810aeac2d721ffb95292f8b98b4d8fd427152464e093
 java-policy:
   historical-minimum: 21
   id: empack-java-1

@@ -30,6 +30,12 @@ Ordinary Sky Archipelago worlds use the accepted CONSISTENT spacing policy rathe
 
 The expanded preset uses Compat's separate geometry and island-relative geology/clearance. Keep its configuration with the saved world. Sky Villages was selected over Create: Sky Village; floating settlements sit around sampled terrain rather than arbitrarily in the void. Foundation ore/crop rules limit easy stripping while retaining useful supplies. [Structures](structures.md) owns placement and resource evidence.
 
+## Keep the selected Macaw projects distinct
+
+Macaw's Bridges and Macaw's Lights and Lamps are excluded. Doors, Fences and Walls, Paths and Pavings, Stairs, Trapdoors, and Windows remain selected; removing one Macaw project does not remove the whole family.
+
+The [November 14 removal](https://github.com/inherent-design/create-skyweave/commit/17b90139857cb946da6bebb6b2bade54725328d7) explicitly retired Bridges and Lights and Lamps. Bridges returned in the [December 3 settings and renderer update](https://github.com/inherent-design/create-skyweave/commit/6f952bd3b3db56f7283bedf204c4928bd9e25740), without a recorded reason for reversing that selection; the removal is restored. Reintroduction requires a deliberate content decision. Optional empty EMI groups and Debug World selectors do not establish that a provider is selected or authorize installing it.
+
 <a id="rendering"></a>
 
 ## Scope rendering changes to their problem

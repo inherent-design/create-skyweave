@@ -962,8 +962,6 @@ dependencies:
   mezzconfiggui:
     source: modrinth:mezzconfiggui
     side: client
-  macaws-bridges:
-    source: modrinth:macaws-bridges
   veil:
     source: modrinth:veil
     pin: IpGnlNgK

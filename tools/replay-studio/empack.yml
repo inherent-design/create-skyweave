@@ -755,9 +755,6 @@ dependencies:
       client: required
       server: unsupported
     pin: nMwRUjoE
-  macaws-bridges:
-    source: modrinth:macaws-bridges
-    pin: aQ7rY7ng
   macaws-doors:
     source: modrinth:kNxa8z3e
     pin: u7BRX44F
