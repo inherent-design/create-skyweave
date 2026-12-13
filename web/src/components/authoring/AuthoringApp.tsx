@@ -338,7 +338,7 @@ export default function AuthoringApp() {
                       {questScope && (
                         <>
                           {' · '}
-                          {refreshRequired
+                          {refreshRequired || !snapshot.generation
                             ? 'FTB Quests files · status unavailable'
                             : generatedCount
                               ? 'FTB Quests files · update needed'

@@ -1,6 +1,47 @@
 import { test, expect } from '@playwright/test'
+import { recordWorkspaceWrites } from './workspace-fixture.mjs'
 const query =
   '/objects-preview?layout=a&object=entity%2Fminecraft%3Acreeper&case=rest'
+
+test('missing comparison profiles report unavailable previews without crashing or generating', async ({
+  page,
+}) => {
+  const errors = [],
+    writes = []
+  recordWorkspaceWrites(page, writes)
+  page.on('pageerror', (error) => errors.push(error.message))
+  let objects = [{ id: 'entity/minecraft:creeper', cases: [{ id: 'rest' }] }]
+  await page.route('**/generated/objects/index.json', (route) =>
+    route.fulfill({
+      contentType: 'application/json',
+      body: JSON.stringify({
+        schema: 1,
+        fingerprint: 'fixture',
+        objects,
+        layers: [],
+        unassigned: [],
+      }),
+    }),
+  )
+  await page.goto('/resource-authoring')
+  await expect(
+    page.getByText(
+      'Error: Object previews are missing comparison profiles. Refresh previews to rebuild the catalogue.',
+    ),
+  ).toBeVisible()
+  await expect(
+    page.getByRole('button', { name: 'Refresh previews', exact: true }),
+  ).toBeEnabled()
+  objects = []
+  await page.reload()
+  await expect(
+    page.getByText(
+      'No registered object previews. Refresh previews to build the catalogue.',
+    ),
+  ).toBeVisible()
+  expect(errors).toEqual([])
+  expect(writes).toEqual([])
+})
 
 test('Preview tools expands below the toolbar without moving its controls', async ({
   page,

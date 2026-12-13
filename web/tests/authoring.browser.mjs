@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 import { mockWorkspace } from './workspace-fixture.mjs'
 import { createHash } from 'node:crypto'
 const source = fileURLToPath(new URL('../../authoring', import.meta.url))
-async function fixture(page, live = false) {
+async function fixture(page, live = false, failPreview = false) {
   const files = {}
   for (const dir of ['quests', 'quests/chapters', 'quests/locales', 'changes'])
     for (const name of await fs.readdir(path.join(source, dir))) {
@@ -22,6 +22,7 @@ async function fixture(page, live = false) {
     previews: 0,
     fail: false,
     failRead: false,
+    failPreview,
     last: null,
   }
   const inventory = () => ({
@@ -78,6 +79,7 @@ async function fixture(page, live = false) {
       }
       if (operation === 'quests.preview') {
         state.previews++
+        if (state.failPreview) throw new Error('Generation comparison failed')
         return artifact({
           changed: state.generated
             ? []
@@ -116,6 +118,35 @@ async function fixture(page, live = false) {
   return state
 }
 const button = (page, name) => page.getByRole('button', { name, exact: true })
+
+test('an unavailable generation comparison does not claim files match saved source', async ({
+  page,
+}) => {
+  const state = await fixture(page, false, true)
+  await expect(
+    page.getByText('FTB Quests files · status unavailable', { exact: false }),
+  ).toBeVisible()
+  await expect(
+    page.getByText(
+      'Generation review unavailable. Generation comparison failed',
+    ),
+  ).toBeVisible()
+  await expect(
+    page.getByText('FTB Quests files · match saved source', { exact: false }),
+  ).toHaveCount(0)
+  await expect(button(page, 'Generate FTB Quests files')).toBeDisabled()
+  expect(state.generated).toBe(0)
+  state.failPreview = false
+  await button(page, 'Reload source').click()
+  await expect(
+    page.getByText('FTB Quests files · update needed', { exact: false }),
+  ).toBeVisible()
+  await button(page, 'Generate FTB Quests files').click()
+  await expect(
+    page.getByText('FTB Quests files · match saved source', { exact: false }),
+  ).toBeVisible()
+  expect(state.generated).toBe(1)
+})
 
 test('configuration audit separates rationale coverage, binding policy and generated output checks', async ({
   page,

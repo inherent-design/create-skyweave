@@ -23,6 +23,20 @@ async function read(url: string) {
     throw new Error(`Preview request failed: ${response.status}`)
   return response.json()
 }
+
+async function readCatalogue(): Promise<ObjectCatalogue> {
+  const data: ObjectCatalogue = await read('/generated/objects/index.json')
+  if (
+    !Array.isArray(data.objects) ||
+    data.objects.some(
+      (entry) => !entry.profiles || typeof entry.profiles !== 'object',
+    )
+  )
+    throw new Error(
+      'Object previews are missing comparison profiles. Refresh previews to rebuild the catalogue.',
+    )
+  return data
+}
 export default function ObjectWorkbench() {
   const readOnly = !import.meta.env.DEV
   const [inspectorFlow, setInspectorFlow] = useState(false)
@@ -80,7 +94,7 @@ export default function ObjectWorkbench() {
   })
   liveView.current = { custom, editing, busy, refreshing, selected, caseId }
   async function loadUpdatedCatalogue() {
-    const data: ObjectCatalogue = await read('/generated/objects/index.json')
+    const data = await readCatalogue()
     const live = liveView.current
     if (live.custom || live.editing || live.busy || live.refreshing) {
       setUpdated(true)
@@ -140,7 +154,7 @@ export default function ObjectWorkbench() {
   )
   useEffect(() => {
     let active = true
-    read('/generated/objects/index.json')
+    readCatalogue()
       .then((data: ObjectCatalogue) => {
         if (!active) return
         setCatalogue(data)
@@ -370,7 +384,7 @@ export default function ObjectWorkbench() {
       await requestJSON('/__atlas/textures/generate', {})
       setRefreshStatus('Refreshing object previews…')
       await requestJSON('/__atlas/objects/generate', {})
-      setCatalogue(await read('/generated/objects/index.json'))
+      setCatalogue(await readCatalogue())
       setRefreshStatus(
         'Previews refreshed. Authored sources and installed instances were not changed.',
       )
@@ -411,13 +425,16 @@ export default function ObjectWorkbench() {
     )
   }
 
-  if (!catalogue)
+  if (!catalogue || !catalogue.objects.length)
     return (
       <div className="object-authoring content-stack">
         <Feedback tone={error ? 'error' : 'neutral'}>
-          {error || 'Loading resource objects…'}
+          {error ||
+            (catalogue
+              ? 'No registered object previews. Refresh previews to build the catalogue.'
+              : 'Loading resource objects…')}
         </Feedback>
-        {error && (
+        {(error || catalogue) && (
           <div className="action-row">
             <Button
               disabled={readOnly || refreshing}
