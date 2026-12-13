@@ -13,7 +13,17 @@ Each section records its tested source or release and its limits. Historical pas
 
 Use the selected dependency’s producer record and the test’s stated inputs before extending a result to a later pack. Historical evidence is not a complete current compatibility matrix.
 
-## Direct-source Main candidate
+## Combined first-release candidate
+
+The local source combines the eight direct-source updates, the selected Carry On repairs, and Linear Bearing’s copied-material render-layer repair using Compat `0.53.0-construction-dev.1` (`b554e46508aa2133caf915a9fb82fcd51d335ec4a3d6d8a03ffd415ca57810a9`). Root, Replay Studio, and Shader Lab retain 257, 247, and eight dependency records, respectively; Studio’s shared selections and required providers match the parent. The authored swimming choices, furniture restrictions, and deferred prison proposal remain unchanged.
+
+The final source passes 391 pack tests and the 523-record configuration audit. All three shader recipe outputs match their qualified hashes. Modrinth, Prism, server, and Studio exports pass CRC, unique-entry, candidate asset, bootstrap, side, and parent Resource Patches checks. Their actual reference invocations select Empack 0.8.10-beta; consumer schema 2’s minimum engine is a separate format floor. Empack 0.8.11 was not public at the conditional check, so it does not hold this delivery.
+
+[Compat’s combined record](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/verification.md#combined-first-release-candidate) owns the actual native action, rendering, Off, custody, and restoration scopes. These export checks add no new gameplay, remote latency, GPU cost, Windows acquisition, or universal compatibility claim. SSRD’s reproduced opaque-wall chest/smoke visibility issue remains explicit. Public artifact adoption and existing-instance updates follow this local qualification separately.
+
+## Earlier direct-source candidate
+
+<a id="direct-source-main-candidate"></a>
 
 The working source based on `d3626802` selects the eight reviewed renderer, equipment, Ponder, and FTB updates plus local Compat `0.53.0-direct-source-dev.2`. The original eight-entry transition preserved the other 249 of 257 Root records and required edges; the subsequent local Compat replacement is separate. Replay Studio regenerates the exact parent selection and its ten exclusions, while Shader Lab uses the same candidate runner. The authored swim choices and finalized prison guide remain preserved; this phase implements neither prison content nor private world-runtime work.
 
