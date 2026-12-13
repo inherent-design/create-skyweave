@@ -56,6 +56,10 @@ The earlier native baseline, before the selected workbench/electricity restricti
 
 Candidate checks remain mechanism-specific. Native recipe discovery, a default baked model, storage serialization, an integrated local-channel packet, a visible frame, saved reopening, and an actual moving assembly establish different facts. The candidate is not ready merely because an earlier check passed; required placement, furniture, surface, authority, moving-frame, and extended-consumer boundaries remain part of qualification.
 
+The current review separates stored material data from final rendered artwork. LinearBearing 1.3.5 keeps the selected glass in its block entity but inherits the placeholder’s solid-only render layers; `linear_bearing.copycat_materials` selects the copied material’s native layers without changing friction, storage, or server authority.
+
+Actual terrain-buffer submissions and inspected frames now cover the corrected glass and unchanged stone, partial Copycats shapes and pipes, a Simulated variant, and Aeroworks’ separate frame/panel materials. Transparent framed-glass and opaque casing controls preserve native matching, unlike-neighbour, and supported CT-mode behavior. LinearBearing’s inherited stored CT bit does not establish a supported player toggle; its original block/model policy remains unchanged. These are scoped mechanism checks, not every state, kinetic renderer, or shader combination.
+
 ## Compatibility ownership and current evidence
 
 Supported shape groups, tags, recipe/loot choices, exclusions, and native rebinds belong in pack data/configuration. Static model corrections belong in Visual Patches. Missing material custody, neighbour lookup, packet authority, or renderer/lifecycle behavior belongs in a bounded native integration or optional Compat adapter after reproducing the relevant mismatch. Preserve source components and native facade physics; do not infer weight from the copied material.

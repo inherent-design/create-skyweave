@@ -11410,13 +11410,13 @@ dependencies:
     - acquisition:
         kind: local
         path: >-
-          .local-artifacts/skyweave-compat-0.53.0-animation-p2-dev.2-mc1.21.1-neoforge-afefc8e4264a.jar
+          .local-artifacts/skyweave-compat-0.53.0-construction-dev.1-mc1.21.1-neoforge-b554e46508aa.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: afefc8e4264a4123156d6e7a6383f65e5bf42fa0312f53b2cc988df3f35cda5f
+          sha256: b554e46508aa2133caf915a9fb82fcd51d335ec4a3d6d8a03ffd415ca57810a9
           sha512: >-
-            b09dbd2f713a117c26ac1bfeb4ff1ce6b05c3214dc6b1406de16b9965127717d99417c23b8980b73fc0ffe45a399056131160c6a8f06195b6cf5341590e101dd
+            051e4e2c5206aa59691ba480991fa6d20c0bf078519efe1f8837ac9b36910791728b6404951c20829af98f8fcd8c31722d37b4a062e178a8cbf7be04dde22782
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11428,10 +11428,11 @@ dependencies:
         conversions:
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: afefc8e4264a4123156d6e7a6383f65e5bf42fa0312f53b2cc988df3f35cda5f
+          sha256: b554e46508aa2133caf915a9fb82fcd51d335ec4a3d6d8a03ffd415ca57810a9
           sha512: >-
-            b09dbd2f713a117c26ac1bfeb4ff1ce6b05c3214dc6b1406de16b9965127717d99417c23b8980b73fc0ffe45a399056131160c6a8f06195b6cf5341590e101dd
+            051e4e2c5206aa59691ba480991fa6d20c0bf078519efe1f8837ac9b36910791728b6404951c20829af98f8fcd8c31722d37b4a062e178a8cbf7be04dde22782
         location: null
         source: local-file
       slot: primary
@@ -13212,7 +13213,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 4a50f8184b544e9c8b7e1a4ad1c58815f2b72f68c30a4d6fe9870f64d093a075
+intent-revision: 0957bc3627abb15a1993f6b5cc1f3d0d6b8c4ffbdd4a06dac0eebe603b76b032
 java-policy:
   historical-minimum: 21
   id: empack-java-1

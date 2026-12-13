@@ -376,13 +376,13 @@ dependencies:
     - acquisition:
         kind: local
         path: >-
-          .local-artifacts/skyweave-compat-0.53.0-animation-p2-dev.2-mc1.21.1-neoforge-afefc8e4264a.jar
+          .local-artifacts/skyweave-compat-0.53.0-construction-dev.1-mc1.21.1-neoforge-b554e46508aa.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: afefc8e4264a4123156d6e7a6383f65e5bf42fa0312f53b2cc988df3f35cda5f
+          sha256: b554e46508aa2133caf915a9fb82fcd51d335ec4a3d6d8a03ffd415ca57810a9
           sha512: >-
-            b09dbd2f713a117c26ac1bfeb4ff1ce6b05c3214dc6b1406de16b9965127717d99417c23b8980b73fc0ffe45a399056131160c6a8f06195b6cf5341590e101dd
+            051e4e2c5206aa59691ba480991fa6d20c0bf078519efe1f8837ac9b36910791728b6404951c20829af98f8fcd8c31722d37b4a062e178a8cbf7be04dde22782
         size: null
       placements:
       - destination: shader-tools/runner.jar
@@ -393,10 +393,11 @@ dependencies:
       provenance:
         conversions:
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: afefc8e4264a4123156d6e7a6383f65e5bf42fa0312f53b2cc988df3f35cda5f
+          sha256: b554e46508aa2133caf915a9fb82fcd51d335ec4a3d6d8a03ffd415ca57810a9
           sha512: >-
-            b09dbd2f713a117c26ac1bfeb4ff1ce6b05c3214dc6b1406de16b9965127717d99417c23b8980b73fc0ffe45a399056131160c6a8f06195b6cf5341590e101dd
+            051e4e2c5206aa59691ba480991fa6d20c0bf078519efe1f8837ac9b36910791728b6404951c20829af98f8fcd8c31722d37b4a062e178a8cbf7be04dde22782
         location: null
         source: local-file
       slot: content
@@ -407,7 +408,7 @@ dependencies:
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: f960e839e61bed603122996ed4b0ed116d4426602dd5f25b588a4f2981c26d4a
+intent-revision: 60b56def76f0504b7eb4f6521f8abf99de2fa0505a7e44d7239d66fa96e1091d
 java-policy:
   historical-minimum: 21
   id: empack-java-1
