@@ -374,16 +374,15 @@ dependencies:
     content: other-file
     files:
     - acquisition:
-        downloads:
-        - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.52.0/skyweave-compat-0.52.0-mc1.21.1-neoforge.jar
-        kind: url
+        kind: local
+        path: >-
+          .local-artifacts/skyweave-compat-0.53.0-direct-source-dev.2-mc1.21.1-neoforge-4b9471b2ad57.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 44a21745b5032215f9425f1bcec62f0dc43a8dcf5e6bcc16579c015512631460
+          sha256: 4b9471b2ad573f48b30b97c7efce974256c9d17779bc2bdc9841800083795e16
           sha512: >-
-            eb3000130b005792bc9deb7b738073140036437deedf12cea07c30e1ad57f2a7ba4997b1e1e6010d5a6c2de82ae781117fdb185ce7875494c5c0770a3c856282
+            f2fd5dc542155d4eb7daaab24ed6b2e2c7303e1bea5b47433b7e550d126b593347f990512b1244d8eb242e5a97230cc63ee96d1a7df02df8d91027ac1d81931c
         size: null
       placements:
       - destination: shader-tools/runner.jar
@@ -394,20 +393,20 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 44a21745b5032215f9425f1bcec62f0dc43a8dcf5e6bcc16579c015512631460
+          sha256: 4b9471b2ad573f48b30b97c7efce974256c9d17779bc2bdc9841800083795e16
           sha512: >-
-            eb3000130b005792bc9deb7b738073140036437deedf12cea07c30e1ad57f2a7ba4997b1e1e6010d5a6c2de82ae781117fdb185ce7875494c5c0770a3c856282
+            f2fd5dc542155d4eb7daaab24ed6b2e2c7303e1bea5b47433b7e550d126b593347f990512b1244d8eb242e5a97230cc63ee96d1a7df02df8d91027ac1d81931c
         location: null
-        source: url-file
+        source: local-file
       slot: content
     identity:
       key: shader-runner
-      kind: url
+      kind: local
     incompatibilities: []
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: a9583293d52d8889a69ccca56eb9ccdbf7e7498ee35d8cb7b87a583377688f17
+intent-revision: b8415a5e893ef494bdbd155fbf187dda2459fbbbd881899c57478954fe9232cd
 java-policy:
   historical-minimum: 21
   id: empack-java-1

@@ -2009,17 +2009,17 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/BzHgFoGz/versions/lV874ox8/colorwheel-neoforge-1.3.2%2Bmc1.21.1.jar
+          https://cdn.modrinth.com/data/BzHgFoGz/versions/jDPIQMH7/colorwheel-neoforge-1.3.3%2Bmc1.21.1.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha1: d4d5681fb5f5b1d95a843b7e752ad746a56c4093
+          sha1: e23a8b2ca78420b438d48a945c9e9e5ae4351f65
           sha512: >-
-            235137566db5f245b27f6db73153d1dac3f40286dc353e2dc7541c5c080ba08e6bb2b94cf0f71248e5b7c182efb84366a23d55e4dc7af90c076473dce60a005f
+            b22e65aba7146c37849675f05830882b7b2bceb1e95f4c36b07b5f157141fbae3499bcf62b2ed681c7e6164b16ccef1ca88f03444727f5aa606d1faf87e99372
         size: null
       placements:
-      - destination: mods/colorwheel-neoforge-1.3.2+mc1.21.1.jar
+      - destination: mods/colorwheel-neoforge-1.3.3+mc1.21.1.jar
         environment:
           client: required
           server: unsupported
@@ -2027,9 +2027,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: d4d5681fb5f5b1d95a843b7e752ad746a56c4093
+          sha1: e23a8b2ca78420b438d48a945c9e9e5ae4351f65
           sha512: >-
-            235137566db5f245b27f6db73153d1dac3f40286dc353e2dc7541c5c080ba08e6bb2b94cf0f71248e5b7c182efb84366a23d55e4dc7af90c076473dce60a005f
+            b22e65aba7146c37849675f05830882b7b2bceb1e95f4c36b07b5f157141fbae3499bcf62b2ed681c7e6164b16ccef1ca88f03444727f5aa606d1faf87e99372
         location: null
         source: url-file
       slot: primary
@@ -5787,17 +5787,18 @@ dependencies:
     files:
     - acquisition:
         downloads:
-        - https://edge.forgecdn.net/files/9350/706/ftb-library-neoforge-2101.1.39.jar
+        - >-
+          https://maven.ftb.dev/releases/dev/ftb/mods/ftb-library-neoforge/2101.1.41/ftb-library-neoforge-2101.1.41.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha1: ff852d99ade215fb892369687d0634ecf0bca6ae
+          sha1: 74f01c5288fa370996e18260597b46ec58bc4c55
           sha512: >-
-            e28a5c032395b96ce696800ca7689315074110e572186d8ba08bdf326e0ff43f6fcce942c35a3fe60637dc2bf2077f04b3e222892e60016fe545339dcc7529aa
+            aa924709204103a4bd60186e463d0172448c8f4806eb8799bf6facb80d98e9987581df50865033c9e7423d495836509e2b9ef7a9e5800480e0c02d3d4218820c
         size: null
       placements:
-      - destination: mods/ftb-library-neoforge-2101.1.39.jar
+      - destination: mods/ftb-library-neoforge-2101.1.41.jar
         environment:
           client: required
           server: required
@@ -5805,9 +5806,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: ff852d99ade215fb892369687d0634ecf0bca6ae
+          sha1: 74f01c5288fa370996e18260597b46ec58bc4c55
           sha512: >-
-            e28a5c032395b96ce696800ca7689315074110e572186d8ba08bdf326e0ff43f6fcce942c35a3fe60637dc2bf2077f04b3e222892e60016fe545339dcc7529aa
+            aa924709204103a4bd60186e463d0172448c8f4806eb8799bf6facb80d98e9987581df50865033c9e7423d495836509e2b9ef7a9e5800480e0c02d3d4218820c
         location: null
         source: url-file
       slot: primary
@@ -5823,17 +5824,18 @@ dependencies:
     files:
     - acquisition:
         downloads:
-        - https://edge.forgecdn.net/files/9405/148/ftb-quests-neoforge-2101.1.38.jar
+        - >-
+          https://maven.ftb.dev/releases/dev/ftb/mods/ftb-quests-neoforge/2101.1.41/ftb-quests-neoforge-2101.1.41.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha1: 389fb269d338ed4c7f14f945a07759b6d444af40
+          sha1: 775d2baf1de8005db76b89dc88c8de566f535729
           sha512: >-
-            fc97e8f2848b72ca04eba930a5382a9839faf860c1f943eeb698b4859cd5fa9a9533b900f06855b878cf8b7f1c2c10a9c3db37194e5dcb3ed3e2df342538009d
+            50646e727f26f74ec7a2f4cc36a4aea443cf563cab63af9800edc29c2c6b39c57107ccbb2b321707d8051f91c47d4b1d70ce0b80810c7f967bcdcf554a042731
         size: null
       placements:
-      - destination: mods/ftb-quests-neoforge-2101.1.38.jar
+      - destination: mods/ftb-quests-neoforge-2101.1.41.jar
         environment:
           client: required
           server: required
@@ -5841,9 +5843,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 389fb269d338ed4c7f14f945a07759b6d444af40
+          sha1: 775d2baf1de8005db76b89dc88c8de566f535729
           sha512: >-
-            fc97e8f2848b72ca04eba930a5382a9839faf860c1f943eeb698b4859cd5fa9a9533b900f06855b878cf8b7f1c2c10a9c3db37194e5dcb3ed3e2df342538009d
+            50646e727f26f74ec7a2f4cc36a4aea443cf563cab63af9800edc29c2c6b39c57107ccbb2b321707d8051f91c47d4b1d70ce0b80810c7f967bcdcf554a042731
         location: null
         source: url-file
       slot: primary
@@ -7627,17 +7629,17 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/yBW8D80W/versions/ksaGCvSu/lambdynamiclights-4.8.11%2B1.21.1.jar
+          https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha1: 7b5afc75a094b4e8a7118f9856eec959b10f2422
+          sha1: cd1eb6e8f291c73a8ab8c694634348a99b6678f3
           sha512: >-
-            0286076e8b2922dfbe90cd4544a0d16e6d07d7249c732a37479ea4281e9cf96c86dd2e1ce5261489bd5553ceba33044bc550a04b9eb582645eb97f15c9c6a64c
+            53015918a84822896fb86bcd43e0d15c4e8550c157299463f2069b031a04ae41412028f5b57ec42814fd18c694a1735fc1f6ccc9647a00fdcb15033f9e7a0948
         size: null
       placements:
-      - destination: mods/lambdynamiclights-4.8.11+1.21.1.jar
+      - destination: mods/lambdynamiclights-4.8.12+1.21.1.jar
         environment:
           client: required
           server: unsupported
@@ -7645,9 +7647,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 7b5afc75a094b4e8a7118f9856eec959b10f2422
+          sha1: cd1eb6e8f291c73a8ab8c694634348a99b6678f3
           sha512: >-
-            0286076e8b2922dfbe90cd4544a0d16e6d07d7249c732a37479ea4281e9cf96c86dd2e1ce5261489bd5553ceba33044bc550a04b9eb582645eb97f15c9c6a64c
+            53015918a84822896fb86bcd43e0d15c4e8550c157299463f2069b031a04ae41412028f5b57ec42814fd18c694a1735fc1f6ccc9647a00fdcb15033f9e7a0948
         location: null
         source: url-file
       slot: content
@@ -9166,17 +9168,17 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/tzMIGXhD/versions/4Scic1zd/outline-effects-neoforge-2.2%2Bmc1.21.1.jar
+          https://cdn.modrinth.com/data/tzMIGXhD/versions/mxqcrbW3/outline-effects-neoforge-2.3.3%2Bmc1.21.1.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha1: 0c58c99206659283ee786cd4c7ab07d0332d7816
+          sha1: 8ba8d5beb5be54bc6d1befa03dbb95581a756c63
           sha512: >-
-            245165436c97c04b67d44e5dc799758d6d68e09d0e49a72f021abd04cea4eff6f6ec80eb3953d29a65de1f7473fbc555a7a129cbb0cd50f5441d54d03229dab9
+            0d958ba705a7bde34d53af96e8c30ce2e0f24f5de3b5e5e50903d3a6445cd47470259037500f870adf688192afddeed6946efd46e3b48ece95974d1f8d3b42aa
         size: null
       placements:
-      - destination: mods/outline-effects-neoforge-2.2+mc1.21.1.jar
+      - destination: mods/outline-effects-neoforge-2.3.3+mc1.21.1.jar
         environment:
           client: required
           server: unsupported
@@ -9184,9 +9186,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 0c58c99206659283ee786cd4c7ab07d0332d7816
+          sha1: 8ba8d5beb5be54bc6d1befa03dbb95581a756c63
           sha512: >-
-            245165436c97c04b67d44e5dc799758d6d68e09d0e49a72f021abd04cea4eff6f6ec80eb3953d29a65de1f7473fbc555a7a129cbb0cd50f5441d54d03229dab9
+            0d958ba705a7bde34d53af96e8c30ce2e0f24f5de3b5e5e50903d3a6445cd47470259037500f870adf688192afddeed6946efd46e3b48ece95974d1f8d3b42aa
         location: null
         source: url-file
       slot: primary
@@ -9257,17 +9259,17 @@ dependencies:
     files:
     - acquisition:
         downloads:
-        - https://edge.forgecdn.net/files/9365/528/parachutist-neoforge-1.21.1-1.1.0.jar
+        - https://edge.forgecdn.net/files/10154/346/parachutist-neoforge-1.21.1-1.2.0.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 3b47787eb97cff3b5f3ef92592ff55c19c8fea4af893091a110c5234f4c01cdb
+          sha256: 8ca78502b5190043e36e1ee6ea9a343c2aa5a9366b124c5ab8565f14b7957509
           sha512: >-
-            08f11eb13b5ea677132c3a727c19982e091326fd206ab721c5de40df815b82bf5fc48e8a20778fd699b408cb1081a621367a9186050f138f6763d6ee49789b1e
+            e4293184a26cc87bcc6d7e1aff22b3587d370869bc25b4a6b5cacf9dc5ad085e17ffae8d66f47f4375dcf274a93cc48530cba96df1d9b1eba81d4c979c66d049
         size: null
       placements:
-      - destination: mods/parachutist-neoforge-1.21.1-1.1.0.jar
+      - destination: mods/parachutist-neoforge-1.21.1-1.2.0.jar
         environment:
           client: required
           server: required
@@ -9275,9 +9277,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 3b47787eb97cff3b5f3ef92592ff55c19c8fea4af893091a110c5234f4c01cdb
+          sha256: 8ca78502b5190043e36e1ee6ea9a343c2aa5a9366b124c5ab8565f14b7957509
           sha512: >-
-            08f11eb13b5ea677132c3a727c19982e091326fd206ab721c5de40df815b82bf5fc48e8a20778fd699b408cb1081a621367a9186050f138f6763d6ee49789b1e
+            e4293184a26cc87bcc6d7e1aff22b3587d370869bc25b4a6b5cacf9dc5ad085e17ffae8d66f47f4375dcf274a93cc48530cba96df1d9b1eba81d4c979c66d049
         location: null
         source: url-file
       slot: primary
@@ -9623,17 +9625,17 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://maven.createmod.net/net/createmod/ponder/ponder-neoforge/1.0.87+mc1.21.1/ponder-neoforge-1.0.87+mc1.21.1.jar
+          https://maven.createmod.net/net/createmod/ponder/ponder-neoforge/1.0.92+mc1.21.1/ponder-neoforge-1.0.92+mc1.21.1.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha1: 7783eeff0389f8c6003457133b9dd98e903266c6
+          sha1: ff593fa654f793bbfcf17e5a29f5c5d84a95b716
           sha512: >-
-            2706cbc70e7800f13847d838ebbc2ac4f9776e0d979f60f94924336be2130e0f5790b145088158866cfdc37256bdf166d54169f047fbaaee7d260e8d630f9c40
+            7097ed2dc325636356957e196d954d3ef5efcf3355a9cfc9a00e72324ef16a23aa070562d44c5d97f3f9baadb7c94e921f375aaacdae600b873fb74b890366f1
         size: null
       placements:
-      - destination: mods/ponder-neoforge-1.0.87+mc1.21.1.jar
+      - destination: mods/ponder-neoforge-1.0.92+mc1.21.1.jar
         environment:
           client: required
           server: required
@@ -9641,9 +9643,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 7783eeff0389f8c6003457133b9dd98e903266c6
+          sha1: ff593fa654f793bbfcf17e5a29f5c5d84a95b716
           sha512: >-
-            2706cbc70e7800f13847d838ebbc2ac4f9776e0d979f60f94924336be2130e0f5790b145088158866cfdc37256bdf166d54169f047fbaaee7d260e8d630f9c40
+            7097ed2dc325636356957e196d954d3ef5efcf3355a9cfc9a00e72324ef16a23aa070562d44c5d97f3f9baadb7c94e921f375aaacdae600b873fb74b890366f1
         location: null
         source: url-file
       slot: primary
@@ -11390,16 +11392,15 @@ dependencies:
     content: mod
     files:
     - acquisition:
-        downloads:
-        - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.52.0/skyweave-compat-0.52.0-mc1.21.1-neoforge.jar
-        kind: url
+        kind: local
+        path: >-
+          .local-artifacts/skyweave-compat-0.53.0-direct-source-dev.2-mc1.21.1-neoforge-4b9471b2ad57.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 44a21745b5032215f9425f1bcec62f0dc43a8dcf5e6bcc16579c015512631460
+          sha256: 4b9471b2ad573f48b30b97c7efce974256c9d17779bc2bdc9841800083795e16
           sha512: >-
-            eb3000130b005792bc9deb7b738073140036437deedf12cea07c30e1ad57f2a7ba4997b1e1e6010d5a6c2de82ae781117fdb185ce7875494c5c0770a3c856282
+            f2fd5dc542155d4eb7daaab24ed6b2e2c7303e1bea5b47433b7e550d126b593347f990512b1244d8eb242e5a97230cc63ee96d1a7df02df8d91027ac1d81931c
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11408,17 +11409,18 @@ dependencies:
           server: required
         layer: common
       provenance:
-        conversions: []
+        conversions:
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 44a21745b5032215f9425f1bcec62f0dc43a8dcf5e6bcc16579c015512631460
+          sha256: 4b9471b2ad573f48b30b97c7efce974256c9d17779bc2bdc9841800083795e16
           sha512: >-
-            eb3000130b005792bc9deb7b738073140036437deedf12cea07c30e1ad57f2a7ba4997b1e1e6010d5a6c2de82ae781117fdb185ce7875494c5c0770a3c856282
+            f2fd5dc542155d4eb7daaab24ed6b2e2c7303e1bea5b47433b7e550d126b593347f990512b1244d8eb242e5a97230cc63ee96d1a7df02df8d91027ac1d81931c
         location: null
-        source: url-file
+        source: local-file
       slot: primary
     identity:
       key: skyweave-compat
-      kind: url
+      kind: local
     incompatibilities: []
     selection: null
     source-selector: null
@@ -11758,17 +11760,18 @@ dependencies:
     files:
     - acquisition:
         downloads:
-        - https://cdn.modrinth.com/data/fJ183v3D/versions/Zdhm9p2k/SSRD-1.8.8-1.21.1.jar
+        - >-
+          https://cdn.modrinth.com/data/fJ183v3D/versions/1yrCelAs/SSRD-2.1.1-beta-1.21.1.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha1: 0639b720f16bfc817724b029433b55acbfb76ce7
+          sha1: 328f31441b8f439681a9e58bc3a9e9a8735a8ed0
           sha512: >-
-            d1f68fde1f8d1045dd7fd791a983b9bfd92aae9a7b427c2dcd55c31fbf75e33199c9be96f021d4ed97142c4e42672707572fad4ec8920624eca25d45b80411c0
+            0858d3c59ab45c3ae388b0c9be4de38558f0541553d1c0bd7df2686eec4bf7d7f8b77bc20e38dce567c1c3ea25602ca78d0719c500606762adb1a39c6c088450
         size: null
       placements:
-      - destination: mods/SSRD-1.8.8-1.21.1.jar
+      - destination: mods/SSRD-2.1.1-beta-1.21.1.jar
         environment:
           client: required
           server: required
@@ -11776,9 +11779,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 0639b720f16bfc817724b029433b55acbfb76ce7
+          sha1: 328f31441b8f439681a9e58bc3a9e9a8735a8ed0
           sha512: >-
-            d1f68fde1f8d1045dd7fd791a983b9bfd92aae9a7b427c2dcd55c31fbf75e33199c9be96f021d4ed97142c4e42672707572fad4ec8920624eca25d45b80411c0
+            0858d3c59ab45c3ae388b0c9be4de38558f0541553d1c0bd7df2686eec4bf7d7f8b77bc20e38dce567c1c3ea25602ca78d0719c500606762adb1a39c6c088450
         location: null
         source: url-file
       slot: content
@@ -13192,7 +13195,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: d86704b6e8575c2e7dfc138b7439750634185c160828b572ff535e29e64bfe88
+intent-revision: 76d6423abf010852e83e5f4b6a8d121b9f5a8266b1a08d667ebadd3345ed3f41
 java-policy:
   historical-minimum: 21
   id: empack-java-1

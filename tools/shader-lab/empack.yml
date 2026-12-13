@@ -41,11 +41,10 @@ dependencies:
     side: client
   shader-runner:
     source:
-      kind: url
-      downloads:
-      - https://github.com/inherent-design/skyweave-compat/releases/download/v0.52.0/skyweave-compat-0.52.0-mc1.21.1-neoforge.jar
+      kind: local
+      path: .local-artifacts/skyweave-compat-0.53.0-direct-source-dev.2-mc1.21.1-neoforge-4b9471b2ad57.jar
     digests:
-      sha256: 44a21745b5032215f9425f1bcec62f0dc43a8dcf5e6bcc16579c015512631460
-      sha512: eb3000130b005792bc9deb7b738073140036437deedf12cea07c30e1ad57f2a7ba4997b1e1e6010d5a6c2de82ae781117fdb185ce7875494c5c0770a3c856282
+      sha256: 4b9471b2ad573f48b30b97c7efce974256c9d17779bc2bdc9841800083795e16
+      sha512: f2fd5dc542155d4eb7daaab24ed6b2e2c7303e1bea5b47433b7e550d126b593347f990512b1244d8eb242e5a97230cc63ee96d1a7df02df8d91027ac1d81931c
     type: other-file
     side: client

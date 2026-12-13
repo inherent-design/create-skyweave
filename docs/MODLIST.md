@@ -54,7 +54,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Flashback (client only, through Connector) | 0.39.10 | [Exact version](https://modrinth.com/mod/flashback/version/nPzvTtsX) |
 | Flashback NeoForge Fixed (client only) | 1.0.24 | [Selected source](https://modrinth.com/mod/flashback-neoforge-fixed/version/e2zzM5fK) |
 | Collective | 1.21.1-8.92-fabric+forge+neo | [Exact version](https://modrinth.com/mod/collective/version/dJmFvXIg) |
-| Colorwheel | 1.3.2+mc1.21.1 | [Original publisher JAR](https://cdn.modrinth.com/data/BzHgFoGz/versions/lV874ox8/colorwheel-neoforge-1.3.2%2Bmc1.21.1.jar) |
+| Colorwheel | 1.3.3+mc1.21.1 | [Exact artifact](https://cdn.modrinth.com/data/BzHgFoGz/versions/jDPIQMH7/colorwheel-neoforge-1.3.3%2Bmc1.21.1.jar) |
 | Complementary Unbound (input) | r5.10.1 | [Exact version](https://modrinth.com/version/6R8q1g3h) |
 | Colorwheel Patcher (payload only) | 1.0.5 | [Exact version](https://modrinth.com/version/dQqV3sci) |
 | Concurrent Chunk Management Engine (NeoForge) | 0.4.0-alpha.0.124+1.21.1 | [Exact version](https://modrinth.com/mod/c2me-neoforge/version/VACgDPOc) |
@@ -65,8 +65,8 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Cristel Lib | neoforge-1.21.1-3.1.7 | [Exact version](https://modrinth.com/mod/cristel-lib/version/Sduz0AWP) |
 | EMF Compat: Core | 2.4.0 | [Exact version](https://modrinth.com/mod/emf-compat-core/version/upzqIWB0) |
 | Fluid & Foolish | 1.0.1 | [Exact version](https://modrinth.com/resourcepack/fluid-foolish/version/UAp4jRDk) |
-| FTB Library | 2101.1.39 | [Exact release](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge/files/9350706) |
-| FTB Quests | 2101.1.38 | [Exact release](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge/files/9405148) |
+| FTB Library | 2101.1.41 | [Exact artifact](https://maven.ftb.dev/releases/dev/ftb/mods/ftb-library-neoforge/2101.1.41/ftb-library-neoforge-2101.1.41.jar) |
+| FTB Quests | 2101.1.41 | [Exact artifact](https://maven.ftb.dev/releases/dev/ftb/mods/ftb-quests-neoforge/2101.1.41/ftb-quests-neoforge-2101.1.41.jar) |
 | FTB Teams | 2101.1.12 | [Exact release](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge/files/9434081) |
 | Geophilic | 3.7 | [Exact version](https://modrinth.com/mod/geophilic/version/5kFV8CEz) |
 | Grappling Hook Mod: Skybound | 1.1+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/grapplemod-skybound/version/ejlIzfJ8) |
@@ -177,7 +177,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Just Enough Items (JEI) | 19.76.1.484 | [Exact version](https://modrinth.com/mod/jei/version/Eynzc0hl) |
 | Kotlin for Forge | 5.13.0 | [Exact version](https://modrinth.com/mod/kotlin-for-forge/version/9ZlVvei8) |
 | Lamb Lanterns | 1.2.0 | [Exact version](https://modrinth.com/mod/lamb-lanterns/version/H8iHSQhM) |
-| LambDynamicLights | 4.8.11+1.21.1 | [Exact version](https://modrinth.com/mod/lambdynamiclights/version/ksaGCvSu) |
+| LambDynamicLights | 4.8.12+1.21.1 | [Exact artifact](https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar) |
 | Linear Bearing | 1.3.5 | [Exact version](https://modrinth.com/mod/linear-bearing/version/8SJdnoXS) |
 | Linear Bearings Fix | 1.0.3 | [Exact version](https://modrinth.com/mod/linear-bearings-fix/version/MQ6XuOMQ) |
 | Lithium | mc1.21.1-0.15.4-neoforge | [Exact version](https://modrinth.com/mod/lithium/version/DDUrRVCA) |
@@ -203,11 +203,11 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | playerAnimator | 2.0.4+1.21.1-forge | [Exact version](https://modrinth.com/mod/playeranimator/version/HJZB6bmA) |
 | Polymorph | 1.2.0+1.21.1 | [Exact version](https://modrinth.com/mod/polymorph/version/9yWvrF5o) |
 | Pick Up Notifier | 21.1.1 | [Exact version](https://modrinth.com/mod/pick-up-notifier/version/5NZounJc) |
-| Ponder | 1.0.87+mc1.21.1 | [Exact artifact](https://maven.createmod.net/net/createmod/ponder/ponder-neoforge/1.0.87+mc1.21.1/ponder-neoforge-1.0.87+mc1.21.1.jar) |
+| Ponder | 1.0.92+mc1.21.1 | [Exact artifact](https://maven.createmod.net/net/createmod/ponder/ponder-neoforge/1.0.92+mc1.21.1/ponder-neoforge-1.0.92+mc1.21.1.jar) |
 | Puzzles Lib | 21.1.65 | [Exact version](https://modrinth.com/mod/puzzles-lib/version/kiX1lfse) |
 | Omnidirectional Movement | 1.2-OVERHAUL+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/omnidirectional-movement/version/BnnlX11f) |
 | Offgrid | 1.0.7+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/offgrid/version/LwHREOwC) |
-| Outline Effects | 2.2 (runtime 2.4.0) | [Exact artifact](https://modrinth.com/mod/outline-effects/version/4Scic1zd) |
+| Outline Effects | 2.3.3+mc1.21.1 | [Exact artifact](https://cdn.modrinth.com/data/tzMIGXhD/versions/mxqcrbW3/outline-effects-neoforge-2.3.3%2Bmc1.21.1.jar) |
 | Questlog | 3.6.0-1.21.1-neoforge | [Exact version](https://modrinth.com/mod/questlog/version/hL0zIzdh) |
 | RAY's 3D Ladders | 2.5 | [Exact version](https://modrinth.com/version/6ubKzVD3) |
 | RAY's 3D Rails | 3.8 | [Exact version](https://modrinth.com/version/1kzNAKfd) |
@@ -215,7 +215,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Rechiseled: Create | 1.1.1-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/rechiseled-create/version/VnOezhJR) |
 | Redden's Stone Lanterns | 1.0.4 | [Exact version](https://modrinth.com/mod/reddens-stone-lanterns/version/uehlsDrT) |
 | Reliable EMI (REMI) | 4.9.3-1.21.1-neoforge | [Exact version](https://modrinth.com/mod/reliable-emi/version/wARx7ChX) |
-| Parachutist | 1.1.0 | [Exact artifact](https://edge.forgecdn.net/files/9365/528/parachutist-neoforge-1.21.1-1.1.0.jar) |
+| Parachutist | 1.2.0 | [Exact artifact](https://edge.forgecdn.net/files/10154/346/parachutist-neoforge-1.21.1-1.2.0.jar) |
 | Resourceful Lib | 3.0.12 | [Exact version](https://modrinth.com/mod/resourceful-lib/version/x99nCLTm) |
 | Ritchie's Projectile Library | 2.1.2 | [Exact version](https://modrinth.com/mod/rpl/version/hZ6B2Z0x) |
 | Sable | 2.0.6+mc1.21.1 | [Exact version](https://modrinth.com/mod/sable/version/fg9dTRz9) |
@@ -223,7 +223,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Sable Cool Rain | 1.0.1+1.21.1+neoforge | [Exact version](https://modrinth.com/mod/sable-cool-rain/version/3KLMffqk) |
 | Sable Dynamic Lights | 2.0.1 | [Exact version](https://modrinth.com/mod/sable-dynamic-lights/version/vjb0hAWB) |
 | Searchables | 1.0.2 | [Exact version](https://modrinth.com/mod/searchables/version/iEE85X0w) |
-| Separate Sable Render Distance (Create Aeronautics Addon) | 1.8.8 | [Exact version](https://modrinth.com/mod/ssrd/version/Zdhm9p2k) |
+| Separate Sable Render Distance (Create Aeronautics Addon) | 2.1.1-beta | [Exact artifact](https://cdn.modrinth.com/data/fJ183v3D/versions/1yrCelAs/SSRD-2.1.1-beta-1.21.1.jar) |
 | Shulker Box Tooltip | 5.1.9+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/shulkerboxtooltip/version/IuqNIoAi) |
 | Simple 3D Bars | 1.0.3 | [Exact version](https://modrinth.com/resourcepack/simple-3d-iron-bars/version/harPhc3X) |
 | Sinytra Connector | 2.0.0-beta.17+1.21.1 | [Exact version](https://modrinth.com/mod/connector/version/IITF0PRC) |

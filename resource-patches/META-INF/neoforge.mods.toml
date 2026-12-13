@@ -19,7 +19,7 @@ side="BOTH"
 [[dependencies.skyweave_resource_patches]]
 modId="parachutist"
 type="optional"
-versionRange="[1.1.0]"
+versionRange="[1.1.0,1.3.0)"
 ordering="AFTER"
 side="BOTH"
 [[dependencies.skyweave_resource_patches]]
