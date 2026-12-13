@@ -80,7 +80,7 @@ test('real snapshot, virtualized map, item provenance and world profile', async 
     'Phantom Membrane',
   )
   await expect(page.locator('#detail')).toContainText('phantom membranes')
-  await page.getByRole('button', { name: 'World & ores', exact: true }).click()
+  await page.getByRole('button', { name: 'World surveys', exact: true }).click()
   await expect(page.locator('#island-survey')).toContainText(
     'isolated development samples',
   )
@@ -115,7 +115,7 @@ test('workspace presents editable domains and rejects malformed recipe paths', a
   page,
 }) => {
   await page.goto('/')
-  await page.getByRole('button', { name: 'Edit data', exact: true }).click()
+  await page.getByRole('button', { name: 'Edit map data', exact: true }).click()
   await expect(page.locator('#domain-editor')).toHaveValue(/schema: 1/)
   const response = await page.evaluate(async () => {
     const { workspaceClient } = await import('/src/lib/workspace/client.ts')
@@ -143,7 +143,7 @@ test('coverage filters, blocked routes and editable acquisition domain', async (
   await page.locator('#search').fill('minecraft:barrier')
   await page.locator('[data-id="minecraft:barrier"]').click()
   await expect(page.locator('#detail')).toContainText('Internal / creative')
-  await page.getByRole('button', { name: 'Edit data', exact: true }).click()
+  await page.getByRole('button', { name: 'Edit map data', exact: true }).click()
   await page.locator('#edit-domain').selectOption('acquisition')
   await expect(page.locator('#domain-editor')).toHaveValue(/access\/overworld/)
   await page.getByRole('button', { name: 'Evidence', exact: true }).click()
@@ -164,7 +164,7 @@ test('missing world survey has an explicit empty state', async ({ page }) => {
     route.fulfill({ json: null }),
   )
   await page.goto('/')
-  await page.getByRole('button', { name: 'World & ores', exact: true }).click()
+  await page.getByRole('button', { name: 'World surveys', exact: true }).click()
   await expect(page.locator('#world-summary')).toHaveText(
     'No world survey captured.',
   )
@@ -215,7 +215,7 @@ test('village survey is independent of terrain data and labels stale results', a
     }),
   )
   await page.goto('/')
-  await page.getByRole('button', { name: 'World & ores', exact: true }).click()
+  await page.getByRole('button', { name: 'World surveys', exact: true }).click()
   const panel = page.locator('#structure-survey')
   await expect(panel).toContainText('Stale inputs')
   await expect(panel.locator('tbody').first().locator('td')).toHaveText([

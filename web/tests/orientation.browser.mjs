@@ -125,11 +125,11 @@ test('adopted item links and old review URLs open the normal Atlas', async ({
   await expect(page).toHaveURL(/\/\?item=minecraft%3Airon_ingot$/)
   await expect(page.locator('#detail h2')).toHaveText('Iron Ingot')
   await expect(
-    page.getByRole('button', { name: 'Edit data', exact: true }),
+    page.getByRole('button', { name: 'Edit map data', exact: true }),
   ).toBeVisible()
   await expect(page.locator('.study-switcher')).toHaveCount(0)
   await page.goto('/design-preview?orientation=ruler')
-  await expect(page).toHaveURL(/4322\/$/)
+  await expect(page).toHaveURL(new URL('/', page.url()).href)
   await expect(page.locator('#map-orientation')).toBeVisible()
   await page.goto('/?item=missing:unknown')
   await expect(page.locator('.toast [role="status"]')).toHaveText(

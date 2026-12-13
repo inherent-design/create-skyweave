@@ -18,9 +18,7 @@ Use the [server archive](server.md) for hosting rather than client installation.
 
 ### If preparation fails
 
-Check the selected Java executable, network access, and the bootstrap's exact-version diagnostic. Missing bootstrap files or an old global empack command usually mean an incomplete or older import; reimport a complete reference distribution rather than inserting host paths into shared templates.
-
-A `ModifiedManagedFile` conflict means a pack-owned file differs from the expected bytes. Review that local file before accepting a replacement. Do not bypass verification or discard a deliberate edit to clear the message. [Installation maintenance](developers/installations.md) explains the advanced update workflow.
+Keep the complete launcher layout and read the first failed action in the log. A bootstrap acquisition failure, a managed-file conflict, and a Minecraft crash need different remedies; [troubleshooting](troubleshooting.md) follows those stages without disabling preparation or discarding local edits.
 
 ## New worlds
 
@@ -62,7 +60,7 @@ Traveler's Backpack does not create a competing death block. Its storage, equipm
 
 Read the target release's notes and back up local data before updating. Stop the client/server before replacing files. Preserve saves, generation configuration, player settings, and other installation-local files. An ordinary update does not require terrain regeneration or DH cache deletion.
 
-Install the complete selected mod set. Do not leave obsolete JARs beside replacements or update DH independently of its exact-version patch. Shader presets are separate files; replacing only a JAR does not apply them. Reference installs need the matching launcher/bootstrap assets as well as game content; see [installation maintenance](developers/installations.md#update-a-reference-installation). [Server updates](server.md#updates) additionally cover access lists, world data, and SQLite/WAL handling.
+Install the complete selected mod set. Do not leave obsolete JARs beside replacements or update DH independently of the Compat integration qualified for that release. Shader presets are separate files; replacing only a JAR does not apply them. Reference installs need the matching launcher/bootstrap assets as well as game content; see [installation maintenance](developers/installations.md#update-a-reference-installation). [Server updates](server.md#updates) additionally cover access lists, world data, and SQLite/WAL handling.
 
 ## Client garbage collection
 

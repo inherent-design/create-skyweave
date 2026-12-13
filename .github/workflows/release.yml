@@ -1,7 +1,7 @@
 name: Release pack
 on:
   push:
-    tags: ['v*']
+    tags: ["v*"]
 permissions:
   contents: write
 concurrency:
@@ -10,8 +10,8 @@ concurrency:
 env:
   EMPACK_VERSION: v0.8.10-beta
   # Build the reference profiles in build.default.
-  EMPACK_PROFILES: ''
-  JAVA_VERSION: '21'
+  EMPACK_PROFILES: ""
+  JAVA_VERSION: "21"
   EMPACK_RELEASE_NOTES: docs/RELEASE_NOTES.md
 jobs:
   release:
@@ -58,7 +58,7 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/skyweave-python"
           "$RUNNER_TEMP/skyweave-python/bin/python" -m pip install --disable-pip-version-check PyYAML==6.0.3
           echo "$RUNNER_TEMP/skyweave-python/bin" >> "$GITHUB_PATH"
-      - name: Build maintained resources
+      - name: Build resources and check pack sources
         run: |
           python3 scripts/build-parachutist-policies.py
           python3 scripts/build-resource-patches.py --release-tag "$GITHUB_REF_NAME"

@@ -43,7 +43,9 @@ test('built map and posed resources use checked static assets without a workspac
         ),
       )
       .toBe(true)
-    await page.getByRole('button', { name: 'Edit data', exact: true }).click()
+    await page
+      .getByRole('button', { name: 'Edit map data', exact: true })
+      .click()
     await expect(page.locator('#save-editor')).toBeDisabled()
     await expect(page.locator('#refresh-data')).toBeDisabled()
   } else

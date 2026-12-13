@@ -83,7 +83,7 @@ Generated data and game assets stay local and ignored by Git. Their licenses are
 
 ## Recipes and acquisition routes
 
-Edit domain YAML directly or through Edit data. Saves validate shape, reject conflicting revisions, preserve generated evidence, and rebuild the projection. The underlying recipe codec remains Minecraft's authority: YAML/schema validation alone cannot prove an arbitrary mod recipe loads successfully.
+Edit domain YAML directly or through Edit map data. Saves validate shape, reject conflicting revisions, preserve generated evidence, and rebuild the projection. The underlying recipe codec remains Minecraft's authority: YAML/schema validation alone cannot prove an arbitrary mod recipe loads successfully.
 
 `recipes.yml` accepts `changes: [{id: namespace:path, disabled: true}]` or an entry with `json` containing a **complete** replacement recipe. Export creates a Minecraft 1.21.1 datapack (format 48), using NeoForge false conditions for disabled recipes. It never installs the datapack or changes the live instances. Test in a disposable instance before applying it. To verify the installed change through this exporter, include it in captured resources, such as the pack's maintained resource JAR. A datapack installed only in the playing world is not imported by runtime capture. Recompiling an empty change list restores the unmodified graph.
 
@@ -192,7 +192,7 @@ The opt-in `WorldgenProbe.java` writes `runtime/worldgen_review.json` from nativ
 
 `data/generated/islands.json` retains each input's SHA-256, mod/probe artifact hashes, seed, descriptors and method. Density predictions before features remain separate from observed decorated blocks and weighted estimates. The resource probe samples one deterministic random chunk per cell in a 7×7 spatial grid within twice the anchor descriptor radius. Each observed block is weighted by the number of chunks in its stratum; only columns dominated by that anchor count. Companion descriptors retain native cell membership but do not contribute to anchor estimates. Geological frames and sampled center-line void gaps are exported separately; neither descriptor radii nor those straight lines establish safe travel. Rare features can be missed, and sampled headroom is not a global minimum.
 
-`IslandSurvey.astro` and `islands.ts` add sampled terrain/resource tables to World & ores, using the same table component as structure surveys. This dataset remains visible if the saved-world survey is absent. Full block counts, reference-depth ore bins, sampled surface biomes and timing remain available in the linked source JSON. Timings include chunk generation and scanning on the recorded host; heap readings are end-of-run values, not peaks or controlled performance benchmarks.
+`IslandSurvey.astro` and `islands.ts` add sampled terrain/resource tables to World surveys, using the same table component as structure surveys. This dataset remains visible if the saved-world survey is absent. Full block counts, reference-depth ore bins, sampled surface biomes and timing remain available in the linked source JSON. Timings include chunk generation and scanning on the recorded host; heap readings are end-of-run values, not peaks or controlled performance benchmarks.
 
 Development surveys do not automatically replace saved-world acquisition evidence. Import new reports after changing the owning mod; artifact hashes identify the measured versions but the Atlas does not monitor sibling source checkouts.
 

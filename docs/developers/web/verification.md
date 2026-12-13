@@ -2,6 +2,18 @@
 
 Each record applies to its named source, inputs, and exercised behavior. [Setup](setup.md) owns commands, [data](data.md) owns evidence meaning, and [the workspace reference](workspace.md) owns service and delivery contracts. Historical counts below are not a current application or game compatibility matrix.
 
+## Main consistency pass — 2026-12-12
+
+The pass starts at pack `2f4cafd3eb9f871f48ec73c61e0028966a999367` and rewrites player/developer navigation, operational guidance, descriptive metadata, and Atlas action names. World surveys, Edit map data, Reload map data, and Capture & rebuild map describe their existing effects; stable view IDs, commands, file ownership, runtime selections, and all 936 protected authored/resource/dependency inputs remain unchanged. Four workflow edits change step descriptions and formatting, with parsed commands, pins, triggers, permissions, and gates unchanged.
+
+A browser fixture reproduces the quest editor's false “match saved source” status when generation comparison is unavailable. The corrected control passes failure → reload → generate → matching-output checks. A second fixture covers a catalogue missing comparison profiles and an empty catalogue: both show an available recovery path without crashing or starting generation. The producer still owns valid preview data; the consumer does not invent geometry or migrate retained captures.
+
+All 389 pack tests pass, as do the 523-source configuration audit and 14 quest-output checks. The Atlas Python suite passes 40 tests with one existing prerequisite skip. Local path/anchor checks cover 83 maintained Markdown documents, 748 targets, and 287 anchors. Source-isolated Astro checking reports zero errors/warnings, builds all 16 pages, and passes the static browsing check without a workspace connection. This is an empty-shell build, not validation of retained game data.
+
+The populated local static build refuses an unadmitted retained `objects/evidence` entry. Its guard and private evidence remain intact. The broader browser batch passes 29 of 42 cases; failures include missing records in the retained dataset, a fixed-port assertion, and real-service connection cases. The port assertion is corrected without changing its root-URL requirement. The transport implementation is unchanged, and a fresh-source editor case also fails to reach connected source state; no real-service completion is inferred from the wire fixtures.
+
+The local full Node run records 194 passes, three failures, and two cancellations across 199 cases, including a large-store timeout and filesystem-watch observations. The isolated, unchanged watcher suite records three passes, three failures, and one cancellation. Node 24.22.0 is the selected toolchain; no assertions or observation deadlines are relaxed. These local failures remain limits rather than a wholly green `pnpm verify` result. No Minecraft, world, installation, dependency upgrade, deployment, or release operation is part of this pass.
+
 ## Compact concern-based Debug World — 2026-12-09
 
 The generator refresh retains all 1,059 earlier case identities and adds 73 representative cases, for 1,132 across 19 independently resettable districts. Six concern headings organize the hub. New specimens include Cookery/Tavern and Refurbished/Hands-On Furniture, Ultramarine/Rechiseled palettes and workstations, Copycat glass/stone and sliding-door CT modes, native offset/drop/history supplies, bridge parts, fishing displays/crates, and four native Tide fish in water tanks. The layout uses 13-block cells and eight-block header bands; total district floor area falls from 368,648 to 324,432 blocks. [Debug World](../debug-world.md) owns current usage, recipes, and limits.

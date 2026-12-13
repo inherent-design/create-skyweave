@@ -84,6 +84,8 @@ Use complete sentences, familiar words, Oxford commas, sentence-case headings, a
 
 Keep ordinary prose paragraphs to one to four sentences, usually about two, and stay in the reader's context until a clear transition. Use natural, consistent lists and useful comparative tables; avoid competing full explanations while allowing occasional connective references and preserving distinct contract, verification, decision, and checkpoint provenance.
 
+For a selected multi-document rewrite, use a compact coverage map and finish each changed document's rewrite, source assessment, and revision before continuing. A source-backed no-change disposition is valid. Follow [documentation and interface changes](docs/developers/contributing.md#documentation-and-interface-changes) for reader journeys, producer-to-display checks, and verification; do not copy private task reports into maintained guidance. Preserve historical evidence and machine contracts while reconciling current claims.
+
 Use a conventional commit subject, a blank line, then relevant `- [tag]: message` bullets. Bullet messages are at most 40 characters, have no final period, and use lowercase except proper nouns and initialisms. Scale detail to the change; do not pad small commits to 15 to 30 bullets.
 
 ### Changelogs and release notes

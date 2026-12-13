@@ -1,34 +1,25 @@
 # Play Create: Skyweave
 
-Start with [client installation](getting-started.md), or choose the task below. For multiplayer, match the server’s pack release. Source guides can describe later development work; downloaded release notes identify published behavior.
+Use a published pack release for installation and match the server's version for multiplayer. Main can contain later development work; the downloaded release notes describe what that distribution ships.
 
-## Play or operate a server
+## Install, configure, or recover
 
-| I want to… | Start here |
-| --- | --- |
-| Install the client, make a world, or update safely | [Client setup](getting-started.md) |
-| Host, back up, update, or pregenerate a server | [Server maintenance](server.md) |
-| Find islands/structures or use operator travel | [Operator tools](operator-tools.md) |
-| Change graphics, shaders, or distant terrain | [Graphics](graphics.md) |
-| Check animated eyes or mark a skin's face | [Animated faces and your skin](animated-faces.md) |
-| Learn movement, combat, and equipment controls | [Movement and combat](movement-combat.md) |
-| Sort, transfer, refill, or inspect inventory | [Inventory controls](inventory.md) |
-| Harvest crops or plan Cookery ingredients | [Harvesting and the cookbook](cooking.md) |
-| Assemble fishing tackle or track catches | [Fishing](fishing.md) |
-| Follow quests and claim rewards | [Quests and legacy journal](journal.md) |
-| Use flight machinery | [Propulsion](propulsion.md) |
-| Record gameplay, edit cameras, or export footage | [Filming](filming.md) |
+Start with [client setup](getting-started.md) to import the pack, select Java and memory, and make or join a world. For hosting, use [server maintenance](server.md); for a failed launch or update, use [troubleshooting](troubleshooting.md).
 
-[Included content](MODLIST.md) identifies source selections. [Release notes](RELEASE_NOTES.md) describe their named release; neither page proves which files an existing installation is running.
+- [Graphics](graphics.md): shaders, distant terrain, and display problems.
+- [Animated faces](animated-faces.md): animated eyes and skin markings.
+- [Operator tools](operator-tools.md): island/structure searches and permitted travel.
 
-## For contributors
+## Explore, build, and progress
 
-The [development index](developers/README.md) groups the maintained technical guides by responsibility: builds and compatibility, gameplay and progression, world/building authoring, rendering and filming, and the authoring application.
+- [Movement and combat](movement-combat.md) and [inventory controls](inventory.md).
+- [Harvesting and cooking](cooking.md), [fishing](fishing.md), and [quests and rewards](journal.md).
+- [Flight machinery](propulsion.md) and [filming](filming.md).
 
-Start with [new-content triage](developers/content-triage.md) for additions, [animation and model compatibility](developers/animation-compatibility.md) for visual or interaction changes, and [build and release](developers/build.md) for producing artifacts. Player instructions stay in the guides above; source findings and incomplete qualification stay in the owning development guide.
+[Included content](MODLIST.md) records source selections. [Release notes](RELEASE_NOTES.md), [archived notes](releases/), and the [changelog](../CHANGELOG.md) retain version-specific changes; they do not identify the files installed on a particular machine.
 
-## Source and releases
+## Develop or author the pack
 
-Current defaults live in `overrides/` and `templates/`. Building source does not update a downloaded release or an installed instance. Release notes describe their named release, even when Main contains later development work. The manifest, lock, and source diff identify that work; they do not update published assets or an installed instance.
+The [developer index](developers/README.md) separates build and release procedures, integration contracts, progression authoring, and the Atlas application. Begin with [contributing](developers/contributing.md) for an existing source change or [new-content triage](developers/content-triage.md) for a proposed addition.
 
-[Archived release notes](releases/) retain version-specific changes and verification. The [changelog](../CHANGELOG.md) records repository history.
+Authored defaults live in `overrides/` and `templates/`. Editing or building them does not update a public release or an installation; follow the selected build, publication, or installation procedure for that task.

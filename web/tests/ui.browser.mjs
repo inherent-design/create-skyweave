@@ -133,7 +133,7 @@ test('map source reload distinguishes unsaved edits from ordinary refresh', asyn
   page,
 }) => {
   await page.goto('/?view=editor')
-  await page.getByRole('button', { name: 'Edit data', exact: true }).click()
+  await page.getByRole('button', { name: 'Edit map data', exact: true }).click()
   await expect(page.locator('#domain-editor')).not.toHaveValue('')
   await expect(page.locator('#save-editor')).toHaveAttribute(
     'data-intent',

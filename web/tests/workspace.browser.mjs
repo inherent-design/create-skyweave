@@ -367,7 +367,7 @@ test('map source drafts survive domain switches and external saved revisions', a
     { snapshot: () => inventory() },
   )
   await page.goto('/')
-  await page.getByRole('button', { name: 'Edit data', exact: true }).click()
+  await page.getByRole('button', { name: 'Edit map data', exact: true }).click()
   const editor = page.locator('#domain-editor'),
     select = page.getByLabel('Edit domain')
   await expect(select).toHaveValue('items')
@@ -464,7 +464,7 @@ test('a published map refreshes the visible graph and world without resetting gr
   })
   await expect.poll(() => routeReads).toBeGreaterThan(initial)
   await expect(graph).toHaveAttribute('data-pan-x', pan)
-  await page.getByRole('button', { name: 'World & ores', exact: true }).click()
+  await page.getByRole('button', { name: 'World surveys', exact: true }).click()
   await expect(page.locator('#world-summary')).toContainText('123')
   sampledChunks = 567
   generationId = randomUUID()
@@ -506,7 +506,9 @@ for (const [code, status] of [
       ['map.sources.read', 'map.source.save', 'map.compile'],
     )
     await page.goto('/')
-    await page.getByRole('button', { name: 'Edit data', exact: true }).click()
+    await page
+      .getByRole('button', { name: 'Edit map data', exact: true })
+      .click()
     const editor = page.locator('#domain-editor')
     await expect(editor).not.toHaveValue('')
     await editor.fill('# saved source')

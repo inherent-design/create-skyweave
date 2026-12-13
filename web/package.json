@@ -1,6 +1,6 @@
 {
   "name": "create-skyweave-web",
-  "description": "Internal item, recipe, progression, and resource authoring Atlas for Create: Skyweave.",
+  "description": "Browse captured items and acquisition routes, and author Create: Skyweave pack resources.",
   "version": "0.1.0",
   "private": true,
   "type": "module",

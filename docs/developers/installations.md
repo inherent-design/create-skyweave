@@ -6,10 +6,10 @@ Use this guide when an authorized operation must update an existing reference in
 
 1. Verify the target published distribution and its checksum. Read its migration notes and select the complete matching dependency set.
 2. Stop the client or server cleanly. Review local edits and retain a usable backup before changing managed content or launcher files.
-3. Refresh the consumer `release.json` and its content-addressed `assets/` together. Prism keeps them under `.minecraft/.empack-consumer/`; server references keep them at the instance root's `.empack-consumer/`.
-4. Align the generated launch/install scripts and pre-launch digest with that payload. Preserve local Java executable paths, heap/argument preferences, and other host settings. Do not extract an archive indiscriminately over the installation.
-5. Preview the consumer install and reconcile managed-file conflicts and any seed-to-managed changes. Conflict arguments name release destinations such as `config/example.toml`, without `game/` or `.minecraft/` prefixes.
-6. Install/prepare through the matching bootstrap or exact local release. Check installed identities, required files, and pending work before starting normally.
+3. Stage the verified consumer `release.json`, content-addressed assets, and generated launcher files together outside the playing installation. Retain the previous consumer and launcher files before replacing them.
+4. Preview installation of that exact release and reconcile managed-file conflicts and any seed-to-managed changes. Conflict arguments name release destinations such as `config/example.toml`, without `game/` or `.minecraft/` prefixes. Use only decisions for conflicts present in this preview; do not repeat stale replacement arguments after they have been resolved.
+5. Install the reviewed release through empack, then align its consumer payload and launcher files. Prism keeps the consumer under `.minecraft/.empack-consumer/`; server references keep it at the instance root's `.empack-consumer/`. Preserve local Java executable paths, heap/argument preferences, and other host settings. Do not extract an archive indiscriminately over the installation.
+6. Prepare through the matching bootstrap and check the installed identity, managed content, overrides, and pending work. Repeat preparation to confirm that the settled installation needs no changes before starting normally. After an affected native config writer runs, repeat the check described in [installation policies](authoring.md#installation-file-policies).
 
 `empack instance install` selects an exact local release and updates owned game content/state. `instance ensure` installs an initial release or repairs the active one; it does not revert a completed update. Updating publisher channels is another explicit workflow. The [bootstrap contract](packaging.md#reference-bootstrap) explains why installing game content alone cannot replace launcher metadata.
 

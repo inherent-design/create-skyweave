@@ -325,7 +325,7 @@ export function acquisitionRoutes({
               'Observed block; natural origin, ownership and availability are unclassified',
             evidence: 'saved-world observation',
           },
-          detail: `Observed in sampled chunks${world.completedAt ? ` captured ${world.completedAt}` : ''}. ${world.provenance ? 'World identity is recorded in World & ores.' : 'Legacy survey; world identity is absent.'} This does not establish natural generation or initial supplies.`,
+          detail: `Observed in sampled chunks${world.completedAt ? ` captured ${world.completedAt}` : ''}. ${world.provenance ? 'World identity is recorded in World surveys.' : 'Legacy survey; world identity is absent.'} This does not establish natural generation or initial supplies.`,
         },
       ])
   for (const record of authored.records)

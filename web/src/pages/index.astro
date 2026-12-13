@@ -28,13 +28,13 @@ import ProgressionGraph from '../components/map/ProgressionGraph.astro'
       Progression graph
     </Button>
     <Button disabled data-view="world" aria-pressed="false">
-      World &amp; ores
+      World surveys
     </Button>
     <Button disabled data-view="evidence" aria-pressed="false">
       Evidence
     </Button>
     <Button disabled data-view="editor" aria-pressed="false">
-      Edit data
+      Edit map data
     </Button>
   </ViewTabs>
   <main id="main-content" tabindex="-1">
@@ -81,7 +81,7 @@ import ProgressionGraph from '../components/map/ProgressionGraph.astro'
           />
         </label>
         <Button id="reset-map" class="subtle">
-          Origin ↖
+          Go to origin
         </Button>
       </div>
       <div id="coverage-summary" class="summary-strip"></div>
@@ -129,7 +129,7 @@ import ProgressionGraph from '../components/map/ProgressionGraph.astro'
           Drag or scroll in both directions · Minimap to navigate · / to search
           · Esc to close
         </span>
-        <Button id="layout-help">Layout</Button>
+        <Button id="layout-help">Map layout</Button>
         <Minimap
           id="map-minimap"
           label="Item map minimap. Click or drag to navigate; arrow keys pan, Home returns to origin."

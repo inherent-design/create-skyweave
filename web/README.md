@@ -1,10 +1,10 @@
 # Create: Skyweave Atlas
 
-Internal item, recipe and progression map, pack authoring and resource-pack review for the Create: Skyweave modpack.
+Browse captured items, recipes, and acquisition routes, then review or author the pack's source. The Atlas distinguishes recorded game data from authored assumptions; a possible route is not proof of a playable production chain.
 
-## Local development
+## Open the local workspace
 
-From the pack repository root, use the Node version in `web/.node-version` and pnpm version in `web/package.json`.
+From the pack repository root, use the Node version in `web/.node-version` and pnpm version in `web/package.json`:
 
 ```sh
 cd web
@@ -12,16 +12,24 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Open <http://127.0.0.1:4321>. An existing local snapshot loads immediately; a fresh checkout shows an empty shell until you [configure and capture game data](../docs/developers/web/setup.md). The resource-pack review at `/resourcepacks` uses checked-in research and works without a game snapshot. The app binds loopback and is not deployed.
+Open <http://127.0.0.1:4321>. An existing local snapshot supplies the item map; a fresh checkout shows an empty map until you [configure and capture game data](../docs/developers/web/setup.md). [Resource-pack reviews](http://127.0.0.1:4321/resourcepacks) use checked-in research and work without a game snapshot.
 
-## Documentation
+## Browse, edit, and check
 
-- [Documentation index](../docs/developers/web/README.md)
-- [Map and editing guide](../docs/developers/web/usage.md)
-- [Setup, refresh and checks](../docs/developers/web/setup.md)
-- [Data pipeline, textures and recipe modeling](../docs/developers/web/data.md)
-- [Verification and limits](../docs/developers/web/verification.md)
+Start in **Item map** to inspect an item and its acquisition evidence. **Pack authoring** edits quests, configuration rationale, and resource sources; **Resource packs** compares the retained research and captures. The [usage guide](../docs/developers/web/usage.md) explains these controls and their limits.
 
-Astro serves a static page and browser code. A local development plugin provides the shared workspace service, WebSocket updates and named authoring jobs. React graph views provide interactive recipe nodes, pan/zoom, a minimap and viewport culling alongside the item grid. Minecraft runtime exports, JAR resources and authored domains compile into scoped, ignored artifact generations. The CLI and app share publication; static builds materialize the admitted public projections. Static builds support browsing; editing requires the local development server.
+Saving source, generating pack files, refreshing captured data, and installing a pack are separate actions. Editing requires the local development server; a static build supports browsing. The Atlas uses named workspace operations and revision checks to retain drafts and report partial results, and it does not synchronize a playing instance implicitly.
 
-The Atlas is an internal workspace. Original project code and documentation use the repository’s [Apache-2.0 license](../LICENSE); [NOTICE](../NOTICE) preserves third-party exclusions. Extracted game assets retain their upstream licenses and are excluded from version control.
+## Develop the Atlas
+
+- [Setup and checks](../docs/developers/web/setup.md): toolchain, local inputs, capture commands, and verification.
+- [Data pipeline](../docs/developers/web/data.md): captured evidence, authored domains, and generated projections.
+- [Workspace service](../docs/developers/web/workspace.md): operations, publication, retention, and transport contracts.
+- [Authoring](../docs/developers/web/authoring.md) and [resource tools](../docs/developers/web/models.md): editor behavior and supported outputs.
+- [Verification](../docs/developers/web/verification.md): executed checks and remaining limits.
+
+Astro serves the pages, React supplies interactive workbenches, and the local workspace service coordinates source operations and jobs. CLI and browser consumers share that service; static exports contain only admitted public projections. The [developer index](../docs/developers/web/README.md) links the remaining design references.
+
+## Distribution and license
+
+The Atlas is an internal, loopback workspace and is not deployed. Original project code and documentation use [Apache-2.0](../LICENSE); [NOTICE](../NOTICE) preserves third-party exclusions. Extracted game assets retain upstream terms and stay out of version control; review content and access policy separately before any deployment.

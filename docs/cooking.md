@@ -35,6 +35,8 @@ Readiness remains in the recipe list, while the detail page marks missing ingred
 
 Tray contents, favorites, and source choice persist with the book. Remembered recipe selection lasts only for the session. Return all tray items before removing or downgrading Cooking: The Book; do not discard a book containing ingredients.
 
-The current alpha changes the old Stock-Aid item, component, and configuration namespaces without migration. Old `cookery_stock_aid` books, embedded tray contents, and favorites can disappear when a world loads. Create a new book; do not install both projects together.
+### Moving from Cookery: Stock-Aid
+
+Cooking: The Book uses different item, component, and configuration namespaces from the retired Stock-Aid project. There is no migration for old `cookery_stock_aid` books, their embedded tray items, or favorites. Return ingredients and back up the world before replacing that older mod, then create a new book; do not install both projects together. Existing Cooking: The Book items retain their own versioned format and do not require replacement for every pack update.
 
 These instructions describe the selected source. Check the installed pack’s release before expecting these additions in an older installation. [Culinary integration](developers/culinary.md) owns configuration, recipe policy, and verification limits.

@@ -364,7 +364,7 @@ export default function GraphWorkbench() {
             −
           </Button>
           <Button id="graph-reload" onClick={() => void load(true)}>
-            Reload data
+            Reload map data
           </Button>
         </div>
       </div>

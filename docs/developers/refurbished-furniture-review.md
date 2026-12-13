@@ -1,6 +1,6 @@
-# Refurbished Furniture review
+# Refurbished Furniture source review
 
-This is a proposal-only audit of Refurbished Furniture 1.0.22 with Hands-On Furniture 1.3.1, Framework 0.13.11, and the 0.30.0 pack selections. No recommendation below changes the selected mods, recipes, configurations, or existing worlds; the selected policy is maintained separately.
+This historical audit compares Refurbished Furniture 1.0.22, Hands-On Furniture 1.3.1, Framework 0.13.11, and the 0.30.0 pack selection. Its recommendations are the original alternatives, not the shipped policy. The [construction policy](construction.md#furniture-policy) records the selected restrictions; replacement acquisition recipes remain deferred.
 
 The review covers the native catalogue, 709 packaged recipes, the selected Create/Cookery/Tavern/Design n’ Decor/Ultramarine/Power Grid recipe inputs, authored overrides, and affected Compat responsibilities. It is source and data inspection, with a read-only observation of the generated server settings; no new gameplay, moving-ship, shader, or automation qualification was run.
 
@@ -80,7 +80,7 @@ Keep the current registry identities and recoverable contents. If the owner sele
 
 Resource Patches should own selected recipe changes, and the native configuration should own supported gameplay switches. Only an actual missing runtime contract, such as a chosen power bridge or a precise interaction restriction, warrants a new independently optional Compat adaptation; the existing Cookery optional-furniture-tag repair handles absent Quark references, not Refurbished power or recipes.
 
-The current EMI source contains 36 Refurbished collapsible families. Collapsing or hiding an entry is presentation, not an acquisition or use restriction; preserve access to related woods, shapes, and colors when revising the catalogue. The furniture Debug World also references the workbench, generator, microwave, and storage examples and would need an explicit fixture update if their intended journeys change.
+The audited EMI source contained 36 Refurbished collapsible families. Collapsing or hiding an entry is presentation, not an acquisition or use restriction; preserve access to related woods, shapes, and colors when revising the catalogue. The furniture Debug World also references the workbench, generator, microwave, and storage examples and would need an explicit fixture update if their intended journeys change.
 
 Before shipping any chosen policy, qualify fresh acquisition and retained-world behavior, native first-load/save normalization, client/server agreement, Hands-On hand placement and menu fallback, processing and byproducts, hopper/sided access, contents recovery, and save/reopen. Power changes also need workbench/lighting controls; mail changes need queued-delivery recovery; presentation changes need the affected shader, glow, and moving-assembly paths. These remain future qualification, not passes from this audit.
 

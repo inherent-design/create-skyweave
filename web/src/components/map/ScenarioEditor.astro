@@ -15,7 +15,12 @@ import SourceEditor from '../ui/SourceEditor.astro'
       <Button id="rebuild-map" hidden>
         Rebuild saved map
       </Button>
-      <Button id="refresh-data">Refresh data</Button>
+      <Button
+        id="refresh-data"
+        title="Run an isolated game capture, extract resources, and rebuild the map. Saved-world surveys are separate."
+      >
+        Capture &amp; rebuild map
+      </Button>
       <Button id="export-patch">Export recipe datapack</Button>
       <span slot="status" id="editor-status" role="status"></span>
     </EditorActions>

@@ -1,6 +1,6 @@
 # Map guide
 
-Open the local Atlas after [setup](setup.md). Item map browses acquisition; Progression graph expands dependencies; Evidence and World & ores show captured records. Editing and generation require `pnpm dev`; static snapshots support browsing only.
+Open the local Atlas after [setup](setup.md). Item map browses acquisition; Progression graph expands dependencies; Evidence and World surveys show captured records. Editing and generation require `pnpm dev`; static snapshots support browsing only.
 
 ## Item grid
 
@@ -35,7 +35,7 @@ Systems and Coverage show the top 12 connections by default. Processing splits t
 
 Drag the canvas to pan, use the wheel or +/− controls to zoom, and click or drag the minimap below it to navigate. On the canvas or minimap, arrow keys pan, +/− zoom, and Home fits the scene. Fit frames the current scene. Reset view clears the item search and refits the current view. Graph-tab switches remember their camera and selection. `/` focuses the active map's search. The selectors below the canvas provide keyboard access to every displayed node and connection, including contributing route records.
 
-Reload data preserves selections and camera while rereading compiled JSON. Direct source edits require compilation first; saves through Edit data rebuild the projection and refresh the visible view while retaining graph navigation. Refresh the page to recheck the runtime fingerprint after external changes.
+Reload map data preserves selections and camera while rereading compiled JSON. Direct source edits require compilation first; saves through Edit map data rebuild the projection and refresh the visible view while retaining graph navigation. Refresh the page to recheck the runtime fingerprint after external changes.
 
 The canvas mounts a bounded viewport projection. Large scenes simplify at low zoom; the footer reports visible nodes and connections and any omitted edges. Connections with off-screen endpoints are not drawn. Full source records remain available; a summary or partial canvas does not establish a complete production chain.
 
@@ -49,7 +49,7 @@ Supported layouts include shaped/shapeless crafting, mechanical crafting, cookin
 
 Evidence lists recipes, loot, advancements, trades, configuration, overlaps and coverage gaps. Search within a domain and expand source data for the captured record. Source links and identifiers distinguish runtime evidence from authored interpretation.
 
-World & ores separates saved terrain, isolated island experiments and village placement samples. The saved survey displays its capture date and recorded world identity, or an explicit legacy warning when identity was not captured. It is not a live view. A new server world does not automatically replace these measurements.
+World surveys separates saved terrain, isolated island experiments and village placement samples. The saved survey displays its capture date and recorded world identity, or an explicit legacy warning when identity was not captured. It is not a live view. A new server world does not automatically replace these measurements.
 
 Open the survey directly at `/?view=world`. The ore list sits beside the centered region map and height profile on wide screens; it stacks above them on narrow screens. Selecting an ore keeps the page in place. Each map square represents a 32 × 32 chunk region. Use the metric menu or availability table to compare its map and vertical profile. The table shows area-weighted estimates and approximate sampling intervals; sparse samples can miss rare ore. Height charts use recorded dimension bounds or the observed range and include an expandable numeric table. The travel calculator estimates time at a supplied constant speed; it does not simulate a vehicle. Without a survey, the view states that measurements are absent.
 
@@ -57,11 +57,11 @@ The separate Village survey compares controlled foundation/chest yields with nat
 
 ## Editing
 
-Edit data exposes the eight files in `data/authored`. Save & rebuild map validates the selected domain and recompiles the map. Reload from disk before saving if another editor changed the same file. Direct YAML edits require `pnpm data:compile`. The [data reference](data.md#ownership) lists each domain's responsibility.
+Edit map data exposes the eight files in `data/authored`. Save & rebuild map validates the selected domain and recompiles the map. Reload from disk before saving if another editor changed the same file. Direct YAML edits require `pnpm data:compile`. The [data reference](data.md#ownership) lists each domain's responsibility.
 
 Recipe edits are scenarios. Export recipe datapack packages complete replacement recipes or disable conditions; it never installs them. Test and install a reviewed patch separately. The changed resources must be included in the audit capture before its results can verify that change; world-only datapacks are not imported. Other domain edits affect interpretation and assumptions, not game configuration.
 
-Refresh data captures an isolated runtime and rebuilds resources and routes. It does not rescan the world. A stale indicator calls for review or refresh; the app does not continuously follow the running game.
+**Capture & rebuild map** runs an isolated game capture and rebuilds resources and routes. It does not rescan the world. A stale indicator calls for review or refresh; the app does not continuously follow the running game.
 
 Domain drafts survive switching between source files. External source changes keep each draft tied to its original revision; reload discards only the selected file's draft. Editing and refresh controls work only through `pnpm dev`. Static preview and future static deployments provide browsing only.
 

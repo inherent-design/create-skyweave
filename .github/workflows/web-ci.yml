@@ -56,11 +56,15 @@ jobs:
           node-version-file: web/.node-version
           cache: pnpm
           cache-dependency-path: web/pnpm-lock.yaml
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm verify
+      - name: Install the locked Atlas dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Check Atlas source and build the static shell
+        run: pnpm verify
       - uses: actions/setup-python@v6
         with:
           python-version: "3.15"
-      - run: pnpm setup:python
-      - run: pnpm test:python
+      - name: Prepare the Atlas Python environment
+        run: pnpm setup:python
+      - name: Check Python data readers
+        run: pnpm test:python
       # Local Minecraft binaries, game assets and world data are intentionally absent.

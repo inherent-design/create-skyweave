@@ -1020,7 +1020,7 @@ el('refresh-data').addEventListener('click', async () => {
   button.disabled = true
   setFeedback(
     el('editor-status'),
-    'Capturing isolated runtime; this can take a minute…',
+    'Capturing game data and rebuilding the map…',
   )
   try {
     await fetchJSON('/__atlas/refresh', {})
@@ -1031,7 +1031,7 @@ el('refresh-data').addEventListener('click', async () => {
     await freshness()
     setFeedback(
       el('editor-status'),
-      'Implementation refreshed. World measurements retain their separate survey date.',
+      'Game data captured and map rebuilt. World measurements retain their separate survey date.',
     )
   } catch (error) {
     setFeedback(el('editor-status'), String(error), 'error')

@@ -13,9 +13,23 @@ Each section records its tested source or release and its limits. Historical pas
 
 Use the selected dependency’s producer record and the test’s stated inputs before extending a result to a later pack. Historical evidence is not a complete current compatibility matrix.
 
-## Current development cohort
+## Public 0.31.0 delivery
 
-The current source selects public re:form 0.8.0, Compat 0.50.0, Lootr: Styled 0.5.0, and Cooking: The Book 0.2.0. Main, Replay Studio, and Shader Lab retain 251, 241, and eight dependency records respectively. The final public-cohort synchronization below supersedes earlier private/candidate selections; those intermediate records retain their original test scope. The published pack remains 0.29.0 until a separate release is selected. Source adoption, archive checks, and installed-update checks do not establish every gameplay, graphics, or editing workflow.
+[Pack 0.31.0](https://github.com/inherent-design/create-skyweave/releases/tag/v0.31.0) uses [Compat 0.52.0](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.52.0) in Root, Replay Studio, and Shader Lab. Compat was published and its six public assets verified before the pack selected those files. The [pack release job](https://github.com/inherent-design/create-skyweave/actions/runs/49037212132) and [Main validation](https://github.com/inherent-design/create-skyweave/actions/runs/49037179769) passed at pack `2f4cafd3eb9f871f48ec73c61e0028966a999367`. All four hosted distributions passed anonymous checksum and archive checks; only Compat changed among the 258 Root dependency records.
+
+The selected furniture policy passed 389 pack tests, the 523-source configuration audit, and actual upstream recipe closure. Compat passed 944 Java and 43 tool tests plus five real target transformations on both physical sides. Its 1,501 main and nine nested bootstrap classes are byte-identical between the tested private candidate and public runtime; that comparison does not turn a scoped native test into a new execution on every platform.
+
+The existing local DEV client passed two launches with normal exits. Its paired server passed two starts, saved the existing world's dimensions, and stopped normally. Four selected managed configuration files remained byte-stable, and repeated launcher preparation needed no changes. The final public client/server updates passed native installation checks and preparation twice, preserving worlds and local preference overrides. The public client was then launched for human playtest. Existing unrelated server diagnostics remain retained; these are startup/configuration checks, not an error-free or exhaustive gameplay claim.
+
+Replacement furniture recipes, broader automation and inventory recovery, moving frames, balance, and full shader/remote play remain outside those checks. The [construction policy](construction.md#furniture-policy) describes the shipped restrictions; the [original review](refurbished-furniture-review.md) retains the earlier alternatives.
+
+### Recipient Windows launch limitation
+
+A recipient reported first-acquisition failure while bootstrap 0.8.10 moved its verified Windows engine into the private cache. Placing the matching official executable beside the bootstrap advanced that installation into preparation; the reported log did not establish a completed game launch. A separate Windows wrapper-quoting report is under Empack investigation. Local macOS startup and archive checks do not qualify those Windows paths, and this documentation pass does not change the engine or claim its repair. [Troubleshooting](../troubleshooting.md#preparation-does-not-complete) describes the supported bootstrap selection and reporting route.
+
+## Historical development cohort before public 0.30.0
+
+The inspected source selected public re:form 0.8.0, Compat 0.50.0, Lootr: Styled 0.5.0, and Cooking: The Book 0.2.0. Main, Replay Studio, and Shader Lab retained 251, 241, and eight dependency records respectively. The final public-cohort synchronization below supersedes earlier private/candidate selections; those intermediate records retain their original test scope. At that point, the published pack remained 0.29.0; later public delivery is summarized above. Source adoption, archive checks, and installed-update checks do not establish every gameplay, graphics, or editing workflow.
 
 ## Public Styled and tool synchronization
 
@@ -309,7 +323,7 @@ Actual Diegesis beta.25 controls reproduce its unset-timer failure with the repa
 
 ## Fishing Phase E integration
 
-The completed producer candidate was Compat `0.51.0-fishing-e-dev.10` at SHA-256 `7dc166fc015e2a6759518715b4db476ee57c9ad9772082993d79def1d71f6d4e`. Main, Replay Studio, and Shader Lab now select public Compat 0.51.0 at SHA-256 `2a0841ba098092518f6d6fffa8186d7ae7eb37ba0125215512a54414a83b8edb`. Its only changed shipping class relative to that candidate is the diagnostics metadata correction; fishing classes are byte-identical. Resource Patches supplies the schema-2 physical profile and requires Compat 0.51.0 or newer. Earlier delivered baselines above retain their original versions and do not describe this candidate's implementation status.
+The completed producer candidate was Compat `0.51.0-fishing-e-dev.10` at SHA-256 `7dc166fc015e2a6759518715b4db476ee57c9ad9772082993d79def1d71f6d4e`. At that integration boundary, Main, Replay Studio, and Shader Lab selected public Compat 0.51.0 at SHA-256 `2a0841ba098092518f6d6fffa8186d7ae7eb37ba0125215512a54414a83b8edb`. Its only changed shipping class relative to that candidate is the diagnostics metadata correction; fishing classes are byte-identical. Resource Patches supplies the schema-2 physical profile and requires Compat 0.51.0 or newer. Earlier delivered baselines above retain their original versions and do not describe this candidate's implementation status.
 
 The profile provides prospective specimens, coherent length/mass, separate native handling difficulty, per-species size rank with an upper Giant band, and versioned historical records. [Compat's E verification](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/verification.md#fishing-phase-e-candidate) owns real recapture, native-service, feedback, collection, reload, opt-out, fresh-process, and dedicated startup evidence and its limits. Native gameplay uses the shared owned test world with the target fishing cohort; unrelated older bench providers do not establish full-current-pack acceptance. Natural sky/void reachability, balance, animation fitting, and remote latency remain unqualified.
 

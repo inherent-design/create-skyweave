@@ -20,11 +20,13 @@ When upgrading from DH 3.3, old DH settings may reset and detailed LODs may rege
 
 Shaders are off by default. Select a pack through Iris's shader settings:
 
-| Pack | Included version | Notes |
-| --- | --- | --- |
-| Complementary + Euphoria + Skyweave | r5.10 + 1.11.2 + 0.4.2 | Generated shader with window and island-environment corrections |
-| BSL + Colorwheel + Skyweave | 10.1.8 + 1.0.5 + 0.3.1 | Generated alternative with the supplied BSL settings |
-| Photon + Skyweave | 1.4 + 0.3.1 | Generated wrapper retaining native Colorwheel; supported GPUs only |
+| Shader choice | Use and limits |
+| --- | --- |
+| Complementary + Euphoria + Skyweave | Default selection with window and island-environment corrections |
+| BSL + Colorwheel + Skyweave | Generated alternative with the supplied BSL settings |
+| Photon + Skyweave | Generated wrapper retaining native Colorwheel; supported GPUs only |
+
+Choose the complete generated name shown in Iris. The [content list](MODLIST.md) identifies selected upstream versions; the [Shader Lab recipes](../tools/shader-lab/README.md#recipes) own combined output names.
 
 The supplied Complementary, Euphoria and BSL presets use 128-block shadow distance. Complementary and Euphoria also use Low light-shaft sampling. Their clouds, water reflections, ambient occlusion, bloom and anti-aliasing retain the stock HIGH behavior. BSL disables depth of field, motion blur and multicolored blocklight.
 
@@ -32,7 +34,7 @@ The generated shaders retain upstream shadow behavior. Custom DH shadow programs
 
 These settings reduce selected rendering costs while retaining most effects; there is no measured FPS guarantee. Check moving ships, water and glass, island edges, and sunrise/sunset after changing settings.
 
-Select `BSL_v10.1.8 + Clrwl_1.0.5 + Skyweave_0.3.1.zip` for the BSL alternative. The installed runner assembles supported outputs before Iris opens them; original inputs stay outside the shader selection list. Current Complementary, Euphoria and Photon support Colorwheel natively.
+Select the generated **BSL + Colorwheel + Skyweave** entry for the BSL alternative. The installed runner assembles supported outputs before Iris opens them; original inputs stay outside the shader selection list. Current Complementary, Euphoria and Photon support Colorwheel natively.
 
 Photon retains its native High lighting settings, including SH Skylight and colored shadows, with block-entity shadows enabled for machinery. Shadow distance is 128 blocks at 2048 resolution; depth of field and motion blur are disabled. Its Ultra profile and colored-lighting options remain available through the shader menu.
 

@@ -46,7 +46,7 @@ test('selection and expansion share roles across React, Astro and generated cont
   await zinc.click()
   await page.addStyleTag({ content: selection })
   await selected(zinc)
-  const world = page.getByRole('button', { name: 'World & ores', exact: true })
+  const world = page.getByRole('button', { name: 'World surveys', exact: true })
   await selected(world)
   await page.getByRole('button', { name: 'Item map', exact: true }).click()
   await page.locator('#search').fill('reliable_gliders:glider')

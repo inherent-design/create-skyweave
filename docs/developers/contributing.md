@@ -28,6 +28,16 @@ Run the checks relevant to the edited owner. The [verification index](verificati
 
 Use isolated, authorized fixtures for native tests. Keep startup, an inspected source path, an actual gameplay result, and visual verification distinct. Source builds do not authorize installing into a personal client, stopping a server, replacing a world, or publishing.
 
+## Documentation and interface changes
+
+Start from the reader's task and the actual source revision. Keep a compact coverage map of docs, descriptive metadata, controls, scripts, and workflows affected by the change. Rewrite, assess against source and the ordinary journey, then revise each changed document before moving on; keep a reasoned no-change result where existing material works.
+
+Complete one useful path before introducing advanced alternatives: install and launch for players, edit and validate for authors, or build and publish for maintainers. Use navigation to connect detailed references rather than repeating whole contracts. Retain distinct decisions, verification, migration limits, and historical failures; repeated subject matter alone does not make evidence redundant.
+
+Trace important interface claims from their producer through the displayed result. Missing comparison data is not a successful unchanged check, saving a file is not applying it in-game, and cancellation does not establish rollback. Preserve drafts, stable IDs, structured fields, partial effects, and a useful recovery path while changing labels or layout. Use the existing browser fixtures for changed interactions and check narrow layouts where copy affects reflow.
+
+Assess a journey as source-informed reconstruction unless someone actually performed it without that knowledge. State the commands and inputs exercised, separate source inspection from browser or game execution, and preserve original failures when a correction is tested. [Pack verification](verification.md) and [Atlas verification](web/verification.md) retain those results; a passing link or formatting check alone does not establish correct examples or usability.
+
 ## Submit work
 
 Use Conventional Commits and the proportional body convention in [AGENTS.md](../../AGENTS.md#writing-and-commits). Describe concrete behavior, changed defaults, validation, and remaining limits. Keep reusable procedures and implemented contracts in the repository; retain private task transcripts and captures in the selected task store.

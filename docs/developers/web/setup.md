@@ -48,7 +48,7 @@ Open <http://127.0.0.1:4321>. `data:refresh` runs runtime capture, JAR extractio
 
 For a manually separated capture, pass the same `--work` directory to both `scripts/runtime.py` and `scripts/extract.py`. The extraction inputs include that capture's audit configuration and log, not just its exported JSON. A custom runtime capture followed by default-path extraction can mix two different environments. Keep the capture until extraction and diagnosis finish, then compile and publish through the workspace owner. Prefer `pnpm data:refresh` for the standard workflow.
 
-The same refresh is available in Edit data. The workspace admits one mutation per pack and one native worker; pure source queries remain available while work runs. Run one authoring server per pack; it does not lock separate shell processes or other dev servers. Do not run concurrent captures or command-line compiles while the editor is saving. See [named jobs](workspace.md#named-authoring-jobs) for process limits and cancellation.
+The same refresh is available as **Capture & rebuild map** in Edit map data. The workspace admits one mutation per pack and one native worker; pure source queries remain available while work runs. Run one authoring server per pack; it does not lock separate shell processes or other dev servers. Do not run concurrent captures or command-line compiles while the editor is saving. See [named jobs](workspace.md#named-authoring-jobs) for process limits and cancellation.
 
 World sampling is optional and has its own timestamp:
 
@@ -75,7 +75,7 @@ pnpm data:structures
 pnpm data:compile
 ```
 
-This refreshes runtime/assets, then tests four fixed seeds with six controlled villages and 25 natural candidate cells per seed. Two valid natural starts per seed are fully generated. It uses up to 6 GiB of Java heap and a 15-minute limit per world. A shorter check is `pnpm data:structures --seeds 1 --samples 2 --natural-samples 1` (on one line). It requires the same installed server inputs and accepted EULA as runtime capture. Do not run it alongside another capture. Temporary worlds and server logs are removed on success or failure. The compact `data/generated/structures.json` snapshot is retained; World & ores shows its counts and limitations. This never opens or changes the playing world.
+This refreshes runtime/assets, then tests four fixed seeds with six controlled villages and 25 natural candidate cells per seed. Two valid natural starts per seed are fully generated. It uses up to 6 GiB of Java heap and a 15-minute limit per world. A shorter check is `pnpm data:structures --seeds 1 --samples 2 --natural-samples 1` (on one line). It requires the same installed server inputs and accepted EULA as runtime capture. Do not run it alongside another capture. Temporary worlds and server logs are removed on success or failure. The compact `data/generated/structures.json` snapshot is retained; World surveys shows its counts and limitations. This never opens or changes the playing world.
 
 ## Commands and checks
 
@@ -128,7 +128,7 @@ For browser checks, `ATLAS_TEST_PORT=4359 pnpm exec playwright test` selects a s
 
 The local service exposes registered previews, validation, capture, generation, and export actions. [The worker reference](workspace.md#named-authoring-jobs) lists their inputs, output limits, cancellation behavior, and extension requirements. Browser requests cannot supply a command, working directory, or arbitrary filesystem path.
 
-Inspect Activity and committed stages after a failure or disconnect. A successful source save remains saved if later generation fails; cancellation does not roll back earlier stages. Save drafts and finish jobs before restarting a host whose loaded code changed. Direct YAML edits need `pnpm data:compile`; Reload data only rereads existing compiled output.
+Inspect Activity and committed stages after a failure or disconnect. A successful source save remains saved if later generation fails; cancellation does not roll back earlier stages. Save drafts and finish jobs before restarting a host whose loaded code changed. Direct YAML edits need `pnpm data:compile`; Reload map data only rereads existing compiled output.
 
 ## Output and cleanup
 
