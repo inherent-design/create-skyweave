@@ -6,6 +6,7 @@ coverage:
   absolute_kinematics-1.0.1: unknown
   accessories: complete
   accessories-compat-layer: complete
+  additional-placements: complete
   aeronautics-delivery-quests: complete
   almostunified: complete
   amendments: complete
@@ -32,7 +33,6 @@ coverage:
   chat-heads: complete
   clean-tooltips: complete
   cloth-config: complete
-  clutternomore: complete
   cmdcam: complete
   collective: complete
   colorwheel: unknown
@@ -571,6 +571,61 @@ dependencies:
       provider: modrinth
       selector: ySnjMzLg
     title: Accessories Compatibility Layer
+  additional-placements:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/f5TwOKkb/versions/ykbYfnDs/%5B1.21-1.21.1%20NeoForge%5D%20Additional%20Placements%203.0.1.jar
+        kind: provider
+        pin:
+          project:
+            project: f5TwOKkb
+            provider: modrinth
+          selection:
+            id: ykbYfnDs
+            provider: modrinth
+        slot: "[1.21-1.21.1 NeoForge] Additional Placements 3.0.1.jar"
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: bd3232abb1b968bdfce3630cabf5441bdbd1362f
+          sha512: >-
+            82f8f7f9ba1881df73cf9d83f9116846bd55694a26a6887b6b411d3d1c74b2a666f3a26ab989691604949d6c60a5dc380529a9a9fa53e025ea893a7f523139e6
+        size: 491946
+      placements:
+      - destination: mods/[1.21-1.21.1 NeoForge] Additional Placements 3.0.1.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: bd3232abb1b968bdfce3630cabf5441bdbd1362f
+          sha512: >-
+            82f8f7f9ba1881df73cf9d83f9116846bd55694a26a6887b6b411d3d1c74b2a666f3a26ab989691604949d6c60a5dc380529a9a9fa53e025ea893a7f523139e6
+        location: f5TwOKkb
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: f5TwOKkb
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: f5TwOKkb
+        provider: modrinth
+      selection:
+        id: ykbYfnDs
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: additional-placements
+    title: Additional Placements
   aeronautics-delivery-quests:
     content: mod
     files:
@@ -1960,61 +2015,6 @@ dependencies:
       provider: modrinth
       selector: 9s6osm5g
     title: Cloth Config API
-  clutternomore:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/ewyjbmG4/versions/NJqJV2Jb/clutternomore-neoforge-3.1.5%2B1.21.1.jar
-        kind: provider
-        pin:
-          project:
-            project: ewyjbmG4
-            provider: modrinth
-          selection:
-            id: NJqJV2Jb
-            provider: modrinth
-        slot: clutternomore-neoforge-3.1.5+1.21.1.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: adcf7f9a411c5e170ba513f5e967013b387f17a9
-          sha512: >-
-            d80db775d0f7f6eb632e39ce85ac5b9b179dedf13be4b53bf759f171c939ba1a1d65665e8ef34173dda82b2a0d3594b4406adb942f436d3e70d7c8abd22f783f
-        size: 850415
-      placements:
-      - destination: mods/clutternomore-neoforge-3.1.5+1.21.1.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: adcf7f9a411c5e170ba513f5e967013b387f17a9
-          sha512: >-
-            d80db775d0f7f6eb632e39ce85ac5b9b179dedf13be4b53bf759f171c939ba1a1d65665e8ef34173dda82b2a0d3594b4406adb942f436d3e70d7c8abd22f783f
-        location: ewyjbmG4
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: ewyjbmG4
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: ewyjbmG4
-        provider: modrinth
-      selection:
-        id: NJqJV2Jb
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: clutternomore
-    title: Clutter No More
   cmdcam:
     content: mod
     files:
@@ -13771,7 +13771,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 636d097e6883d8c4002f2dc4dc11eaf8cd90c925f58d4d9914d1a261595fd2c8
+intent-revision: 661b33462064d48382a8fa67ef5784f5ce72a154fc825af11b9af8d616f03de7
 java-policy:
   historical-minimum: 21
   id: empack-java-1

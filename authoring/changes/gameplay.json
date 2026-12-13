@@ -456,13 +456,9 @@
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "resource-patches/data/clutternomore/tags/item/shape_map_blacklist.json",
-        "resource-patches/data/offgrid/tags/block/blockloggable.json",
-        "resource-patches/data/skyweave_resource_patches/shape_map/rechiseled.json"
-      ],
+      "paths": ["resource-patches/data/offgrid/tags/block/blockloggable.json"],
       "review": "reviewed",
-      "reason": "Keep Rechiseled regular and connecting families distinct in CNM material/shape selection. Admit reviewed ordinary slab/stair shapes through native Offgrid data; refuse special Copycat transformations that cannot preserve native part materials, consumed items, or physics identity. Optional Compat owns native conversion worth and runtime custody guards.",
+      "reason": "Admit reviewed ordinary Rechiseled slab/stair families through native Offgrid data. Additional Placements supplies additional slab/stair orientations without CNM item grouping, conversion units, recipe rewriting, or inventory merging. Preserve native recipes, material components, Copycat identities, and the existing Offgrid custody guards; no new EMI groups are required.",
       "reference": "docs/developers/construction.md#construction-candidate-contracts",
       "family": "pack-rules"
     },

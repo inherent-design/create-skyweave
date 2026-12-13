@@ -80,4 +80,4 @@ Use the [dependency update sequence](patches.md#update-sequence), [authoring own
 
 ## Recipe viewer grouping
 
-For new construction or furniture variants, follow [EMI catalog families](emi-catalog.md). Inspect effective native groups and visible/hidden/component entries, preserve native recipe/functional distinctions, and extend a reviewed family through client resource data when useful. Grouping and CNM conversion are separate decisions.
+For new construction or furniture variants, follow [EMI catalog families](emi-catalog.md). Inspect effective native groups and visible/hidden/component entries, preserve native recipe/functional distinctions, and extend a reviewed family through client resource data when useful. Viewer grouping does not authorize item conversion or changes to material costs.
