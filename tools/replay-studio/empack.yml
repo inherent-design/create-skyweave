@@ -56,6 +56,9 @@ dependencies:
       client: required
       server: required
     pin: UB8bxpVn
+  additional-placements:
+    source: modrinth:additional-placements
+    pin: ykbYfnDs
   aeronautics-delivery-quests:
     source: modrinth:aeronautics-delivery-quests
     pin: GBzcF6Il
@@ -167,9 +170,6 @@ dependencies:
   cloth-config:
     source: modrinth:9s6osm5g
     pin: izKINKFg
-  clutternomore:
-    source: modrinth:clutternomore
-    pin: NJqJV2Jb
   cmdcam:
     side: client
     source: modrinth:hZw3uqi3

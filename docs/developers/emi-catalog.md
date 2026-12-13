@@ -1,6 +1,6 @@
 # EMI catalog families
 
-Reliable EMI supplies the expandable “+” groups in the recipe viewer. Skyweave’s reviewed families organize related building forms and furniture finishes; they do not change recipes, ingredients, CNM shape units, or functional behavior. Native member names, components, recipes, and uses remain authoritative.
+Reliable EMI supplies the expandable “+” groups in the recipe viewer. Skyweave’s reviewed families organize related building forms and furniture finishes; they do not change recipes, ingredients, material costs, or functional behavior. Native member names, components, recipes, and uses remain authoritative.
 
 ## Source and ownership
 

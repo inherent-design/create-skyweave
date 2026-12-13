@@ -13,7 +13,7 @@ The workflow tables summarize authored controls in `overrides/client/options.txt
 | Equipment toggles | Shift+H shrinking; Mod+P sinking; Mod+K goggles; Mod+L invisibility; Mod+N attractor. |
 | Navigation and communication | G Ping; F12 operator Wayfinder; M map; Grave quests; Shift+Grave tracker visibility; Mod+T teams. |
 | Player presentation | I Inspect; J emote menu; U orbit camera; F5 native perspective; Mod+U custom camera; Shift+U editor; F9 Punchy settings. |
-| Building | Left Alt CNM shape chooser; Mod+Left Alt Effortless radial; F4 modifier settings; Mod+Z/Y undo/redo. Right Alt Create alternate/toolbox/schematic and Copycat fill. Period Simulated tool rotation. |
+| Building | Mod+Left Alt Effortless radial; F4 modifier settings; Mod+Z/Y undo/redo. Right Alt Create alternate/toolbox/schematic and Copycat fill. Period Simulated tool rotation. |
 | Tools | Mod+F4 Analog Audio input mode; Mod+Semicolon rope camera lock; Mod+E Exposure controls. Retain native item Use, mounting, movement and target rules. |
 | Capture | F6 Pixelshot camera; Shift+F6 camera menu; Mod+F6 screenshot; apostrophe Isometric selection. Arrow rotation and Page Up/Down zoom require the active orthographic camera. |
 | Graphics | Shift+F12 Veil editor; F7 Keybind Atlas; O shader selection; K shader toggle; F8 shader reload; Mod+O Outline settings; F11 fullscreen. |
