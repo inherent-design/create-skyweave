@@ -2,6 +2,16 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.32.1 · 2026-12-13
+
+### Features
+
+- **building:** Replace CNM with Additional Placements ([7305323](https://github.com/inherent-design/create-skyweave/commit/7305323e3ed7ab48ead1e92b272c4f97329785d2))
+
+### Documentation
+
+- **release:** Record public startup and recovery ([7bac74e](https://github.com/inherent-design/create-skyweave/commit/7bac74eab65a3cd70a8eec4b3e2cd1902155bec7))
+
 ## v0.32.0 · 2026-12-13
 
 ### Features
