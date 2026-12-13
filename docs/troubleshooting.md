@@ -14,6 +14,12 @@ A supported advanced workaround is a matching official `empack.exe` on Windows, 
 
 If installation reports **Preparing instance files** without an error, let that operation finish. The first install may need to download and verify many files before Minecraft opens. If it exits or stops making progress, retain the complete log and reported exit code rather than repeatedly starting overlapping preparations.
 
+### Prism rejects normal saved UI settings
+
+Empack 0.8.10-beta.6 can report **Prism settings are not a supported managed configuration** after Prism saves ordinary column-layout keys. The upstream parser rejects those unrelated keys before repairing the managed wrapper. Keep your settings; this message does not indicate damaged game content or a world failure.
+
+For a macOS instance whose Wrapper command still matches the exported `"$INST_JAVA"` command, the supported temporary route is to remove only `--repair-prism-wrapper` from that instance’s Prelaunch command. Keep the new bootstrap JAR, invocation files, engine selection, and Wrapper command unchanged. This omits optional wrapper repair while retaining native preparation and runtime checks; it is not a Windows workaround. Use a complete corrected public export when available, rather than deleting UI settings or replacing only one bootstrap component.
+
 ## A managed file has local changes
 
 Inspect the named file and compare the local values with the target release. Keep a deliberate preference with the supported preserve option, accept the pack version only when intended, or prepare a reviewed merge. Replacing every conflicted file can erase local decisions; changing ownership to silence a conflict can prevent later pack fixes from arriving.
