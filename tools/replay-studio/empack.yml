@@ -840,15 +840,10 @@ dependencies:
       server: required
     pin: wbdHEItB
   parachutist:
-    source:
-      kind: url
-      downloads:
-      - https://edge.forgecdn.net/files/10154/346/parachutist-neoforge-1.21.1-1.2.0.jar
-    digests:
-      sha256: 8ca78502b5190043e36e1ee6ea9a343c2aa5a9366b124c5ab8565f14b7957509
-      sha512: e4293184a26cc87bcc6d7e1aff22b3587d370869bc25b4a6b5cacf9dc5ad085e17ffae8d66f47f4375dcf274a93cc48530cba96df1d9b1eba81d4c979c66d049
+    source: curseforge:1736997
     type: mod
     side: both
+    pin: '10154346'
   photon-shader:
     side: client
     source: modrinth:photon-shader
@@ -1056,10 +1051,10 @@ dependencies:
   skyweave-compat:
     source:
       kind: local
-      path: .local-artifacts/skyweave-compat-0.53.0-direct-source-dev.2-mc1.21.1-neoforge-4b9471b2ad57.jar
+      path: .local-artifacts/skyweave-compat-0.53.0-animation-p2-dev.2-mc1.21.1-neoforge-afefc8e4264a.jar
     digests:
-      sha256: 4b9471b2ad573f48b30b97c7efce974256c9d17779bc2bdc9841800083795e16
-      sha512: f2fd5dc542155d4eb7daaab24ed6b2e2c7303e1bea5b47433b7e550d126b593347f990512b1244d8eb242e5a97230cc63ee96d1a7df02df8d91027ac1d81931c
+      sha256: afefc8e4264a4123156d6e7a6383f65e5bf42fa0312f53b2cc988df3f35cda5f
+      sha512: b09dbd2f713a117c26ac1bfeb4ff1ce6b05c3214dc6b1406de16b9965127717d99417c23b8980b73fc0ffe45a399056131160c6a8f06195b6cf5341590e101dd
     type: mod
     side: both
   snow-real-magic:

@@ -11915,13 +11915,13 @@ dependencies:
     - acquisition:
         kind: local
         path: >-
-          .local-artifacts/skyweave-compat-0.53.0-direct-source-dev.2-mc1.21.1-neoforge-4b9471b2ad57.jar
+          .local-artifacts/skyweave-compat-0.53.0-animation-p2-dev.2-mc1.21.1-neoforge-afefc8e4264a.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 4b9471b2ad573f48b30b97c7efce974256c9d17779bc2bdc9841800083795e16
+          sha256: afefc8e4264a4123156d6e7a6383f65e5bf42fa0312f53b2cc988df3f35cda5f
           sha512: >-
-            f2fd5dc542155d4eb7daaab24ed6b2e2c7303e1bea5b47433b7e550d126b593347f990512b1244d8eb242e5a97230cc63ee96d1a7df02df8d91027ac1d81931c
+            b09dbd2f713a117c26ac1bfeb4ff1ce6b05c3214dc6b1406de16b9965127717d99417c23b8980b73fc0ffe45a399056131160c6a8f06195b6cf5341590e101dd
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11932,10 +11932,11 @@ dependencies:
       provenance:
         conversions:
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 4b9471b2ad573f48b30b97c7efce974256c9d17779bc2bdc9841800083795e16
+          sha256: afefc8e4264a4123156d6e7a6383f65e5bf42fa0312f53b2cc988df3f35cda5f
           sha512: >-
-            f2fd5dc542155d4eb7daaab24ed6b2e2c7303e1bea5b47433b7e550d126b593347f990512b1244d8eb242e5a97230cc63ee96d1a7df02df8d91027ac1d81931c
+            b09dbd2f713a117c26ac1bfeb4ff1ce6b05c3214dc6b1406de16b9965127717d99417c23b8980b73fc0ffe45a399056131160c6a8f06195b6cf5341590e101dd
         location: null
         source: local-file
       slot: primary
@@ -13771,7 +13772,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 73b733eca7cb94b8f1ed9624ea093f405e71233b9fc6885fbf30c93d6ecec1f8
+intent-revision: 3c6feffe8155613b42a81b293b2424706adbcdaf5df960743d3089572c18446b
 java-policy:
   historical-minimum: 21
   id: empack-java-1

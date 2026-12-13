@@ -172,7 +172,7 @@ coverage:
   omnidirectional-movement: complete
   outline-effects: unknown
   owo-lib: complete
-  parachutist: unknown
+  parachutist: complete
   photon-shader: complete
   pick-up-notifier: complete
   ping-wheel: complete
@@ -9260,14 +9260,21 @@ dependencies:
     - acquisition:
         downloads:
         - https://edge.forgecdn.net/files/10154/346/parachutist-neoforge-1.21.1-1.2.0.jar
-        kind: url
+        kind: provider
+        pin:
+          project:
+            project: "1736997"
+            provider: curseforge
+          selection:
+            id: "10154346"
+            provider: curseforge
+        slot: parachutist-neoforge-1.21.1-1.2.0.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 8ca78502b5190043e36e1ee6ea9a343c2aa5a9366b124c5ab8565f14b7957509
-          sha512: >-
-            e4293184a26cc87bcc6d7e1aff22b3587d370869bc25b4a6b5cacf9dc5ad085e17ffae8d66f47f4375dcf274a93cc48530cba96df1d9b1eba81d4c979c66d049
-        size: null
+          md5: bd8bef2beab4024c900c213ad52bcbff
+          sha1: 8b6ccd4370c0912ea7c5c54f3102bfecf9b10839
+        size: 410021
       placements:
       - destination: mods/parachutist-neoforge-1.21.1-1.2.0.jar
         environment:
@@ -9277,19 +9284,28 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 8ca78502b5190043e36e1ee6ea9a343c2aa5a9366b124c5ab8565f14b7957509
-          sha512: >-
-            e4293184a26cc87bcc6d7e1aff22b3587d370869bc25b4a6b5cacf9dc5ad085e17ffae8d66f47f4375dcf274a93cc48530cba96df1d9b1eba81d4c979c66d049
-        location: null
-        source: url-file
+          md5: bd8bef2beab4024c900c213ad52bcbff
+          sha1: 8b6ccd4370c0912ea7c5c54f3102bfecf9b10839
+        location: "1736997"
+        source: provider-catalog
       slot: primary
     identity:
-      key: parachutist
-      kind: url
+      kind: provider
+      project:
+        project: "1736997"
+        provider: curseforge
     incompatibilities: []
-    selection: null
-    source-selector: null
-    title: parachutist
+    selection:
+      project:
+        project: "1736997"
+        provider: curseforge
+      selection:
+        id: "10154346"
+        provider: curseforge
+    source-selector:
+      provider: curseforge
+      selector: "1736997"
+    title: Parachutist
   photon-shader:
     content: shader-pack
     files:
@@ -11394,13 +11410,13 @@ dependencies:
     - acquisition:
         kind: local
         path: >-
-          .local-artifacts/skyweave-compat-0.53.0-direct-source-dev.2-mc1.21.1-neoforge-4b9471b2ad57.jar
+          .local-artifacts/skyweave-compat-0.53.0-animation-p2-dev.2-mc1.21.1-neoforge-afefc8e4264a.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 4b9471b2ad573f48b30b97c7efce974256c9d17779bc2bdc9841800083795e16
+          sha256: afefc8e4264a4123156d6e7a6383f65e5bf42fa0312f53b2cc988df3f35cda5f
           sha512: >-
-            f2fd5dc542155d4eb7daaab24ed6b2e2c7303e1bea5b47433b7e550d126b593347f990512b1244d8eb242e5a97230cc63ee96d1a7df02df8d91027ac1d81931c
+            b09dbd2f713a117c26ac1bfeb4ff1ce6b05c3214dc6b1406de16b9965127717d99417c23b8980b73fc0ffe45a399056131160c6a8f06195b6cf5341590e101dd
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11411,10 +11427,11 @@ dependencies:
       provenance:
         conversions:
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 4b9471b2ad573f48b30b97c7efce974256c9d17779bc2bdc9841800083795e16
+          sha256: afefc8e4264a4123156d6e7a6383f65e5bf42fa0312f53b2cc988df3f35cda5f
           sha512: >-
-            f2fd5dc542155d4eb7daaab24ed6b2e2c7303e1bea5b47433b7e550d126b593347f990512b1244d8eb242e5a97230cc63ee96d1a7df02df8d91027ac1d81931c
+            b09dbd2f713a117c26ac1bfeb4ff1ce6b05c3214dc6b1406de16b9965127717d99417c23b8980b73fc0ffe45a399056131160c6a8f06195b6cf5341590e101dd
         location: null
         source: local-file
       slot: primary
@@ -13195,7 +13212,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 76d6423abf010852e83e5f4b6a8d121b9f5a8266b1a08d667ebadd3345ed3f41
+intent-revision: 4a50f8184b544e9c8b7e1a4ad1c58815f2b72f68c30a4d6fe9870f64d093a075
 java-policy:
   historical-minimum: 21
   id: empack-java-1

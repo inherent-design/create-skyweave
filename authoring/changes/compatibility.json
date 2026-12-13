@@ -48,7 +48,7 @@
         "overrides/client/config/amendments-client.toml"
       ],
       "review": "reviewed",
-      "reason": "Keep native surface swimming with automatic floating enabled and Sneak to dive, retain thrown fire-charge gravity, and preserve the selected native held-lantern posture. The swim keys belong under misc.treading_water_swim. Other Amendments features use upstream defaults until an explicit selection changes them; the held-item resource and optional grip adapter retain their own ownership. These are pack-owned behavior choices, not imported installation state. Retain the selected cohort’s native default-filled serialization, verified stable on subsequent fixture startups, so a first-load default fill does not manufacture a managed-file edit conflict. No host identity or player runtime state is imported.",
+      "reason": "Disable Amendments surface swimming and its water-jump depth restriction. Keep the automatic-floating preference unchanged; it is inactive while surface swimming is disabled. Retain thrown fire-charge gravity and the selected native held-lantern posture. The swim keys belong under misc.treading_water_swim. Other Amendments features use upstream defaults until an explicit selection changes them; the held-item resource and optional grip adapter retain their own ownership. These are pack-owned behavior choices, not imported installation state. Retain the selected cohort’s native default-filled serialization, verified stable on subsequent fixture startups, so a first-load default fill does not manufacture a managed-file edit conflict. No host identity or player runtime state is imported.",
       "reference": "docs/developers/animation-compatibility.md",
       "family": "pack-rules"
     },

@@ -53,6 +53,45 @@ def fixture(root, program=CHILD):
 
 
 class PacketSessionTest(unittest.TestCase):
+    def test_large_complete_cohort_keeps_all_hashes_within_native_request_bound(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder); marker = fixture(root)
+            for n in range(625):
+                relative = f'mods/native-dependency-{n}-1.21.1-neoforge.jar'
+                (root / relative).write_bytes(b'host fixture only')
+                marker['stagedFiles'][relative] = hashlib.sha256((root / relative).read_bytes()).hexdigest()
+            (root / 'building-authoring-fixture.json').write_text(json.dumps(marker))
+            result = run(root)
+            self.assertTrue(result['passed'])
+            request_path = root / 'packet-sessions/0001/request.json'
+            self.assertGreater(request_path.stat().st_size, 64 * 1024)
+            self.assertLessEqual(request_path.stat().st_size, 128 * 1024)
+            self.assertEqual(json.loads(request_path.read_text())['stagedFiles'], marker['stagedFiles'])
+            self.assertEqual((root / 'world-sentinel').read_bytes(), b'world and player contents retained')
+
+    def test_native_plan_and_manifest_bounds_refuse_before_child_or_session(self):
+        for oversized in ('plan', 'manifest'):
+            with self.subTest(oversized=oversized), tempfile.TemporaryDirectory() as folder:
+                root = Path(folder); marker = fixture(root)
+                if oversized == 'plan':
+                    value = copy.deepcopy(PLAN); value['padding'] = 'x' * (64 * 1024)
+                    (root / 'packet-plan.json').write_text(json.dumps(value))
+                    marker['stagedFiles']['packet-plan.json'] = hashlib.sha256((root / 'packet-plan.json').read_bytes()).hexdigest()
+                    message = '64 KiB'
+                else:
+                    for n in range(625):
+                        relative = 'mods/native-' + 'x' * 160 + f'-{n}.jar'
+                        (root / relative).write_bytes(b'host fixture only')
+                        marker['stagedFiles'][relative] = hashlib.sha256((root / relative).read_bytes()).hexdigest()
+                    message = '128 KiB'
+                (root / 'building-authoring-fixture.json').write_text(json.dumps(marker))
+                with patch('building_authoring.packet.subprocess.Popen') as launch:
+                    with self.assertRaisesRegex(ValueError, message):
+                        run(root)
+                    launch.assert_not_called()
+                self.assertFalse((root / 'packet-sessions/0001').exists())
+                self.assertEqual((root / 'world-sentinel').read_bytes(), b'world and player contents retained')
+
     def test_budget_counts_atomic_json_replacement_once(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder); published = root / 'native-status.json'

@@ -188,6 +188,8 @@ def _run_locked(root, marker):
         if actual != declared:
             raise ValueError(f'Packet input set differs from its admitted {directory}: {sorted(actual ^ declared)}')
     plan_path = root / 'packet-plan.json'
+    if plan_path.stat().st_size > 64 * 1024:
+        raise ValueError('Packet plan exceeds the native 64 KiB limit')
     plan = _plan(_json(plan_path))
     command = _json(root / 'launch.json')
     if not isinstance(command, list) or not command or not all(isinstance(v, str) and v for v in command):
@@ -224,9 +226,11 @@ def _run_locked(root, marker):
         _absent_process(_json(completed))
     number = max((int(p.name) for p in history.iterdir() if p.name.isdigit()), default=0) + 1
     session = history / f'{number:04d}'
-    session.mkdir()
     request = {'schemaVersion': 1, 'sessionId': secrets.token_hex(16), 'planSha256': digest(plan_path),
                'sessionDirectory': str(session), 'plan': plan, 'stagedFiles': dict(expected)}
+    if len((json.dumps(request, indent=2) + '\n').encode('utf-8')) > 128 * 1024:
+        raise ValueError('Packet request and verified cohort manifest exceed the native 128 KiB limit')
+    session.mkdir()
     _write(session / 'request.json', request)
     environment = dict(os.environ, SKYWEAVE_PACKET_REQUEST=str(session / 'request.json'))
     record = {'schemaVersion': 1, 'sessionId': request['sessionId'], 'planSha256': request['planSha256'],
