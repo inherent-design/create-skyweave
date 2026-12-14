@@ -1052,10 +1052,10 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/inherent-design/skyweave-compat/releases/download/v0.53.0/skyweave-compat-0.53.0-mc1.21.1-neoforge.jar
+      - https://github.com/inherent-design/skyweave-compat/releases/download/v0.53.1/skyweave-compat-0.53.1-mc1.21.1-neoforge.jar
     digests:
-      sha256: 136991c256372190e9331c9983bca87c6bebe894f7203d334068570bd201cde2
-      sha512: 01714d1815deb5a94708d86993d78a2c740cb5f8b781023c84937ecea86d499e8922b9a5cd8681b61701ec0e365e9eb845cae825c7b45e2d5bc0768e492c5907
+      sha256: 9a61c5f38acb5e01c888454667bd13a624a043e09ca4d25085ce22f49f808f5a
+      sha512: be5d04f0c520dc4025ecca1c8c45db76b5db3a8bc72178cfbcbf1dde6e8c14e19f221176dae67ded7fe5a989dd58e3ff78174b2ea4b56bfeb65db9cc78b20fa4
     type: mod
     side: both
   snow-real-magic:
