@@ -2,6 +2,24 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.32.2 · 2026-12-14
+
+### Refactoring
+
+- **pack:** Consolidate preparation and extract Atlas ([f3c99bf](https://github.com/inherent-design/create-skyweave/commit/f3c99bf6fc99f791e12984eb1d27537952e3eb1e))
+
+### Documentation
+
+- **release:** Record public startup and recovery ([b3b2bf6](https://github.com/inherent-design/create-skyweave/commit/b3b2bf6bfe12b11a206d19cb3fd5f67cfe353cf6))
+
+- **performance:** Define bounded lifecycle and resource investigations ([98bdd7e](https://github.com/inherent-design/create-skyweave/commit/98bdd7e859dcac5d9700ab42703290bf93b410a8))
+
+- **operations:** Clarify memory and launcher settings ([79c0fc0](https://github.com/inherent-design/create-skyweave/commit/79c0fc09676f590838f386d12dc42ee0f74057b5))
+
+### Build and verification
+
+- **deps:** Adopt public Compat and Empack delivery ([6f2e4aa](https://github.com/inherent-design/create-skyweave/commit/6f2e4aa0bafe66986938dc8cbbab498103137e64))
+
 ## v0.32.1 · 2026-12-13
 
 ### Features
