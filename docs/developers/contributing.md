@@ -4,7 +4,7 @@ Work from the repository root and read [AGENTS.md](../../AGENTS.md) for source o
 
 ## Prepare and choose a source
 
-Follow [build setup](build.md#prepare-the-tools) for Java, Python, PyYAML, and the selected empack engine. The [Atlas](web/setup.md) has its own Node/pnpm environment.
+Follow [build setup](build.md#prepare-the-tools) for Java, Python, PyYAML, and the selected empack engine. Atlas is an [optional separate project](atlas-extraction.md); pack builds do not require its checkout or Node environment.
 
 | Change | Source and contract |
 | --- | --- |
@@ -13,9 +13,20 @@ Follow [build setup](build.md#prepare-the-tools) for Java, Python, PyYAML, and t
 | Gameplay configuration | `overrides/`, [configuration authoring](authoring.md), and the owning domain guide |
 | Quest content and translations | `authoring/quests/` and [journal authoring](journal.md) |
 | Resource or model repairs | `resource-patches/`, `authoring/visual-patches.json`, and [visual resources](visual-resources.md) |
-| Authoring application | `web/` and the [Atlas development guide](web/README.md) |
+| Optional authoring application | Separate Atlas repository; see the [project boundary](atlas-extraction.md) |
 
 Use the owning generator to refresh derived content. Retain third-party attribution and license terms. Adding a provider, changing a lock, or building an archive does not establish gameplay compatibility.
+
+## Intake to delivery
+
+1. Inspect the native selection and affected behavior. Run `empack manifest explain <dependency> --json` and `python3 scripts/inspect-patches.py --dependency <patch-input>`; the latter reads existing inputs and references without acquisition or writes. Use [content triage](content-triage.md) for newly introduced content.
+2. Choose the editable source from the [patch map](patches.md#patch-source-and-delivery-map). Keep acquisition in Empack, direct static resources in `resource-patches/`, and higher-level recipes only where they perform real composition. Use `inspect-patches.py --output <path>` when a village or quest file may be generated.
+3. Record keep/adapt/drop for affected patches in their existing rationale. Preserve upstream notices, meaningful transformation preconditions, provider sides, and saved identities; a newer artifact or successful download is not behavioral clearance.
+4. Acquire the reviewed native inputs when needed, then run `python3 scripts/build-pack.py --prepare-only`. It regenerates the declared outputs and may acquire exact donor inputs. Review the Git diff, including intended removals; a late failure can leave earlier steps prepared.
+5. Run the affected tests and `python3 scripts/build-pack.py --check-prepared`. Verification does not replace generated outputs, but can acquire a missing pinned input. Native changes require their affected functional checks; do not repeat unrelated whole-pack matrices.
+6. Build through the [same wrapper](build.md), inspect export identities and client/server placement, and update current guidance. Commit the coherent source and generated changes. [Release preparation](releasing.md), installation, and any saved-world migration retain their own selected boundaries.
+
+Exact-byte policy/profile bundles and source-specific archive repairs are [reviewed exceptions](patches.md#retained-delivery-exceptions), not additional user-facing patch systems. The same preparation implementation serves local builds and CI; there is no separate seven-command CI recipe to maintain.
 
 ## Check the change
 
@@ -23,8 +34,8 @@ Run the checks relevant to the edited owner. The [verification index](verificati
 
 - For pack scripts and resources, run `.venv/bin/python -m unittest discover -s tests -v` after preparing the Python environment. Run the owning builder/check for changed generated content.
 - For authored configs and quests, run the documented [authoring checks](authoring.md). Preserve local file policies, stable IDs, and saved-world identity.
-- For Markdown, run the existing formatter from `web/`: `pnpm exec prettier --prose-wrap never --write <files>`, then repeat with `--check`. Check moved links, anchors, script paths, and navigation.
-- For Atlas application changes, follow its [verification guide](web/verification.md); prose edits do not need game-world scans.
+- For Markdown, install the repository-local tooling with `pnpm install --frozen-lockfile`, then run from the repository root: `pnpm exec prettier --prose-wrap never --write <files>`, then repeat with `--check`. Check moved links, anchors, script paths, and navigation.
+- For Atlas application changes, follow its [verification guide](atlas-extraction.md); prose edits do not need game-world scans.
 
 Use isolated, authorized fixtures for native tests. Keep startup, an inspected source path, an actual gameplay result, and visual verification distinct. Source builds do not authorize installing into a personal client, stopping a server, replacing a world, or publishing.
 
@@ -36,7 +47,7 @@ Complete one useful path before introducing advanced alternatives: install and l
 
 Trace important interface claims from their producer through the displayed result. Missing comparison data is not a successful unchanged check, saving a file is not applying it in-game, and cancellation does not establish rollback. Preserve drafts, stable IDs, structured fields, partial effects, and a useful recovery path while changing labels or layout. Use the existing browser fixtures for changed interactions and check narrow layouts where copy affects reflow.
 
-Assess a journey as source-informed reconstruction unless someone actually performed it without that knowledge. State the commands and inputs exercised, separate source inspection from browser or game execution, and preserve original failures when a correction is tested. [Pack verification](verification.md) and [Atlas verification](web/verification.md) retain those results; a passing link or formatting check alone does not establish correct examples or usability.
+Assess a journey as source-informed reconstruction unless someone actually performed it without that knowledge. State the commands and inputs exercised, separate source inspection from browser or game execution, and preserve original failures when a correction is tested. [Pack verification](verification.md) and [Atlas verification](atlas-extraction.md) retain those results; a passing link or formatting check alone does not establish correct examples or usability.
 
 ## Submit work
 

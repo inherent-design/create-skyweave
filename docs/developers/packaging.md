@@ -24,7 +24,7 @@ Generated JARs and archives are ignored by Git. Keep worlds, credentials, server
 
 `scripts/build-pack.py` prepares Parachutist policy bundles, resource-pack repairs, Resource Patches, Visual Patches, and animation packs before invoking empack. Raw empack consumes those prepared files; it does not run the wrapper's preparation. Use each generator's `--check` to compare existing output without replacing it. Unchanged output keeps its timestamp.
 
-Resource Patches contains shared data and journal assets. Quest definitions ship from common configuration, while client presentation settings ship from client configuration. Visual Patches combines the selected models, textures, and compatibility resources. Its owners are `authoring/visual-patches.json`, `authoring/texture-resources.json`, `authoring/resource-selections.json`, and the enabled model recipes. Source-only donor archives stay outside the enabled resource stack; generated output carries the needed textures and notices. Unknown input versions, changed model structures, or missing approval fingerprints stop generation for review. See [visual maintenance](patches.md#visual-patch-boundaries) and [model authoring](web/models.md).
+Resource Patches contains shared data and journal assets. Quest definitions ship from common configuration, while client presentation settings ship from client configuration. Visual Patches combines the selected models, textures, and compatibility resources. Its owners are `authoring/visual-patches.json`, `authoring/texture-resources.json`, `authoring/resource-selections.json`, and the enabled model recipes. Source-only donor archives stay outside the enabled resource stack; generated output carries the needed textures and notices. Unknown input versions, changed model structures, or missing approval fingerprints stop generation for review. See [visual maintenance](patches.md#visual-patch-boundaries) and [model authoring](visual-resources.md).
 
 Repair ZIPs keep the selected provider filenames and replace those files through explicit client overrides. Retain their original archives and check the repairs with `python3 scripts/build-resource-pack-repairs.py --check`. Resource builders omit Finder/AppleDouble and Windows desktop metadata, use stable archive ordering, and avoid rewriting unchanged output.
 
@@ -67,7 +67,7 @@ Updating game content alone does not refresh these launcher files. [Installation
 
 ## Descriptive metadata and images
 
-Keep project identity, capabilities, authorship, and licensing consistent across the manifest, descriptors, README, and indexes. `web/package.json` owns Atlas package metadata. `LICENSE` and `NOTICE` distinguish original work from third-party terms. Change the owning source and regenerate its output; a metadata change does not upgrade dependencies or update installed clients.
+Keep project identity, capabilities, authorship, and licensing consistent across the manifest, descriptors, README, and indexes. The separate Atlas repository owns its application metadata and deployment. `LICENSE` and `NOTICE` distinguish original work from third-party terms. Change the owning source and regenerate its output; a metadata change does not upgrade dependencies or update installed clients.
 
 | Surface | Editable image source |
 | --- | --- |

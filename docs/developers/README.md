@@ -54,6 +54,6 @@ Start with [contributing](contributing.md) for the source layout, tools, and che
 
 ## Authoring application and retained decisions
 
-- [Web map and authoring](web/README.md): App setup, editor controls, data pipeline and verification.
+- [Optional Atlas project](atlas-extraction.md): Separate application ownership and retained research boundary.
 - [Upstream findings](upstream.md): Known reports and candidates for submission.
 - [Decision history](decisions.md): Accepted pack policies and supporting evidence.

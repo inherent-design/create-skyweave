@@ -57,7 +57,7 @@ The [prison design](prison.md) remains separate planned content. Access closure 
 
 ## Mapper findings and progression consequences
 
-The mapper combines recipes, terrain gathering, mob drops, chest loot, trades and interactions. Its explicit environment contract joins native preset biome membership, features, structures, pools, templates and effective access policy with authored procedural source bindings. Registration alone does not prove world generation, and surveyed blocks alone are not free natural resources. See the [data pipeline](web/data.md) for the capture and availability owners.
+The mapper combines recipes, terrain gathering, mob drops, chest loot, trades and interactions. Its explicit environment contract joins native preset biome membership, features, structures, pools, templates and effective access policy with authored procedural source bindings. Registration alone does not prove world generation, and surveyed blocks alone are not free natural resources. See the [data pipeline](atlas-extraction.md) for the capture and availability owners.
 
 Available/potential, blocked and unclassified sources remain distinct. Closed Nether routes cannot seed the solver; downstream recipes retain missing-access status. Real Overworld exceptions remain eligible. Unknown custom generation stays unclassified rather than being guessed from resource names. Both graph and item views use the same root/method policy and preserve manual selections.
 
@@ -76,4 +76,4 @@ Source review, not runtime qualification:
 
 The selected NeoForge JAR metadata confirms Minecraft 1.21.1, the selected Architectury 13.0.12, FTB Library >=2101.1.39 for Quests and >=2101.1.37 for Teams. FTB XMod Compat is optional and is not installed. Exact official CDN URLs and digests are recorded in empack after a cross-provider required-dependency preview duplicated the existing Modrinth Architectury. Do not change or duplicate that shared JAR merely to normalize provider labels. Revisit provider pins when the resolver can retain one cross-provider identity safely.
 
-Historical source metadata was recorded under `.git/captures/team-world-progress/`; native and browser results were recorded in Compat’s `.git/captures/misc-changes/` and the [Atlas verification guide](web/verification.md). These are original evidence locators, not a new check that all raw payloads remain available. Source, runtime definitions, native server behavior, client UI and survival evidence are separate; none substitutes for the others.
+Historical source metadata was recorded under `.git/captures/team-world-progress/`; native and browser results were recorded in Compat’s `.git/captures/misc-changes/` and the [Atlas verification guide](atlas-extraction.md). These are original evidence locators, not a new check that all raw payloads remain available. Source, runtime definitions, native server behavior, client UI and survival evidence are separate; none substitutes for the others.

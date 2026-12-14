@@ -85,7 +85,7 @@ The Sable integration sets pressure to 1.0 at Y=508, 0.8 at 600, 0.5 at 680 and 
 
 ### Evidence and limits
 
-[The original terrain and visibility observations](verification/integrations.md#terrain-sampling-and-cluster-visibility) retain density samples, ore/exposure limits, earlier flight checks, and the October 26 saved-world survey. They do not establish current-world mining access, fuel budgets, flight safety, or survival scarcity. The Atlas keeps saved-world data separate from isolated probes; see [survey provenance](web/data.md#island-generation-surveys). No recipe changes compensate for thin terrain.
+[The original terrain and visibility observations](verification/integrations.md#terrain-sampling-and-cluster-visibility) retain density samples, ore/exposure limits, earlier flight checks, and the October 26 saved-world survey. They do not establish current-world mining access, fuel budgets, flight safety, or survival scarcity. The Atlas keeps saved-world data separate from isolated probes; see [survey provenance](https://github.com/inherent-design/create-skyweave/blob/e99493a704c3f35113aa7ad1f812d43404e5fc21/docs/developers/web/data.md#island-generation-surveys). No recipe changes compensate for thin terrain.
 
 ## Cluster visibility
 

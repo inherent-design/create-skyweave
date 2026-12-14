@@ -42,7 +42,8 @@ def verify_locked_inputs(root, lab):
 
 def build(empack, check=False, runner=None):
     verify_locked_inputs(ROOT, LAB)
-    subprocess.run([empack, "--workdir", str(LAB), "--yes", "sync", "--materialize"], check=True)
+    if not check:
+        subprocess.run([empack, "--workdir", str(LAB), "--yes", "sync", "--materialize"], check=True)
     verify_locked_inputs(ROOT, LAB)
     candidate = runner is not None
     runner = Path(runner) if candidate else LAB / "pack/shader-tools/runner.jar"
@@ -102,7 +103,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--empack", default=shutil.which("empack") or str(Path.home() / ".local/bin/empack"))
     parser.add_argument("--runner", type=Path, help="Use an explicit candidate Compat JAR instead of the pinned lab runner")
-    parser.add_argument("--check", action="store_true", help="Rebuild and compare without replacing generated outputs")
+    parser.add_argument("--check", action="store_true", help="Stage local inputs and compare outputs; no acquisition, lock reconciliation, or export replacement")
     args = parser.parse_args()
     try:
         build(args.empack, args.check, args.runner)

@@ -5,6 +5,7 @@ import tempfile
 import unittest
 import sys
 import json
+from unittest.mock import patch
 
 spec = importlib.util.spec_from_file_location('shader_lab_build', Path(__file__).resolve().parents[1] / 'tools/shader-lab/build.py')
 lab = importlib.util.module_from_spec(spec)
@@ -17,6 +18,15 @@ finally:
 
 
 class ShaderRunnerTests(unittest.TestCase):
+    def test_check_does_not_reconcile_or_download_before_missing_input_refusal(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            with patch.object(lab, 'LAB', root), patch.object(lab, 'verify_locked_inputs'), \
+                    patch.object(lab.subprocess, 'run') as run:
+                with self.assertRaisesRegex(ValueError, 'Shader runner is missing'):
+                    lab.build('empack', check=True)
+                run.assert_not_called()
+
     def test_automatic_selection_accepts_equal_locks_and_refuses_changed_artifacts(self):
         with tempfile.TemporaryDirectory() as directory:
             root, nested = Path(directory) / 'pack', Path(directory) / 'lab'

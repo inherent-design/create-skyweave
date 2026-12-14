@@ -1,6 +1,6 @@
 # Maintain visual resources
 
-Use this guide when changing generated models, textures, resource options, or repaired source archives. [Dependency maintenance](patches.md) owns acquisition and coupled runtime updates; [model authoring](web/models.md) owns editing recipes. [Animation compatibility](animation-compatibility.md) owns action, perspective, and attachment checks. Saving an authoring recipe does not build or install a pack.
+Use this guide when changing generated models, textures, resource options, or repaired source archives. [Dependency maintenance](patches.md) owns acquisition and coupled runtime updates; the source map below identifies editable recipes. [Animation compatibility](animation-compatibility.md) owns action, perspective, and attachment checks. Saving an authoring recipe does not build or install a pack.
 
 ## Change a resource safely
 
@@ -26,9 +26,9 @@ Create: Fresh Items 1.2.2 supplies 41 selected Create item definitions, includin
 
 Inputs marked `selection: build-only` in `authoring/visual-patches.json` are exact source archives, not enabled empack dependencies. SHA-512 remains required. They are acquired from fixed URLs in fresh CI checkouts; installed inputs still require matching empack selections. Installed URL inputs must match both the effective download URL and the lock's SHA-512 content assertion; a provider version label alone is insufficient. `empack update --all` does not track these source-only archives. Review their upstream versions separately, inspect active overlays and geometry/texture closure, then update pins and re-run the relevant visual review. Do not enable the whole packs to satisfy the builder.
 
-The ZIP includes donor license texts, `CREDITS.txt`, reproducible input URLs/hashes and the selection source in `SOURCES.json`. 3D Default and Classic 3D declare GPL-3.0-only; Nautilus declares AGPL-3.0-only. The original assets retain those licenses. The generator source and pinned source archives describe the adaptations.
+The ZIP retains donor license texts and `CREDITS.txt`. Development-only resolved input identities live in ignored `dist/patches/inputs.json`; they are generated from native selection and explicit donor records rather than shipped as a second full source catalogue. 3D Default and Classic 3D declare GPL-3.0-only; Nautilus declares AGPL-3.0-only. The original assets retain those licenses. The generator source and pinned source archives describe the adaptations.
 
-The recipe pins input versions and SHA-512 hashes. Output bytes and timestamps are stable when inputs are unchanged. Both resource builders accept `--check` to verify existing output without publishing it. Generate before starting empack builds; concurrent source edits can still invalidate acquisition.
+Ordinary input records reference selected Empack dependencies; the lock supplies their versions, locations, URLs, and digests. Build-only donors, nested-archive identities, and meaningful transformation approvals remain explicit. Output bytes and timestamps are stable when inputs are unchanged. Both resource builders accept `--check` to verify existing output without publishing it. Generate before starting empack builds; concurrent source edits can still invalidate acquisition.
 
 Vanilla resource filters affect every matching lower-priority path, not one named pack. The named Refined Torches repair derives an archive without the qualified lantern resources and lantern-specific Punchy tuning. Other source-specific exclusions need an explicitly qualified archive repair or resource-loader adapter; there is no general runtime source filter. Review upstream terms before publishing derived third-party models. The generated ZIP includes source attribution and links in `CREDITS.txt`, maintained in `authoring/visual-patches.json`.
 
@@ -106,7 +106,7 @@ The surface adapter reuses the bounded PNG decoder, validates square frames and 
 
 ## Local Lootr artwork profiles
 
-`authoring/texture-resources.json` owns the relighting recipes and approval fingerprints. The current records are disabled and declare `delivery: lootr-styled-profile`. The Visual Patches builder refuses an enabled profile-only recipe; it does not emit Lootr-specific artwork or geometry. Export through the [model and artwork workbench](web/models.md) as a separate local Styled profile. Preview caches are not shipping inputs. Publication of this profile remains permission-pending.
+`authoring/texture-resources.json` owns the relighting recipes and approval fingerprints. The current records are disabled and declare `delivery: lootr-styled-profile`. The Visual Patches builder refuses an enabled profile-only recipe; it does not emit Lootr-specific artwork or geometry. Export through the [model and artwork workbench](visual-resources.md) as a separate local Styled profile. Preview caches are not shipping inputs. Publication of this profile remains permission-pending.
 
 The profile exporter uses the same pure artwork generator as the preview. Enabled outputs must match their approved fingerprint; a changed fingerprint stops export until reviewed. `texture-resources.json` records output hashes, while source provenance identifies the exact upstream resources. Do not enable these recipes inside the shipping visual pack to work around profile delivery.
 
@@ -116,7 +116,7 @@ Chest profile artwork retains the 64×64 atlas, native state filenames, Fresh pa
 
 ## Model authoring
 
-Use the [model workbench](web/models.md) to edit extrusion and artwork-fitting recipes, preview their geometry and save the source. `authoring/model-recipes.json` owns those recipes; the existing pinned-input builder owns the combined ZIP. Source saves do not generate the pack, and generation does not install it.
+Use the [model workbench](visual-resources.md) to edit extrusion and artwork-fitting recipes, preview their geometry and save the source. `authoring/model-recipes.json` owns those recipes; the existing pinned-input builder owns the combined ZIP. Source saves do not generate the pack, and generation does not install it.
 
 Extrusion uses separate texture/UV crops for post, post-end and side geometry. It preserves holes in the alpha mask, merges front/back regions and emits exposed perimeter faces. Test native connection rotations, stacking and moving geometry before selecting an output. Artwork fitting changes selected model UVs and bounds, without rewriting a shared texture or replacing vanilla parent models globally.
 
@@ -139,7 +139,7 @@ Skyweave: Compatibility Patches separates two visibility decisions:
 
 Create omits CT context for hidden directions. Adding reversed resource geometry can therefore select missing CT data from the opposite direction, even when the original boundary remains visible. Skyweave: Compatibility Patches copies final processed quads instead, retaining UVs and native cull groups. Neither the visual ZIP nor resource-only JAR adds a second set of backfaces; Fusion modifier dispatch remains native.
 
-The targets are Create connected-glass/window/pane implementations, including Create Deco and Design n’ Decor subclasses, and Fusion-backed vanilla glass/panes and Rechiseled glass pillars. Explicit static-model adapters also cover Macaw's mosaic blocks/panes, caramel bricks and their slab/stair variants, bubble gum, ornate grate and industrial grating. Each optional family has its own client switch; scaffolding retains its existing inward-facing geometry. This is not a general two-sided material setting for fluids, block-entity renderers, Copycats or DH terrain. Review native face removal, CT/Fusion processing, vertex format and Sodium batching together when updating these dependencies. [Native comparisons](web/verification.md#glass-backfaces-2026-11-03) record tested cases; [Skyweave: Compatibility Patches](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/rendering.md#glass-backfaces) owns runtime hooks and update/removal conditions.
+The targets are Create connected-glass/window/pane implementations, including Create Deco and Design n’ Decor subclasses, and Fusion-backed vanilla glass/panes and Rechiseled glass pillars. Explicit static-model adapters also cover Macaw's mosaic blocks/panes, caramel bricks and their slab/stair variants, bubble gum, ornate grate and industrial grating. Each optional family has its own client switch; scaffolding retains its existing inward-facing geometry. This is not a general two-sided material setting for fluids, block-entity renderers, Copycats or DH terrain. Review native face removal, CT/Fusion processing, vertex format and Sodium batching together when updating these dependencies. [Native comparisons](https://github.com/inherent-design/create-skyweave/blob/e99493a704c3f35113aa7ad1f812d43404e5fc21/docs/developers/web/verification.md#glass-backfaces-2026-11-03) record tested cases; [Skyweave: Compatibility Patches](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/rendering.md#glass-backfaces) owns runtime hooks and update/removal conditions.
 
 Create 6.0.10 owns its glass connections through `AllSpriteShifts` and window/pane CT behaviours. Framed glass uses omnidirectional connections; wood windows use vertical connections; industrial and weathered iron use rectangular connections. Weathered iron also selects among four target sprites. Their remaining mullions are not evidence that connected textures are absent. Create Deco 2.1.3 registers horizontal window connections. Rechiseled Create 1.1.1 supplies separate Fusion connecting variants with state predicates.
 
@@ -151,7 +151,11 @@ Create's standard Copycat Panel sends bar materials through `CopycatBarsModel`, 
 
 Fitting recipes can omit explicit template elements and append selected elements from another pinned model through `attachments`. Attachment texture keys must be bound without replacing unrelated bindings. `additional_elements` holds small explicit cuboids such as the cage's eight 45-degree corner connectors. The generator validates the complete model after composition; source templates remain unchanged.
 
-The DnD hood uses two plates extending two and one pixels, with the outer plate inset one pixel at each side. Cage connectors overlap the side and top struts; they do not form continuous bends or remove intersecting geometry. These are authored cuboids and texture-mask extrusion, not boolean geometry. See the generator's [extrusion limits](web/models.md#extrusion). The combined models were inspected in Resource Review with shaders off and with Complementary Unbound/Euphoria; see [verification](compatibility.md#visual-compatibility-pass).
+The DnD hood uses two plates extending two and one pixels, with the outer plate inset one pixel at each side. Cage connectors overlap the side and top struts; they do not form continuous bends or remove intersecting geometry. These are authored cuboids and texture-mask extrusion, not boolean geometry. See the generator's [extrusion limits](visual-resources.md#extrusion). The combined models were inspected in Resource Review with shaders off and with Complementary Unbound/Euphoria; see [verification](compatibility.md#visual-compatibility-pass).
+
+### Extrusion
+
+Texture-mask extrusion creates thin cuboids from a selected planar model face; it is not boolean geometry and does not merge intersecting elements. Its source contract is `extrude` in `scripts/model_authoring.py`, with an explicit alpha threshold and depth. Preserve the selected texture binding, source-plane orientation, and UV mapping when changing a recipe, then prepare the pack and inspect the affected native model.
 
 ## Selective plant and workstation models
 

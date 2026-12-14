@@ -2,52 +2,28 @@
   "schema": 1,
   "sources": {
     "fresh-flower-pots": {
-      "version": "YEM2pUsf",
-      "path": "pack/resourcepacks/§3Fresh §bFlower Pots.zip",
-      "sha512": "20f6b1d45f824fd5218bb9ab0798170de158e9d58f71b0ddf3fad1e7a22c90aca8d1f08c8d9a1f1e932754d619c0f9480d81ad4ba2c1746b7c832c241cd2e817",
-      "url": "https://cdn.modrinth.com/data/CmEN0T1m/versions/YEM2pUsf/%C2%A73Fresh%20%C2%A7bFlower%20Pots.zip"
+      "dependency": "fresh-flower-pots"
     },
     "3d-crops": {
-      "version": "iKYRZwnm",
-      "path": "pack/resourcepacks/crops-3d(2).zip",
-      "sha512": "57073e45b1499cb7c4e6e40f9314fa6bb24716f116ef83a65914c86a7999bb26d28c023afd502e2bdbce60312c225199c4e46a3194e8dbe7bb60121894338996",
-      "url": "https://cdn.modrinth.com/data/PgpTtNoI/versions/iKYRZwnm/crops-3d%282%29.zip"
+      "dependency": "3d-crops"
     },
     "create-deco": {
-      "version": "qrcMVoBD",
-      "path": "pack/mods/createdeco-2.1.3.jar",
-      "sha512": "c536662f9d47ad57a37419165ded14835b23ad6c3e82a920298ecd7ee074244b0b6062ef9cc7ea4501ddd35919a840faccd7fc64e43eb8df31e12076681c3c0d",
-      "url": "https://cdn.modrinth.com/data/sMvUb4Rb/versions/qrcMVoBD/createdeco-2.1.3.jar"
+      "dependency": "create-deco"
     },
     "fresh-animations-objects": {
-      "version": "AIGgXNdl",
-      "path": "pack/resourcepacks/FA+Objects-v2.1.2.zip",
-      "sha512": "61b76ed37e5ecfc4b5d25c545b011bb5bb59c49c97733d0f8b3afa725c886ed82e787d177df068f7e2fb3d5bb6fc253c5822d833658ff3ba48bd53b5c6c1ed21",
-      "url": "https://cdn.modrinth.com/data/23O9JVMV/versions/AIGgXNdl/FA%2BObjects-v2.1.2.zip"
+      "dependency": "fresh-animations-objects"
     },
     "entity-model-features": {
-      "version": "aGnXZLgh",
-      "path": "pack/mods/entity_model_features-3.3.16-1.21-neoforge.jar",
-      "sha512": "5754078134f4dbcb3cc3eefaca206b43a7ebb0bd615c8cf9f40614354cca2151bdcb7a51431bf4017d3640d964b132ccc5e2a19c5260f49d75d27cd2af6d24a8",
-      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/aGnXZLgh/entity_model_features-3.3.16-1.21-neoforge.jar"
+      "dependency": "entity-model-features"
     },
     "lootr": {
-      "version": "SPOrIzX8",
-      "path": "pack/mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
-      "sha512": "7496051c1ba98f8801b8eb81773d1baec16166c3d2c5682476bd6f9433f794095099cea609fd5610525edb7c450b1bacd0011a31763e91c77c9a0034c8245ca3",
-      "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/SPOrIzX8/lootr-neoforge-1.21.1-1.11.38.127.jar"
+      "dependency": "lootr"
     },
     "create": {
-      "version": "UjX6dr61",
-      "path": "pack/mods/create-1.21.1-6.0.10.jar",
-      "sha512": "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b",
-      "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar"
+      "dependency": "create"
     },
     "create-design-n-decor": {
-      "version": "uQsIRky8",
-      "path": "pack/mods/Design-n-Decor-1.21.1-2.2b.jar",
-      "sha512": "d888553c8a254c3654f8da2ae2cae0bb642594546c71988739c93bf6b18668145e0ce5b1c20ae0544b9b6019f17e4da944bd5bc17e4c6b73e7f1374cfa2c9db9",
-      "url": "https://cdn.modrinth.com/data/x49wilh8/versions/uQsIRky8/Design-n-Decor-1.21.1-2.2b.jar"
+      "dependency": "create-design-n-decor"
     },
     "minecraft": {
       "version": "1.21.1",
@@ -119,16 +95,10 @@
       "provider": "url"
     },
     "mt-ct-d": {
-      "version": "UPBKvt5T",
-      "path": "pack/resourcepacks/Midnighttigger's Default Connected Textures.zip",
-      "sha512": "ad43b77f10a58a838e6ba2e6fd8a190f3eba823df991d8c475192b5c77ffe76abb314c008fad1d92fc8d9dc2b23b20cd0c96331787b1e63d6ab61f0249386b11",
-      "url": "https://cdn.modrinth.com/data/TjOXlt9Y/versions/UPBKvt5T/Midnighttigger%27s%20Default%20Connected%20Textures.zip"
+      "dependency": "mt-ct-d"
     },
     "refined-buckets": {
-      "version": "3xfWCDi5",
-      "path": "pack/resourcepacks/Refined Buckets 3.0.zip",
-      "sha512": "3b9c7f2eb699267cbb311563bb6864331aebec989fb6be81acd2000f96883849d29d96d584c26ffc4ff2fd29c41f7175d9ef8dd794b28578449596ec7c7173ab",
-      "url": "https://cdn.modrinth.com/data/l2nl8HQJ/versions/3xfWCDi5/Refined%20Buckets%203.0.zip"
+      "dependency": "refined-buckets"
     },
     "refined-create-buckets": {
       "version": "ByxDrT5M",
@@ -145,41 +115,22 @@
       "url": "https://cdn.modrinth.com/data/HprzSiqB/versions/oJUygH2s/3D%20Flint%20%26%20Steel%20for%20Punchy.zip"
     },
     "create-factory": {
-      "version": "OA9Dvj5m",
-      "path": "pack/mods/create_factory-0.7b-1.21.1.jar",
-      "sha512": "4acc37144a644ea0ddc1290e2419b2eb852e38faa48992f702afc2555162fcc8baa9b79c9dab2f77da57b5b530011ad737cf638ba4813053a63c43b3a554d485",
-      "url": "https://cdn.modrinth.com/data/j6Zt3N7W/versions/OA9Dvj5m/create_factory-0.7b-1.21.1.jar"
+      "dependency": "create-factory"
     },
     "create-propulsion-simulated": {
-      "provider": "modrinth",
-      "version": "wejNGLcX",
-      "path": "pack/mods/createpropulsion-2.1.jar",
-      "sha512": "a5f71c53f3e030084f9e6362ce325524bc5c78e7e8fe8a66783fb4ead9a641f7f14d5b9ef88b70e2ba12b4974e48e0f0cbcfa09df04b717d7162184531e4ed2c",
-      "url": "https://cdn.modrinth.com/data/ApkoHNO9/versions/wejNGLcX/createpropulsion-2.1.jar"
+      "dependency": "create-propulsion-simulated"
     },
     "create-confectionery": {
-      "version": "ndnETBEN",
-      "path": "pack/mods/create-confectionery1.21.1_v1.1.3b.jar",
-      "sha512": "ee299e0b3fc12edc506f7385a44eef207fcdc30ba6a0d30248614eed3486f78c661d9a176cb715eba044ac1a4255e38aa522bdd4b3fc1778049625108e114e82",
-      "url": "https://cdn.modrinth.com/data/WPE5gRs9/versions/ndnETBEN/create-confectionery1.21.1_v1.1.3b.jar"
+      "dependency": "create-confectionery"
     },
     "power-grid": {
-      "version": "jCkPHjmP",
-      "path": "pack/mods/powergrid-mc1.21.1-0.6.2.jar",
-      "sha512": "60307e23a27526d22bf753d387edef5a2f2a063a04a47b69e98b7f71bbad32fdf17e05f9838008e47a5999a60e5e77a91f0695215d0ab57694f0034fde9873ca",
-      "url": "https://cdn.modrinth.com/data/eWiBLJ9R/versions/jCkPHjmP/powergrid-mc1.21.1-0.6.2.jar"
+      "dependency": "power-grid"
     },
     "create-big-cannons": {
-      "version": "bOiDu0LS",
-      "path": "pack/mods/createbigcannons-5.11.7+mc.1.21.1.jar",
-      "sha512": "24f414dfbb973a0f4d9c9b2aa059edc7bed4d23b4f39eb1f7d23a1d6b437e3b5d64cca6e4b85ff7eb2815743fa711d54ad652bffe96d1eb1234544716006440d",
-      "url": "https://cdn.modrinth.com/data/GWp4jCJj/versions/bOiDu0LS/createbigcannons-5.11.7%2Bmc.1.21.1.jar"
+      "dependency": "create-big-cannons"
     },
     "create-aeronautics": {
-      "version": "demX2roU",
-      "path": "pack/mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
-      "sha512": "e28026fd6447b997f2c9b81c1d939094cf26c5c8572c6194b65282106f17257729efaecec670d0f2c84c6d7b2160102b08abb4e5822cf0fc01a4f4c74e5640a8",
-      "url": "https://cdn.modrinth.com/data/oWaK0Q19/versions/demX2roU/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "dependency": "create-aeronautics",
       "archive_entry": "META-INF/jarjar/dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.3.jar",
       "nested_sha512": "f92f76d6ca17938faa3e68c0d0f59d27db95cc619a84f123a4d362f01ed2ecbe181ebbfdf8d435c2bce99a0ac276862c69c953c11276a2dc75aa7a6a3c7a6df6"
     },
@@ -191,16 +142,10 @@
       "selection": "build-only"
     },
     "luminous-lanterns": {
-      "version": "nMwRUjoE",
-      "path": "pack/resourcepacks/Luminous Lanterns.zip",
-      "url": "https://cdn.modrinth.com/data/9k8RMjsM/versions/nMwRUjoE/Luminous%20Lanterns.zip",
-      "sha512": "df8aab3fd0f5c4b1e11349566b8b9b8c5dc68ced87b9bebfbc28a3a696a9c35c5e4856ad546cc8ba8b5e0462b97e6339868d8cc15e85441fbaa358e064820670"
+      "dependency": "luminous-lanterns"
     },
     "refined-torches": {
-      "version": "c42bW0LS",
-      "path": "pack/resourcepacks/Refined Torches 2.2.1.zip",
-      "url": "https://cdn.modrinth.com/data/M6aa729D/versions/c42bW0LS/Refined%20Torches%202.2.1.zip",
-      "sha512": "3389497c34423a7e0fc70ebcf7299e3233667971f23ed5964eae5f76b973111389307a4e1ea6b22b9c792114ff201e53a8ec16daaf032128a44afc5915e37a5e"
+      "dependency": "refined-torches"
     },
     "create-fresh-items": {
       "version": "iqx9mmIr",
@@ -217,16 +162,10 @@
       "selection": "build-only"
     },
     "mc2-interactive-foliage": {
-      "version": "t2Ou9hM1",
-      "path": "pack/mods/mc2_interactivefoliage-2.3.0-neoforge+1.21.1.jar",
-      "sha512": "0207653ea5ee700eb91812bfc7f7508a927e6a062644929a14275a09961fbd7f97d3981de21ba372fdb57429c358cfa8eab7d9e4edbc53ddd57e24765edb8286",
-      "url": "https://cdn.modrinth.com/data/ba5MV2CF/versions/t2Ou9hM1/mc2_interactivefoliage-2.3.0-neoforge%2B1.21.1.jar"
+      "dependency": "mc2-interactive-foliage"
     },
     "kaleidoscopetavern": {
-      "version": "W9ILsQt7",
-      "path": "pack/mods/kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
-      "sha512": "2481f11727ee303004d2e849739651f63bc28493a79d2e6a784f45632fc92e27ce4a43cc3b08b71740aa1f2a1879c15cc097c65d7a95d9d642c4a9958df6c473",
-      "url": "https://cdn.modrinth.com/data/r9RZvhiJ/versions/W9ILsQt7/kaleidoscopetavern-1.2.0-neoforge%2Bmc1.21.1.jar"
+      "dependency": "kaleidoscopetavern"
     }
   },
   "compatibility": {
@@ -275,7 +214,6 @@
     "Simple 3D Chain 1.1.1 — poqbox: https://modrinth.com/resourcepack/simple-3d-chain; selected chain geometry under BSD-3-Clause. Lantern/sign templates omitted; original resources retain their authors’ rights.",
     "Refined Torches 2.2.1 — patovskiz: https://modrinth.com/resourcepack/refined-torches; selected original model definitions provide explicit A/B fallbacks; textures and animated geometry remain supplied by the required pack.",
     "Luminous Lanterns 1.1.1 — tixul: https://modrinth.com/project/9k8RMjsM; selected model bodies retained and standing handles/fallback hanging links extruded by Create: Skyweave. Matched 3D-chain hanging links use Minecraft's chain texture and link axes. Original assets retain upstream LicenseRef-All-Rights-Reserved terms; Luminous textures remain in the required pack.",
-
     "Create: Fresh Items 1.2.2 — VidTDM_XD, cyber, and contributors credited upstream: https://modrinth.com/resourcepack/create-fresh-food. Selected item definitions/models/textures are namespaced and supplied under GPL-3.0-or-later; exact inputs and adaptations are recorded in SOURCES.json.",
     "3D Cave Vines — CRAFTINGC00KIE: https://modrinth.com/resourcepack/3d-cave-vines; selected berry/plain head and plant models with their texture closure, under MIT. Item textures and global OptiFine emission settings remain outside this block selection.",
     "Kaleidoscope Tavern: six native juice surfaces referenced by the Refined bucket bindings; original textures remain in the required mod. https://modrinth.com/mod/kaleidoscopetavern (exact input recorded in SOURCES.json)."

@@ -28,18 +28,6 @@ class ChestComposition(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'local Lootr: Styled profile'):
             build_textures({}, catalogue)
 
-    def test_runtime_object_preview_requires_native_capture(self):
-        spec = importlib.util.spec_from_file_location('lootr_source_objects',
-            Path(__file__).resolve().parents[1] / 'scripts/build-resource-objects.py')
-        objects = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(objects)
-        layer = Layer('skyweave-visual-patches', 'Visual Patches', 'pack', {})
-        original = {'model': {'textures': {}, 'elements': []}, 'textures': {}}
-        source = {'id': 'barrel', 'delivery': 'lootr-styled-profile', 'original': original,
-                  'pack': original, 'geometries': {'native': {'model': original['model']}}, 'packLayers': []}
-        with self.assertRaisesRegex(ValueError, 'runtime geometry requires a native capture'):
-            objects.scene({'layers': {layer.id: layer}}, {}, {'textureResource': 'barrel'},
-                          [layer.id], [source], {}, None)
 
 
 if __name__ == '__main__':

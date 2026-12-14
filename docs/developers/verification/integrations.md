@@ -246,7 +246,7 @@ The qualified 0.5.0 survey separately samples three anchors on seed 42 with inte
 
 Earlier creative flight checks demonstrated a glued cargo balloon, save/reopen and an outward/return crossing of roughly 1.5 km each way. Those are historical checks on the earlier terrain version, not current-grid fuel budgets or wing-borne flight evidence. Delivery endpoint checks do not establish completed deliveries. Exact versions, hashes, samples and limits belong in the mod's [verification record](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/verification.md).
 
-The Atlas keeps saved-world surveys separate from imported isolated surveys. [World data](../web/data.md#island-generation-surveys) describes provenance and import. Remaining play checks include cave access, mining time, flight budgets, survival controls and delivery completion. No recipe changes compensate for thin terrain.
+The Atlas keeps saved-world surveys separate from imported isolated surveys. [World data](https://github.com/inherent-design/create-skyweave/blob/e99493a704c3f35113aa7ad1f812d43404e5fc21/docs/developers/web/data.md#island-generation-surveys) describes provenance and import. Remaining play checks include cave access, mining time, flight budgets, survival controls and delivery completion. No recipe changes compensate for thin terrain.
 
 ### October 26 cluster survey
 

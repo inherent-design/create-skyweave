@@ -17,7 +17,7 @@ python3 -m pip install PyYAML
 python3 -c "import yaml; print(yaml.__version__)"
 ```
 
-In Windows PowerShell, activate with `.venv\Scripts\Activate.ps1`. CI owns its exact Python dependency pin. The [Atlas environment](web/setup.md) is separate.
+In Windows PowerShell, activate with `.venv\Scripts\Activate.ps1`. CI owns its exact Python dependency pin. Atlas is a separate optional project, not a build prerequisite.
 
 ## Build a client snapshot
 
@@ -43,6 +43,19 @@ Bundled delivery can carry explicitly selected local candidates. It contains no 
 
 A selected local DEV JAR is an additional build input, even when its path is recorded in the manifest and bindings. A clean clone or hosted runner cannot obtain an ignored file from Git. Obtain the exact producer handoff and verify its digest before building that candidate; do not substitute another JAR. Publish and verify an authorized public artifact before replacing the local selection for a public pack release. Local export checks do not establish clean-clone or hosted delivery.
 
+## Prepare or verify without exporting
+
+The wrapper owns one preparation sequence for policy bundles, source-specific resource repairs, shared resources, visual resources, and animation profiles. CI calls that same implementation before tests and export.
+
+```sh
+python3 scripts/build-pack.py --prepare-only
+python3 scripts/build-pack.py --check-prepared
+```
+
+Preparation can acquire pinned inputs and rewrite declared generated resources. Verification can acquire missing inputs, but compares rather than replacing generated outputs. Both commands report their result separately from build/export; if a step fails, inspect the named step and already completed changes before retrying. Builds regenerate through the same sequence rather than relying on a hidden earlier command.
+
+The [patch map](patches.md#patch-source-and-delivery-map) identifies editable sources and generated owners. Ordinary selected dependency metadata comes from Empack; exact build-only donors and transformation approvals remain explicit. Development-only input detail is emitted under ignored `dist/patches/`, while required licenses and runtime resource metadata remain in shipped artifacts.
+
 ## Build the other distributions
 
 The manifest's default profiles are Modrinth, Prism, and server. Select them explicitly when reviewing all playable outputs:
@@ -66,7 +79,7 @@ Choose checks for the changed owner. A dependency update also needs the affected
 | Python tooling | `python3 -m unittest discover -s tests -v` plus the affected generator |
 | Shader recipes or runner | [Shader Lab](../../tools/shader-lab/README.md) |
 | Static resources or model composition | [Resource maintenance](patches.md#visual-patch-boundaries) and the owning generator's `--check` |
-| Atlas implementation | [Atlas setup and checks](web/setup.md#commands-and-checks) |
+| Optional Atlas implementation | Work in its separate repository; see the [project boundary](atlas-extraction.md) |
 | Distribution or identity | [Packaging checks](packaging.md#export-validation) |
 
 Inspect the actual exported inventory after filename changes or worktree consolidation. empack preserves untracked authored inputs, so an obsolete JAR left in `pack/` can enter a local export alongside its replacement. Keep deliberately authored resource-only JARs and recovery evidence; retire only positively identified superseded copies. A clean lock alone does not exclude extra files.

@@ -76,7 +76,7 @@ Right-click your own YiGD grave to recover its contents. The authored defaults r
 
 Report bugs and feature requests through [GitHub issues](https://github.com/inherent-design/create-skyweave/issues). Include the installed pack version, operating system, Java version, failed action, relevant logs, and any changed mods, settings, or shaders; remove credentials and private data before sharing.
 
-If you want to build or change the pack, start with [Contributing](https://github.com/inherent-design/create-skyweave/blob/main/CONTRIBUTING.md) and the [developer index](https://github.com/inherent-design/create-skyweave/blob/main/docs/developers/README.md). The [Atlas](https://github.com/inherent-design/create-skyweave/blob/main/web/README.md) is the local recipe, progression, and resource-authoring application.
+If you want to build or change the pack, start with [Contributing](https://github.com/inherent-design/create-skyweave/blob/main/CONTRIBUTING.md) and the [developer index](https://github.com/inherent-design/create-skyweave/blob/main/docs/developers/README.md). The [Atlas](https://github.com/inherent-design/create-skyweave/blob/main/atlas-extraction.md) is the local recipe, progression, and resource-authoring application.
 
 The following references cover maintenance and delivery:
 

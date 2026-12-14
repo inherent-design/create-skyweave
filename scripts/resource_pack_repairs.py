@@ -5,7 +5,7 @@ from pathlib import Path, PurePosixPath
 
 from archive_output import archive_bytes, publish
 from model_authoring import require
-from resource_inputs import inputs
+from resource_inputs import inputs, resolve_sources
 
 
 TIMESTAMP = (2026, 11, 17, 0, 0, 0)
@@ -166,7 +166,7 @@ def generate(root, check=False):
     root = Path(root)
     recipe_path = root / 'authoring/resource-pack-repairs.json'
     captured = recipe_path.read_bytes()
-    recipe = json.loads(captured)
+    recipe = resolve_sources(root, json.loads(captured))
     require(recipe.get('schema') == 1 and set(recipe.get('sources', {})) == KEYS,
             'Unexpected resource-pack repair inputs')
     archives = inputs(root, recipe=recipe)

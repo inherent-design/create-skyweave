@@ -21,7 +21,7 @@ class VisualPatches(unittest.TestCase):
             (root / 'authoring').mkdir()
             for name in patches.INPUT_FILES:
                 (root / name).parent.mkdir(parents=True, exist_ok=True)
-                (root / name).write_text('{}')
+                (root / name).write_text('{"sources": {}}' if name == 'authoring/visual-patches.json' else '{}')
             output = root / 'patch.zip'
             output.write_bytes(b'previous')
             def changing_build(*args, **kwargs):
@@ -39,7 +39,7 @@ class VisualPatches(unittest.TestCase):
             (root / 'authoring').mkdir()
             for name in patches.INPUT_FILES:
                 (root / name).parent.mkdir(parents=True, exist_ok=True)
-                (root / name).write_text('{}')
+                (root / name).write_text('{"sources": {}}' if name == 'authoring/visual-patches.json' else '{}')
             output = root / 'patch.zip'
             with patch.object(patches, 'load_inputs', return_value={}), \
                     patch.object(patches, 'build', return_value=b'candidate'):

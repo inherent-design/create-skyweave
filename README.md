@@ -50,4 +50,4 @@ Create: Skyweave is an inherent.design project by its contributors, including **
 
 ## Develop or contribute
 
-Start with [contributing](CONTRIBUTING.md), then choose a task in the [developer index](docs/developers/README.md). The [Atlas](web/README.md) is the local recipe, progression, and resource-authoring application. Source builds and authoring tools are separate from installing and playing a published pack.
+Start with [contributing](CONTRIBUTING.md), then choose a task in the [developer index](docs/developers/README.md). Atlas is a separate, optional authoring application; [pack builds and maintenance](docs/developers/build.md) work without it. Source builds and authoring tools are separate from installing and playing a published pack.

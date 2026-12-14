@@ -6,7 +6,7 @@ import sys
 import zipfile
 from pathlib import Path
 from archive_output import archive_bytes, publish
-from resource_inputs import inputs as load_inputs, verify_bytes
+from resource_inputs import inputs as load_inputs, verify_bytes, resolve_sources
 from model_authoring import generate as generate_models, require, ModelRecipeError
 from chest_composition import build as build_chest_composition
 from texture_resources import build as build_textures
@@ -203,16 +203,6 @@ def build(archives, recipes, config, selections=None, nautilus_license=None, tex
             "Resource credits must be a list of text lines")
     if selections is not None:
         require(isinstance(nautilus_license, bytes), 'Missing Nautilus license text')
-        encoded['SOURCES.json'] = json.dumps({
-            'builder': 'https://github.com/inherent-design/create-skyweave/tree/main/scripts',
-            'selections': selections,
-            'textures': textures,
-            'held_items': held_items,
-            'compatibility': config.get('compatibility', {}),
-            'inputs': {key: {field: source[field] for field in ('version', 'sha512', 'url', 'provider',
-                                                           'archive_entry', 'nested_sha512') if field in source}
-                       for key, source in config['sources'].items()},
-        }, ensure_ascii=False, indent=2).encode() + b'\n'
         for key, filename in [('3d-default', 'LICENSE'), ('classic-3d', 'LICENSE.md')]:
             encoded[f'LICENSES/{key}.txt'] = archives[key].read(filename)
         encoded['LICENSES/nautilus3d.txt'] = nautilus_license
@@ -236,7 +226,7 @@ def generate_pack(root=ROOT, output=OUTPUT, check=False):
     # publication if an external editor changed its sources while we worked.
     paths = INPUT_FILES
     before = {name: (root / name).read_bytes() for name in paths}
-    config = json.loads(before[paths[0]])
+    config = resolve_sources(root, json.loads(before[paths[0]]))
     recipes = json.loads(before[paths[1]])
     archives = load_inputs(root, recipe=config)
     try:
@@ -256,7 +246,12 @@ def generate_pack(root=ROOT, output=OUTPUT, check=False):
             archive.close()
     require(all((root / name).read_bytes() == value for name, value in before.items()),
             'Pack inputs changed during generation; previous output preserved. Retry after finishing edits.')
-    return publish(output, data, check), hashlib.sha256(data).hexdigest()
+    changed = publish(output, data, check)
+    if not check:
+        report = root / 'dist/patches/inputs.json'
+        report.parent.mkdir(parents=True, exist_ok=True)
+        report.write_text(json.dumps({'inputs': config['sources'], 'sourceSha256': hashlib.sha256(before['authoring/visual-patches.json']).hexdigest(), 'lockSha256': hashlib.sha256(before['empack.lock']).hexdigest(), 'outputSha256': hashlib.sha256(data).hexdigest()}, indent=2) + '\n')
+    return changed, hashlib.sha256(data).hexdigest()
 
 
 def main():

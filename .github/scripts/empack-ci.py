@@ -13,7 +13,7 @@ import tarfile
 import tempfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'scripts'))
-from pack_build import build as build_exports
+from pack_build import prepare, export_prepared
 from pack_identity import explanation
 
 REPOSITORY = "inherent-design/empack"
@@ -115,7 +115,12 @@ def build(release=False):
     tag = os.environ.get("GITHUB_REF_NAME", "")
     if release and tag != "v" + report["version"]:
         raise ValueError(f"Release tag {tag!r} must match authored version v{report['version']}")
-    build_exports(Path.cwd(), report, tag if release else None)
+    release_tag = tag if release else None
+    prepare(Path.cwd(), report, release_tag)
+    run(sys.executable, 'tools/shader-lab/build.py')
+    run(sys.executable, '-m', 'unittest', 'discover', '-s', 'tests', '-v')
+    run(sys.executable, 'scripts/audit-changes.py')
+    export_prepared(Path.cwd(), report, release_tag)
     studio = Path.cwd() / 'tools/replay-studio'
     studio_options = ['--release-tag', tag] if release else []
     run(sys.executable, str(studio / 'build.py'), *studio_options)

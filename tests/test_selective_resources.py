@@ -185,24 +185,3 @@ class SelectiveResources(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
-
-
-class TextureVariantPreviews(unittest.TestCase):
-    def test_secondary_texture_variant_has_its_own_baseline(self):
-        spec = importlib.util.spec_from_file_location('texture_preview', Path(__file__).resolve().parents[1] / 'scripts/build-texture-resources.py')
-        preview = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(preview)
-        original = encode_rgba([[(20, 30, 40, 255)]])
-        altered = encode_rgba([[(80, 90, 100, 255)]])
-        normal = 'assets/lootr/textures/chest.png'
-        trapped = 'assets/lootr/textures/chest_trapped.png'
-        texture = {'sha256': hashlib.sha256(original).hexdigest(), 'url': 'baseline.png'}
-        case = {'original': {'model': {}, 'textures': {'surface': texture}},
-                'candidate': {'textures': {'surface': texture}}, 'images': [{'label': 'surface'}]}
-        record = {'id': 'chest-unlooted', 'source': 'lootr', 'inputs': ['lootr:chest', 'lootr:chest_trapped']}
-        with tempfile.TemporaryDirectory() as directory, archive({normal: original, trapped: original}) as source, archive({
-            normal: original, trapped: altered, 'assets/minecraft/emf/cem/lootr_lootr_chest.jem': {},
-        }) as candidate, patch.object(preview, 'closed_chest', return_value={}):
-            preview.pack_previews(case, record, candidate, {'lootr': source}, Path(directory), Path(directory))
-        self.assertNotIn('lootr:chest', case['textureOverrides'])
-        self.assertEqual(case['textureOverrides']['lootr:chest_trapped']['sha256'], hashlib.sha256(altered).hexdigest())

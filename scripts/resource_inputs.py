@@ -7,7 +7,43 @@ import shutil
 import subprocess
 from urllib.request import Request, urlopen
 import zipfile
+from copy import deepcopy
 from model_authoring import require
+
+
+def resolve_sources(root, recipe):
+    """Derive selected dependency files from Empack; keep donors and transformation guards explicit."""
+    result = deepcopy(recipe)
+    if not any('dependency' in source for source in result['sources'].values()):
+        return result
+    import yaml
+    lock = yaml.safe_load((Path(root) / 'empack.lock').read_text())
+    require(lock.get('schema') == 3, 'Patch input references require Empack lock schema 3')
+    for key, source in result['sources'].items():
+        if 'dependency' not in source:
+            continue
+        dependency = source['dependency']
+        require(dependency == key and set(source) <= {'dependency', 'slot', 'archive_entry', 'nested_sha512'},
+                f'{key}: invalid dependency reference; keep acquisition in Empack')
+        selected = lock['dependencies'].get(dependency)
+        require(selected is not None, f'{key}: dependency is missing from the lock')
+        files = [file for file in selected['files'] if file['slot'] == source.get('slot', 'primary')]
+        require(len(files) == 1, f'{key}: expected one locked input slot')
+        file = files[0]
+        places = [place for place in file['placements'] if place['layer'] == 'common']
+        require(len(places) == 1, f'{key}: expected one common materialized input placement')
+        destination = Path(places[0]['destination'])
+        require(not destination.is_absolute() and '..' not in destination.parts,
+                f'{key}: unsafe locked patch input path')
+        pin = selected['selection']['selection']
+        downloads = file['acquisition']['downloads']
+        sha512 = file['expected']['digests'].get('sha512')
+        require(pin['provider'] == 'modrinth' and downloads and isinstance(sha512, str),
+                f'{key}: patch input needs a provider identity and SHA-512 evidence')
+        source.update(version=pin['id'], path='pack/' + destination.as_posix(),
+                      url=downloads[0], sha512=sha512)
+        del source['dependency']
+    return result
 
 
 def verify_bytes(data, source):
@@ -38,6 +74,7 @@ def inputs(root, *, download=True, recipe=None):
     if recipe is None:
         recipe = json.loads((root / 'authoring/visual-patches.json').read_text())
     require(recipe['schema'] == 1, 'Unsupported resource patch recipe')
+    recipe = resolve_sources(root, recipe)
     empack = shutil.which('empack') or str(Path.home() / '.local/bin/empack')
     archives = {}
     for key, source in recipe['sources'].items():

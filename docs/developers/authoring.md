@@ -1,6 +1,6 @@
 # Pack authoring
 
-The pack owns quest source, the configuration register and model recipes. The local Atlas app in [`web/`](../../web/README.md) edits those files; it does not own a second copy or install changes into Minecraft. The [editor guide](web/authoring.md) describes the quest and shared-text workbenches; [model authoring](web/models.md) covers texture extrusion, UV fitting and resource-pack generation.
+The pack owns quest source, configuration rationale, static resources, and model recipes. Edit these sources directly and use the [intake-to-delivery procedure](contributing.md#intake-to-delivery) to prepare and verify their outputs. Atlas is an [optional separate application](atlas-extraction.md), with its own environment and research; it is not required to author or build the pack.
 
 The [Debug World guide](debug-world.md) owns curated native displays, profile configuration, regeneration and guarded installation. It is separate from Atlas world-generation surveys and the playable server world.
 
@@ -12,7 +12,7 @@ The [shader lab](../../tools/shader-lab/README.md) owns BSL/Colorwheel, Compleme
 
 ## Quest source
 
-FTB Quests is the sole authoring target. The [quest design reference](journal.md) owns capability progression, completion evidence and reward budgets. The Atlas edits the same files as the compiler; it has no separate quest database. Questlog runtime definitions and language resources remain frozen during the trial.
+FTB Quests is the sole authoring target. The [quest design reference](journal.md) owns capability progression, completion evidence and reward budgets. An optional editor must use the same compiler-owned sources and stable IDs; there is no separate quest database. Questlog runtime definitions and language resources remain frozen during the trial.
 
 | Path | Content |
 | --- | --- |
@@ -30,7 +30,7 @@ The supported native contract includes inventory item/list/tag tasks, advancemen
 
 ## Save, generate and build
 
-Save validates the coordinated source set in staging before replacing changed files. Ordinary replacement failures roll back; the batch is not crash-atomic. Stale revisions reject the write and keep browser drafts. Generation uses saved source, rechecks source/tool/output revisions and commits native SNBT, translations, ownership manifest and binding policies together. Neither action installs files or changes Minecraft worlds.
+The separate Atlas editor’s Save validates the coordinated source set in staging before replacing changed files. Ordinary replacement failures roll back; the batch is not crash-atomic. Stale revisions reject the write and keep browser drafts. Generation uses saved source, rechecks source/tool/output revisions and commits native SNBT, translations, ownership manifest and binding policies together. Neither action installs files or changes Minecraft worlds.
 
 From the pack root:
 

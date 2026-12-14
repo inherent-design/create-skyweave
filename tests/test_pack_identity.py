@@ -60,6 +60,36 @@ class PackIdentityTests(unittest.TestCase):
         export = next(i for i, command in enumerate(commands) if command[:2] == ['empack', 'build'])
         self.assertLess(policy, export)
 
+    def test_preparation_failure_stops_before_export_and_preserves_partial_effects(self):
+        import contextlib
+        import io
+        import subprocess
+        from pack_build import prepare
+        errors = io.StringIO()
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            output = root / 'already-prepared.txt'
+            def execute(command, **options):
+                if command[1].endswith('build-parachutist-policies.py'):
+                    output.write_text('completed output')
+                else:
+                    raise subprocess.CalledProcessError(2, command)
+            with patch('pack_build.subprocess.run', side_effect=execute) as run, contextlib.redirect_stderr(errors):
+                with self.assertRaises(subprocess.CalledProcessError):
+                    prepare(root, self.report())
+            self.assertEqual(output.read_text(), 'completed output')
+            self.assertEqual(run.call_count, 2)
+        self.assertIn('completed: build-parachutist-policies.py', errors.getvalue())
+        self.assertIn('partial effects', errors.getvalue())
+
+    def test_prepared_check_uses_verification_without_export(self):
+        from pack_build import prepare
+        with patch('pack_build.subprocess.run') as run:
+            prepare(Path('/fixture'), self.report(), check=True)
+        self.assertTrue(run.call_args_list)
+        self.assertTrue(all(call.args[0][-1] == '--check' for call in run.call_args_list))
+        self.assertFalse(any(call.args[0][:2] == ['empack', 'build'] for call in run.call_args_list))
+
     def test_spaced_hyphen_display_fallback_keeps_portable_published_names(self):
         source = Path(__file__).resolve().parents[1] / '.github/scripts/empack-ci.py'
         spec = importlib.util.spec_from_file_location('skyweave_release_ci', source)

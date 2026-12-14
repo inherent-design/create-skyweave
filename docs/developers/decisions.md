@@ -44,7 +44,7 @@ SeedGen is excluded because vanilla-noise reconstruction does not match island t
 
 DH Polygon Fix supplies the two-integer polygon query required by DH 3.3.3. The patch's 1.0.2 release retains the 1.0.1 runtime correction. Its [published checks](https://github.com/mannie-exe/dh-polygon-fix/actions/runs/39382246888) and [integration record](verification/integrations.md#dh-polygon-fix) preserve the earlier Apple/Mesa and transformation scope. Other native graphics crashes are not attributed to this defect by association.
 
-Shader presets reduce reflection sampler pressure and shadow distance. [Sampler measurements](verification/integrations.md#shader-sampler-controls) retain exact inputs; they do not establish a fixed-scene FPS gain. Resource choices favor vanilla materials and selective model changes. Icons was rejected for visual clutter. Use explicit resource priority and the owning [resource-maintenance](patches.md#visual-patch-boundaries) and [Atlas](web/models.md) records for accepted/pending selections.
+Shader presets reduce reflection sampler pressure and shadow distance. [Sampler measurements](verification/integrations.md#shader-sampler-controls) retain exact inputs; they do not establish a fixed-scene FPS gain. Resource choices favor vanilla materials and selective model changes. Icons was rejected for visual clutter. Use explicit resource priority and the owning [resource-maintenance](patches.md#visual-patch-boundaries) and [Atlas](visual-resources.md) records for accepted/pending selections.
 
 <a id="distribution-and-preservation"></a>
 

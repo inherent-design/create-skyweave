@@ -311,7 +311,7 @@ To avoid a glow-lichen tint being extended down a distant terrain column, the au
 
 The [construction and marking guide](construction.md) owns the selected Offgrid/Chalk defaults, construction-system candidates, and qualification limits.
 
-Skyweave: Visual Patches composes selected models, textures and animation resources above the retained source packs. Skyweave: Resource Patches owns shared data and supporting translations. Runtime renderer and collision fixes belong to Compat. [Patch maintenance](patches.md) owns exact inputs, generators and coupled update checks; [resource authoring](web/models.md) owns browser editing and preview limits. A resource reload or correct browser model alone does not verify in-game collision, block-entity animation, connected textures or shader behavior.
+Skyweave: Visual Patches composes selected models, textures and animation resources above the retained source packs. Skyweave: Resource Patches owns shared data and supporting translations. Runtime renderer and collision fixes belong to Compat. [Patch maintenance](patches.md) owns exact inputs, generators and coupled update checks; [resource authoring](visual-resources.md) owns browser editing and preview limits. A resource reload or correct browser model alone does not verify in-game collision, block-entity animation, connected textures or shader behavior.
 
 #### Category review world
 

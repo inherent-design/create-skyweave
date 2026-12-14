@@ -2,15 +2,59 @@
 
 Update coupled components together, then verify the behavior the patch protects. The manifest and lock own exact selections. Use [new-content triage](content-triage.md) to identify affected owners and checks before selecting an addition or update. This guide owns update procedures; [compatibility](compatibility.md), [structures](structures.md) and [progression](progression.md) own behavior and measured limits.
 
+## Patch source and delivery map
+
+Use the [intake-to-delivery playbook](contributing.md#intake-to-delivery) for ordinary changes. This reference records detailed dependency contracts and the exceptions that need additional review; it does not define another preparation route.
+
+| Change | Editable source | Preparation and delivered owner |
+| --- | --- | --- |
+| Static recipe, tag, or shared asset | Maintained files in `resource-patches/` | Resource Patches JAR |
+| Generated village data | `authoring/villages.json`; `village_outputs.py` identifies outputs | Shared preparation regenerates owned resources, including stale-output removal |
+| Furniture restrictions and conditional loot | `authoring/refurbished-furniture.json`, `conditional-block-loot.json` | Resource Patches builder and existing runtime adapters |
+| Models, textures, visual options, and EMI presentation | `authoring/model-recipes.json`, `resource-selections.json`, `texture-resources.json`, `held-items.json`, `emi-groups.json` | Visual Patches ZIP and its native resource consumers |
+| Selected upstream input | Native Empack manifest and lock; dependency references in `authoring/visual-patches.json` | Verified native acquisition; no second maintained URL/hash catalogue |
+| Build-only donor | Explicit source record in `authoring/visual-patches.json` | Acquired for composition, never automatically enabled in the pack |
+| Quest content | `authoring/quests/` | Native SNBT, owned-output marker, and bindings; preview before regenerating |
+| Runtime adaptation | Compat source and its admission/verification contracts | Independently qualified Compat artifact; no hidden Python runtime patch |
+| Shader assembly | Managed recipe JSON and Shader Lab | Recipient Java engine; complete lab ZIPs remain review outputs |
+
+```mermaid
+flowchart LR
+  A[Native selection and authored sources] --> P[Shared preparation]
+  P --> R[Resource Patches JAR]
+  P --> V[Visual Patches ZIP]
+  P --> E[Reviewed auxiliary containers]
+  R --> X[Empack exports]
+  V --> X
+  E --> X
+  A --> S[Replay Studio derivation]
+  R --> S
+  S --> Y[Studio export]
+```
+
+Run `python3 scripts/inspect-patches.py --dependency <key>` for current input identities and authored references, or `--output <path>` to distinguish village/quest outputs from maintained static resources. These inspections read source and lock metadata without downloads, generation, or installation. The owning generator remains authoritative; an unclassified path is not permission to overwrite it.
+
+## Retained delivery exceptions
+
+One pack-owned patch set normally ships as the Resource Patches JAR and Visual Patches ZIP, with stable installed identities. These reviewed exceptions retain distinct native consumers rather than being disguised as more general-purpose patch packs.
+
+| Exception | Why it remains separate | Retirement condition |
+| --- | --- | --- |
+| Refined Tools repaired archive | Removes malformed dormant `.rpo` selectors and adapts EMF arrows while preserving the source pack's own selection/disable behavior | Demonstrate equivalent source-specific exclusion, EMF lookup, and enabled/disabled behavior through an overlay or adopted upstream fix |
+| Refined Torches repaired archive | Repairs pack-local particle selectors and removes competing lantern models and shared Punchy tuning | Qualify pack-scoped option evaluation and exclusion; a global Minecraft namespace filter can also remove unrelated lower packs |
+| Luminous Lanterns repaired archive | Corrects twelve native rotation records while retaining the source pack's enabled/disabled semantics | Qualify a conditional overlay with the same selection behavior, or adopt a corrected upstream archive |
+| Three Parachutist policy ZIPs | Compat `ParachutistPacks` admits their exact byte/size contracts and distinct client/shared pack types | Coordinate and qualify the actual consumer before changing containers or bytes |
+| Lantern, package, and dough animation ZIPs | Compat `LanternResources`, `PackageGestures`, and `DoughGestures` check archive digests and winning source-pack identities | Change the matching admission/resources as one qualified delivery; ordinary ZIP merging is insufficient |
+
+The original acquired upstream archives remain untouched; repaired overrides keep their established installed filenames. Preparation centralizes all exceptions, and the exact-byte bundles remain unchanged. No safe generic overlay replacement was established for their combined loader, option, and disable contracts, so this consolidation does not trade those contracts for a smaller file count.
+
+Development-only acquisition detail belongs in ignored `dist/patches/inputs.json`. The shipped `visual-options.json` is read by `resource_assets.py`; `texture-resources.json` supports the Atlas texture projection. Keep runtime option data, required notices/licenses, transformation preconditions, and actual source-pack identity checks separate from optional build reporting.
+
 ## Update sequence
 
-1. Read the relevant dependency exception below and the owning integration guide. Record current exact versions and the behavior to preserve. Keep Minecraft pinned unless explicitly approved.
-2. Run `empack update --all --json` for provider candidates. URL-pinned content needs a separate artifact/metadata check. Do not replace metadata workarounds merely because a newer catalog entry exists.
-3. Update intent through empack, inspect the resulting lock and synchronize the author workspace. When a URL file changes, update its digests and placement filename in `empack.bindings.yml` together. Check both runtime metadata and side requirements; resource packs and visual patches belong on clients only.
-4. Compare affected upstream resources against local overrides. For visual inputs, update `authoring/visual-patches.json` only after inspecting the new model structure, active overlays and texture variables. The generator intentionally stops on unreviewed versions or hashes.
-5. Regenerate journal/resources, review categorized config changes and build all reference profiles using the [build guide](build.md#build-a-client-snapshot). Confirm one intended artifact per dependency, correct sides and no stale renamed files.
-6. Test the affected native conditions and client interaction, not just JSON/ZIP validity. Use an isolated fixture when a controlled baseline is needed; use the existing DEV pair for owner playtests unless isolation is requested. Refresh Atlas evidence only when the change needs it: capture the exact locked cohort with the configured runtime inputs, rather than implicitly synchronizing a playing server. Do not start world surveys for text-only changes.
-7. Update the owning docs and unreleased notes. Sync stopped play instances only when authorized, preserving worlds, LODs, access lists and player settings. Publishing and world regeneration require their own authorization.
+Follow the [ordinary playbook](contributing.md#intake-to-delivery), then use the relevant dependency exception below. Inspect provider candidates through Empack only when an update is selected; direct URL acquisitions and build-only donors require their actual upstream metadata review.
+
+Review the native selection, meaningful changed-member preconditions, output approvals, sides, and resource-priority behavior together. Prepare through `scripts/build-pack.py`, compare the declared output changes, and qualify the affected gameplay or rendering path. Atlas captures are optional evidence from a separate project, not a prerequisite for ordinary source maintenance or permission to synchronize a playing server.
 
 ## Dependency selection
 
@@ -116,7 +160,7 @@ V&V slow-ranged Murk/Verdant pool repairs live in Resource Patches as two condit
 | Ponder | Explicit upstream Ponder dependency | Create's bundled Ponder, Create Deco and other Catnip users | Retain the thread-safe sprite registry from Ponder 1.0.87. Remove the explicit dependency when Create bundles a verified replacement; check startup and Ponder scenes. |
 | BlueMap | Skyweave: Compatibility Patches; server-only settings | BlueMap 5.7 API and exact browser bundle | Keep the physical-server/version gates, explicit map opt-in and actual dimension bounds. Rerun native absence, selection/reload and browser budget/teardown checks. Do not clear tiles for viewer-only changes; see [server webmap](../server.md#webmap). |
 | Analog Audio | Skyweave: Compatibility Patches optional runtime hook | Analog Audio 0.1.6, bundled AnalogLib 0.1.1 and Create 6.0.10 | Recheck erased method signatures and public registry access. Remove the hook when upstream fixes registration; otherwise revalidate its exact-version gates, absence matrix and native registry/callback checks. Client playback and GUI support need separate testing. |
-| Atlas exporter | `web/tools/exporter/` and runtime/extraction scripts | Minecraft/NeoForge, Create recipe codecs and queried mod APIs | Align the installed server with the selected pack, compile with Java 21, capture into the isolated audit server and run `pnpm data:check`. Never install the exporter in play instances. |
+| Optional Atlas exporter | Separate Atlas repository and its configured pack interface | Minecraft/NeoForge, Create recipe codecs and queried mod APIs | Align the installed server with the selected pack, compile with Java 21, capture into the isolated audit server and run `pnpm data:check`. Never install the exporter in play instances. |
 
 Skyweave: Resource Patches supplies server datapack resources and supporting client assets such as journal translations through a shared resource-only JAR. Skyweave: Visual Patches supplies client visual overrides at the top of the selected resource stack. Keep their side placement and priority distinct. Neither supplies executable repairs; Skyweave: Compatibility Patches owns the incorporated Veil/Iris framebuffer adapter. Executable Java remains separate from both resource artifacts. A successful resource build cannot validate Java mixins, world generation, recipe execution or GPU behavior.
 
@@ -370,7 +414,7 @@ Validation for the initial selection is recorded with pack verification. The [pl
 
 ## Storage and evidence
 
-Keep maintained scripts/tests, exact input recipes, compact native surveys and selected comparison captures. Remove disposable clients, audit worlds, raw logs, compiler classes and obsolete exports after their findings enter the owning docs. The Atlas's active generated data and textures are needed for local browsing; `web/dist/` is a duplicate build output and can be removed after checks.
+Keep maintained scripts/tests, exact input recipes, compact native surveys and selected comparison captures. Remove disposable clients, audit worlds, raw logs, compiler classes and obsolete exports after their findings enter the owning docs. Atlas owns its separate application data and artifact-retention controls; this pack cleanup procedure does not authorize deleting them.
 
 Retain reusable visual fixtures and the source of testing harnesses. Cleanup of build output does not authorize deleting play worlds, LODs, backups, unrelated instances or dependency caches shared with other projects.
 

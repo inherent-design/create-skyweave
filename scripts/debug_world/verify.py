@@ -1,18 +1,15 @@
-"""Read saved native states using the Atlas Anvil decoder; never edit chunks."""
+"""Read saved native states with the pack-owned Anvil decoder; never edit chunks."""
 
 import gzip
-import importlib
 from pathlib import Path
-import sys
 import zlib
 
 from .registry import read_json
 
 
 def world_module():
-    scripts = Path(__file__).resolve().parents[2] / "web/scripts"
-    sys.path.insert(0, str(scripts))
-    return importlib.import_module("world")
+    from . import anvil
+    return anvil
 
 
 def nbt_reader():
