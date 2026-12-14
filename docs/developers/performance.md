@@ -4,11 +4,15 @@ Use a fixed question, a small repeatable workload and a bounded recording. Start
 
 ## Scope and baseline
 
-Use disposable fixtures by default. Do not pause or reconfigure a playing server, attach expensive diagnostics, stop its pregen, clear its caches or reproduce a watchdog failure without authorization. An already-started pregen stays unpolled unless the task requests status or a failure requires investigation. A fixture may use a finite isolated DH workload to measure contention.
+Use the installation or existing fixture selected for the investigation. Use the original DEV installations for authorized playtests; create another user-facing instance only when isolation is requested. Coordinate client restarts and temporary settings before interrupting play.
+
+Do not pause or reconfigure a playing server, attach expensive diagnostics, stop its pregen, clear its caches or reproduce a watchdog failure without authorization. An already-started pregen stays unpolled unless the task requests status or a failure requires investigation. An owned fixture may use a finite isolated DH workload to measure contention.
 
 Record the exact pack/Compat revisions, artifact/configuration hashes, Minecraft/loader and JDK build, collector, effective heap bounds, OS/architecture, CPU quota/core count, available memory, worker limits and active background jobs. Java 21 is the supported baseline; a production JVM on another release is a different environment, not proof of a Java bug. Reproduce on the observed JVM before comparing versions independently. Redact accounts, tokens, addresses and unrelated command-line arguments from shared evidence.
 
 Do not equate process memory with Java heap. Also track RSS, host memory pressure/swap, thread counts and direct/native allocations where relevant. Do not add heap, native, mapped-cache and RSS values as if they were disjoint categories. Thread stacks, LOD/native buffers and operating-system file cache can matter even when heap occupancy is modest.
+
+Name each platform's memory metric. On macOS, retain the accounted physical footprint alongside RSS and compression/swap deltas: a process can have substantial charged memory while little is currently resident. A large existing swap total alone does not prove that the measured phase is actively swapping. Record effective shader enablement and concurrent server activity, rather than assuming a selected shader-pack filename or a low server RSS describes the workload.
 
 Separate fresh generated data, saved/reopened data, JIT warmup and operating-system cache warmth. State which condition was tested. Do not purge host caches just to label a run cold. Perform one bounded diagnostic run; use three comparable repetitions for a claimed improvement and retain individual results rather than only the best. Change one cause at a time.
 
@@ -26,6 +30,40 @@ Separate fresh generated data, saved/reopened data, JIT warmup and operating-sys
 | Heavy server calculation | One reproducible operation at known input size | Pathfinding, machine/physics updates, searches, serialization and database work need separate cases |
 
 Use monotonic time within a process for intervals. For cross-process events, preserve timestamps, timezone and synchronization limits. Log timestamps alone cannot establish sub-millisecond latency. Minecraft's periodic average tick-time events are not an individual-tick histogram; do not derive p95/p99 tick latency from averages.
+
+## Measure phase costs
+
+Start with one diagnostic pass on the actual selected cohort. Use timestamps and observed state transitions to separate phases; process creation, a submitted launch request, and a responsive menu are different endpoints. Keep client-only multiplayer, integrated singleplayer, and the dedicated server as separate roles.
+
+| Phase | Endpoint and useful measurements |
+| --- | --- |
+| Launcher preparation | Preparation start to exact instance ready; acquisition bytes, verification/staging time, and any pending work. State whether content was already cached. |
+| JVM and mod loading | JVM start through discovery, transformation, registration, and common/client setup; CPU stacks, allocation, class loading, registry sizes, and heap/process peaks. |
+| Resources and models | Reload start through model construction, texture/animation atlases, dynamic resources, and shader preparation; winning resources, generated variants, bake/upload work, and heap/native/graphics costs. |
+| Settled menu | Responsive title screen followed by a declared settling interval; baseline retained data, background activity, and first-use costs when opening relevant menus. |
+| World entry | Connect/load request to a usable player view; synchronization, recipes/tags, chunk/LOD work, and transient peaks. Name whether the terrain was already generated. |
+| Steady play and exploration | A reproducible scene or route; frame/tick tails, loaded chunks/entities/constructs, completed generation/meshing, queues, allocation, and retention. Separate stationary play from admitting new work. |
+| Release and reentry | Disconnect/leave, drain, menu, and a useful reconnect or reopen; remaining world references, caches/buffers, queue retirement, and repeated-cycle growth. |
+
+For each phase, report elapsed time, observed heap peak and post-collection floor where available, committed/max heap, process footprint, host pressure, and completed useful work. Mark missing GPU, native, frame, or registry observations as unavailable. A phase's observed demand is not its minimum viable heap: qualify a lower limit across the relevant transitions and a sustained workload before recommending it.
+
+Inventory resources before selecting removals. Count registered states, generated variants, winning models/textures, recipe/index data, and active resource packs where the actual reader exposes them. Archive entry counts and uncompressed sizes describe a catalogue, not loaded or retained bytes; dynamic providers and resource overrides need separate accounting. Many costs cross ownership boundaries, so a worker thread name or a large array class does not identify the mod retaining that memory.
+
+Use allocation stacks to investigate object creation and retention paths to investigate lifetime. Rank within-recording allocation-counter deltas alongside sampled classes/stacks; attached recordings can include prior history in their first allocation samples. Keep inclusive stacks, shared resources, and repeated wrappers from becoming additive per-mod percentages.
+
+## Run reversible comparisons
+
+Name the cold/warm boundary: fresh JVM, first resource demand, new chunk generation, saved-chunk reopen, or same-session reuse. Cached downloads and ordinary OS caches do not make a fresh JVM cache-cold. Keep the seed, generation identity, route, completed chunk statuses, and useful saved state with each world comparison; a warm reopen and generating another area answer different questions.
+
+Record one baseline question, then change one discriminating input. Keep collector and heap fixed while comparing a model-loading switch; keep resources and background generation fixed while comparing heap limits. An initial pilot can reject a broken or unpromising candidate. Use the comparable repetitions described below only for candidates that merit a numerical improvement claim.
+
+Before a stopped-instance edit, retain exact configuration bytes, effective values, and a hash-bound list of selected files. Preserve all other preferences, resource-pack order, worlds, and instance identity. Check the installation before launch; empack deliberately refuses an instance check while its managed runtime is active. Do not bypass that refusal or turn it into another restart merely to obtain a green status.
+
+Treat a switch such as ModernFix dynamic resources as a compatibility experiment. Compare startup and settled memory, first rendering or lookup of previously unseen content, ordinary resource reload, and useful affected interactions. Exercise the actual custom model/resource providers. Reduced startup work that moves unacceptable stalls or missing models into play is a trade-off or failure, not an equivalent improvement.
+
+For resource-pack or mod candidates, record the removed capability and dependencies explicitly. Use keep, adapt, or removal-candidate findings; an investigation does not authorize deleting saved content or publishing a reduced pack. Prefer bounded caches, correct retirement, deduplication, and lazy work when they preserve the selected behavior. Recheck useful output when changing queue sizes, worker counts, generation, simulation, visibility, or fidelity.
+
+After a run, wait for the same launched process and wrapper to finish before changing settings. Restore the selected baseline or name the deliberately retained trial state, then verify exact inputs and ordinary preparation while stopped. Coordinate shared desktop access for graphical checks and release it promptly when handing a client to the player. Do not signal unrelated Java processes or assume that a window disappearing means retirement is complete.
 
 ## Combined runtime workloads
 
@@ -50,9 +88,9 @@ mkdir -p "$run_dir"
 "$PROFILE_JDK/bin/jcmd" "$target_pid" JFR.start name=skyweave settings=profile duration=90s maxsize=128m filename="$run_dir/profile.jfr"
 ```
 
-The path is interpreted by the target JVM. Use an absolute writable path, the same OS account and one known target PID; do not attach to every Java process. Duration and size bound this recording. Wait for recording completion before reading the file: its existence alone does not mean it has been finalized. Choose the duration to contain the operation; a timer ending before disconnect/shutdown cannot explain its tail. For startup, attach is too late: add `-XX:StartFlightRecording=name=skyweave,settings=profile,duration=90s,maxsize=128m,filename=/absolute/path/profile.jfr` to the disposable JVM launch instead. Capturing an earlier launcher phase requires separate timestamps.
+The path is interpreted by the target JVM. Use an absolute writable path, the same OS account and one known target PID; do not attach to every Java process. Duration and size bound this recording. Wait for recording completion before reading the file: its existence alone does not mean it has been finalized. Choose the duration to contain the operation; a timer ending before disconnect/shutdown cannot explain its tail. For startup, attach is too late: add `-XX:StartFlightRecording=name=skyweave,settings=profile,duration=90s,maxsize=128m,filename=/absolute/path/profile.jfr` to the selected JVM's next launch instead. Capturing an earlier launcher phase requires separate timestamps.
 
-When native Minecraft events are needed, use the Minecraft profiling commands or startup flag in the fixture, and arrange a bounded stop in its harness. Do not start an unattended indefinite recording on a personal server. Enable detailed allocation events or an alternative sampler only when the initial capture cannot discriminate the suspected cause; document the additional overhead.
+When native Minecraft events are needed, verify whether the selected version emits them for explicitly enabled `.jfc` events or requires its profiling commands or startup flag. Select one recording route, arrange a bounded stop, and verify actual coverage. Do not start an unattended indefinite recording on a personal server. Enable detailed allocation events or an alternative sampler only when the initial capture cannot discriminate the suspected cause; document the additional overhead.
 
 [Oracle's JDK 21 diagnostic command reference](https://docs.oracle.com/en/java/javase/21/docs/specs/man/jcmd.html) owns JVM command syntax. Inspect available views and events before using version-specific names:
 
@@ -66,7 +104,29 @@ When native Minecraft events are needed, use the Minecraft profiling commands or
 
 An absent view/event or an empty sample is a coverage limitation. CPU samples describe sampled execution, not a precise accounting of all wall time. Waiting and blocked threads need their wait stacks and task dependencies. Use up to three spaced thread dumps during a controlled stall only when necessary; dump size and capture overhead must remain bounded. Do not repeatedly rerun an identical failing experiment without new evidence.
 
+Set a disk budget before recording: free space must cover the planned traces, logs, native writes, and a declared reserve. Check it again before each launch and stop admitting captures if the reserve cannot be maintained. Use bounded recordings and reuse exact inputs rather than copying installations or caches. Heap dumps can be several gigabytes and are not part of routine timing runs; class histograms and forced collections can also perturb the result.
+
 Inspect recording metadata before retaining or sharing it. The profile preset can include environment variables, system properties, process command lines and JVM arguments. An owned fixture can exclude `jdk.InitialEnvironmentVariable`, `jdk.InitialSystemProperty`, `jdk.SystemProcess` and `jdk.JVMInformation` in its recording settings. If scrubbing an existing recording, verify that the selected CPU, allocation, GC and lifecycle observations remain equivalent afterward.
+
+For repeatable startup captures, prepare and verify the private `.jfc` before launch, preserve existing JVM arguments, and add only the selected recording flags. Inspect event coverage and excluded metadata in the completed recording. Native Memory Tracking requires startup enablement, adds overhead, and does not account for every third-party native or graphics allocation; use it as a separate diagnostic when that gap matters. Keep instrumentation identical within a measured pair and check an ordinary uninstrumented launch before adopting a candidate.
+
+### Diagnostic snapshots
+
+Separate timing windows from class histograms, explicit collection, heap snapshots, thread dumps, and texture readback. Record the operation's pause/collection semantics and the before/after state. A histogram including unreachable objects is not a retained live-set measurement; a live histogram or heap dump may force collection and must not silently improve the next timing sample.
+
+Use the selected runtime's native reports before adding an observer. NeoForge's `/neoforge dump registry <registry> true true` writes sorted IDs to `dumps/registry/` and requires owner-level command permission; use an explicitly selected test world and preserve existing output files. Minecraft's `F3+S` writes texture-atlas images and sprite indexes to `screenshots/debug/`; this reads textures back from the renderer and belongs outside timed play. Registry IDs, block-state/property combinations, loaded objects, sprite counts, pixel-byte estimates, and actual graphics residency remain separate quantities.
+
+Verify custom JFR event gating against the selected Minecraft version. In 1.21.1, chunk generation, region I/O, and average server-tick event hooks test whether their event type is enabled; a private `.jfc` can enable those events without starting a second unfiltered recording. Verify actual emitted events and privacy exclusions afterward rather than treating configuration as coverage.
+
+Keep full heap captures conditional on a useful question, a conservative serialized-size allowance, private storage, and an analysis route. Compression is not a guaranteed output bound; heap snapshots can contain account/session data and should not be attached to public issues. Preserve the declared free-space reserve and stop admitting new work before it is exhausted.
+
+Old-object sampling can sometimes identify a retaining path without a full heap dump. Verify support on the actual JDK and collector, enable sampling before the allocations of interest, and keep the recording bounded. Collect root paths in a separate diagnostic window after actual world teardown; samples emitted during teardown may correctly point to a still-running server or worker. Preserve emission timestamps so those samples cannot be mistaken for post-close retention. A sampled path establishes that reference chain, not the retained size of the owner or a complete census of roots. Do not change collectors just to obtain a desired diagnostic without declaring a separate experiment.
+
+### Source and upstream follow-up
+
+Match the installed artifact to the correct project, Minecraft branch, source revision, and issue resolution before borrowing an upstream fix. Distinguish open-source implementation, public API documentation, author comments, and inaccessible support channels. Treat repeated scans, registration/property expansion, lookup contexts, and cache/reload/close lifetimes as separate leads; source inspection proposes an experiment, while unchanged/changed runs establish its effect.
+
+Preserve resource priority, model overrides, stack/components, hand/action context, and invalidation when considering reuse. A feature-off control can expose a cost but changes capability; it does not qualify adopting that loss. Start with one discriminating comparison and retain negative results before expanding the implementation scope.
 
 ## Heap and collector decisions
 
