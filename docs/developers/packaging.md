@@ -13,12 +13,12 @@ This reference defines how authored pack sources become distributions. Use [buil
 | `templates/` | Launcher defaults and server files |
 | `authoring/` | Quests, configuration rationale, models, textures, and visual input declarations |
 | `resource-patches/` | Resource-only mod metadata, game data, and supporting assets |
-| `web/` | Atlas application; excluded from game distributions |
+| Separate Atlas repository | Optional authoring application; excluded from game distributions |
 | `tools/shader-lab/` | Shader input selection and author-build tooling |
 
 Author manifests use schema 6, locks schema 3, and bindings schema 1. The lock retains the resolved Java policy. Regenerate metadata with empack; changing a schema number is not a conversion. [Installation policies](authoring.md#installation-file-policies) define managed and seed ownership.
 
-Generated JARs and archives are ignored by Git. Keep worlds, credentials, server lists, raw logs, and host-specific paths out of distributed overrides. The ignore rules retain shared editor settings, locks, Minecraft tags, and Atlas source while excluding generated data and local credentials.
+Generated JARs and archives are ignored by Git. Keep worlds, credentials, server lists, raw logs, and host-specific paths out of distributed overrides. The ignore rules retain shared editor settings, locks, and Minecraft tags while excluding generated data and local credentials.
 
 ## Generated resources
 

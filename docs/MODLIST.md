@@ -169,7 +169,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Linear Bearings Fix | 1.0.3 | [Exact version](https://modrinth.com/mod/linear-bearings-fix/version/MQ6XuOMQ) |
 | Lithium | mc1.21.1-0.15.4-neoforge | [Exact version](https://modrinth.com/mod/lithium/version/DDUrRVCA) |
 | Lootr | 1.21.1-1.11.38.127 | [Exact version](https://modrinth.com/version/SPOrIzX8) |
-| Lootr: Styled | 0.6.0 | [Published release](https://github.com/inherent-design/lootr-styled/releases/tag/v0.6.0); public re:form 0.8.0, GitHub publication; no published provider release |
+| Lootr: Styled | 0.6.1 | [Published release](https://github.com/inherent-design/lootr-styled/releases/tag/v0.6.1); public re:form 0.8.0; verified GitHub release selected |
 | Low On Fire | 26.3 | [Exact version](https://modrinth.com/version/yQdcUfnr) |
 | Low Shield | 3.0.0 | [Exact version](https://modrinth.com/version/AV6Mwfm5) |
 | Macaw's Doors | 1.1.5 | [Exact version](https://modrinth.com/mod/macaws-doors/version/u7BRX44F) |

@@ -8162,14 +8162,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/lootr-styled/releases/download/v0.6.0/lootr-styled-0.6.0-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/lootr-styled/releases/download/v0.6.1/lootr-styled-0.6.1-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 6396464874c25ef57640740e8651866d22e7ca10e86cf50f5df8e37c400ba212
+          sha256: de3ac019049d9a1fe9acfa7d93bf0f22b51fe74468bad4fb132e64b1f29f51f3
           sha512: >-
-            29e9d02cec22b3fdcffe1681d75a8f93cb4c44dd0b5bb8ca8c316df3c6ad9bd4102dca721db1771d9e0081ec85cdc72fd1abfa71a2206ac85f7fd6d12409b5f7
+            270bfba3836af67c3bcdf490ada7efe1539706a254926a69a2529226991f7c4d9a796747f2897eb0d8779169edb1c5d635eb559ad5b572437c7b75965efaaa80
         size: null
       placements:
       - destination: mods/lootr-styled.jar
@@ -8180,9 +8180,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 6396464874c25ef57640740e8651866d22e7ca10e86cf50f5df8e37c400ba212
+          sha256: de3ac019049d9a1fe9acfa7d93bf0f22b51fe74468bad4fb132e64b1f29f51f3
           sha512: >-
-            29e9d02cec22b3fdcffe1681d75a8f93cb4c44dd0b5bb8ca8c316df3c6ad9bd4102dca721db1771d9e0081ec85cdc72fd1abfa71a2206ac85f7fd6d12409b5f7
+            270bfba3836af67c3bcdf490ada7efe1539706a254926a69a2529226991f7c4d9a796747f2897eb0d8779169edb1c5d635eb559ad5b572437c7b75965efaaa80
         location: null
         source: url-file
       slot: primary
@@ -13012,7 +13012,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 3f131fb80e7f265d4c031e09079bf3c43e34a0baf5f28c66a2ea9c7195610f1e
+intent-revision: 8a958637f2e6e5f0622b2dd21f2dbb4a2d97897e4c9ec014276d5fd071c374bb
 java-policy:
   historical-minimum: 21
   id: empack-java-1
