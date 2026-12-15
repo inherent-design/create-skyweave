@@ -2,6 +2,16 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.32.3 · 2026-12-15
+
+### Features
+
+- **visuals:** Remove the optional animation and 3D stack ([4c78c10](https://github.com/inherent-design/create-skyweave/commit/4c78c108f61a27b4ddd9919fc029e301689437bc))
+
+### Fixes
+
+- **resources:** Adopt Styled startup reconciliation ([a920dc1](https://github.com/inherent-design/create-skyweave/commit/a920dc1119a653780d12db3966ecf53547eab005))
+
 ## v0.32.2 · 2026-12-14
 
 ### Refactoring
