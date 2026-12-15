@@ -1,5 +1,7 @@
 # Maintain visual resources
 
+This branch preserves the full Punchy/Moves/Fluid & Foolish and elective 3D presentation stack from pack 0.32.2. Main continues with a reduced visual selection. This is a frozen source reference for later review, not an automatically synchronized optional edition or a newly qualified release. The guides below describe this branch’s retained implementation.
+
 Use this guide when changing generated models, textures, resource options, or repaired source archives. [Dependency maintenance](patches.md) owns acquisition and coupled runtime updates; the source map below identifies editable recipes. [Animation compatibility](animation-compatibility.md) owns action, perspective, and attachment checks. Saving an authoring recipe does not build or install a pack.
 
 ## Change a resource safely
