@@ -8,8 +8,6 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 
 | Project | Version | Source |
 | --- | --- | --- |
-| 3D crops Revamped | 3 | [Exact version](https://modrinth.com/resourcepack/3d-crops/version/iKYRZwnm) |
-| 3D Sugar Cane | 2.0 | [Exact version](https://modrinth.com/resourcepack/3d-sugar-cane/version/sU6FmyoH) |
 | 3D Skin Layers | 1.12.0 | [Exact version](https://modrinth.com/mod/3dskinlayers/version/OoBtZ9io) |
 | [EMF] Entity Model Features | 3.3.16-neoforge-1.21 | [Exact version](https://modrinth.com/mod/entity-model-features/version/aGnXZLgh) |
 | [ETF] Entity Texture Features | 7.2.9-neoforge-1.21 | [Exact version](https://modrinth.com/mod/entitytexturefeatures/version/ds8cqZB1) |
@@ -24,7 +22,6 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | AppleSkin | 3.0.9+mc1.21 | [Exact version](https://modrinth.com/version/uAKA6Laj) |
 | Architectury API | 13.0.12+neoforge | [Exact version](https://modrinth.com/mod/architectury-api/version/xGfBrBzj) |
 | Artifacts | 13.2.5 | [Exact version](https://modrinth.com/mod/artifacts/version/lMfuK0o7) |
-| Artifacts 3D | 1.1 | [Exact version](https://modrinth.com/resourcepack/artifacts-3d/version/kYgAZhY6) |
 | Azimuth API | 1.4.10 | [Exact version](https://modrinth.com/mod/azimuth-api/version/dxtZVosY) |
 | Better Climbing | 4-neoforge | [Exact version](https://modrinth.com/mod/better-climbing/version/RJgDIKSn) |
 | Better Combat | 2.4.0+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/better-combat/version/VhIOvcXP) |
@@ -64,7 +61,6 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Copycat Bar Extrusion | 0.1.0 | [Exact release](https://github.com/mannie-exe/copycat-bar-extrusion/releases/tag/v0.1.0) |
 | Cristel Lib | neoforge-1.21.1-3.1.7 | [Exact version](https://modrinth.com/mod/cristel-lib/version/Sduz0AWP) |
 | EMF Compat: Core | 2.4.0 | [Exact version](https://modrinth.com/mod/emf-compat-core/version/upzqIWB0) |
-| Fluid & Foolish | 1.0.1 | [Exact version](https://modrinth.com/resourcepack/fluid-foolish/version/UAp4jRDk) |
 | FTB Library | 2101.1.41 | [Exact artifact](https://maven.ftb.dev/releases/dev/ftb/mods/ftb-library-neoforge/2101.1.41/ftb-library-neoforge-2101.1.41.jar) |
 | FTB Quests | 2101.1.41 | [Exact artifact](https://maven.ftb.dev/releases/dev/ftb/mods/ftb-quests-neoforge/2101.1.41/ftb-quests-neoforge-2101.1.41.jar) |
 | FTB Teams | 2101.1.12 | [Exact release](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge/files/9434081) |
@@ -75,23 +71,15 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Inventory Profiles Next | 2.2.5 | [Exact version](https://modrinth.com/mod/inventory-profiles-next/version/vjuNnHLv) |
 | Interactive Foliage | 2.3.0-neoforge+1.21.1 | [Exact version](https://modrinth.com/mod/mc2-interactive-foliage/version/t2Ou9hM1) |
 | libIPN | 6.6.3 | [Exact version](https://modrinth.com/mod/libipn/version/BGe4KMlE) |
-| Just 3D Potions — Punchy backport | 1.0.0 | [Exact version](https://modrinth.com/resourcepack/just-3d-potions-punchy-1.21-backport/version/GkDN5SwX) |
 | Library Ferret | 4.0.0 | [Exact version](https://modrinth.com/mod/library-ferret/version/AKcIMUil) |
 | Lithostitched | 1.8.1-neoforge-21.1 | [Exact version](https://modrinth.com/mod/lithostitched/version/cZu4cHY3) |
 | Mouse Tweaks | 2.26.1 | [Exact version](https://modrinth.com/mod/mouse-tweaks/version/9I21YYxf) |
 | Pixelshot | 21.1.2 | [Exact version](https://modrinth.com/mod/pixelshot/version/RGOFwLyB) |
-| Refined Tools | 3.0 | [Exact version](https://modrinth.com/resourcepack/refined-tools/version/ndAFoNmO) |
-| Refined Torches | 2.2.1 | [Exact version](https://modrinth.com/resourcepack/refined-torches/version/c42bW0LS) |
-| Refined Buckets | 3.0 | [Exact version](https://modrinth.com/resourcepack/refined-buckets/version/3xfWCDi5) |
 | Luminous Lanterns x Punchy! | 1.1.1 | [Exact version](https://modrinth.com/resourcepack/luminous-lanterns/version/nMwRUjoE) |
 | Modefite - Item Definition Backport | 1.0.1+1.21.1 | [Exact version](https://modrinth.com/mod/modefite-item-definition-backport/version/cy8BkRZc) |
 | Respackopts | 4.14.0+1.21.1.forge.4 | [Exact version](https://modrinth.com/mod/respackopts/version/zVaOQTh5) |
 | LibJF | 3.17.7+forge | [Exact version](https://modrinth.com/mod/libjf/version/kCSwQJ9C) |
 | Enchanted Fishing Line | 1.1.1 | [Exact version](https://modrinth.com/mod/enchanted-fishing-line/version/HNRIgUFH) |
-| Refined Сreate Buckets | 1.0 | [Exact version](https://modrinth.com/resourcepack/refined-reate-buckets/version/ByxDrT5M) |
-| Punched Backpacks! | 2.1 | [Exact version](https://modrinth.com/resourcepack/punched-backpacks/version/prexQWb0) |
-| Punchy! | 3.2c | [Exact version](https://modrinth.com/mod/punchy-fpa/version/UdhuOSin) |
-| Punchy! Moves | 1.1 | [Exact version](https://modrinth.com/mod/punchymoves/version/v5lZ9SXt) |
 | re:form | 0.8.0 | [Published release](https://github.com/inherent-design/reform/releases/tag/v0.8.0) |
 | Skyweave: Compatibility Patches | 0.53.0 | [Public release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.53.0); public re:form 0.8.0 |
 | Cooking: The Book | 0.2.1 | [Published release](https://github.com/inherent-design/cooking-the-book/releases/tag/v0.2.1); requires Cookery, Diegesis beta.23+, and public re:form 0.8.0 |
@@ -153,7 +141,6 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Fresh Animations: Details | 2.4.1 | [Exact version](https://modrinth.com/version/eqPgdlCz) |
 | Fresh Animations: Objects | 2.1.2 | [Exact version](https://modrinth.com/version/AIGgXNdl) |
 | Fresh Animations: Quivers | 2.3.1 | [Exact version](https://modrinth.com/version/p6u9JdsO) |
-| Fresh Flower Pots | 1.5.4 | [Exact version](https://modrinth.com/version/YEM2pUsf) |
 | Fresh Vines | 1.1 | [Exact version](https://modrinth.com/resourcepack/fresh-vines/version/X7b3irib) |
 | Fusion (Connected Textures) | 1.3.17-neoforge-mc1.21.1 | [Exact version](https://modrinth.com/mod/fusion-connected-textures/version/bMsje0Q7) |
 | Fzzy Config | 0.7.7+fix1+1.21+neoforge | [Exact version](https://modrinth.com/mod/fzzy-config/version/jRuOkBAG) |
@@ -209,8 +196,6 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Offgrid | 1.0.7+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/offgrid/version/LwHREOwC) |
 | Outline Effects | 2.3.3+mc1.21.1 | [Exact artifact](https://cdn.modrinth.com/data/tzMIGXhD/versions/mxqcrbW3/outline-effects-neoforge-2.3.3%2Bmc1.21.1.jar) |
 | Questlog | 3.6.0-1.21.1-neoforge | [Exact version](https://modrinth.com/mod/questlog/version/hL0zIzdh) |
-| RAY's 3D Ladders | 2.5 | [Exact version](https://modrinth.com/version/6ubKzVD3) |
-| RAY's 3D Rails | 3.8 | [Exact version](https://modrinth.com/version/1kzNAKfd) |
 | Rechiseled | 1.2.6-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/rechiseled/version/6muGRqvu) |
 | Rechiseled: Create | 1.1.1-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/rechiseled-create/version/VnOezhJR) |
 | Redden's Stone Lanterns | 1.0.4 | [Exact version](https://modrinth.com/mod/reddens-stone-lanterns/version/uehlsDrT) |

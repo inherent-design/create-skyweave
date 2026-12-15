@@ -15,20 +15,6 @@ runtime:
   java:
     preferred: 21
 dependencies:
-  3d-crops:
-    source: modrinth:3d-crops
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-    pin: iKYRZwnm
-  3d-sugar-cane:
-    source: modrinth:3d-sugar-cane
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-    pin: sU6FmyoH
   3dskinlayers:
     source: modrinth:3dskinlayers
     side: client
@@ -87,13 +73,6 @@ dependencies:
   artifacts:
     source: modrinth:artifacts
     pin: lMfuK0o7
-  artifacts-3d:
-    source: modrinth:artifacts-3d
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-    pin: kYgAZhY6
   azimuth-api:
     source: modrinth:RpH8tmT1
     pin: dxtZVosY
@@ -494,13 +473,6 @@ dependencies:
       client: required
       server: unsupported
     pin: p6u9JdsO
-  fresh-flower-pots:
-    source: modrinth:fresh-flower-pots
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-    pin: YEM2pUsf
   fresh-vines:
     source: modrinth:fresh-vines
     type: resource-pack
@@ -660,13 +632,6 @@ dependencies:
   jrftl:
     source: modrinth:jrftl
     pin: ZgbUilZH
-  just-3d-potions-punchy-1.21-backport:
-    source: modrinth:just-3d-potions-punchy-1.21-backport
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-    pin: GkDN5SwX
   kaleidoscope-cookery:
     source: modrinth:kaleidoscope-cookery
     pin: COtTVhOl
@@ -884,19 +849,6 @@ dependencies:
   power-grid:
     source: modrinth:eWiBLJ9R
     pin: jCkPHjmP
-  punched-backpacks:
-    source: modrinth:punched-backpacks
-    type: resource-pack
-    side: client
-    pin: prexQWb0
-  punchy-fpa:
-    side: client
-    source: modrinth:punchy-fpa
-    pin: UdhuOSin
-  punchymoves:
-    side: client
-    source: modrinth:punchymoves
-    pin: v5lZ9SXt
   questlog:
     source: modrinth:questlog
     pin: hL0zIzdh
@@ -907,13 +859,6 @@ dependencies:
       client: required
       server: unsupported
     pin: 6ubKzVD3
-  rays-3d-rails:
-    source: modrinth:rays-3d-rails
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-    pin: 1kzNAKfd
   rechiseled:
     source:
       downloads:
@@ -933,39 +878,6 @@ dependencies:
   reddens-stone-lanterns:
     source: modrinth:plgWdsGJ
     pin: uehlsDrT
-  refined-buckets:
-    source: modrinth:l2nl8HQJ
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-    pin: 3xfWCDi5
-  refined-create-buckets:
-    type: resource-pack
-    source:
-      kind: url
-      downloads:
-      - https://cdn.modrinth.com/data/5m3ARu6i/versions/ByxDrT5M/Refined%20%D0%A1reate%20Buckets%20PV.zip
-    digests:
-      sha1: 62a657d70f30286dfaf272a9529d9ac50a0330c4
-      sha512: 5e421da835064d4f48fb8b1028775a37e8f5f7908a619504f3aff2d04693b1acbcabba76df8ec85b5649f4c7ed6b7a53a13924de068004c4f2493d7e26d420d2
-    environment:
-      client: required
-      server: unsupported
-  refined-tools:
-    source: modrinth:6l1WUegn
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-    pin: ndAFoNmO
-  refined-torches:
-    source: modrinth:M6aa729D
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-    pin: c42bW0LS
   reform:
     source:
       kind: url

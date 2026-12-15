@@ -1,7 +1,5 @@
 acceptable-versions: []
 coverage:
-  3d-crops: complete
-  3d-sugar-cane: complete
   3dskinlayers: complete
   absolute_kinematics-1.0.1: unknown
   accessories: complete
@@ -14,7 +12,6 @@ coverage:
   appleskin: complete
   architectury-api: complete
   artifacts: complete
-  artifacts-3d: complete
   azimuth-api: complete
   bellsandwhistles: complete
   better-climbing: complete
@@ -96,14 +93,12 @@ coverage:
   flashback: unknown
   flashback-neoforge-fixed: complete
   flightspeed: unknown
-  fluid-foolish: complete
   forgified-fabric-api: complete
   framework: complete
   fresh-animations: complete
   fresh-animations-details: complete
   fresh-animations-objects: complete
   fresh-animations-quivers: complete
-  fresh-flower-pots: complete
   fresh-vines: complete
   ftb-library: unknown
   ftb-quests: unknown
@@ -134,7 +129,6 @@ coverage:
   jamlib: complete
   jei: complete
   jrftl: complete
-  just-3d-potions-punchy-1.21-backport: complete
   kaleidoscope-cookery: complete
   kaleidoscopetavern: complete
   keybind-atlas: complete
@@ -181,20 +175,12 @@ coverage:
   polymorph: complete
   ponder: unknown
   power-grid: complete
-  punched-backpacks: complete
-  punchy-fpa: complete
-  punchymoves: complete
   puzzles-lib: complete
   questlog: complete
   rays-3d-ladders: complete
-  rays-3d-rails: complete
   rechiseled: unknown
   rechiseled-create: unknown
   reddens-stone-lanterns: complete
-  refined-buckets: complete
-  refined-create-buckets: unknown
-  refined-tools: complete
-  refined-torches: complete
   reform: unknown
   refurbished-furniture: complete
   reliable-emi: complete
@@ -248,114 +234,6 @@ coverage:
   yungs-better-ocean-monuments: complete
   yungs-better-witch-huts: complete
 dependencies:
-  3d-crops:
-    content: resource-pack
-    files:
-    - acquisition:
-        downloads:
-        - https://cdn.modrinth.com/data/PgpTtNoI/versions/iKYRZwnm/crops-3d%282%29.zip
-        kind: provider
-        pin:
-          project:
-            project: PgpTtNoI
-            provider: modrinth
-          selection:
-            id: iKYRZwnm
-            provider: modrinth
-        slot: crops-3d(2).zip
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 233e886a3aed43cb48d01f87b8d68f43eb66b970
-          sha512: >-
-            57073e45b1499cb7c4e6e40f9314fa6bb24716f116ef83a65914c86a7999bb26d28c023afd502e2bdbce60312c225199c4e46a3194e8dbe7bb60121894338996
-        size: 483678
-      placements:
-      - destination: resourcepacks/crops-3d(2).zip
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 233e886a3aed43cb48d01f87b8d68f43eb66b970
-          sha512: >-
-            57073e45b1499cb7c4e6e40f9314fa6bb24716f116ef83a65914c86a7999bb26d28c023afd502e2bdbce60312c225199c4e46a3194e8dbe7bb60121894338996
-        location: PgpTtNoI
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: PgpTtNoI
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: PgpTtNoI
-        provider: modrinth
-      selection:
-        id: iKYRZwnm
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: 3d-crops
-    title: 3D crops Revamped
-  3d-sugar-cane:
-    content: resource-pack
-    files:
-    - acquisition:
-        downloads:
-        - https://cdn.modrinth.com/data/pT71mSWA/versions/sU6FmyoH/3D%20Sugar%20Cane.zip
-        kind: provider
-        pin:
-          project:
-            project: pT71mSWA
-            provider: modrinth
-          selection:
-            id: sU6FmyoH
-            provider: modrinth
-        slot: 3D Sugar Cane.zip
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 95cf29263f55885b0bf2a46b2ccdf7687d21e4e1
-          sha512: >-
-            bcedaa9917ab97bd5795bdef91eb5e3a42448397023d3d1b12e4cc3aedd134b3953a3e043266353ce21d784fa8f8bd6a5bf009d7397d6622b6f3cc643a7facd4
-        size: 243187
-      placements:
-      - destination: resourcepacks/3D Sugar Cane.zip
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 95cf29263f55885b0bf2a46b2ccdf7687d21e4e1
-          sha512: >-
-            bcedaa9917ab97bd5795bdef91eb5e3a42448397023d3d1b12e4cc3aedd134b3953a3e043266353ce21d784fa8f8bd6a5bf009d7397d6622b6f3cc643a7facd4
-        location: pT71mSWA
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: pT71mSWA
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: pT71mSWA
-        provider: modrinth
-      selection:
-        id: sU6FmyoH
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: 3d-sugar-cane
-    title: 3D Sugar Cane
   3dskinlayers:
     content: mod
     files:
@@ -982,60 +860,6 @@ dependencies:
       provider: modrinth
       selector: artifacts
     title: Artifacts
-  artifacts-3d:
-    content: resource-pack
-    files:
-    - acquisition:
-        downloads:
-        - https://cdn.modrinth.com/data/x70SGc9M/versions/kYgAZhY6/Artifacts%203D.zip
-        kind: provider
-        pin:
-          project:
-            project: x70SGc9M
-            provider: modrinth
-          selection:
-            id: kYgAZhY6
-            provider: modrinth
-        slot: Artifacts 3D.zip
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: cfb29ddff5f7c6175a2aaaf04975b29502c00e15
-          sha512: >-
-            770f21176d6057d93703a9406e7170e8193f70a8c4ca695787a7a3ee028513c5ef241526765a75c33b0ca4af64fc5a1dc4d022cb495c5801d862cc5581faa08b
-        size: 190550
-      placements:
-      - destination: resourcepacks/Artifacts 3D.zip
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: cfb29ddff5f7c6175a2aaaf04975b29502c00e15
-          sha512: >-
-            770f21176d6057d93703a9406e7170e8193f70a8c4ca695787a7a3ee028513c5ef241526765a75c33b0ca4af64fc5a1dc4d022cb495c5801d862cc5581faa08b
-        location: x70SGc9M
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: x70SGc9M
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: x70SGc9M
-        provider: modrinth
-      selection:
-        id: kYgAZhY6
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: artifacts-3d
-    title: Artifacts 3D
   azimuth-api:
     content: mod
     files:
@@ -5298,59 +5122,6 @@ dependencies:
     selection: null
     source-selector: null
     title: flightspeed
-  fluid-foolish:
-    content: resource-pack
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/fQdwNxte/versions/UAp4jRDk/Fluid%20%26%20Foolish%201.0.1.zip
-        kind: provider
-        pin:
-          project:
-            project: fQdwNxte
-            provider: modrinth
-          selection:
-            id: UAp4jRDk
-            provider: modrinth
-        slot: Fluid & Foolish 1.0.1.zip
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 45a52f5456bc56686e1587dcc182c3e4601baec8
-          sha512: >-
-            09544efccdb63bbd6a2f583184bea82cfe01c78cd36f9bf9343cd8cc0243b19d7993aa280481d42c68c4b19e6abb3b52346d93115d48b50e1e37be9c53efafb9
-        size: 1881476
-      placements:
-      - destination: resourcepacks/Fluid & Foolish 1.0.1.zip
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 45a52f5456bc56686e1587dcc182c3e4601baec8
-          sha512: >-
-            09544efccdb63bbd6a2f583184bea82cfe01c78cd36f9bf9343cd8cc0243b19d7993aa280481d42c68c4b19e6abb3b52346d93115d48b50e1e37be9c53efafb9
-        location: fQdwNxte
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: fQdwNxte
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: fQdwNxte
-        provider: modrinth
-      selection:
-        id: UAp4jRDk
-        provider: modrinth
-    source-selector: null
-    title: Fluid & Foolish
   forgified-fabric-api:
     content: mod
     files:
@@ -5673,61 +5444,6 @@ dependencies:
       provider: modrinth
       selector: fresh-animations-quivers
     title: "Fresh Animations: Quivers"
-  fresh-flower-pots:
-    content: resource-pack
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/CmEN0T1m/versions/YEM2pUsf/%C2%A73Fresh%20%C2%A7bFlower%20Pots.zip
-        kind: provider
-        pin:
-          project:
-            project: CmEN0T1m
-            provider: modrinth
-          selection:
-            id: YEM2pUsf
-            provider: modrinth
-        slot: §3Fresh §bFlower Pots.zip
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: c441c973438f41dc5ba2493a211d1e40baf6c8c5
-          sha512: >-
-            20f6b1d45f824fd5218bb9ab0798170de158e9d58f71b0ddf3fad1e7a22c90aca8d1f08c8d9a1f1e932754d619c0f9480d81ad4ba2c1746b7c832c241cd2e817
-        size: 43374
-      placements:
-      - destination: resourcepacks/§3Fresh §bFlower Pots.zip
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: c441c973438f41dc5ba2493a211d1e40baf6c8c5
-          sha512: >-
-            20f6b1d45f824fd5218bb9ab0798170de158e9d58f71b0ddf3fad1e7a22c90aca8d1f08c8d9a1f1e932754d619c0f9480d81ad4ba2c1746b7c832c241cd2e817
-        location: CmEN0T1m
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: CmEN0T1m
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: CmEN0T1m
-        provider: modrinth
-      selection:
-        id: YEM2pUsf
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: fresh-flower-pots
-    title: Fresh Flower Pots
   fresh-vines:
     content: resource-pack
     files:
@@ -7241,61 +6957,6 @@ dependencies:
       provider: modrinth
       selector: jrftl
     title: Just Another Rotten Flesh to Leather Mod
-  just-3d-potions-punchy-1.21-backport:
-    content: resource-pack
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/HJHc17pH/versions/GkDN5SwX/Just%203D%20Potions%201.21%20Backport.zip
-        kind: provider
-        pin:
-          project:
-            project: HJHc17pH
-            provider: modrinth
-          selection:
-            id: GkDN5SwX
-            provider: modrinth
-        slot: Just 3D Potions 1.21 Backport.zip
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 63ae00a6f969dcec0f75b9caaa66ba762d1818f2
-          sha512: >-
-            0bec6de1a58a1cf3985b4a35f9dbdef1a49e5dc47d80b5207f765d5e7db88de7f3bc74f4026810632ca787304ef3b9267ef48d8dad2a14d57b09f79719ee0a6a
-        size: 387689
-      placements:
-      - destination: resourcepacks/Just 3D Potions 1.21 Backport.zip
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 63ae00a6f969dcec0f75b9caaa66ba762d1818f2
-          sha512: >-
-            0bec6de1a58a1cf3985b4a35f9dbdef1a49e5dc47d80b5207f765d5e7db88de7f3bc74f4026810632ca787304ef3b9267ef48d8dad2a14d57b09f79719ee0a6a
-        location: HJHc17pH
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: HJHc17pH
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: HJHc17pH
-        provider: modrinth
-      selection:
-        id: GkDN5SwX
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: just-3d-potions-punchy-1.21-backport
-    title: Just 3D Potions (Punchy! 1.21 Backport)
   kaleidoscope-cookery:
     content: mod
     files:
@@ -9727,170 +9388,6 @@ dependencies:
       provider: modrinth
       selector: eWiBLJ9R
     title: "Create: Power Grid"
-  punched-backpacks:
-    content: resource-pack
-    files:
-    - acquisition:
-        downloads:
-        - https://cdn.modrinth.com/data/iiYyIJ4U/versions/prexQWb0/Punched%20Backpacks.zip
-        kind: provider
-        pin:
-          project:
-            project: iiYyIJ4U
-            provider: modrinth
-          selection:
-            id: prexQWb0
-            provider: modrinth
-        slot: Punched Backpacks.zip
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 2e4c5831842e91d6f5d6bc64e91f88a1ca2b4be9
-          sha512: >-
-            df0281222bb931ae3f7fb52c7be62f36c0a280b8450daef2f694daba2aaafa0b2dda1625f6815d9ebd07551a1ea8953f022623539b30ade1f76718f5e8749418
-        size: 45117
-      placements:
-      - destination: resourcepacks/Punched Backpacks.zip
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 2e4c5831842e91d6f5d6bc64e91f88a1ca2b4be9
-          sha512: >-
-            df0281222bb931ae3f7fb52c7be62f36c0a280b8450daef2f694daba2aaafa0b2dda1625f6815d9ebd07551a1ea8953f022623539b30ade1f76718f5e8749418
-        location: iiYyIJ4U
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: iiYyIJ4U
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: iiYyIJ4U
-        provider: modrinth
-      selection:
-        id: prexQWb0
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: punched-backpacks
-    title: Punched Backpacks!
-  punchy-fpa:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/8aoMKplv/versions/UdhuOSin/punchy-3.2c-neoforge-1.21.1.jar
-        kind: provider
-        pin:
-          project:
-            project: 8aoMKplv
-            provider: modrinth
-          selection:
-            id: UdhuOSin
-            provider: modrinth
-        slot: punchy-3.2c-neoforge-1.21.1.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 531ec97da41bab8212ba3dbae4525bfea9e908be
-          sha512: >-
-            6f51bcc3129dd5a858f468add9891138d9f698c365102821e112f1257012fa8a2b27fb67136f4ec8839577174e37c5cc2c45a0a315fd3474d72408c20b30182e
-        size: 4196618
-      placements:
-      - destination: mods/punchy-3.2c-neoforge-1.21.1.jar
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 531ec97da41bab8212ba3dbae4525bfea9e908be
-          sha512: >-
-            6f51bcc3129dd5a858f468add9891138d9f698c365102821e112f1257012fa8a2b27fb67136f4ec8839577174e37c5cc2c45a0a315fd3474d72408c20b30182e
-        location: 8aoMKplv
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: 8aoMKplv
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: 8aoMKplv
-        provider: modrinth
-      selection:
-        id: UdhuOSin
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: punchy-fpa
-    title: Punchy!
-  punchymoves:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/mzgtK8pY/versions/v5lZ9SXt/punchy-moves-1.1-neoforge-1.21.1.jar
-        kind: provider
-        pin:
-          project:
-            project: mzgtK8pY
-            provider: modrinth
-          selection:
-            id: v5lZ9SXt
-            provider: modrinth
-        slot: punchy-moves-1.1-neoforge-1.21.1.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 26d98904f3c93b619f9d7b58ed43e6f9e00f2c00
-          sha512: >-
-            07b9a5856b5b02ef6b6516125d4add6c95ef13e715939ce155c500761d40569abf0b83062ec191a8481dd7bd9e77fbed4d76fe30e6692a5762c603a63ae2140a
-        size: 1283500
-      placements:
-      - destination: mods/punchymoves.jar
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 26d98904f3c93b619f9d7b58ed43e6f9e00f2c00
-          sha512: >-
-            07b9a5856b5b02ef6b6516125d4add6c95ef13e715939ce155c500761d40569abf0b83062ec191a8481dd7bd9e77fbed4d76fe30e6692a5762c603a63ae2140a
-        location: mzgtK8pY
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: mzgtK8pY
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: mzgtK8pY
-        provider: modrinth
-      selection:
-        id: v5lZ9SXt
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: punchymoves
-    title: Punchy! Moves
   puzzles-lib:
     content: mod
     files:
@@ -10056,60 +9553,6 @@ dependencies:
       provider: modrinth
       selector: rays-3d-ladders
     title: RAY's 3D Ladders
-  rays-3d-rails:
-    content: resource-pack
-    files:
-    - acquisition:
-        downloads:
-        - https://cdn.modrinth.com/data/jKa9Ievs/versions/1kzNAKfd/RAYs_3D_Rails_v3.8.zip
-        kind: provider
-        pin:
-          project:
-            project: jKa9Ievs
-            provider: modrinth
-          selection:
-            id: 1kzNAKfd
-            provider: modrinth
-        slot: RAYs_3D_Rails_v3.8.zip
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: d49975ac99f20b4dd933fd6e42a496a4f50a6abc
-          sha512: >-
-            4a0df5bba28132104438cb828027cadc213393f6e48a17a5687806c15f1539b0a5339e1d645f4fae63883b57369260dd244b84b91a1e0b075dee732d20ba27cd
-        size: 6301521
-      placements:
-      - destination: resourcepacks/RAYs_3D_Rails_v3.8.zip
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: d49975ac99f20b4dd933fd6e42a496a4f50a6abc
-          sha512: >-
-            4a0df5bba28132104438cb828027cadc213393f6e48a17a5687806c15f1539b0a5339e1d645f4fae63883b57369260dd244b84b91a1e0b075dee732d20ba27cd
-        location: jKa9Ievs
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: jKa9Ievs
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: jKa9Ievs
-        provider: modrinth
-      selection:
-        id: 1kzNAKfd
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: rays-3d-rails
-    title: RAY's 3D Rails
   rechiseled:
     content: mod
     files:
@@ -10239,208 +9682,6 @@ dependencies:
       provider: modrinth
       selector: plgWdsGJ
     title: Redden's Stone Lanterns
-  refined-buckets:
-    content: resource-pack
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/l2nl8HQJ/versions/3xfWCDi5/Refined%20Buckets%203.0.zip
-        kind: provider
-        pin:
-          project:
-            project: l2nl8HQJ
-            provider: modrinth
-          selection:
-            id: 3xfWCDi5
-            provider: modrinth
-        slot: Refined Buckets 3.0.zip
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 0e158332f123e4075662bab16c89a009cf39fbc0
-          sha512: >-
-            3b9c7f2eb699267cbb311563bb6864331aebec989fb6be81acd2000f96883849d29d96d584c26ffc4ff2fd29c41f7175d9ef8dd794b28578449596ec7c7173ab
-        size: 1468854
-      placements:
-      - destination: resourcepacks/Refined Buckets 3.0.zip
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 0e158332f123e4075662bab16c89a009cf39fbc0
-          sha512: >-
-            3b9c7f2eb699267cbb311563bb6864331aebec989fb6be81acd2000f96883849d29d96d584c26ffc4ff2fd29c41f7175d9ef8dd794b28578449596ec7c7173ab
-        location: l2nl8HQJ
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: l2nl8HQJ
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: l2nl8HQJ
-        provider: modrinth
-      selection:
-        id: 3xfWCDi5
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: l2nl8HQJ
-    title: Refined Buckets
-  refined-create-buckets:
-    content: resource-pack
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/5m3ARu6i/versions/ByxDrT5M/Refined%20%D0%A1reate%20Buckets%20PV.zip
-        kind: url
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 62a657d70f30286dfaf272a9529d9ac50a0330c4
-          sha512: >-
-            5e421da835064d4f48fb8b1028775a37e8f5f7908a619504f3aff2d04693b1acbcabba76df8ec85b5649f4c7ed6b7a53a13924de068004c4f2493d7e26d420d2
-        size: null
-      placements:
-      - destination: resourcepacks/Refined Сreate Buckets PV.zip
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 62a657d70f30286dfaf272a9529d9ac50a0330c4
-          sha512: >-
-            5e421da835064d4f48fb8b1028775a37e8f5f7908a619504f3aff2d04693b1acbcabba76df8ec85b5649f4c7ed6b7a53a13924de068004c4f2493d7e26d420d2
-        location: null
-        source: url-file
-      slot: primary
-    identity:
-      key: refined-create-buckets
-      kind: url
-    incompatibilities: []
-    selection: null
-    source-selector: null
-    title: refined-create-buckets
-  refined-tools:
-    content: resource-pack
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/6l1WUegn/versions/ndAFoNmO/Refined%20Tools%203.0.zip
-        kind: provider
-        pin:
-          project:
-            project: 6l1WUegn
-            provider: modrinth
-          selection:
-            id: ndAFoNmO
-            provider: modrinth
-        slot: Refined Tools 3.0.zip
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 87c5d441c5f71cb231f008e49834f3578a56fe8e
-          sha512: >-
-            0b874e634c89a2ebbf24f2658890b6d20d83974d5c0779ea3e9f655d58cb01922ff91bf374db1f872a77a3e359e3eb9184ce5107b6f3949947176715e0fe3d9b
-        size: 952724
-      placements:
-      - destination: resourcepacks/Refined Tools 3.0.zip
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 87c5d441c5f71cb231f008e49834f3578a56fe8e
-          sha512: >-
-            0b874e634c89a2ebbf24f2658890b6d20d83974d5c0779ea3e9f655d58cb01922ff91bf374db1f872a77a3e359e3eb9184ce5107b6f3949947176715e0fe3d9b
-        location: 6l1WUegn
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: 6l1WUegn
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: 6l1WUegn
-        provider: modrinth
-      selection:
-        id: ndAFoNmO
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: 6l1WUegn
-    title: Refined Tools
-  refined-torches:
-    content: resource-pack
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/M6aa729D/versions/c42bW0LS/Refined%20Torches%202.2.1.zip
-        kind: provider
-        pin:
-          project:
-            project: M6aa729D
-            provider: modrinth
-          selection:
-            id: c42bW0LS
-            provider: modrinth
-        slot: Refined Torches 2.2.1.zip
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: efad1717bdd3c7fc6d3f26c4df853b1c2bd4e04e
-          sha512: >-
-            3389497c34423a7e0fc70ebcf7299e3233667971f23ed5964eae5f76b973111389307a4e1ea6b22b9c792114ff201e53a8ec16daaf032128a44afc5915e37a5e
-        size: 18395557
-      placements:
-      - destination: resourcepacks/Refined Torches 2.2.1.zip
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: efad1717bdd3c7fc6d3f26c4df853b1c2bd4e04e
-          sha512: >-
-            3389497c34423a7e0fc70ebcf7299e3233667971f23ed5964eae5f76b973111389307a4e1ea6b22b9c792114ff201e53a8ec16daaf032128a44afc5915e37a5e
-        location: M6aa729D
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: M6aa729D
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: M6aa729D
-        provider: modrinth
-      selection:
-        id: c42bW0LS
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: M6aa729D
-    title: Refined Torches
   reform:
     content: mod
     files:
@@ -13211,7 +12452,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: b7cb339aea32a9020d1e801739386e55c02666565ae131689d9dad55800e359e
+intent-revision: 0a81782e6b8dc17e52374dba8538b1982c511ab624ed5dd44408567a257b8e52
 java-policy:
   historical-minimum: 21
   id: empack-java-1
@@ -13317,8 +12558,6 @@ required-edges:
   - entitytexturefeatures
   escalated:
   - create
-  fluid-foolish:
-  - punchymoves
   fzzy-config:
   - kotlin-for-forge
   hands-on-fishing:
@@ -13364,10 +12603,6 @@ required-edges:
   power-grid:
   - architectury-api
   - create
-  punched-backpacks:
-  - punchy-fpa
-  punchymoves:
-  - fluid-foolish
   questlog:
   - cloth-config
   refurbished-furniture:

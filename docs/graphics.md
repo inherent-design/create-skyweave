@@ -54,31 +54,13 @@ F8 reloads the selected shader. R remains available for recipe lookup and Power 
 
 ## Resource packs
 
-The selected client resources change plants, machinery, held items, mobs, and decorative objects. The [content list](MODLIST.md) owns the complete pack inventory and exact dependencies; the ordering and options below explain how to use them.
+Main retains Fresh Animations, Details, Objects, Quivers, Bray’s zombie variants, Fresh Vines, Better Leaves, Luminous Lanterns, Simple 3D Bars, Ray’s 3D Ladders, and the unlisted weather, shield, fire, sky, and connected-texture selections. The generated Visual Patches pack stays last for Create/Create Deco bar extrusions, pane lighting, native large-chain audio, and EMI browsing groups.
 
-Dedicated Sugar Cane sits above 3D Crops; RAY's Rails owns its selected rail models. Keep 3D Crops above Fresh Flower Pots for the four shared potted mushrooms and fungi as a fallback. **Skyweave: Visual Patches** sits above both and combines the 3D plants with Fresh pots and approved model compositions. Keep the patch at highest priority. Objects owns trapped-chest textures, reducing the front-face distinction from normal chests. Lootr retains its own opened/unopened appearance.
-
-Motschen’s Better Leaves 9.6 adds bushy leaf geometry and supplies its own leaf textures. MoreCulling uses `CHECK` for leaves; no additional leaf-culling mod is required by this selection. Interactive Foliage’s ambient leaf waving remains off. The pack uses ordinary 1.21.1 model geometry, but shader appearance and foliage interactions still need an in-game comparison. Existing players can enable `Better-Leaves-9.6.zip` in Resource Packs; new instances select it by default.
-
-Grassrise supplies short, biome-tinted grass blades through its bundled resource pack; snowy grass retains the native snowy model. Its mod automatically enables and prioritizes that pack, so a separate Grassrise ZIP is unnecessary. Compat’s optional `grassrise.shader_recipes` bridge recognizes the three qualified generated shader recipes without changing their filenames. It preserves Grassrise’s native transformation guards and supplies Photon 1.4’s default grass material. Shader preprocessing, marker activation and reload controls pass; rendered appearance, performance and grass on moving constructs still need review.
-
-The pinned 3D Crops archive declares a newer format despite its 1.21.1 download tag. Default options explicitly accept this inspected archive so Minecraft does not silently deselect it. This acceptance is specific to the pinned file; review it again on updates. Icons is excluded because its symbols add visual clutter.
-
-Punchy supplies the first-person animations; Hold My Items and InteractiveStuff are alternative animation systems and are not installed. Modefite reads the newer item definitions on Minecraft 1.21.1, and RespackOpts supplies resource-pack options. Luminous owns lanterns. Enchanted Fishing Line adds a client-side simulated fishing line.
-
-Fresh installations receive this selection. Existing installations retain player options unless explicitly synchronized. Reordering packs changes which overlapping models win. These packs do not restyle every modded counterpart; moving ships, Copycats, large farms and shader interactions still need visual testing.
+The optional animation and selected 3D stack is preserved on `punched-3D`. Main omits Punchy/Moves, Fluid & Foolish, Punched Backpacks, Refined Tools/Torches/Buckets/Create Buckets, Just 3D Potions, Artifacts 3D, RAY’s Rails, 3D Crops/Sugar Cane, Fresh Flower Pots, and non-bar elective generated geometry. Native mod models and world animations remain selected.
 
 ### Model choices
 
-In **Options → Resource Packs**, use the configuration button for **Skyweave: Visual Patches**. Its choices are personal visual preferences; applying them reloads resources. Use **F3+T** after an external resource-pack update.
-
-**Lighting** has separate placed and held redstone torch choices: Nautilus 3D, Refined Torches and vanilla. Both default to Nautilus. **Workstations** offers Nautilus, Classic 3D and vanilla crafting tables, plus independent **Nautilus file** (on) and **Nautilus pencil** (off) controls. Selected accessories appear at every table position; drawers retain their donor variations. The Nautilus enchanting model is fitted to Easy Magic's item surface. These model choices do not change crafting or enchanting rules.
-
-To compare torches, change **Held redstone torch** for the object in your hand or **Placed redstone torches** for blocks in the world. Use **Done** on Lighting, then **Done** on the parent pack page and wait for resource loading to finish. Esc/Cancel is not the tested save path. The saved choices live beside the ZIP in `resourcepacks/skyweave-visual-patches-0.1.0.zip.rpo`; do not delete that preference file during an update. Both styles retain the red glowing head and wooden handle, so compare from the same close viewpoint. Nautilus' ordinary held model has a gray collar below the head; Refined retains its separate animated item model and particles.
-
-**Chains** independently controls vanilla chains, Design n’ Decor's large chains, and Luminous lantern chains/handles. Other categories let you compare the selected plants, doors, lamps, bars, storage and workstation families against lower packs. Keep their source packs selected: switching off a patch reveals lower resources rather than uninstalling them. Required loading repairs remain active.
-
-Fresh Animations and Details are enabled by default. Keep Details above the base, Fresh Objects above both, Quivers above those, and Visual Patches at highest priority. Quivers adds the selected skeleton-family back equipment; Fresh Objects supplies vanilla object artwork; Styled adapts supported effective vanilla chest resources to Lootr. Punchy's player animations do not by themselves require disabling these mob packs.
+Main has no elective Visual Patches style-option tree. Use the retained packs' own settings where supported. Existing saved resource selections remain player preferences; an update removes managed pack files through empack rather than silently replacing options. The [resource maintenance guide](developers/visual-resources.md) records source ownership and the preserved branch.
 
 ## Lootr: Styled
 
@@ -89,8 +71,6 @@ Use `/lootrstyled` or NeoForge’s Mods configuration button. Model and artwork 
 Local profiles live under `config/lootr_styled/`. Export makes an editable copy and never replaces an existing directory; artwork can be included when requested. User choices and local profiles are client preferences. Choose **Default** in Artwork to use the addon’s textures. The pack’s older relighting-editor export remains a separate local preview.
 
 ## Player and world effects
-
-3D Skin Layers adds depth to the outer skin layer without changing player collision or movement. Its preferences live in `config/skinlayers.json`. Punchy owns first-person animation; Moves owns the selected player and cape animation direction. Compat’s `punchy_moves.touch_n_motion` startup adaptation connects the pinned Touch’n Motion body/contact and pose-copy API without another cape engine.
 
 For eye detection, manual marking, ordinary-skin fallback, and exporting a skin with face marks, see [animated faces and your skin](animated-faces.md).
 

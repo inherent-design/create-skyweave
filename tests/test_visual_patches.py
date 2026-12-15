@@ -47,6 +47,62 @@ class VisualPatches(unittest.TestCase):
                 self.assertFalse(patches.generate_pack(root, output, check=True)[0])
             self.assertEqual(output.read_bytes(), b'candidate')
 
+    def test_retained_output_keeps_groups_and_drops_elective_model_owners(self):
+        import io
+        from zipfile import ZipFile
+        groups = {'schema': 1, 'groups': [{'id': 'test/variants', 'label': 'Test variants',
+                                         'members': ['example:one', 'example:two']}]}
+        config = {'compatibility': {'fusion_pane_lighting': True}, 'credits': []}
+        pane = 'assets/minecraft/models/block/mt-ct/glass_pane.json'
+        with patch.object(patches, 'build_pane_lighting', return_value={pane: {'ambient_occlusion': False}}):
+            output = patches.build({'mt-ct-d': object()}, config,
+                metadata={'pack': {'pack_format': 34}}, icon=b'icon', emi_groups=groups)
+        with ZipFile(io.BytesIO(output)) as archive:
+            self.assertIn(pane, archive.namelist())
+            self.assertIn('assets/create_skyweave/stack_groups/test/variants.json', archive.namelist())
+            self.assertIn('assets/create_skyweave/lang/en_us.json', archive.namelist())
+            self.assertFalse(any('/punchy' in name or '/visual_options/' in name for name in archive.namelist()))
+        with self.assertRaisesRegex(ValueError, 'Retired elective'):
+            patches.build({}, {'compatibility': {'refined_buckets': True}},
+                          metadata={'pack': {'pack_format': 34}}, icon=b'icon')
+
+    def test_native_chain_audio_refuses_new_upstream_audio_or_changed_contract(self):
+        import io, json
+        from zipfile import ZipFile
+        sounds = {'large_chain_' + action: {'sounds': [{'name': 'design_decor:large_chain/' + action}],
+                    'subtitle': 'kept'} for action in ('break', 'step', 'place', 'hit', 'fall')}
+        def fixture(audio=False):
+            output = io.BytesIO()
+            with ZipFile(output, 'w') as z:
+                z.writestr('assets/dndecor/sounds.json', json.dumps(sounds))
+                if audio:z.writestr('assets/dndecor/sounds/chain.ogg', b'new native audio')
+            output.seek(0)
+            return ZipFile(output)
+        with fixture() as archive:
+            result = patches.chain_sounds(archive)
+            self.assertEqual(len(result), 5)
+            self.assertEqual(result['large_chain_hit']['sounds'][0]['name'], 'minecraft:block.chain.hit')
+            self.assertEqual(result['large_chain_hit']['subtitle'], 'kept')
+        with fixture(True) as archive, self.assertRaisesRegex(ValueError, 'now supplies chain audio'):
+            patches.chain_sounds(archive)
+        sounds['large_chain_hit']['sounds'][0]['name'] = 'dndecor:corrected_native_chain'
+        with fixture() as archive, self.assertRaisesRegex(ValueError, 'chain sound contract changed'):
+            patches.chain_sounds(archive)
+
+    def test_profile_recipes_never_ship_or_require_profile_artwork(self):
+        import io, json
+        from zipfile import ZipFile
+        recipes = {'schema': 1, 'recipes': [{'id': 'profile', 'enabled': False,
+                    'delivery': 'lootr-styled-profile'}]}
+        output = patches.build({}, {}, recipes=recipes,
+                               metadata={'pack': {'pack_format': 34}}, icon=b'icon')
+        with ZipFile(io.BytesIO(output)) as archive:
+            self.assertFalse(any('/lootr' in path for path in archive.namelist()))
+        recipes['recipes'][0]['enabled'] = True
+        with self.assertRaisesRegex(ValueError, 'Only retained bars'):
+            patches.build({}, {}, recipes=recipes,
+                          metadata={'pack': {'pack_format': 34}}, icon=b'icon')
+
     def test_changed_archive_is_rejected(self):
         source = {'path': 'fixture.zip', 'sha512': hashlib.sha512(b'original').hexdigest()}
         self.assertEqual(patches.verify_bytes(b'original', source), b'original')

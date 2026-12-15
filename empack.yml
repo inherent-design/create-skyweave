@@ -506,18 +506,6 @@ dependencies:
     environment:
       client: required
       server: unsupported
-  3d-crops:
-    source: modrinth:3d-crops
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-  3d-sugar-cane:
-    source: modrinth:3d-sugar-cane
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
   fresh-animations:
     source: modrinth:fresh-animations
     type: resource-pack
@@ -566,18 +554,6 @@ dependencies:
     environment:
       client: required
       server: unsupported
-  rays-3d-rails:
-    source: modrinth:rays-3d-rails
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-  fresh-flower-pots:
-    source: modrinth:fresh-flower-pots
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
   create-touch-ups:
     source: modrinth:create-touch-ups
     type: resource-pack
@@ -598,24 +574,6 @@ dependencies:
       server: unsupported
   fresh-animations-objects:
     source: modrinth:fresh-animations-objects
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-  refined-tools:
-    source: modrinth:6l1WUegn
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-  refined-torches:
-    source: modrinth:M6aa729D
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-  refined-buckets:
-    source: modrinth:l2nl8HQJ
     type: resource-pack
     environment:
       client: required
@@ -643,18 +601,6 @@ dependencies:
       server: unsupported
   enchanted-fishing-line:
     source: modrinth:FtXZNeim
-    environment:
-      client: required
-      server: unsupported
-  refined-create-buckets:
-    type: resource-pack
-    source:
-      kind: url
-      downloads:
-        - https://cdn.modrinth.com/data/5m3ARu6i/versions/ByxDrT5M/Refined%20%D0%A1reate%20Buckets%20PV.zip
-    digests:
-      sha1: 62a657d70f30286dfaf272a9529d9ac50a0330c4
-      sha512: 5e421da835064d4f48fb8b1028775a37e8f5f7908a619504f3aff2d04693b1acbcabba76df8ec85b5649f4c7ed6b7a53a13924de068004c4f2493d7e26d420d2
     environment:
       client: required
       server: unsupported
@@ -837,20 +783,9 @@ dependencies:
     environment:
       client: required
       server: unsupported
-  punchy-fpa:
-    side: client
-    source: modrinth:punchy-fpa
   emf-compat-core:
     side: client
     source: modrinth:emf-compat-core
-  punchymoves:
-    side: client
-    source: modrinth:punchymoves
-  punched-backpacks:
-    source: modrinth:punched-backpacks
-    type: resource-pack
-    side: client
-    pin: prexQWb0
 
   touch-n-motion:
     source:
@@ -873,20 +808,8 @@ dependencies:
       server: unsupported
   artifacts:
     source: modrinth:artifacts
-  artifacts-3d:
-    source: modrinth:artifacts-3d
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
   fresh-vines:
     source: modrinth:fresh-vines
-    type: resource-pack
-    environment:
-      client: required
-      server: unsupported
-  just-3d-potions-punchy-1.21-backport:
-    source: modrinth:just-3d-potions-punchy-1.21-backport
     type: resource-pack
     environment:
       client: required

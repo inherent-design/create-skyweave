@@ -13,9 +13,6 @@ PREPARERS = (
     'build-resource-pack-repairs.py',
     'build-resource-patches.py',
     'build-visual-patches.py',
-    'build-animation-packs.py',
-    'build_package_gestures.py',
-    'build_dough_gestures.py',
 )
 
 

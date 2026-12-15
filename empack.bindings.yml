@@ -362,15 +362,6 @@ bindings:
             client: required
             server: unsupported
           layer: common
-  punchymoves:
-    placement:
-      files:
-        primary:
-        - destination: mods/punchymoves.jar
-          environment:
-            client: required
-            server: unsupported
-          layer: common
   kaleidoscope-cookery:
     placement:
       files:
@@ -463,7 +454,6 @@ policies:
   config/kaleidoscope_tavern-common.toml: managed
   config/lootr_styled/settings.json: seed
   config/cmdcam-client.json: seed
-  config/punchy/triggerable-keybindings.json: seed
   config/flashback/flashback.json: seed
   config/sable_beyond/other.json: seed
   server.properties: seed
@@ -618,7 +608,6 @@ policies:
   config/powergrid-client.toml: seed
   config/powergrid-common.toml: managed
   config/powergrid-server.toml: seed
-  config/punchy_moves/tutorial_seen_v1: seed
   config/questlog-client.json: seed
   config/questlog/chapters/cargo.json: managed
   config/questlog/chapters/electricity.json: managed
@@ -719,9 +708,6 @@ policies:
   config/sky_archipelago-server.toml: managed
   config/sky_archipelago/default-preset.toml: managed
   config/sky_archipelago/presets/eee.json: managed
-  config/skyweave/animation-packs/lantern-grip.zip: managed
-  config/skyweave/animation-packs/package-gestures.zip: managed
-  config/skyweave/animation-packs/dough-gestures.zip: managed
   config/skyweave/shaders/recipes/bsl-colorwheel.json: managed
   config/skyweave/shaders/recipes/photon-skyweave.json: managed
   config/skyweave/shaders/recipes/complementary-euphoria-skyweave.json: managed

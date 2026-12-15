@@ -1,20 +1,11 @@
 {
   "schema": 1,
   "sources": {
-    "fresh-flower-pots": {
-      "dependency": "fresh-flower-pots"
+    "mt-ct-d": {
+      "dependency": "mt-ct-d"
     },
-    "3d-crops": {
-      "dependency": "3d-crops"
-    },
-    "create-deco": {
-      "dependency": "create-deco"
-    },
-    "fresh-animations-objects": {
-      "dependency": "fresh-animations-objects"
-    },
-    "entity-model-features": {
-      "dependency": "entity-model-features"
+    "create-design-n-decor": {
+      "dependency": "create-design-n-decor"
     },
     "lootr": {
       "dependency": "lootr"
@@ -22,200 +13,23 @@
     "create": {
       "dependency": "create"
     },
-    "create-design-n-decor": {
-      "dependency": "create-design-n-decor"
+    "create-deco": {
+      "dependency": "create-deco"
     },
     "minecraft": {
       "version": "1.21.1",
       "path": ".cache/resource-inputs/minecraft-1.21.1.jar",
       "url": "https://piston-data.mojang.com/v1/objects/30c73b1c5da787909b2f73340419fdf13b9def88/client.jar",
       "sha512": "a63c09e9b8cfe80bd5815c88818291d54cbe7c9ffcd806be6365376e865c44d5aa85e8348467e6ded8f4d9722047d3c5b075f755047a982c2e75223d2b9f68ac"
-    },
-    "3d-default": {
-      "version": "ii4vkhQ0",
-      "path": ".cache/resource-inputs/3d-default.zip",
-      "sha512": "729c0973cbe7086970775db943821b996242b5fc90a316ca58ec1ae05514ecbd7e8fa8c6aa0cf4445011a78425d5a595ac765e34c066db594f2aa02ccea80bbc",
-      "url": "https://cdn.modrinth.com/data/5aPp18Lx/versions/ii4vkhQ0/3D%20Default%201.20%2B%20v1.16.0.zip",
-      "selection": "build-only"
-    },
-    "classic-3d": {
-      "version": "kxAXta7M",
-      "path": ".cache/resource-inputs/classic-3d.zip",
-      "sha512": "935a30efada776688615eaf51563bb8f40118e35124af0b2edd1e14dcc8d476b00fdd5c8ce2dd5f3bc2960006691dc4b5a5240924c8f13c8777beb9fd994da96",
-      "url": "https://cdn.modrinth.com/data/FRSckbRo/versions/kxAXta7M/%C2%A76%C2%A7lClassic%203D%C2%A7c%20v2.0.0-A.9%C2%A7e%201.21.zip",
-      "selection": "build-only"
-    },
-    "nautilus3d": {
-      "version": "BYoL3YKt",
-      "path": ".cache/resource-inputs/nautilus3d.zip",
-      "sha512": "14dccc63880e6943c313b19b2df21cf1bc46cd31bb50a5334acab9ff93c87801e6a6686310aced9a409af06b84ed1f1e4c293de08f57b3174fc0a836bc948834",
-      "url": "https://cdn.modrinth.com/data/1MyOrwfu/versions/BYoL3YKt/Nautilus3D-V2.2.zip",
-      "selection": "build-only"
-    },
-    "3d-plants": {
-      "version": "xQ41qLei",
-      "path": ".cache/resource-candidates/3d-plants.zip",
-      "sha512": "17dbdfebe84e2c3cab4b74707726dad2bc3d9efcf2b2a14b244850fe6d422cecd6e946ac2ce7fe89d6fd1767ffe71f6e7d730318e9a0a926f89f5301f4b7b773",
-      "url": "https://cdn.modrinth.com/data/ghc0v6DT/versions/xQ41qLei/Vervada-s-enhanced-plants.zip",
-      "selection": "build-only"
-    },
-    "3dvanilla": {
-      "version": "5OUPEuwF",
-      "path": ".cache/resource-candidates/3dvanilla.zip",
-      "sha512": "2878c1108216933a1c6976ac6dee8a0d8e413b85c9b59010433e14dbf5318b3c7b00c521f1a4b20ba818de2a5aa72576a8fec6a3cf023ffaf71a0968c71938e0",
-      "url": "https://cdn.modrinth.com/data/di3Wfoht/versions/5OUPEuwF/3D%20Vanilla%201.16%2B.zip",
-      "selection": "build-only"
-    },
-    "jacobs-workspace-plus": {
-      "version": "bszrY1CR",
-      "path": ".cache/resource-candidates/jacobs-workspace-plus.zip",
-      "sha512": "7ca1bf29b7889690eb3c1cdab871c2497ddd5aace38381b02e09f08e71205c4deb6cf66732492d8750c4b06c272f0a30da39d8d06f82f339a252581a0afd02e3",
-      "url": "https://cdn.modrinth.com/data/xpRegpE4/versions/bszrY1CR/Jacob%E2%80%99s%20Workspace%2B%20%281.14%2B%29.zip",
-      "selection": "build-only"
-    },
-    "toastys-perfect-pitchers-3d-pitcher-plants": {
-      "version": "1wfNUDsn",
-      "path": ".cache/resource-candidates/toastys-perfect-pitchers-3d-pitcher-plants.zip",
-      "sha512": "c91a9a6c0c315522a21e94e8ed9698f6a03041ed9ee7ad03d5672bab577a89b139efa79e125fa38864e8d960882e14059947cdf4ba60eb184777331d91e9dcee",
-      "url": "https://cdn.modrinth.com/data/mdxJ2lRj/versions/1wfNUDsn/Toasty%27s%20Perfect%20Pitchers%20v3.zip",
-      "selection": "build-only"
-    },
-    "ulticraft-models-3d": {
-      "version": "vRQx6yxi",
-      "path": ".cache/resource-candidates/ulticraft-models-3d.zip",
-      "sha512": "65c635f1b838aff23cc7190dc5e77cc917997357db9b970a3461c34e30a9688d6fee2bd21af8506cacefa983ef618cff8d0765d66dddbd08ca3f67403ec68c7d",
-      "url": "https://cdn.modrinth.com/data/ejmzg9VI/versions/vRQx6yxi/UltiCraft-Models3D-2.97.0.zip",
-      "selection": "build-only"
-    },
-    "rechiseled-create": {
-      "version": "VnOezhJR",
-      "path": "pack/mods/rechiseledcreate-1.1.1-neoforge-mc1.21.jar",
-      "sha512": "ca77dea4dd3276105176578855b0ffd9f48256bed58701a86171b05db1116a29592871ca7d6d5acc9a023270a45654feb4ab7153026eb751d567e7bf892ca560",
-      "url": "https://cdn.modrinth.com/data/E6867niZ/versions/VnOezhJR/rechiseledcreate-1.1.1-neoforge-mc1.21.jar",
-      "provider": "url"
-    },
-    "mt-ct-d": {
-      "dependency": "mt-ct-d"
-    },
-    "refined-buckets": {
-      "dependency": "refined-buckets"
-    },
-    "refined-create-buckets": {
-      "version": "ByxDrT5M",
-      "path": "pack/resourcepacks/Refined Сreate Buckets PV.zip",
-      "sha512": "5e421da835064d4f48fb8b1028775a37e8f5f7908a619504f3aff2d04693b1acbcabba76df8ec85b5649f4c7ed6b7a53a13924de068004c4f2493d7e26d420d2",
-      "url": "https://cdn.modrinth.com/data/5m3ARu6i/versions/ByxDrT5M/Refined%20%D0%A1reate%20Buckets%20PV.zip",
-      "provider": "url"
-    },
-    "3d-flint-steel-for-punchy": {
-      "version": "oJUygH2s",
-      "selection": "build-only",
-      "path": ".cache/resource-inputs/3d-flint-steel-for-punchy-26.3.zip",
-      "sha512": "22ba45bf0c5e16b10ac5e6af5d1ee42750b290a9335e2c90a2a39d7f8748b5e69570b0524aa9dd7ee2e0b85f8559ab032b5a02b777dd8a2b61bb658e28a927f3",
-      "url": "https://cdn.modrinth.com/data/HprzSiqB/versions/oJUygH2s/3D%20Flint%20%26%20Steel%20for%20Punchy.zip"
-    },
-    "create-factory": {
-      "dependency": "create-factory"
-    },
-    "create-propulsion-simulated": {
-      "dependency": "create-propulsion-simulated"
-    },
-    "create-confectionery": {
-      "dependency": "create-confectionery"
-    },
-    "power-grid": {
-      "dependency": "power-grid"
-    },
-    "create-big-cannons": {
-      "dependency": "create-big-cannons"
-    },
-    "create-aeronautics": {
-      "dependency": "create-aeronautics",
-      "archive_entry": "META-INF/jarjar/dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.3.jar",
-      "nested_sha512": "f92f76d6ca17938faa3e68c0d0f59d27db95cc619a84f123a4d362f01ed2ecbe181ebbfdf8d435c2bce99a0ac276862c69c953c11276a2dc75aa7a6a3c7a6df6"
-    },
-    "simple-3d-chain": {
-      "version": "zkBdTrjs",
-      "path": ".cache/resource-inputs/simple-3d-chain.zip",
-      "sha512": "9447780d91b855c63cdb8e166c40034db42284a52ab526ba50c3abc6373e0656a1134b8500d7a38fb3b252f4bb3b392b2c562038165fbb8d5469db9fd453692b",
-      "url": "https://cdn.modrinth.com/data/ZKeBoQDj/versions/zkBdTrjs/simple-3d-chain.zip",
-      "selection": "build-only"
-    },
-    "luminous-lanterns": {
-      "dependency": "luminous-lanterns"
-    },
-    "refined-torches": {
-      "dependency": "refined-torches"
-    },
-    "create-fresh-items": {
-      "version": "iqx9mmIr",
-      "path": ".cache/resource-inputs/create-fresh-items-1.2.2.zip",
-      "sha512": "9e09a467ff5c2e5187d4df4c1cb6aa0ca34916b89b429f5e48fcde92287018c707bf1b4f134d617fecdc1196aa0a425fcce5852f2bedd621ec652cadb8c304be",
-      "url": "https://cdn.modrinth.com/data/iiESLHPz/versions/iqx9mmIr/Create_%20Fresh%20Items.zip",
-      "selection": "build-only"
-    },
-    "3d-cave-vines": {
-      "version": "uifXOpi7",
-      "path": ".cache/resource-inputs/3d-cave-vines.zip",
-      "sha512": "6b2742452b59d0d7ebac496e0af4c537458155e7adfdbb8ee9342cba2de90d94bd82ec140dddbc1d8f7aa191987c2e811935b99af67e4d146a86105bcb26dde9",
-      "url": "https://cdn.modrinth.com/data/dnD3uXxc/versions/uifXOpi7/%C2%A7e3D%20Cave%20Vines.zip",
-      "selection": "build-only"
-    },
-    "mc2-interactive-foliage": {
-      "dependency": "mc2-interactive-foliage"
-    },
-    "kaleidoscopetavern": {
-      "dependency": "kaleidoscopetavern"
     }
   },
   "compatibility": {
-    "window_interior_faces": false,
     "fusion_pane_lighting": true,
-    "refined_buckets": true,
-    "native_item_handoffs": true,
-    "flint_and_steel_backport": true,
-    "configurable_visuals": true,
-    "foliage_veil_wind": false,
-    "vanilla_chest_composition": true
+    "dnd_chain_sounds": true
   },
   "credits": [
-    "Fresh Flower Pots — BlueHDGaming: https://modrinth.com/resourcepack/fresh-flower-pots",
-    "3D Crops Revamped — vexcenot; adapted models credit Stridey; project credits NinthWorld: https://modrinth.com/resourcepack/3d-crops",
-    "Create Deco — talrey, Ordana and Baileybun: https://modrinth.com/mod/create-deco",
-    "Fresh Animations: Objects — FreshLX: https://modrinth.com/resourcepack/fresh-animations-objects",
-    "Compatibility adaptations and generated geometry — Create: Skyweave",
-    "Original assets retain their authors’ licenses. Required packs/mods supply unmodified textures; selected donor textures are included with their models.",
-    "Create — simibubi and contributors: https://modrinth.com/mod/create",
-    "Design n’ Decor — LopyLuna and contributors: https://modrinth.com/mod/create-design-n-decor",
-    "Fresh Animations and Details — FreshLX: https://modrinth.com/resourcepack/fresh-animations-details",
-    "3D Default — GeForceLegend: https://github.com/GeForceLegend/Minecraft-3D-Default",
-    "3d-default: GPL-3.0-only; selected assets adapted into isolated namespaces. Source: https://github.com/GeForceLegend/Minecraft-3D-Default",
-    "Classic 3D — ThePinkHacker: https://github.thepinkhacker.com/classic-3d-redux",
-    "classic-3d: GPL-3.0-only; selected assets adapted into isolated namespaces. Source: https://github.thepinkhacker.com/classic-3d-redux",
-    "Nautilus 3D — Waschtl and playtrix: https://github.com/FabianMPunkt/Nautilus3D",
-    "nautilus3d: AGPL-3.0-only; selected assets adapted into isolated namespaces. Source: https://github.com/FabianMPunkt/Nautilus3D",
-    "Lootr storage artwork: native Lootr textures, relit by Create: Skyweave. Original source: https://modrinth.com/mod/lootr; exact inputs and approved artwork fingerprints are recorded in SOURCES.json.",
-    "Vervada's enhanced plants: selected model/texture features adapted by Create: Skyweave. Source: https://modrinth.com/resourcepack/3d-plants; license: CC-BY-SA-4.0. Unselected assets are not included.",
-    "3D Vanilla: selected model/texture features adapted by Create: Skyweave. Source: https://modrinth.com/resourcepack/3dvanilla; license: Apache-2.0. Unselected assets are not included.",
-    "Jacob’s 3D Workspace+: selected model/texture features adapted by Create: Skyweave. Source: https://modrinth.com/resourcepack/jacobs-workspace-plus; license: CC-BY-NC-4.0. Unselected assets are not included.",
-    "Toasty's Perfect Pitchers (3d pitcher plants): selected model/texture features adapted by Create: Skyweave. Source: https://modrinth.com/resourcepack/toastys-perfect-pitchers-3d-pitcher-plants; license: LicenseRef-All-Rights-Reserved. Unselected assets are not included.",
-    "3D Models: selected model/texture features adapted by Create: Skyweave. Source: https://modrinth.com/resourcepack/ulticraft-models-3d; license: CC-BY-NC-SA-4.0. Unselected assets are not included.",
-    "Midnighttigger's Default Connected Textures: pane model ambient-occlusion property spelling adapted to Fusion's schema by Create: Skyweave; geometry and textures retained. Source: https://modrinth.com/resourcepack/mt-ct-d; exact input recorded in SOURCES.json.",
-    "Refined Buckets 3.0 — patovskiz: https://modrinth.com/resourcepack/refined-buckets; required external models and textures remain in that pack.",
-    "Refined Create Buckets — CRAFTINGC00KIE and patovskiz: https://modrinth.com/resourcepack/refined-reate-buckets; required external honey/chocolate textures remain in that pack. Create: Skyweave supplies model references and current-base bindings.",
-    "3D Flint & Steel for Punchy — vikicapikica094: https://modrinth.com/resourcepack/3d-flint-steel-for-punchy; selected models/textures adapted for Minecraft 1.21.1 with Modefite, CC-BY-SA-4.0. Shelf/name selectors omitted; original geometry retained.",
-    "Create: Factory: native fluid surfaces referenced by the Refined bucket bindings; original assets remain in the required mod. https://modrinth.com/mod/create-factory (exact input recorded in SOURCES.json).",
-    "Create Propulsion: Simulated: native fluid surfaces referenced by the Refined bucket bindings; original assets remain in the required mod. https://modrinth.com/mod/create-propulsion-simulated (exact input recorded in SOURCES.json).",
-    "Create Confectionery: native fluid surfaces referenced by the Refined bucket bindings; original assets remain in the required mod. https://modrinth.com/mod/create-confectionery (exact input recorded in SOURCES.json).",
-    "Create: Power Grid: native fluid surfaces referenced by the Refined bucket bindings; selected acid frames are reordered for Punchy under Apache-2.0, with license retained in LICENSES/powergrid-Apache-2.0.txt. https://modrinth.com/mod/power-grid (exact input recorded in SOURCES.json).",
-    "Create Big Cannons: native fluid surfaces referenced by the Refined bucket bindings; original assets remain in the required mod. https://modrinth.com/mod/create-big-cannons (exact input recorded in SOURCES.json).",
-    "Minecraft 1.21.1 water surface — Mojang/Microsoft; tinted with the pinned Propulsion client fluid colours for turpentine and oxidizer. Only the generated bucket surfaces are included; exact source input and ARGB values are recorded in SOURCES.json and held-items.json.",
-    "Create Aeronautics: native Levitite Blend surface referenced from the exact nested Aeronautics JAR; original assets remain in the required mod. https://modrinth.com/mod/create-aeronautics (outer and nested identities recorded in SOURCES.json).",
-    "Simple 3D Chain 1.1.1 — poqbox: https://modrinth.com/resourcepack/simple-3d-chain; selected chain geometry under BSD-3-Clause. Lantern/sign templates omitted; original resources retain their authors’ rights.",
-    "Refined Torches 2.2.1 — patovskiz: https://modrinth.com/resourcepack/refined-torches; selected original model definitions provide explicit A/B fallbacks; textures and animated geometry remain supplied by the required pack.",
-    "Luminous Lanterns 1.1.1 — tixul: https://modrinth.com/project/9k8RMjsM; selected model bodies retained and standing handles/fallback hanging links extruded by Create: Skyweave. Matched 3D-chain hanging links use Minecraft's chain texture and link axes. Original assets retain upstream LicenseRef-All-Rights-Reserved terms; Luminous textures remain in the required pack.",
-    "Create: Fresh Items 1.2.2 — VidTDM_XD, cyber, and contributors credited upstream: https://modrinth.com/resourcepack/create-fresh-food. Selected item definitions/models/textures are namespaced and supplied under GPL-3.0-or-later; exact inputs and adaptations are recorded in SOURCES.json.",
-    "3D Cave Vines — CRAFTINGC00KIE: https://modrinth.com/resourcepack/3d-cave-vines; selected berry/plain head and plant models with their texture closure, under MIT. Item textures and global OptiFine emission settings remain outside this block selection.",
-    "Kaleidoscope Tavern: six native juice surfaces referenced by the Refined bucket bindings; original textures remain in the required mod. https://modrinth.com/mod/kaleidoscopetavern (exact input recorded in SOURCES.json)."
+    "Midnighttigger's Default Connected Textures — Midnighttigger: https://modrinth.com/resourcepack/mt-ct-d; preserve native Fusion pane-lighting properties.",
+    "Design n’ Decor — LopyLuna and contributors: https://modrinth.com/mod/create-design-n-decor; native large-chain events use vanilla chain sounds while the selected source has no corresponding audio.",
+    "Create and Create Deco — simibubi, talrey, Ordana, Baileybun, and contributors: native bar textures extruded by Create: Skyweave; original textures remain in their required mods."
   ]
 }

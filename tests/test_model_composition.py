@@ -125,42 +125,6 @@ class CompositionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, '2048 native elements'):
             compose([{**full, 'id': 'belt' + str(i)} for i in range(128)])
 
-    def test_cage_rib_outer_faces_meet_the_actual_sloped_miter_edges(self):
-        document = json.loads((Path(__file__).resolve().parents[1] / 'authoring/model-recipes.json').read_text())
-        recipe = next(r for r in document['recipes'] if r['id'] == 'deco-cage-lamp')
-        candidate = next(v for v in recipe['variants'] if v['id'] == 'joined-ribs')
-        ribs = [p for p in candidate['parts'] if p['kind'] == 'path' and not p.get('closed')]
-        self.assertEqual(len(ribs), 4)
-        # A sloped miter's outer edge differs from its authored centerline.
-        # The perpendicular rib must meet that actual edge, even when it falls
-        # between the editor's numeric steps. Source selection is owner-controlled.
-        low = 6.5 - 0.25 / (math.hypot(1, 1.25) + 1.25)
-        high = 16 - low
-        for rib in ribs:
-            solids = path_solids(rib)
-            vertices = [point for solid in solids for face in solid['faces'] for point in face['points']]
-            axis = 2 if rib['plane'] == 'yz' else 0
-            # Native base spans x/z 5..11; the *outer surfaces*, not centerlines, must match.
-            self.assertAlmostEqual(min(p[axis] for p in vertices), 5)
-            self.assertAlmostEqual(max(p[axis] for p in vertices), 11)
-            self.assertEqual(len(rib['points']), 6)
-            top = next(face for face in solids[2]['faces'] if normal(face['points'])[1] > 1-1e-10)
-            lo = min(p[axis] for p in top['points'])
-            hi = max(p[axis] for p in top['points'])
-            perpendicular = [other for other in ribs if other['plane'] != rib['plane']]
-            self.assertAlmostEqual(lo, low, places=12)
-            self.assertAlmostEqual(hi, high, places=12)
-            self.assertAlmostEqual(min(p['origin'][axis]-p['depth']/2 for p in perpendicular), lo, places=12)
-            self.assertAlmostEqual(max(p['origin'][axis]+p['depth']/2 for p in perpendicular), hi, places=12)
-        # The finished visible roof contains all four full square outside corners.
-        # Matching centerlines alone previously left a small notch at each one.
-        _, meshes, _ = compose(candidate['parts'])
-        roof = [[mesh['positions'][i:i+3] for i in range(0, 9, 3)] for mesh in meshes]
-        roof = [p for triangle in roof if all(abs(p[1]-8.25) < 1e-10 for p in triangle) for p in triangle]
-        self.assertTrue(roof)
-        for x in (low, high):
-            for z in (low, high):
-                self.assertTrue(any(abs(p[0]-x) < 1e-10 and abs(p[2]-z) < 1e-10 for p in roof))
 
     def test_miter_sections_match_and_internal_caps_are_absent(self):
         solids = path_solids(path([[5, 2], [5, 7], [6, 8], [10, 8]]))

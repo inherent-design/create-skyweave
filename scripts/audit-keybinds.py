@@ -14,7 +14,6 @@ SOURCES = (
     'authoring/visual-patches.json', 'authoring/resource-selections.json', 'tools/input-audit/KeybindAudit.java',
     'tools/input-audit/PostFixRemapProbe.java',
     'overrides/client/config/inventoryprofilesnext/inventoryprofiles.json',
-    'overrides/client/config/punchy/triggerable-keybindings.json',
     'overrides/common/config/skyweave/skyweave_compat-features.properties',
     'overrides/common/config/emi.css', 'overrides/client/config/MouseTweaks.cfg',
     'overrides/client/config/invmove.json', 'overrides/client/config/invmove/emi.json',

@@ -7,7 +7,7 @@ Use a published pack release for installation and match the server's version for
 Start with [client setup](getting-started.md) to import the pack, select Java and memory, and make or join a world. For hosting, use [server maintenance](server.md); for a failed launch or update, use [troubleshooting](troubleshooting.md).
 
 - [Graphics](graphics.md): shaders, distant terrain, and display problems.
-- [Animated faces](animated-faces.md): animated eyes and skin markings.
+- [Animated faces](animated-faces.md): preserved-branch face tooling and existing skin data.
 - [Operator tools](operator-tools.md): island/structure searches and permitted travel.
 
 ## Explore, build, and progress

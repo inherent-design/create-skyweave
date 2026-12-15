@@ -8,7 +8,7 @@ from zipfile import ZipFile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from archive_output import archive_bytes
-from resource_pack_repairs import repair, BOW_ORPHANS, NOTICE, TIMESTAMP, REFINED_LANTERN_FILES
+from resource_pack_repairs import repair, NOTICE, TIMESTAMP
 
 
 def fixture(entries):
@@ -23,30 +23,16 @@ RETAINED = {'pack.mcmeta': b'{"pack":{"pack_format":34}}',
 
 
 class ResourcePackRepairs(unittest.TestCase):
-    def tool_entries(self):
-        entries = {**RETAINED, **{path: b'{condition:"arrowModel.old"}' for path in BOW_ORPHANS}}
-        for arrow in ('arrow', 'spectral_arrow'):
-            entries[f'assets/minecraft/optifine/cem/{arrow}.jem'] = json.dumps({
-                'credit': 'Original author', 'textureSize': [32, 32], 'texture': arrow + '.png',
-                'models': [{'part': part, 'id': part, 'invertAxis': 'xy',
-                            'translate': [0, -3.5, 4], 'rotate': [45, -90, 0],
-                            'boxes': [{'coordinates': [0, 0, 0, 4, 1, 1], 'textureOffset': [0, 0]}],
-                            'animations': [{'this.rx': 0, 'this.ry': 0}]}
-                           for part in ('back', 'cross_1', 'cross_2')]}).encode()
-            entries[f'assets/minecraft/optifine/cem/{arrow}.png'] = b'original image'
-        return entries
 
-    def torch_entries(self):
-        entries = {**RETAINED, **{name: b'lantern-only resource' for name in REFINED_LANTERN_FILES}}
-        entries['assets/minecraft/punchy/compat/compat.json'] = json.dumps({
-            'item': {'LANTERN': {'keep_arm_tuning': True}, 'TORCH': {'keep_arm_tuning': True}},
-            'itemSpecific': {'minecraft:campfire': {'kind': 'CAMPFIRE'},
-                             'minecraft:redstone_torch': {'kind': 'TORCH'}}}).encode()
-        for directory in ('assets/minecraft/particles/',
-                          'Polytone/assets/minecraft/polytone/custom_particles/'):
-            for name in ('tocha', 'tocha_alma', 'tocha_cobre', 'tocha_fumaca', 'tocha_redstone'):
-                entries[directory + name + '.json.rpo'] = b'{"condition":"polytone.particlesOnThirdPerson"}'
-        return entries
+
+
+
+
+
+
+
+
+
 
     def lantern_entries(self):
         entries = dict(RETAINED)
@@ -60,110 +46,6 @@ class ResourcePackRepairs(unittest.TestCase):
                                   'rotation': {'origin': [8, 11.5, 8], 'x': 0, 'y': 135, 'z': 0}}]
                 }).encode()
         return entries
-
-    def test_torch_and_smoke_switches_are_independent_in_both_views(self):
-        with fixture(self.torch_entries()) as source:
-            output = repair('refined-torches', source, SOURCE)
-        with ZipFile(io.BytesIO(output)) as result:
-            conditions = {name: json.loads(result.read(name))['condition']
-                          for name in result.namelist() if name.endswith('.rpo')}
-            self.assertEqual(len(conditions), 10)
-            for smoke, torch in [(False, False), (True, False), (False, True), (True, True)]:
-                values = {'polytone.smokeParticlesOnThirdPerson': smoke,
-                          'polytone.torchParticlesOnThirdPerson': torch}
-                for path, condition in conditions.items():
-                    self.assertEqual(values[condition], smoke if 'tocha_fumaca' in path else torch)
-            for path, value in RETAINED.items():
-                self.assertEqual(result.read(path), value)
-            self.assertEqual(json.loads(result.read(NOTICE))['upstream'], SOURCE)
-            self.assertFalse(set(result.namelist()) & REFINED_LANTERN_FILES)
-            profile = json.loads(result.read('assets/minecraft/punchy/compat/compat.json'))
-            self.assertEqual(profile, {
-                'item': {'TORCH': {'keep_arm_tuning': True}},
-                'itemSpecific': {'minecraft:campfire': {'kind': 'CAMPFIRE'},
-                                 'minecraft:redstone_torch': {'kind': 'TORCH'}}})
-
-    def test_lantern_subtraction_refuses_changed_coverage_or_additional_item_tuning(self):
-        entries = self.torch_entries()
-        del entries['assets/minecraft/punchy/model_parts_items/definitions/lantern.json']
-        with fixture(entries) as source:
-            with self.assertRaisesRegex(ValueError, 'coverage changed'):
-                repair('refined-torches', source, SOURCE)
-        entries = self.torch_entries()
-        path = 'assets/minecraft/punchy/compat/compat.json'
-        profile = json.loads(entries[path]); profile['itemSpecific']['minecraft:lantern'] = {'kind': 'LANTERN'}
-        entries[path] = json.dumps(profile).encode()
-        with fixture(entries) as source:
-            with self.assertRaisesRegex(ValueError, 'requires review'):
-                repair('refined-torches', source, SOURCE)
-
-    def test_foreign_lantern_support_survives_vanilla_lantern_subtraction(self):
-        entries = self.torch_entries()
-        path = 'assets/minecraft/punchy/compat/compat.json'
-        profile = json.loads(entries[path])
-        foreign = {'kind': 'LANTERN', 'keep_arm_tuning': True,
-                   'physics': [{'name': 'FULL_PENDULUM', 'limitDeg': 55.0}]}
-        profile['itemSpecific']['additionallanterns:amethyst_lantern'] = foreign
-        entries[path] = json.dumps(profile).encode()
-        definition = 'assets/minecraft/punchy/model_parts_items/definitions/compat/lantern/main/amethyst_lantern.json'
-        entries[definition] = b'{"item":"additionallanterns:amethyst_lantern"}'
-        with fixture(entries) as source:
-            output = repair('refined-torches', source, SOURCE)
-        with ZipFile(io.BytesIO(output)) as result:
-            repaired = json.loads(result.read(path))
-            self.assertNotIn('LANTERN', repaired['item'])
-            self.assertEqual(repaired['itemSpecific']['additionallanterns:amethyst_lantern'], foreign)
-            self.assertEqual(result.read(definition), entries[definition])
-            self.assertFalse(set(result.namelist()) & REFINED_LANTERN_FILES)
-
-    def test_only_unreferenced_orphan_bow_sidecars_are_removed(self):
-        entries = self.tool_entries()
-        with fixture(entries) as source:
-            output = repair('refined-tools', source, SOURCE)
-            self.assertEqual({name: source.read(name) for name in source.namelist()}, entries)
-        with ZipFile(io.BytesIO(output)) as result:
-            added = {f'assets/minecraft/emf/cem/{arrow}.jem' for arrow in ('arrow', 'spectral_arrow')}
-            self.assertEqual(set(result.namelist()), (set(entries) - BOW_ORPHANS) | added | {NOTICE})
-            for path, value in entries.items():
-                if path not in BOW_ORPHANS: self.assertEqual(result.read(path), value)
-        for path, data in [('assets/example/model.json', b'{"parent":"minecraft:item/alternative/bow/deletar/example"}'),
-                           ('assets/minecraft/models/item/alternative/bow/deletar/bow_old_arrow_1.json', b'{}')]:
-            with self.subTest(path=path), fixture({**entries, path: data}) as source:
-                with self.assertRaises(ValueError): repair('refined-tools', source, SOURCE)
-
-    def test_arrow_emf_override_attaches_all_parts_and_preserves_artwork_and_animation(self):
-        entries = self.tool_entries()
-        with fixture(entries) as source:
-            output = repair('refined-tools', source, SOURCE)
-            self.assertEqual({name: source.read(name) for name in source.namelist()}, entries)
-        with ZipFile(io.BytesIO(output)) as result:
-            for arrow in ('arrow', 'spectral_arrow'):
-                original = json.loads(entries[f'assets/minecraft/optifine/cem/{arrow}.jem'])
-                adapted = json.loads(result.read(f'assets/minecraft/emf/cem/{arrow}.jem'))
-                self.assertEqual(adapted['texture'], f'minecraft:optifine/cem/{arrow}.png')
-                # The delivered EMF 3.3.12 maps body to its empty native root.
-                mapping = {'body': 'root'}
-                self.assertEqual([mapping.get(part['part']) for part in adapted['models']], ['root'] * 3)
-                self.assertTrue(all(part['attach'] for part in adapted['models']))
-                expected = json.loads(json.dumps(original))
-                expected['texture'] = adapted['texture']
-                for part in expected['models']:
-                    part.update(part='body', attach=True)
-                self.assertEqual(adapted, expected)
-                self.assertEqual(result.read(f'assets/minecraft/optifine/cem/{arrow}.png'),
-                                 entries[f'assets/minecraft/optifine/cem/{arrow}.png'])
-
-    def test_arrow_repair_refuses_changed_part_contract_and_existing_override(self):
-        path = 'assets/minecraft/optifine/cem/arrow.jem'
-        for change in ('part', 'texture', 'already-adapted'):
-            entries = self.tool_entries()
-            model = json.loads(entries[path])
-            if change == 'part': model['models'][0]['part'] = 'body'
-            elif change == 'texture': model['texture'] = 'other.png'
-            else: entries['assets/minecraft/emf/cem/arrow.jem'] = b'{}'
-            entries[path] = json.dumps(model).encode()
-            with self.subTest(change=change), fixture(entries) as source:
-                with self.assertRaises(ValueError): repair('refined-tools', source, SOURCE)
 
     def test_lantern_schema_preserves_every_other_model_and_resource_value(self):
         entries = self.lantern_entries()
@@ -191,27 +73,25 @@ class ResourcePackRepairs(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'rotation changed'):
                 repair('luminous-lanterns', source, SOURCE)
 
-    def test_deterministic_output_and_changed_torch_condition_refusal(self):
-        entries = self.torch_entries()
+
+    def test_retired_repairs_are_not_silently_reintroduced(self):
+        for key in ('refined-tools', 'refined-torches'):
+            with fixture(RETAINED) as source, self.assertRaisesRegex(ValueError, 'Unknown'):
+                repair(key, source, SOURCE)
+
+    def test_lantern_output_is_deterministic(self):
+        entries = self.lantern_entries()
         with fixture(entries) as a, fixture(dict(reversed(list(entries.items())))) as b:
-            self.assertEqual(repair('refined-torches', a, SOURCE), repair('refined-torches', b, SOURCE))
-        entries['assets/minecraft/particles/tocha.json.rpo'] = b'{"condition":"new_upstream_rule"}'
-        with fixture(entries) as source:
-            with self.assertRaisesRegex(ValueError, 'selector changed'):
-                repair('refined-torches', source, SOURCE)
+            self.assertEqual(repair('luminous-lanterns', a, SOURCE), repair('luminous-lanterns', b, SOURCE))
 
     def test_unsafe_duplicate_and_already_patched_inputs_refuse(self):
         for extra in ({'../outside': b'bad'}, {NOTICE: b'previous output'}):
-            with fixture({**self.torch_entries(), **extra}) as source:
-                with self.assertRaises(ValueError): repair('refined-torches', source, SOURCE)
+            with fixture({**self.lantern_entries(), **extra}) as source:
+                with self.assertRaises(ValueError): repair('luminous-lanterns', source, SOURCE)
         data = io.BytesIO()
         with ZipFile(data, 'w') as z:
             z.writestr('duplicate', b'first')
             with self.assertWarns(UserWarning): z.writestr('duplicate', b'second')
         with ZipFile(io.BytesIO(data.getvalue())) as source:
             with self.assertRaisesRegex(ValueError, 'Duplicate'):
-                repair('refined-torches', source, SOURCE)
-
-
-if __name__ == '__main__':
-    unittest.main()
+                repair('luminous-lanterns', source, SOURCE)

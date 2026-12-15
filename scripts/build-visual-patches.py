@@ -1,4 +1,4 @@
-"""Build Skyweave: Visual Patches from exact upstream archives."""
+"""Build retained native visual repairs and EMI browsing resources."""
 import argparse
 import hashlib
 import json
@@ -8,30 +8,13 @@ from pathlib import Path
 from archive_output import archive_bytes, publish
 from resource_inputs import inputs as load_inputs, verify_bytes, resolve_sources
 from model_authoring import generate as generate_models, require, ModelRecipeError
-from chest_composition import build as build_chest_composition
-from texture_resources import build as build_textures
-from selective_resources import build as build_selective
-from window_interiors import build as build_window_interiors
 from pane_lighting import build as build_pane_lighting
-from held_item_resources import buckets as build_buckets, flint_and_steel as build_flint, model_part_filters, native_hand_rules
-from visual_variants import build as build_variants
-from visual_options import configure as configure_visuals
-from foliage_shader import build as build_foliage_shader
 from emi_groups import generate as build_emi_groups
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = ROOT / 'overrides/client/resourcepacks/skyweave-visual-patches-0.1.0.zip'
-PLANTS = {'brown_mushroom': 2, 'red_mushroom': 3, 'crimson_fungus': 3, 'warped_fungus': 2}
 INPUT_FILES = ('authoring/visual-patches.json', 'authoring/model-recipes.json', 'authoring/emi-groups.json', 'scripts/emi_groups.py',
-               'empack.yml', 'empack.lock', 'empack.bindings.yml', 'authoring/resource-selections.json',
-               'LICENSE', 'NOTICE', 'authoring/resource-licenses/nautilus3d-AGPL-3.0.txt', 'authoring/texture-resources.json',
-               'authoring/held-items.json',
-               'authoring/resource-licenses/3d-flint-steel-for-punchy-CC-BY-SA-4.0.txt',
-               'authoring/resource-licenses/powergrid-Apache-2.0.txt',
-               'authoring/resource-licenses/simple-3d-chain-BSD-3-Clause.txt',
-               'authoring/resource-licenses/create-fresh-items-GPL-3.0-or-later.txt',
-               'authoring/resource-licenses/3d-cave-vines-MIT.txt',
-               'authoring/resource-licenses/mc2-interactive-foliage-CC-BY-NC-SA-4.0.txt',
+               'empack.yml', 'empack.lock', 'empack.bindings.yml', 'LICENSE', 'NOTICE',
                'authoring/visual-patches/pack.mcmeta', 'authoring/visual-patches/pack.png')
 
 
@@ -48,199 +31,74 @@ def verify_output(output):
         require(archive.testzip() is None, 'Resource archive checksum failed')
 
 
-def model(archive, path):
-    return json.loads(archive.read(path))
+def chain_sounds(archive):
+    """Repair missing native chain audio independently of optional model geometry."""
+    sounds = json.loads(archive.read('assets/dndecor/sounds.json'))
+    require(not any(name.endswith('.ogg') and 'chain' in name for name in archive.namelist()),
+            'DnD now supplies chain audio; review fallback')
+    result = {}
+    for action in ('break', 'step', 'place', 'hit', 'fall'):
+        name = 'large_chain_' + action
+        original = sounds[name]
+        require(original['sounds'] and all(sound['name'].startswith('design_decor:large_chain/')
+                                          for sound in original['sounds']),
+                'DnD chain sound contract changed')
+        result[name] = {**original, 'replace': True, 'sounds': [
+            {'type': 'event', 'name': 'minecraft:block.chain.' + action, 'volume': 0.9}]}
+    return result
 
 
-def face_textures(element):
-    return {face['texture'] for face in element['faces'].values()}
-
-
-def pot_shell(fresh, plant, plant_textures, expected_removed):
-    path = f'assets/minecraft/models/block/potted_{plant}.json'
-    leaf = model(fresh, path)
-    namespace, parent = leaf['parent'].split(':', 1)
-    pot = model(fresh, f'assets/{namespace}/models/{parent}.json')
-    require('parent' not in pot, 'Fresh pot inheritance changed')
-    removed = [element for element in pot['elements'] if face_textures(element) & plant_textures]
-    require(len(removed) == expected_removed and
-            all(face_textures(element) <= plant_textures for element in removed),
-            'Fresh potted plant geometry changed')
-    pot['elements'] = [element for element in pot['elements'] if element not in removed]
-    require(len(pot['elements']) == 4, 'Fresh pot geometry changed')
-    pot['textures'].update(leaf['textures'])
-    for alias in plant_textures:
-        pot['textures'].pop(alias.removeprefix('#'), None)
-    return path, pot, leaf
-
-
-def compose_pot(fresh, crops, plant):
-    path, pot, leaf = pot_shell(fresh, plant, {'#plant'}, 2)
-    crop = model(crops, path)
-    plants = [element for element in crop['elements']
-              if face_textures(element) and face_textures(element) <= {'#mushroom', '#mushroom_top'}]
-    require(len(plants) == PLANTS[plant], f'{plant}: crop geometry changed')
-    require(min(e['from'][1] for e in plants) == 4, f'{plant}: stem base changed')
-    pot['elements'].extend(plants)
-    pot['textures'].update({key: value for key, value in crop['textures'].items()
-                            if key in ('mushroom', 'mushroom_top')})
-    pot['credit'] = 'Pot: BlueHDGaming; plant: Stridey; composition: Create: Skyweave'
-    variables = {'#' + key for key in pot['textures']}
-    require(all(face_textures(e) <= variables for e in pot['elements']), 'Unbound pot texture')
-    return path, pot
-
-
-def compose_azalea(fresh, plants, plant):
-    path, pot, leaf = pot_shell(fresh, plant, {'#plant', '#plant_side', '#plant_top'}, 4)
-    donor = model(plants, 'assets/minecraft/models/block/template_potted_azalea_bush.json')
-    aliases = {'#azalea_plant', '#side', '#top'}
-    geometry = [element for element in donor['elements'] if face_textures(element) & aliases]
-    require(len(geometry) == 16 and all(face_textures(element) <= aliases for element in geometry),
-            'Selected potted azalea geometry changed')
-    pot['elements'].extend(geometry)
-    pot['textures'].update({'azalea_plant': leaf['textures']['plant'],
-                           'side': leaf['textures']['plant_side'], 'top': leaf['textures']['plant_top']})
-    pot['credit'] = 'Pot: BlueHDGaming; plant: Valdr687/Vervada; composition: Create: Skyweave'
-    require(all(face_textures(element) <= {'#'+key for key in pot['textures']}
-                for element in pot['elements']), 'Unbound potted azalea texture')
-    return path, pot
-
-
-def build(archives, recipes, config, selections=None, nautilus_license=None, textures=None, *, metadata, icon,
-          licenses=None, held_items=None, notices=None, emi_groups=None):
+def build(archives, config, *, metadata, icon, notices=None, emi_groups=None, recipes=None):
     require(metadata['pack']['pack_format'] == 34, 'Unsupported visual pack format')
-    filters = model_part_filters(config.get('compatibility', {}).get('flint_and_steel_backport', False))
-    if filters:
-        metadata = {**metadata, 'filter': {'block': metadata.get('filter', {}).get('block', []) + filters}}
-    entries = {'pack.mcmeta': metadata}
-    for plant in PLANTS:
-        path, value = compose_pot(archives['fresh-flower-pots'], archives['3d-crops'], plant)
-        entries[path] = value
-    if selections is not None:
-        for plant, selection in [('azalea_bush', 'plants/azalea'),
-                                 ('flowering_azalea_bush', 'plants/flowering-azalea')]:
-            if any(item['id'] == selection and item['action'] == 'apply' and item['source'] == '3d-plants'
-                   for item in selections['selections']):
-                path, value = compose_azalea(archives['fresh-flower-pots'], archives['3d-plants'], plant)
-                entries[path] = value
-    require(not any(recipe.get('delivery') == 'lootr-styled-profile' and recipe['enabled'] for recipe in recipes['recipes']),
-            'Lootr profile geometry must be exported as a local Lootr: Styled profile, not selected for the pack')
-    additions, _ = generate_models(recipes, archives)
-    require(not entries.keys() & additions.keys(), 'Model recipe collides with maintained patch')
-    entries.update(additions)
-    if selections is not None:
-        selected, selection_report = build_selective(archives, selections)
-        require(not entries.keys() & selected.keys(), 'Selection collides with a maintained model patch')
-        entries.update(selected)
-        entries['resource-selections.json'] = {'schema': 1, 'reviewRun': selections['reviewRun'], 'selections': selection_report}
-    for record in (textures or {}).get('resources', []):
-        require(not record.get('model') or any(recipe['output'] == record['model'] for recipe in recipes['recipes']),
-                f'{record["id"]}: model recipe reference is missing')
-    artwork, _, texture_report = build_textures(archives, textures, additions) if textures is not None else ({}, {}, [])
-    require(not entries.keys() & artwork.keys(), 'Texture selection collides with a maintained resource')
-    entries.update(artwork)
-    for setting, generate in [('refined_buckets', lambda: build_buckets(archives, held_items, licenses)),
-                              ('native_item_handoffs', lambda: native_hand_rules(held_items)),
-                              ('flint_and_steel_backport', lambda: build_flint(
-                                  archives['3d-flint-steel-for-punchy'], (licenses or {}).get('flint')))]:
-        enabled = config.get('compatibility', {}).get(setting, False)
-        require(type(enabled) is bool, f'{setting}: selection must be a boolean')
-        if enabled:
-            resources = generate()
-            require(not entries.keys() & resources.keys(), f'{setting}: resource collision')
-            entries.update(resources)
-    window_interiors = config.get('compatibility', {}).get('window_interior_faces', False)
-    require(type(window_interiors) is bool, 'Window interior selection must be a boolean')
-    if window_interiors:
-        windows = build_window_interiors(archives)
-        require(not entries.keys() & windows.keys(), 'Window interiors collide with a maintained model')
-        entries.update(windows)
-    pane_lighting = config.get('compatibility', {}).get('fusion_pane_lighting', False)
-    require(type(pane_lighting) is bool, 'Pane lighting selection must be a boolean')
-    if pane_lighting:
-        panes = build_pane_lighting(archives['mt-ct-d'])
-        require(not entries.keys() & panes.keys(), 'Pane lighting collides with a maintained model')
-        entries.update(panes)
-    entries['texture-resources.json'] = {'schema': 1, 'resources': texture_report}
     compatibility = config.get('compatibility', {})
-    require('lootr_fresh_objects' not in compatibility,
-            'Lootr presentation is owned by Lootr: Styled; use vanilla_chest_composition for vanilla chests')
-    chest_enabled = compatibility.get('vanilla_chest_composition', False)
-    require(type(chest_enabled) is bool, 'Vanilla chest composition selection must be a boolean')
-    require(chest_enabled or not any(item['action'] == 'compose' for item in (selections or {}).get('selections', [])),
-            'The selected chest composition requires vanilla_chest_composition')
-    if chest_enabled:
-        chest = next((entry for entry in (selections or {}).get('selections', []) if entry['action'] == 'compose'), None)
-        require(chest is not None and chest['id'] == 'chest/single' and chest['source'] == '3d-default',
-                'Unknown vanilla chest composition')
-        composed = build_chest_composition(archives['fresh-animations-objects'], archives['3d-default'])
-        require(not entries.keys() & composed.keys(), 'Vanilla chest composition collision')
-        entries.update(composed)
-        next(item for item in selection_report if item['id'] == chest['id'])['roots'] = sorted(composed)
-    configurable = config.get('compatibility', {}).get('configurable_visuals', False)
-    require(type(configurable) is bool, 'Configurable visual selection must be a boolean')
-    if configurable:
-        require(selections is not None, 'Configurable visuals require authored selections')
-        variants = build_variants(entries, archives)
-        configure_visuals(entries, recipes, selections, selection_report, variants)
-    foliage = config.get('compatibility', {}).get('foliage_veil_wind', False)
-    require(type(foliage) is bool, 'Foliage shader selection must be a boolean')
-    if foliage:
-        shader = build_foliage_shader(archives['mc2-interactive-foliage'])
-        require(not entries.keys() & shader.keys(), 'Foliage shader repair collides with a maintained resource')
-        require(isinstance((licenses or {}).get('foliage'), bytes), 'Missing foliage shader license')
-        entries.update(shader)
-        entries['LICENSES/mc2-interactive-foliage.txt'] = licenses['foliage']
+    require(set(compatibility) <= {'fusion_pane_lighting', 'dnd_chain_sounds'},
+            'Retired elective visual settings belong on the punched-3D branch')
+    require(all(type(value) is bool for value in compatibility.values()),
+            'Visual repair selections must be booleans')
+    entries = {'pack.mcmeta': metadata}
+    if recipes is not None:
+        require(all('bars' in recipe['id'] or (recipe.get('delivery') == 'lootr-styled-profile' and not recipe['enabled']) for recipe in recipes['recipes']),
+                'Only retained bars may ship; profile geometry stays disabled')
+        shipping = {**recipes, 'recipes': [recipe for recipe in recipes['recipes']
+                                           if recipe.get('delivery') != 'lootr-styled-profile']}
+        additions, _ = generate_models(shipping, archives)
+        entries.update(additions)
+    if compatibility.get('fusion_pane_lighting', False):
+        entries.update(build_pane_lighting(archives['mt-ct-d']))
+    if compatibility.get('dnd_chain_sounds', False):
+        entries['assets/dndecor/sounds.json'] = chain_sounds(archives['create-design-n-decor'])
     if emi_groups is not None:
         groups = build_emi_groups(emi_groups)
-        require(not entries.keys() & groups.keys(), 'EMI group resources collide with an existing visual resource')
+        require(not entries.keys() & groups.keys(), 'EMI group resources collide with a visual repair')
         entries.update(groups)
     encoded = {path: value if isinstance(value, bytes) else json.dumps(value, ensure_ascii=False, sort_keys=True,
-                                separators=(',', ':')).encode() + b'\n'
-               for path, value in entries.items()}
-    credits = config.get("credits", [])
+                        separators=(',', ':')).encode() + b'\n' for path, value in entries.items()}
+    credits = config.get('credits', [])
     require(isinstance(credits, list) and all(isinstance(line, str) for line in credits),
-            "Resource credits must be a list of text lines")
-    if selections is not None:
-        require(isinstance(nautilus_license, bytes), 'Missing Nautilus license text')
-        for key, filename in [('3d-default', 'LICENSE'), ('classic-3d', 'LICENSE.md')]:
-            encoded[f'LICENSES/{key}.txt'] = archives[key].read(filename)
-        encoded['LICENSES/nautilus3d.txt'] = nautilus_license
-        if 'chains' in (licenses or {}):
-            encoded['LICENSES/simple-3d-chain.txt'] = licenses['chains']
-        for source in ('create-fresh-items', '3d-cave-vines'):
-            if source in config['sources']:
-                require(isinstance((licenses or {}).get(source), bytes), f'Missing {source} license text')
-                encoded[f'LICENSES/{source}.txt'] = licenses[source]
+            'Resource credits must be a list of text lines')
     if credits:
-        encoded["CREDITS.txt"] = ("\n\n".join(credits) + "\n").encode()
+        encoded['CREDITS.txt'] = ('\n\n'.join(credits) + '\n').encode()
     encoded['pack.png'] = icon
     if notices is not None:
-        for notice in ('LICENSE', 'NOTICE'):
-            encoded[notice] = notices[notice]
+        for name in ('LICENSE', 'NOTICE'):
+            encoded[name] = notices[name]
     return archive_bytes(encoded, (2026, 10, 23, 0, 0, 0))
 
 
 def generate_pack(root=ROOT, output=OUTPUT, check=False):
-    # Acquisition can take time. Build from one captured recipe set, then refuse
-    # publication if an external editor changed its sources while we worked.
-    paths = INPUT_FILES
-    before = {name: (root / name).read_bytes() for name in paths}
-    config = resolve_sources(root, json.loads(before[paths[0]]))
-    recipes = json.loads(before[paths[1]])
-    archives = load_inputs(root, recipe=config)
+    before = {name: (root / name).read_bytes() for name in INPUT_FILES}
+    config = resolve_sources(root, json.loads(before['authoring/visual-patches.json']))
+    # Lootr remains available to the separate local profile author, not the shipping ZIP.
+    recipe = {**config, 'sources': {key: value for key, value in config['sources'].items()
+                                  if key in ('mt-ct-d', 'create-design-n-decor', 'create', 'create-deco', 'minecraft')}}
+    archives = load_inputs(root, recipe=recipe)
     try:
-        data = build(archives, recipes, config, json.loads(before['authoring/resource-selections.json']), before['authoring/resource-licenses/nautilus3d-AGPL-3.0.txt'], json.loads(before['authoring/texture-resources.json']),
-                     metadata=json.loads(before['authoring/visual-patches/pack.mcmeta']), icon=before['authoring/visual-patches/pack.png'],
-                     licenses={'chains': before['authoring/resource-licenses/simple-3d-chain-BSD-3-Clause.txt'],
-                               'flint': before['authoring/resource-licenses/3d-flint-steel-for-punchy-CC-BY-SA-4.0.txt'],
-                               'powergrid': before['authoring/resource-licenses/powergrid-Apache-2.0.txt'],
-                               'create-fresh-items': before['authoring/resource-licenses/create-fresh-items-GPL-3.0-or-later.txt'],
-                               '3d-cave-vines': before['authoring/resource-licenses/3d-cave-vines-MIT.txt'],
-                               'foliage': before['authoring/resource-licenses/mc2-interactive-foliage-CC-BY-NC-SA-4.0.txt']},
-                     held_items=json.loads(before['authoring/held-items.json']),
+        data = build(archives, config,
+                     metadata=json.loads(before['authoring/visual-patches/pack.mcmeta']),
+                     icon=before['authoring/visual-patches/pack.png'],
                      notices={name: before[name] for name in ('LICENSE', 'NOTICE')},
-                     emi_groups=json.loads(before['authoring/emi-groups.json']))
+                     emi_groups=json.loads(before['authoring/emi-groups.json']),
+                     recipes=json.loads(before['authoring/model-recipes.json']))
     finally:
         for archive in archives.values():
             archive.close()
@@ -250,7 +108,10 @@ def generate_pack(root=ROOT, output=OUTPUT, check=False):
     if not check:
         report = root / 'dist/patches/inputs.json'
         report.parent.mkdir(parents=True, exist_ok=True)
-        report.write_text(json.dumps({'inputs': config['sources'], 'sourceSha256': hashlib.sha256(before['authoring/visual-patches.json']).hexdigest(), 'lockSha256': hashlib.sha256(before['empack.lock']).hexdigest(), 'outputSha256': hashlib.sha256(data).hexdigest()}, indent=2) + '\n')
+        report.write_text(json.dumps({'inputs': recipe['sources'],
+            'sourceSha256': hashlib.sha256(before['authoring/visual-patches.json']).hexdigest(),
+            'lockSha256': hashlib.sha256(before['empack.lock']).hexdigest(),
+            'outputSha256': hashlib.sha256(data).hexdigest()}, indent=2) + '\n')
     return changed, hashlib.sha256(data).hexdigest()
 
 

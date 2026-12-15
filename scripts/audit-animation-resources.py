@@ -11,7 +11,7 @@ import zipfile
 
 
 BASIS = ('empack.yml', 'empack.lock', 'overrides/client/options.txt',
-         'authoring/visual-patches.json', 'authoring/held-items.json',
+         'authoring/visual-patches.json',
          'overrides/common/config/skyweave/skyweave_compat-features.properties')
 SURFACE = re.compile(r'(?:Renderer|RenderType|ClientExtension|ItemExtension|ItemUse|ItemBehavior|ItemBehaviour)')
 METHOD_REVIEW_ROUTES = {

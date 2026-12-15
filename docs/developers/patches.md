@@ -11,7 +11,7 @@ Use the [intake-to-delivery playbook](contributing.md#intake-to-delivery) for or
 | Static recipe, tag, or shared asset | Maintained files in `resource-patches/` | Resource Patches JAR |
 | Generated village data | `authoring/villages.json`; `village_outputs.py` identifies outputs | Shared preparation regenerates owned resources, including stale-output removal |
 | Furniture restrictions and conditional loot | `authoring/refurbished-furniture.json`, `conditional-block-loot.json` | Resource Patches builder and existing runtime adapters |
-| Models, textures, visual options, and EMI presentation | `authoring/model-recipes.json`, `resource-selections.json`, `texture-resources.json`, `held-items.json`, `emi-groups.json` | Visual Patches ZIP and its native resource consumers |
+| Retained visual/audio fixes and EMI presentation | `authoring/visual-patches.json`, `authoring/emi-groups.json` | Visual Patches ZIP and native resource consumers; optional geometry remains on `punched-3D` |
 | Selected upstream input | Native Empack manifest and lock; dependency references in `authoring/visual-patches.json` | Verified native acquisition; no second maintained URL/hash catalogue |
 | Build-only donor | Explicit source record in `authoring/visual-patches.json` | Acquired for composition, never automatically enabled in the pack |
 | Quest content | `authoring/quests/` | Native SNBT, owned-output marker, and bindings; preview before regenerating |
@@ -40,8 +40,6 @@ One pack-owned patch set normally ships as the Resource Patches JAR and Visual P
 
 | Exception | Why it remains separate | Retirement condition |
 | --- | --- | --- |
-| Refined Tools repaired archive | Removes malformed dormant `.rpo` selectors and adapts EMF arrows while preserving the source pack's own selection/disable behavior | Demonstrate equivalent source-specific exclusion, EMF lookup, and enabled/disabled behavior through an overlay or adopted upstream fix |
-| Refined Torches repaired archive | Repairs pack-local particle selectors and removes competing lantern models and shared Punchy tuning | Qualify pack-scoped option evaluation and exclusion; a global Minecraft namespace filter can also remove unrelated lower packs |
 | Luminous Lanterns repaired archive | Corrects twelve native rotation records while retaining the source pack's enabled/disabled semantics | Qualify a conditional overlay with the same selection behavior, or adopt a corrected upstream archive |
 | Three Parachutist policy ZIPs | Compat `ParachutistPacks` admits their exact byte/size contracts and distinct client/shared pack types | Coordinate and qualify the actual consumer before changing containers or bytes |
 | Lantern, package, and dough animation ZIPs | Compat `LanternResources`, `PackageGestures`, and `DoughGestures` check archive digests and winning source-pack identities | Change the matching admission/resources as one qualified delivery; ordinary ZIP merging is insufficient |
@@ -104,7 +102,7 @@ Direct download URLs also fix an artifact selection. Keep their reasons visible 
 | Analog Audio | The current public catalog contains 0.1.6, but the installed empack cannot safely convert the retained URL root to a provider root. The verified 0.1.6 publisher URL replaces the withdrawn older artifact. See [acquisition](#analog-audio-acquisition). |
 | Hostile Skies and Aeronautics/Rechiseled compatibility | Automatic lookup encounters required Sable or Rechiseled files that do not match the requested Minecraft/loader. Do not install those incompatible dependencies to satisfy the catalog edge. |
 | Hoofprint and Surveyor | Catalog requirements name Fabric API files that ordinary NeoForge resolution cannot satisfy; the existing native tuple uses the reviewed cross-platform integration. |
-| Throwable Rope Connector, Vibrant Vaults, McQoy, and Refined Create Buckets | Catalog requirements force older exact Aeronautics, Create, YACL, or Refined Buckets files instead of the current qualified tuple. Their direct inputs remain separately checked. |
+| Throwable Rope Connector, Vibrant Vaults, and McQoy | Catalog requirements force older exact Aeronautics, Create, YACL files instead of the current qualified tuple. Their direct inputs remain separately checked. |
 | LambDynamicLights and Outline Effects | Fresh exact-target native previews for Lamb 4.8.12 and Outline 2.3.3 both refuse the required `modrinth:P7dR8mSH` edge from Lamb: no file matches Minecraft 1.21.1, NeoForge, and stable/beta policy. The reviewed native tuple retains its existing API bridge. Keep the publisher files until a supported provider closure selects the same tuple without a duplicate or incompatible API; do not edit JARs or replace dependency identities by byte similarity. |
 | Rechiseled, Rechiseled Create, and SSRD | Standalone provider discovery succeeds, but conversion of the existing URL roots is refused because retained dependency participation needs an explicit change. Preserve the current roots and content until the ownership transition is supported; do not clear the lock or waive retention checks. |
 | Carry On Animation Fix, Copycat Bar Extrusion, Lootr Styled, Compat, Cooking: The Book, re:form, and Ponder | These are publisher-owned GitHub/Maven release inputs acquired by exact URL and digest. The URL source has no automatic release catalog. Follow the publisher's compatible release handoff; do not manufacture a provider version ID. |
@@ -139,11 +137,10 @@ V&V slow-ranged Murk/Verdant pool repairs live in Resource Patches as two condit
 | Integration | Source / output | Update together | Required check or removal condition |
 | --- | --- | --- | --- |
 | Pick Up Notifier and Outline Effects | Pick Up Notifier client TOML; Outline Effects JSON seeds | Puzzles Lib, YACL, LambDynamicLights/Connector, Sodium, Iris and shader packs | Recheck native config schema/writers, pickup merging and notification layout; qualify held/third-person gear, armor, builtin item renderers and custom-framebuffer restore with shaders off/on. Outline Effects provider 2.2 reports runtime 2.4.0; its catalog requires LambDynamicLights but the actual NeoForge JAR makes that integration optional, so retain the exact URL/hash selection and existing lighting runtime. |
-| Punchy and Moves | Punchy!; Punchy! Moves; Fluid & Foolish; Punched Backpacks; Touch’n Motion and EMF Compat: Core | Better Combat, EMF/ETF, Carry On, Create/Sable, Better Third Person, skin/cape renderers, Iris | Retain one pose owner for each action and perspective. Recheck Moves’ native-model Touch’n Motion bridge, private hook signatures, and pose-copy ordering. Backpack profiles adjust held-item transforms. Inspect effective item IDs and resource priority. Touch’n Motion’s exact CurseForge URL avoids a second CF-selected EMF/Core/ETF stack alongside the pinned Modrinth libraries. Requalify native dependency ranges on updates. |
 | Motschen’s Better Leaves | Client-only Motschen’s Better Leaves 9.6; seeded resource-pack selection | MoreCulling `CHECK`, Interactive Foliage GPU renderer and active shaders | Retain the original archive and ordinary 1.21.1 model geometry; no Modefite adaptation is required. Recheck winning leaf blockstates, supplied textures, cullfaces, biome tint and shader-off/on appearance on updates. The 9.x artwork uses pregenerated textures, so installing a separate leaf texture pack does not guarantee its appearance is retained. |
 | Grassrise | Client-only Grassrise 2.0.0; required bundled resource pack | The selected beta Sodium/Iris tuple above and the three shader recipes | Preserve upstream ownership of blade marking, native lighting and shader transformations. Compat `grassrise.shader_recipes` admits only the qualified generated recipes, receipts and archive bytes without renaming outputs. Retain native version/structure guards, Photon 1.4 material admission and activation retirement. Requalify all three families, disabled controls, shader switching and reloads on updates; native preprocessing/AST checks do not establish GL appearance or cost. The bundled pack forces its priority; inspect winning grass models and snow behavior before adding competing overrides. |
 | Modefite model rotation integration | Optional Compat `modefite.model_rotations`; original resource archives | Modefite 1.0.1+1.21.1 and NeoForge's outer/composite model loaders | Requalify nonempty native geometry, pivot/order, item render passes and explicit false/server absence before updating either dependency. Publish the required adapter and update the pack pin before releasing artwork that depends on it. Source pack-format declarations and component-selector support remain independent; see the [loader contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/rendering.md#modern-model-element-rotations). |
-| Better Combat and Omnidirectional Movement | Better Combat and Omnidirectional Movement | Player Animator, Cloth Config, Punchy, Moves, and native sprint/input paths | Verify sprint entry and attacks while strafing, ordinary Use, attack wind-up on the server, and first-person and observer poses. Review exact weapon profiles and native settings before adding pack-owned rules. |
+| Better Combat and Omnidirectional Movement | Better Combat and Omnidirectional Movement | Player Animator, Cloth Config, and native sprint/input paths | Verify sprint entry and attacks while strafing, ordinary Use, attack wind-up on the server, and first-person and observer poses. Review exact weapon profiles and native settings before adding pack-owned rules. |
 | DH Polygon Fix (retired from DH 3.4 selection) | Separate `dh-polygon-fix` repository; historical DH 3.3.3 backport | DH native GL state query | DH 3.4 uses the corrected two-integer query. Do not install the old exact-3.3.3 patch with 3.4; preserve it only with an older complete cohort. |
 | Skyweave: Compatibility Patches | `skyweave-compat` source project; common referenced JAR | Sky Archipelago 1.4; optional Sky Villages 1.0.6 + Architectury 13.x, Sable 2.0.6 and ADQ 1.1.1 | Revalidate terrain, geology, climate, village footprint/count policy, pressure and generation identity. For ADQ, review private route calls, horizontal-distance checks, chunk-ticket lifetime and success/failure cleanup. Rerun native endpoint checks; retain safety predicates. Review family admission, native fit/claim/reference lifecycle and saved-policy identity with [Compat terrain maintenance](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/terrain.md#cluster-structure-policy). |
 | Dynamic Waters 13.1.0 | Exact Modrinth selection on both sides | Sky Archipelago 1.4, the pinned Compat bridge and Sable 2.0.6 | Recheck exterior-only drainage, water-protected cavities, inclusive beds, local/void mouth levels, freezing receivers, packet reconnects and saved generation identity. Retain `VANILLA` lowlands and disabled mountain tunnels. Verify ordinary fluid ticks, reopen and remote flow; see the [adapter reference](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/adapters.md). |
@@ -154,7 +151,7 @@ V&V slow-ranged Murk/Verdant pool repairs live in Resource Patches as two condit
 | Connected and Copycats+ selection | Connected's native category control + nine retained conversion resources | Connected 1.3.4, Copycats+ 3.0.11, EMI/creative contents and native saved-block migration | Keep equivalent ordinary shapes visible through Copycats+ and retain registry identities/conversions. Preserve unique Simulated/controls/wings and native physics; see [Copycat selection](weights.md#copycat-selection). |
 | Compat pack branding | Manifest → generated Resource Patches custom properties; Compat client branding hook | NeoForge/FML, ModernFix, resource builder, native empack explanation and exports | Preserve native footer lines and actual installed versions. Qualify DEV/release transitions, strict metadata/fallback, reload/side controls and the delivered JAR in every export; see [identity preparation](packaging.md#pack-identity). |
 | FTB journal | `authoring/quests/` → native FTB definitions and locale SNBT | FTB Quests/Library, item/tag/advancement IDs, recipes and native task handlers | Follow [journal update checks](journal.md#update-checks): review saved IDs and positions, trigger meaning, setup costs and rewards; generate and validate native behavior, persistence and label fit. Locale edits alone do not change mechanics. |
-| Skyweave: Visual Patches | `authoring/visual-patches.json`, `build-visual-patches.py` → client ZIP | Fresh Flower Pots, 3D Crops, Refined Buckets/Create buckets, the Flint & Steel backport, Create, Create Deco, DnD, Fresh Animations/Details/Objects, EMF and Lootr | Exact versions/hashes and model contracts must pass. Compare pots, bar connections, lantern variants and chest motion in the generated Debug World. |
+| Skyweave: Visual Patches | `authoring/visual-patches.json`, `build-visual-patches.py` → client ZIP | Create/Create Deco bar extrusions, Midnighttigger connected panes, Design n’ Decor chain audio, and retained EMI families | Preserve exact native source contracts, pane lighting, sound events, and browsing groups. Other elective geometry and animation profiles are preserved on `punched-3D`. |
 | Guard Villagers, Illager Invasion, and V&V | Native managed Guard Villagers, Illager Invasion and V&V rules | Guard 2.4.12, Illager Invasion 21.1.6/Puzzles Lib, V&V 1.0.30/Resourceful Lib and Compat's height-aware world | Recheck marker invocation/idempotence, raid versus patrol/structure switches, replacement biome tags/spawn reasons, Murk sea-level consumers, and foreign structure projection/exclusion. Qualify native config save/reopen and both exports; see [encounter maintenance](encounters.md). BK's required stack remains held. |
 | Carry On Animation Fix | Client-only upstream URL dependency | Carry On, EMF/ETF and Fresh Animations | Check pickup, movement, camera views, placement and ordinary animation. Its optional injections can stop applying after an upstream method change; successful loading alone is insufficient. Remove when the selected Carry On version supplies stable entity identity and animation inputs. |
 | Ponder | Explicit upstream Ponder dependency | Create's bundled Ponder, Create Deco and other Catnip users | Retain the thread-safe sprite registry from Ponder 1.0.87. Remove the explicit dependency when Create bundles a verified replacement; check startup and Ponder scenes. |
@@ -274,29 +271,9 @@ The [Compat DH guide](https://github.com/inherent-design/skyweave-compat/blob/ma
 
 ## Player animation ownership
 
-The [animation and model compatibility contract](animation-compatibility.md) owns renderer distinctions, new-content qualification and item-fitting guidance across EMF/ETF, Fresh, Punchy and Moves. This section owns the selected pins and maintained adapters.
+Main retains native first-person actions, Better Combat attacks, Touch’n Motion, Fresh mob/object resources, FWA, Swinging Lanterns, and selected Amendments effects. Punchy/Moves/Fluid & Foolish and their source-bound pack grip/gesture bundles are preserved on `punched-3D`. Their providers, seeds, builders, generated bundles, and resource-only fitting are omitted from Main. Independent optional Compat adapters remain independently installable and inactive when providers are absent.
 
-Punchy! 3.2b owns first-person presentation. Moves 1.0.9b and Fluid & Foolish 1.0.1 supply third-person locomotion. Better Combat owns the melee gameplay rules and supplies third-person attacks where the selected clip pack lacks a matching override. Omnidirectional Movement changes sprint and sprint-jump input. FA Player Extension and independent cape simulation remain outside the selected stack.
-
-The selected runtime repairs have independent client switches: `punchy_moves.overlay_bones` preserves canonical overlay bone names, and `better_combat.attack_pitch` caps the native added upward torso/leg pitch while preserving the composed arm orientation. The latter admits Better Combat 2.4.0 and Player Animator 2.0.4; it changes presentation, not weapon profiles, hit timing, reach, or damage. Keep action/group normalization separate from bone names, and retire the parser adaptation when Moves preserves those names itself. Recheck actual native animation consumers and input/release behavior on provider updates.
-
-`punchy_moves.lantern_grip` requires that parser, modern item definitions, and the supported Moves/Punchy/Modefite providers. It admits only `config/skyweave/animation-packs/lantern-grip.zip`, generated from `authoring/lantern-grip.json`. The bundle references the native models and supplies exact vanilla lantern/soul-lantern profiles; it contains no copied animation tracks, textures, or meshes. Compat derives third-person correction from the same player's final native arm and retains native equip scale. Disabling the feature excludes both the runtime correction and its required built-in resource pack after restart. Do not put this ZIP in ordinary `resourcepacks/`, where it could remain active without its runtime prerequisites.
-
-The authoring file records the qualified output digest consumed by the matching Compat release. Generation refuses any other bytes, including a changed notice, before replacing an existing output. Coordinate the new digest with Compat and inspect the actual exported ZIP before changing it. Do not update that field merely to bypass a failed build. The [animation guide](animation-compatibility.md#lantern-grip-and-profile-selection) owns the native fitting, source-order, resource-off, and opt-out evidence and limits.
-
-`authoring/held-items.json` owns three exact native first-person handoffs: Exposure's aged photograph, Tavern's shaker, and Cookery's cold-cut ham slices. The Visual Patches builder emits their `punchy_rules` resource. Preserve native viewers, use/release guards, and composite child selection when updating these providers. These handoffs do not repair the separate third-person selfie, shaker, or carrying-pose conflicts. Remove an entry when the selected upstream rule covers that exact item.
-
-Compat's independent `punchy_moves.touch_n_motion` adaptation bridges Moves' released `CapeFollow` reflection contract to Touch’n Motion 1.0.5's existing `CapeAndElytra` implementation and avoids a duplicate legacy pose-record call. Native body/contact calculations remain with their original owners. Recheck the complete API descriptors and pose-copy order on updates, not just constructor success. EMF Compat: Core 2.4.0 and EMF remain client dependencies; the pack keeps one third-person/cape owner. [Compat rendering](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/rendering.md) owns the runtime contract and qualification limits.
-
-Punched Backpacks 2.1 supplies 44 Traveler’s Backpack item profiles with left/right offsets and rotations at scale 1.0. These profiles keep Punchy active. The separate Sophisticated profiles also alter arm transforms and disable selected motion effects; Sophisticated Backpacks is not installed. Verify current registry IDs, effective profile loading and resource priority before updating the pack. Static grip adjustments belong in resource profiles; custom action/renderer coordination needs a separately qualified runtime adapter. Punchy already has an optional Carry On hand-handoff adapter; compare any external fix against that exact implementation before stacking it.
-
-In development render fixtures, set Subtle Effects’ `enableEasterEggs` false before visual comparison. Its `EinsteinSolarSystemLayer` enables orbiting player-head copies for the author or a development environment and includes copied equipment/party-hat layers. This can resemble armor corruption. Keep fixture suppression separate from shipped player preferences and distinguish the loader’s development mode from a Prism instance merely named DEV.
-
-Punchy menu/profile state, Moves camera preferences, EMF Compat options, Respackopts choices, and LibJF settings remain native-generated player files unless an explicit pack default is authored. Resource-pack selections are seeded in `options.txt`, while generated Visual Patches is managed. Review the [installation policy](authoring.md#installation-file-policies) when changing ownership.
-
-The client seed `config/punchy_moves/tutorial_seen_v1` skips Moves' initial guide. Moves 1.0.9 checks the marker's presence and writes `seen` followed by a newline when dismissed. Only this explicit presentation default is distributed; keep other Punchy/Moves preferences native-owned. Recheck the marker path and native tutorial reader when updating Moves.
-
-Better Combat's attack events drive Punchy's optional first-person bridge. Moves can map packs to Better Combat attack states and uses Better Combat's timing. Check the installed animation pack for an effective attack mapping before attributing a pose to Moves. Compare a hit and a miss, a weapon swap during the wind-up, main- and offhand actions, and ordinary Use with shaders off and on. Verify the observer's third-person pose separately from the local player's first-person view. [Moves attack bindings](https://wiki.punchymod.com/moves/compat-files).
+Use the [animation owner map](animation-compatibility.md) for current maintenance and its verification limits. Old native captures retain their original cohort; a successful resource build does not renew them after removing providers.
 
 ## Coupled update boundaries
 
@@ -338,61 +315,11 @@ When either provider changes, recheck its real table classes, effective occlusio
 
 [Visual resource maintenance](visual-resources.md) owns generated model selections, source repairs, resource options, licenses, and update checks. Use that guide for a resource change; runtime dependency acquisition remains here.
 
-### Workstation models and resource options
+### Retained visual resources
 
-See [workstation models and resource options](visual-resources.md#workstation-models-and-resource-options).
+[Visual resource maintenance](visual-resources.md) owns the retained bar-extrusion, pane-lighting, native chain-audio, EMI grouping, local Lootr-profile, and model-tool contracts. Elective workstation/plant/chain geometry, held-item fitting, chest composition, and style options are preserved on `punched-3D`; they are not current Main selections. Keep native mod geometry, FWA/Amendments, AP/Offgrid, and unrelated gameplay/data rules intact.
 
-### Decorative chains
-
-See [decorative chains](visual-resources.md#decorative-chains).
-
-### Held-item resources
-
-See [held-item resources](visual-resources.md#held-item-resources).
-
-### Registered texture artwork
-
-See [registered texture artwork](visual-resources.md#registered-texture-artwork).
-
-### Model authoring
-
-See [model authoring](visual-resources.md#model-authoring).
-
-### Pane lighting
-
-See [pane lighting](visual-resources.md#pane-lighting).
-
-### Window connections and Copycat panels
-
-See [window connections and Copycat panels](visual-resources.md#window-connections-and-copycat-panels).
-
-### Authored model composition
-
-See [authored model composition](visual-resources.md#authored-model-composition).
-
-### Selective plant and workstation models
-
-See [selective plant and workstation models](visual-resources.md#selective-plant-and-workstation-models).
-
-### Modern item-definition candidates
-
-See [modern item-definition candidates](visual-resources.md#modern-item-definition-candidates).
-
-### Held bottle transparency
-
-See [held bottle transparency](visual-resources.md#held-bottle-transparency).
-
-### Resource candidate decisions
-
-See [resource candidate decisions](visual-resources.md#resource-candidate-decisions).
-
-### Fresh Details animation rigs
-
-See [fresh Details animation rigs](visual-resources.md#fresh-details-animation-rigs).
-
-### Lootr and Fresh Objects
-
-See [lootr and Fresh Objects](visual-resources.md#lootr-and-fresh-objects).
+<a id="workstation-models-and-resource-options"></a> <a id="decorative-chains"></a> <a id="held-item-resources"></a> <a id="registered-texture-artwork"></a> <a id="model-authoring"></a> <a id="pane-lighting"></a> <a id="window-connections-and-copycat-panels"></a> <a id="authored-model-composition"></a> <a id="selective-plant-and-workstation-models"></a> <a id="modern-item-definition-candidates"></a> <a id="held-bottle-transparency"></a> <a id="resource-candidate-decisions"></a> <a id="fresh-details-animation-rigs"></a> <a id="lootr-and-fresh-objects"></a>
 
 ## Transmission & Linkage
 

@@ -1,5 +1,7 @@
 # Complete input map
 
+The saved native inventory predates the `punched-3D` extraction. Its original source/artifact identities remain historical; source maps here omit the removed providers. A fresh native capture is required before claiming current full-cohort input qualification.
+
 The workflow tables summarize authored controls in `overrides/client/options.txt` and the existing custom preference files. They are source defaults, not every player’s saved keys or a new physical-input qualification. The detailed post-fix ledger is retained as historical review evidence. [Input ownership](keybinds.md) owns dispatch constraints and maintenance; [registered inputs](keybind-inventory.md) preserves the dated native capture. Existing players keep seeded choices until deliberate reconciliation.
 
 ## Controls by workflow
@@ -12,7 +14,7 @@ The workflow tables summarize authored controls in `overrides/client/options.txt
 | Combat and equipment | V feint; Mod+V Radar designation; Helium Flamingo retains native Sprint fallback; H canopy deployment; Y Accessories; B backpack; = backpack tool cycle; − spyglass. Native equipment, target, and server admission stay authoritative. |
 | Equipment toggles | Shift+H shrinking; Mod+P sinking; Mod+K goggles; Mod+L invisibility; Mod+N attractor. |
 | Navigation and communication | G Ping; F12 operator Wayfinder; M map; Grave quests; Shift+Grave tracker visibility; Mod+T teams. |
-| Player presentation | I Inspect; J emote menu; U orbit camera; F5 native perspective; Mod+U custom camera; Shift+U editor; F9 Punchy settings. |
+| Player presentation | F5 native perspective; the preserved Punchy/Moves inspection, camera, and emote mappings are omitted. |
 | Building | Mod+Left Alt Effortless radial; F4 modifier settings; Mod+Z/Y undo/redo. Right Alt Create alternate/toolbox/schematic and Copycat fill. Period Simulated tool rotation. |
 | Tools | Mod+F4 Analog Audio input mode; Mod+Semicolon rope camera lock; Mod+E Exposure controls. Retain native item Use, mounting, movement and target rules. |
 | Capture | F6 Pixelshot camera; Shift+F6 camera menu; Mod+F6 screenshot; apostrophe Isometric selection. Arrow rotation and Page Up/Down zoom require the active orthographic camera. |
@@ -64,13 +66,13 @@ Compact keyboards can expose navigation keys through Fn+arrows or equivalent nat
 
 ## Qualified runtime contract and remaining limits
 
-This source map uses the selected Compat’s input repairs. Their first public delivery was Compat 0.42.0 with re:form 0.2.0; that is historical provenance, not the current dependency pair. [Dependency selection](patches.md#dependency-selection) owns current admission. The pack explicitly enables `punchy_moves.keybinding_modifiers`, `effortlessbuilding.keybinding_modifiers`, `powergrid.keybinding_modifiers`, and `inventory_profiles_next.text_input_protection`. Optional provider versions, physical sides and explicit opt-outs retain their native admission. Turning off a repair does not automatically install a different keymap: restore suitable upstream bindings deliberately before using affected raw consumers.
+This source map uses the selected Compat’s input repairs. Their first public delivery was Compat 0.42.0 with re:form 0.2.0; that is historical provenance, not the current dependency pair. [Dependency selection](patches.md#dependency-selection) owns current admission. The pack explicitly enables `effortlessbuilding.keybinding_modifiers`, `powergrid.keybinding_modifiers`, and `inventory_profiles_next.text_input_protection`. Optional provider versions, physical sides and explicit opt-outs retain their native admission. Turning off a repair does not automatically install a different keymap: restore suitable upstream bindings deliberately before using affected raw consumers.
 
 Moves activation and perspective observation now follow native context/modifier priority; deferred dynamic bindings retain their modifier suffix through native saving and reload. The U camera group depends on that contract. Effortless uses Mod+Left Alt for its radial, with release/focus/context cleanup, and explicit Mod+Z/Y history bindings. Power Grid keeps its screen-local editor keys and physical tool modifiers, including semantic Shift. No shared global matcher or semantic Control-to-Command rewrite is introduced.
 
 The runtime release carries its own bounded native before/after, persistence and lifecycle qualification. This pack's source map and loaded registration have separate evidence; neither implies every tool, camera combination, OS input path, layout, shader or multiplayer interaction is qualified. Unrelated Backpack, Exposure, Punchy legacy and hard-coded Moves paths are not covered by these repairs. Preserve native field focus and test the actual adapted consumer when changing a binding.
 
-Punchy restores `config/punchy/triggerable-keybindings.json` after deferred resource registration. Its explicit legacy unassignments must agree with options.txt on a fresh installation; the native writer retains player edits. I inspection and the J emote menu remain available. Unique legacy clips retain deliberate Controls assignment as a review point, rather than an invented shared menu.
+The removed Punchy/Moves providers have no authored trigger store or key seeds on Main. Existing player preferences remain native-owned; their former controls are preserved with the visual branch.
 
 Existing installations keep seeded values. Review the changed stable IDs and reconcile options and native resource-key stores explicitly. Do not replace an entire personal options file merely to update bindings, or overwrite unrelated display/resource/preferences. Authoring a new map does not itself sync a personal instance.
 

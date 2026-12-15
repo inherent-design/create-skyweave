@@ -1,12 +1,6 @@
 {
   "schema": 1,
   "sources": {
-    "refined-tools": {
-      "dependency": "refined-tools"
-    },
-    "refined-torches": {
-      "dependency": "refined-torches"
-    },
     "luminous-lanterns": {
       "dependency": "luminous-lanterns"
     }

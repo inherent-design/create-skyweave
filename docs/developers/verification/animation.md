@@ -1,5 +1,7 @@
 # Historical animation and action review
 
+The recorded cohorts below retain their original animation and resource selections. Main now preserves that stack on `punched-3D`; former pack producer paths and native results here are historical, not current source ownership or renewed qualification. See the [current owner map](../animation-compatibility.md).
+
 These records preserve the source-bound investigations retained at Main `022186b` and the subsequent animation-review continuation through `85149d4`, including the original v0.24.1 packaged cohort and later named controls. “Current,” “selected,” and “now” in an observation refer to that observation’s inputs. They do not qualify the latest pack, a personal installation, or every successor artifact. No native run was repeated for this documentation rewrite, and raw capture availability was not re-established.
 
 [Current animation ownership](../animation-compatibility.md) owns maintenance and selected repair status. This record keeps the distinct failed hypotheses, controls, source semantics, measured observations, and unresolved action/fitting limits needed to continue the audit. Private experiments remain private unless a later production result explicitly says otherwise.

@@ -13,7 +13,6 @@ SPEC = importlib.util.spec_from_file_location('animation_audit', Path(__file__).
 AUDIT = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(AUDIT)
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from held_item_resources import native_hand_rules
 
 
 def archive(files):
@@ -25,8 +24,8 @@ def archive(files):
 
 
 class AnimationResourceAuditTest(unittest.TestCase):
-    def test_generated_native_handoff_is_visible_in_the_source_inventory(self):
-        entries = native_hand_rules({'schema': 1, 'native_handoffs': ['exposure:aged_photograph']})
+    def test_custom_rule_is_visible_without_implying_runtime_support(self):
+        entries = {'assets/example/punchy_rules/native_use.json': {'rules': []}}
         result = AUDIT.archive_report(archive(entries), 'own-native-handoff.zip')
         self.assertEqual(len(result['animationResources']), 1)
         self.assertEqual(result['animationResources'][0]['path'], next(iter(entries)))

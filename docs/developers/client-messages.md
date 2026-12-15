@@ -14,7 +14,6 @@ Distinguish mod onboarding, update/support prompts, operational warnings, and ga
 | Distant Horizons updater | `client.advanced.autoUpdater.enableAutoUpdater=false`, `enableSilentUpdates=false` | The pack disables the native updater and retains silent updates off. Dependency updates remain with the qualified pack workflow. |
 | Euphoria update/shader notices | `updates.doUpdateChecking="none"`, `display.doDisplayShaderInGameMessage=true`, `display.doPopUpLogging=true` | Seeded settings. The updater is disabled; shader-created messages, support prompts, and popup logging retain their existing behavior. |
 | Dynamic Waters | `showWelcomeMessage=false` in its common config | The welcome is already disabled through its owning configuration. |
-| Punchy! Moves | Authored `config/punchy_moves/tutorial_seen_v1` marker | Native 1.0.9 checks marker presence; the pack already skips the initial guide. The marker is seeded. |
 | Inventory Profiles Next | Authored `ModSettings.first_run=false` | The initial setup state is already seeded as completed. Refill failure feedback and profile-change feedback are separate operational/gameplay controls. |
 | Vanilla | Authored `options.txt`: `tutorialStep:none` | The introductory tutorial is skipped. This does not disable every toast, recipe, or advancement. |
 | YACL | `config/yacl.json5`: `showColorPickerIndicator=true` | Native help disables the flashing indicator after first use. This seeded, contextual hint is separate from startup or donation prompts. |
