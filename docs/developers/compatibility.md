@@ -43,7 +43,7 @@ Server LOD availability, client cache coverage and renderer visibility are separ
 
 #### Transfer tuning
 
-Authored endpoints use 2048 KB/s per-player bandwidth, 64 generation/download requests and 100 sync-on-load requests. DH uses the lower negotiated client/server limits. Four workers, a 256-chunk render radius and CHUNKS_ONLY / INTERNAL_SERVER remain pack choices, not universally optimal performance settings. The progress overlay is a local preference. A world reset or shader change does not justify silently deleting caches. [Server operation](../server.md) owns pregen.
+Authored endpoints use 2048 KB/s per-player bandwidth, 64 generation/download requests and 100 sync-on-load requests. DH uses the lower negotiated client/server limits. Two workers at 50% duty time, TWO_BLOCKS maximum horizontal detail, a 256-chunk render radius, and CHUNKS_ONLY / INTERNAL_SERVER are the current reduced-throughput playtest profile. This preserves horizon reach while trading detail and completion speed; no equivalent-performance or lower-heap claim is established. The progress overlay is a local preference. A world reset or shader change does not justify silently deleting caches. [Server operation](../server.md) owns pregen.
 
 Island-aware request ordering remains a proposal. It would need conservative occupancy and fairness without changing generated terrain or starving empty-sky requests; no such DH scheduler is claimed here.
 

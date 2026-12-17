@@ -67,10 +67,12 @@ class RefurbishedFurnitureTests(unittest.TestCase):
         output = {}; add_to(output, self.policy)
         with self.assertRaises(ValueError): add_to(output, self.policy)
 
-    def test_emi_source_removes_disabled_families_without_moving_retained_variants(self):
+    def test_emi_source_excludes_disabled_items_and_preserves_retained_roles(self):
         groups = json.loads((ROOT / 'authoring/emi-groups.json').read_text())['groups']
         disabled = set(self.policy['disabled_items'])
         self.assertFalse(any(disabled.intersection(g['members']) for g in groups))
-        self.assertEqual(sum(g['id'].startswith('refurbished_furniture/') for g in groups), 23)
-        cabinet = next(g for g in groups if g['id'] == 'refurbished_furniture/forms/storage_cabinet')
-        self.assertEqual(len(cabinet['members']), 10)
+        owner = {item: g['id'] for g in groups for item in g['members']}
+        for wood in ['oak', 'spruce', 'birch', 'jungle', 'acacia', 'dark_oak', 'mangrove', 'cherry', 'crimson', 'warped']:
+            self.assertEqual(owner[f'refurbished_furniture:{wood}_storage_cabinet'], 'function/storage_cabinets')
+            self.assertEqual(owner[f'refurbished_furniture:{wood}_chair'], 'function/chairs')
+            self.assertEqual(owner[f'refurbished_furniture:{wood}_mail_box'], 'function/mailboxes')

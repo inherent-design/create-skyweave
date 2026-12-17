@@ -1,0 +1,17 @@
+# Personal pickup HUD. Other players' pickups stay hidden.
+[general]
+display_capacity = 5
+queue_size = 9
+display_time = 4.0
+
+[layout]
+screen_anchor = "BOTTOM_RIGHT"
+anchor_y_offset = 32
+element_order = "COUNT 4px NAME 4px ICON"
+
+[tracking]
+track_item_pickups = false
+track_xp_pickups = false
+
+[effects]
+enable_ray_glow = false

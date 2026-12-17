@@ -1,20 +1,34 @@
-# Create: Skyweave 0.32.3
+# Create: Skyweave 0.33.0 release candidate
 
-## Visuals and animation
+This candidate is prepared for local DEV review and has not been published. Public pack delivery waits for the verified public Compatibility Patches 0.54.0 artifact and the final release checks.
 
-- Remove Punchy, PunchyMoves, Fluid & Foolish, and Punched Backpacks from the default pack. Keep Fancy World Animations, Amendments, and native mod models and animations.
-- Remove Refined Tools, Refined Torches, Refined Buckets and its Create addon, Just 3D Potions, Artifacts 3D, Ray’s 3D Rails, 3D Crops, 3D Sugar Cane, and Fresh Flower Pots. Remove their associated donor geometry, item fittings, and visual patches, including the elective nautilus and plant models.
-- Keep Additional Placements, Offgrid, Simple 3D Iron Bars and its relevant patches, Ray’s 3D Ladders, and Luminous Lanterns. Swinging Lanterns retains lantern and chain motion; Minecraft supplies the ceiling-chain model. The current lantern/chain scene passed owner review.
-- Preserve the former animation/3D selection on the `punched-3D` branch for possible future use. It is not a maintained optional edition or part of this release.
+## Prison foundation
 
-## Compatibility and startup
+- Include Skyweave: Prison 0.1.0-dev.2, bundled with Compatibility Patches 0.54.0, and the matching dimension, data, and provisional models.
+- The implemented slice is exit-only: operator/test entry, connected generated rooms and courtyards, editable profiles, personal return nodes, guarded travel with ordinary inventory and equipped gear, and normal grave recovery. Use the [foundation operator guide](https://github.com/inherent-design/skyweave-compat/blob/main/docs/prison.md) for commands, recovery, and review.
+- Keep the dedicated dimension and saved identities stable. Natural entrances, challenges, local-warp gameplay, finished effects, seamless travel, and vehicle transport remain later work. Do not interpret this foundation as the complete prison programme.
 
-- Update Lootr: Styled to 0.6.1. It reconciles settings with the completed initial resource publication instead of requesting an unconditional second startup reload. A first installation may still need one corrective pass; explicit Reload/Retry remains available.
-- The reviewed full-pack launch recorded one initial resource reload. Earlier matched measurements showed reduced startup work and an 8192 × 4096 block atlas after the visual cuts, but overlapping resident-memory measurements do not establish a lower RAM requirement. The client heap cap remains 12 GiB.
-- Keep public Skyweave: Compatibility Patches 0.53.1 and Empack 0.8.11-beta.1. No new Compat release or prison/world-runtime development is included.
+## Controls and settings
 
-## Updating
+- Organize Compat’s original menu as mod → host → feature, retaining the native search/forms, Preferences/Fixes/Tuning/Shader recipes split, Information, and original document actions. Existing startup keys, owners, drafts, history, and permissions remain unchanged.
+- Default Wayfinder to Mod+X and Just Enough Structures to F12. Effortless Building uses plain Left Alt for its radial menu. Existing seeded player bindings remain player-owned during an update.
 
-- Update using the complete client/server exports. Stop the game first, preserve worlds and local Java/settings, and remove retired external resource-pack entries from an existing client’s saved selection while retaining its other choices and order. Fresh installations use the updated defaults.
-- No world reset is required. Additional Placements remains enabled; this release does not complete the open construction qualification.
-- The lantern review used a dedicated singleplayer scene. It does not establish all shader, moving-ship, or multiplayer fitting combinations.
+## Content and inventory
+
+- Add Just Enough Structures 1.3.1, KleeSlabs 21.1.11 with Balm 21.0.68, client Loot Journal 7.1.0 and Fragmentum 5.6.0, and Resource Pack Overrides 21.1.0. Remove Pick Up Notifier.
+- Include the Fresh Patch for Variants and Ventures alongside the retained Fresh Animations selection.
+- Expand the EMI catalog to 193 pack families covering 9,277 item IDs. Furniture and repeated mechanisms collect by function; architectural materials retain material families. Cooking, fishing acquisition, and propagation keep distinct useful views. Component-bearing variants retain their native data.
+- Restore four porcelain tool-type tags without changing tool statistics or recipes.
+
+## Rendering and maintenance
+
+- Use Distant Horizons TWO_BLOCKS horizontal detail, two workers, and 50% duty. Preserve the 256 radius and the existing INTERNAL_SERVER / CHUNKS_ONLY generation plan. These settings are configuration choices, not a measured speedup or lower-memory claim; existing seeded DH preferences are preserved.
+- Remove retired animation adapters while retaining Fancy World Animations, Amendments, and native models. Keep Minecraft 1.21.1, NeoForge 21.1.265, re:form 0.8.0, and the existing public world-generation/provider selections.
+- Unfinished private world-runtime and standalone Skyweave generation work are excluded.
+
+## Updating and review
+
+- Stop the game before installing the complete export. Preserve worlds, LOD data, player preferences, access lists, and launcher settings. No world reset or automatic regeneration is required by this release.
+- If you maintain a copied startup feature file, remove the retired `punchy.*`, `punchy_moves.*`, and `iris.held_materials` keys while preserving your other choices. Unknown retired keys are reported rather than silently accepted.
+- Review the catalog and the Prison foundation in DEV before publication. Current local checks include 943 Java tests, 343 pack tests, packaging/resource checks, derived Studio closure, and the three shader-recipe build/check controls. Those checks do not establish a complete GPU, multiplayer, performance, or arbitrary third-party protection matrix.
+- The rejected single-page prototype and its framework field-mount failure are excluded from the selected menu. The native mod-first replacement passes its minimum-client edit/save/fresh-launch and layout checks on public re:form 0.8.0; owner DEV review and the hosted/public delivery gates remain open. Historical Prison foundation checks retain their original artifact and scenario limits; the included Prison module is byte-identical to that tested module.

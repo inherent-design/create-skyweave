@@ -1,0 +1,17 @@
+{
+  "schema": 2,
+  "records": [
+    {
+      "paths": [
+        "resource-patches/data/skyweave_prison/dimension/labyrinth.json",
+        "resource-patches/data/skyweave_prison/dimension_type/labyrinth.json",
+        "resource-patches/data/skyweave_prison/loot_table/chests/service.json",
+        "resource-patches/data/skyweave_prison/tags/block/unsafe_landings.json"
+      ],
+      "review": "reviewed",
+      "reason": "Own the first exit-only prison foundation: its separate dimension, fixed generation profile and connectors, restrained paper/bread service loot, and additive unsafe-landing tag. Runtime registrations, personal mappings, transport, and protection belong to the bundled prison module and optional Compat guards. Natural entrances, challenges, local warps, and finished effects remain later milestones; occupied generation profiles are not silently replaced.",
+      "reference": "docs/developers/prison.md",
+      "family": "pack-rules"
+    }
+  ]
+}

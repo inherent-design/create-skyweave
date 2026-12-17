@@ -46,7 +46,7 @@ Open **Options → Controls → Key Binds** to search bindings. Existing install
 | Harvest crops or use the cookbook | [Harvesting and the cookbook](cooking.md) |
 | Record, edit, and export footage | [Filming](filming.md) |
 
-Ping Wheel uses **G** for location pings in the authored defaults. Pings last ten seconds at reduced volume; mouse side buttons remain available for rebinds. Operators can use **F12** for [Wayfinder](operator-tools.md#wayfinder), subject to server policy.
+Ping Wheel uses **G** for location pings in the authored defaults. Pings last ten seconds at reduced volume; mouse side buttons remain available for rebinds. Operators can use **Mod+X** for [Wayfinder](operator-tools.md#wayfinder), subject to server policy.
 
 ## Death and recovery
 

@@ -13,19 +13,17 @@ The workflow tables summarize authored controls in `overrides/client/options.txt
 | Core play | Native WASD, Space, Shift, Control, Attack/Use, E inventory, Q drop, F offhand, 1–9 hotbar, T chat, slash command and Tab player list. |
 | Combat and equipment | V feint; Mod+V Radar designation; Helium Flamingo retains native Sprint fallback; H canopy deployment; Y Accessories; B backpack; = backpack tool cycle; − spyglass. Native equipment, target, and server admission stay authoritative. |
 | Equipment toggles | Shift+H shrinking; Mod+P sinking; Mod+K goggles; Mod+L invisibility; Mod+N attractor. |
-| Navigation and communication | G Ping; F12 operator Wayfinder; M map; Grave quests; Shift+Grave tracker visibility; Mod+T teams. |
+| Navigation and communication | G Ping; Mod+X operator Wayfinder; M map; Grave quests; Shift+Grave tracker visibility; Mod+T teams. |
 | Player presentation | F5 native perspective; the preserved Punchy/Moves inspection, camera, and emote mappings are omitted. |
-| Building | Mod+Left Alt Effortless radial; F4 modifier settings; Mod+Z/Y undo/redo. Right Alt Create alternate/toolbox/schematic and Copycat fill. Period Simulated tool rotation. |
+| Building | Left Alt Effortless radial; F4 modifier settings; Mod+Z/Y undo/redo. Right Alt Create alternate/toolbox/schematic and Copycat fill. Period Simulated tool rotation. |
 | Tools | Mod+F4 Analog Audio input mode; Mod+Semicolon rope camera lock; Mod+E Exposure controls. Retain native item Use, mounting, movement and target rules. |
-| Capture | F6 Pixelshot camera; Shift+F6 camera menu; Mod+F6 screenshot; apostrophe Isometric selection. Arrow rotation and Page Up/Down zoom require the active orthographic camera. |
+| Capture and operator tools | F12 structure browser; F6 Pixelshot camera; Shift+F6 camera menu; Mod+F6 screenshot; apostrophe Isometric selection. Arrow rotation and Page Up/Down zoom require the active orthographic camera. |
 | Graphics | Shift+F12 Veil editor; F7 Keybind Atlas; O shader selection; K shader toggle; F8 shader reload; Mod+O Outline settings; F11 fullscreen. |
 | Target information | Backslash Jade config; Mod+Backslash overlay; Mod+[ fluid; Mod+] narrate; Shift+[ recipes; Shift+] uses. No numeric keypad required. |
 | Inventory | Native transfers; Mouse Tweaks drag/wheel; IPN middle-sort/buttons; EMI R/U/A, Ctrl+F search and Ctrl+O visibility through its native modifier interpretation. Existing profile chords remain custom, not typed sequences. |
 | Refill | Physical Right Control replaces Left Alt for temporary tool-replacement bypass. Inventory slot-lock editing retains Left Alt in its different screen context. |
 
 Right Alt deliberately separates Create's existing contextual group from the plain/modified Left Alt building controls. It is not proof all arbitrary offhand/tool combinations are exclusive. Qualify actual held tools, target transitions, and AltGr/platform layouts. No Ctrl+B binding is added; preserve the native narrator shortcut. R stays free of new world actions because IPN uses it as a profile/config chord prefix. An unassigned Helium Flamingo mapping preserves its native Sprint fallback; do not mistake it for an inactive feature.
-
-Moves' U, Mod+U and Shift+U mappings use the qualified native-priority repair. Orbit still requires the native custom camera to be active; Mod+U enables it. F6 belongs to Pixelshot, and Shift+F12 opens Veil’s rendering editor; F7 opens Keybind Atlas. Direct emotes remain menu-accessible instead of adding another default shortcut bank.
 
 ## Platform shortcut boundaries
 
@@ -44,14 +42,13 @@ Sources: [Apple keyboard shortcuts](https://support.apple.com/en-us/102650), [Vo
 
 ## Filming and authoring
 
-Filming/editing controls are first-class, not removed to make a conflict count green. Give one camera controller each shot: exit Moves orbit/custom camera before running a CMDCam path; automatic handoff is not qualified. Flashback starts/finishes recording through its real pause-menu controls and opens replay/edit/export from its native entries; this pass invents no global recording API.
+Filming/editing controls are first-class, not removed to make a conflict count green. Give one camera controller each shot: leave another camera mode before running a CMDCam path; automatic handoff is not qualified. Flashback starts/finishes recording through its real pause-menu controls and opens replay/edit/export from its native entries; this pass invents no global recording API.
 
 | Action | Authored control |
 | --- | --- |
 | HUD / screenshot / perspective | Native F1 / F2 / F5. |
 | Pixelshot camera / menu / high-resolution image | F6 / Shift+F6 / Mod+F6. Native IN_GAME context; arrows rotate and Page Up/Page Down zoom only in its orthographic mode. Veil’s developer editor moves to Shift+F12. |
 | Isometric area selection | Apostrophe; crouch+selection clears; `/isorender` remains the command route. |
-| Moves orbit / custom camera / editor | U / Mod+U / Shift+U. |
 | CMDCam roll left / right / reset | Mod+Left / Mod+Right / Mod+Down. |
 | CMDCam zoom in / out / reset | Mod+= / Mod+− / Mod+Up. |
 | Add camera-path point | Mod+Enter. |
@@ -68,9 +65,9 @@ Compact keyboards can expose navigation keys through Fn+arrows or equivalent nat
 
 This source map uses the selected Compat’s input repairs. Their first public delivery was Compat 0.42.0 with re:form 0.2.0; that is historical provenance, not the current dependency pair. [Dependency selection](patches.md#dependency-selection) owns current admission. The pack explicitly enables `effortlessbuilding.keybinding_modifiers`, `powergrid.keybinding_modifiers`, and `inventory_profiles_next.text_input_protection`. Optional provider versions, physical sides and explicit opt-outs retain their native admission. Turning off a repair does not automatically install a different keymap: restore suitable upstream bindings deliberately before using affected raw consumers.
 
-Moves activation and perspective observation now follow native context/modifier priority; deferred dynamic bindings retain their modifier suffix through native saving and reload. The U camera group depends on that contract. Effortless uses Mod+Left Alt for its radial, with release/focus/context cleanup, and explicit Mod+Z/Y history bindings. Power Grid keeps its screen-local editor keys and physical tool modifiers, including semantic Shift. No shared global matcher or semantic Control-to-Command rewrite is introduced.
+Effortless uses Left Alt for its radial, with release/focus/context cleanup, and explicit Mod+Z/Y history bindings. Power Grid keeps its screen-local editor keys and physical tool modifiers, including semantic Shift. No shared global matcher or semantic Control-to-Command rewrite is introduced.
 
-The runtime release carries its own bounded native before/after, persistence and lifecycle qualification. This pack's source map and loaded registration have separate evidence; neither implies every tool, camera combination, OS input path, layout, shader or multiplayer interaction is qualified. Unrelated Backpack, Exposure, Punchy legacy and hard-coded Moves paths are not covered by these repairs. Preserve native field focus and test the actual adapted consumer when changing a binding.
+The runtime release carries its own bounded native before/after, persistence and lifecycle qualification. This pack's source map and loaded registration have separate evidence; neither implies every tool, camera combination, OS input path, layout, shader or multiplayer interaction is qualified. Backpack and Exposure keep their separate native consumers and optional adaptations. Preserve native field focus and test the actual adapted consumer when changing a binding.
 
 The removed Punchy/Moves providers have no authored trigger store or key seeds on Main. Existing player preferences remain native-owned; their former controls are preserved with the visual branch.
 

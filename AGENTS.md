@@ -12,6 +12,7 @@ This table owns the shared naming policy. Canonical slugs apply to new or explic
 | --- | --- | --- |
 | Create: Skyweave | `create-skyweave` | Playable modpack; preserve the `create_skyweave` namespace |
 | Skyweave: Compatibility Patches | `skyweave-compat` | Executable optional adaptations; mod ID `skyweave_compat` |
+| Skyweave: Prison | `skyweave-prison` | Pack-activated content module bundled with Compatibility Patches; mod ID `skyweave_prison` |
 | Skyweave: Resource Patches | `skyweave-resource-patches` | Shared resource-only JAR: gameplay data and supporting assets, including translations; mod ID `skyweave_resource_patches` |
 | Skyweave: Visual Patches | `skyweave-visual-patches` | Client resource-pack ZIP: selected/composited models, textures, and animation resources; no mod ID |
 

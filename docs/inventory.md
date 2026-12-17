@@ -24,7 +24,15 @@ Hold Shift over a shulker box to preview its contents. Clean Tooltips shows dura
 
 Open **Mods → Inventory Profiles Next → Config** to change these preferences. Seeded settings do not replace an existing player's choices. A source change does not prove an installed instance has it. Refill indicators keep their current magenta artwork; a quieter texture treatment is deferred.
 
+## Recipe-viewer families
+
+EMI's expandable families organize building palettes by material, furniture and repeated machinery by type, Cookery dishes by cooking, and fishing catches by journal-level collection. Seeds/crop starters, fungi, and vegetative starters have separate families; cocoa beans and pitcher pods are included. Each stack has one owning family, while its recipes, name, components, and native abilities stay unchanged.
+
+Expand the “+” entry to browse its children. Larger palettes may span the available display area; search remains useful for narrowing them. Reliable EMI's settings retain your family enable/priority choices. This iteration is a DEV playtest candidate; report missing peers, confusing representatives, or navigation limits rather than treating the group as a crafting-equivalence claim.
+
 ## Crafting and automation
+
+KleeSlabs lets you break the targeted half of an ordinary double slab. Additional Placements still owns rotated placement, and Offgrid still owns its mixed-material assemblies. KleeSlabs must be installed on the server for its breaking behavior; a client-only update cannot add it to a remote server.
 
 Vanilla Shift-click on a crafting result makes as many outputs as the grid and inventory permit. Check **Continuous Crafting** to let IPN refill the grid and use its repeat controls on the current screen. Opening a new crafting screen resets the checkbox to off.
 
@@ -42,4 +50,6 @@ Report the screen, game mode, and action sequence when an inventory interaction 
 
 ## Pickup notifications
 
-Pick Up Notifier briefly lists collected items, recovered arrows and experience in the lower-right corner. Entries last four seconds, merge matching pickups except specially named items, and use at most a quarter of the screen height. Inventory totals start hidden. Its native client configuration is available through the Mods menu; existing players retain their presentation preferences.
+Loot Journal briefly lists your item and experience pickups in the lower-right corner. The pack seeds five visible entries, a nine-entry queue, and a four-second display. Nearby-player tracking and ray glow start off. Open **Mods → Loot Journal → Config** to change layout, merging, filters, effects, and themes; existing preferences remain yours.
+
+Loot Journal replaces Pick Up Notifier. It can obtain ordinary pickup notifications from a vanilla server; exact partial-stack and direct-to-backpack accounting additionally depend on its server support. Client-only installation does not establish those enhanced paths. Resource packs can supply themes without changing item or inventory behavior.

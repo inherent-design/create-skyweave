@@ -1,10 +1,16 @@
-# Find islands, structures, and landing places
+# Browse structures and find landing places
 
-These tools are for operators with permission level **2**. A local settings screen cannot grant access on a remote server. Discovery, terrain generation, and teleporting have separate costs and checks.
+## Browse structures
+
+Open Just Enough Structures with **F12**, grouped with the capture/debug tool shortcuts. Browse registered structures, inspect their preview, and use its EMI integration to find structure loot. A preview is generated through the structure provider; it does not locate or guarantee a particular placed structure in your world.
+
+Its pack tools can edit loot, chest assignments, spawners, and browser notes when native permissions permit. Inspect their config output before distributing an authoring change. Ordinary browsing grants no operator permissions. A server needs matching support for server-provided browsing and tools.
+
+The Wayfinder and travel commands below require permission level **2**. A local settings screen cannot grant access on a remote server. Discovery, terrain generation, and teleporting have separate costs and checks.
 
 ## Wayfinder
 
-Look at terrain and press **F12**, or use `/skyweavecompat wayfinder`. Press again or run `/skyweavecompat wayfinder cancel` to cancel a pending query. A successful warp retains view direction; the default cooldown is off. Spectator mode, riding, and fall-flying prevent use even for operators.
+Look at terrain and press **Mod+X** (Command on macOS, Control elsewhere), or use `/skyweavecompat wayfinder`. Press again or run `/skyweavecompat wayfinder cancel` to cancel a pending query. A successful warp retains view direction; the default cooldown is off. Spectator mode, riding, and fall-flying prevent use even for operators.
 
 Loaded terrain works without DH. Distant targeting needs a compatible client and existing DH observations along the sight ray. Coarser observations can trigger refinement, but missing data remains unknown. There is no configured distance limit. The server checks footing, body space, and hazards before moving the player.
 

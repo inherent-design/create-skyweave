@@ -8,7 +8,9 @@ Follow [new-content triage](content-triage.md) and inspect the effective pack or
 
 ## Selection and source contracts
 
-`empack.yml` and its lock own selected dependencies. `overrides/client/options.txt` seeds their order without replacing existing player preferences. The selected external resources retain Fresh Animations/Details/Objects/Quivers, Bray’s zombie variants, Fresh Vines, Better Leaves, Luminous Lanterns, Simple 3D Bars, Ray’s 3D Ladders, and the unlisted weather, fire, shield, sun/moon, and connected-texture packs.
+`empack.yml` and its lock own selected dependencies. `overrides/client/options.txt` seeds their order without replacing existing player preferences. Resource Pack Overrides mirrors that default order for an empty selection and one failed-reload recovery attempt. Keep both lists aligned when changing defaults. Its managed config fixes only the internal Visual Patches pack at highest priority and hides that pack; do not hide optional visuals or suppress compatibility warnings globally.
+
+The selected external resources retain Fresh Animations/Details/Objects/Quivers, Fresh Variants & Ventures, Bray’s zombie variants, Fresh Vines, Better Leaves, Luminous Lanterns, Simple 3D Bars, Ray’s 3D Ladders, and the unlisted weather, fire, shield, sun/moon, and connected-texture packs. Place the V&V patch above FA. Check Gelid/Thicket adults and babies, armor, bow poses, and Murk coral colors/shearing/swimming before claiming complete visual qualification.
 
 `authoring/visual-patches.json` owns the generated correction selection. The shipping builder acquires only the connected-texture, Create, Create Deco, Design n’ Decor, and pinned vanilla texture inputs it consumes. It retains 54 Create/Create Deco bar extrusions alongside Simple 3D Bars. Its shared Lootr input remains available to the separate, non-shipping local artwork/profile tools. No elective 3D donor, Punchy rule, bucket replacement, or resource-option style tree is generated.
 

@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","mod_resources","mod/analogaudio:resourcepacks/3d_cassettes","file/FreshVines_v1.1.zip","file/Better-Leaves-9.6.zip","file/simple-3d-iron-bars.zip","file/Create Touch-Ups v1.0.zip","file/Midnighttigger's Default Connected Textures.zip","file/RAYs_3D_Ladders_v2.5.zip","file/Low Shield.zip","file/Soft-Weather-1.0-Universal.zip","file/cubic-sun-moon-v1.8.5.zip","file/LowOnFire v26.2§8.zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+Details-v2.4.1.zip","file/FA+Objects-v2.1.2.zip","file/FA+Quivers-v2.3.1.zip","file/§9Bray's Zombie Overhaul FA v1.4.zip","file/Luminous Lanterns.zip","file/skyweave-visual-patches-0.1.0.zip"]
+resourcePacks:["vanilla","fabric","mod_resources","mod/analogaudio:resourcepacks/3d_cassettes","file/FreshVines_v1.1.zip","file/Better-Leaves-9.6.zip","file/simple-3d-iron-bars.zip","file/Create Touch-Ups v1.0.zip","file/Midnighttigger's Default Connected Textures.zip","file/RAYs_3D_Ladders_v2.5.zip","file/Low Shield.zip","file/Soft-Weather-1.0-Universal.zip","file/cubic-sun-moon-v1.8.5.zip","file/LowOnFire v26.2§8.zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+Details-v2.4.1.zip","file/FA+Objects-v2.1.2.zip","file/FA+Quivers-v2.3.1.zip","file/§9Bray's Zombie Overhaul FA v1.4.zip","file/Luminous Lanterns.zip","file/Fresh Patch - Variants and Ventures.zip","file/skyweave-visual-patches-0.1.0.zip"]
 
 incompatibleResourcePacks:[]
 lang:en_us
@@ -135,7 +135,7 @@ key_simulated.keyinfo.scroll_down:key.keyboard.unknown
 key_accessories.key.open_accessories_screen:key.keyboard.y
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
-key_key.effortlessbuilding.open_radial_menu:key.keyboard.left.alt:CONTROL
+key_key.effortlessbuilding.open_radial_menu:key.keyboard.left.alt
 key_key.effortlessbuilding.open_modifiers_screen:key.keyboard.f4
 key_key.effortlessbuilding.undo.desc:key.keyboard.z:CONTROL
 key_key.effortlessbuilding.redo.desc:key.keyboard.y:CONTROL
@@ -308,7 +308,7 @@ key_key.off_throw.desc:key.keyboard.unknown
 key_key.pingwheel.open_settings:key.keyboard.unknown
 key_key.pingwheel.ping_location:key.keyboard.g
 key_key.rocket.desc:key.keyboard.unknown
-key_key.skyweave_compat.wayfinder:key.keyboard.f12
+key_key.skyweave_compat.wayfinder:key.keyboard.x:CONTROL
 key_key.slow.desc:key.keyboard.unknown
 key_key.spyglass-improvements.use:key.keyboard.minus
 key_keybind.invmove.toggleMove:key.keyboard.unknown
@@ -332,3 +332,4 @@ key_key.pixelshot.switch_preset:key.keyboard.unknown
 key_key.pixelshot.zoom_in:key.keyboard.page.up
 key_key.pixelshot.zoom_out:key.keyboard.page.down
 key_key.veil.editor:key.keyboard.f12:SHIFT
+key_key.justenoughstructures.open:key.keyboard.f12

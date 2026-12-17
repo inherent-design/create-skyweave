@@ -13,6 +13,7 @@ coverage:
   architectury-api: complete
   artifacts: complete
   azimuth-api: complete
+  balm: complete
   bellsandwhistles: complete
   better-climbing: complete
   better-combat: complete
@@ -94,11 +95,13 @@ coverage:
   flashback-neoforge-fixed: complete
   flightspeed: unknown
   forgified-fabric-api: complete
+  fragmentum: complete
   framework: complete
   fresh-animations: complete
   fresh-animations-details: complete
   fresh-animations-objects: complete
   fresh-animations-quivers: complete
+  fresh-variants-and-ventures: unknown
   fresh-vines: complete
   ftb-library: unknown
   ftb-quests: unknown
@@ -129,10 +132,12 @@ coverage:
   jamlib: complete
   jei: complete
   jrftl: complete
+  just-enough-structures: complete
   kaleidoscope-cookery: complete
   kaleidoscopetavern: complete
   keybind-atlas: complete
   kiwi: complete
+  kleeslabs: complete
   kotlin-for-forge: complete
   lamb-lanterns: complete
   lambdynamiclights: unknown
@@ -143,6 +148,7 @@ coverage:
   linear-bearing: complete
   linear-bearings-fix: complete
   lithostitched: complete
+  loot-journal: complete
   lootr: complete
   lootr-styled: unknown
   low-on-fire: complete
@@ -168,7 +174,6 @@ coverage:
   owo-lib: complete
   parachutist: complete
   photon-shader: complete
-  pick-up-notifier: complete
   ping-wheel: complete
   pixelshot: complete
   playeranimator: complete
@@ -184,6 +189,7 @@ coverage:
   reform: unknown
   refurbished-furniture: complete
   reliable-emi: complete
+  resource-pack-overrides: complete
   resourceful-lib: complete
   respackopts: complete
   rightclickharvest: complete
@@ -914,6 +920,59 @@ dependencies:
       provider: modrinth
       selector: RpH8tmT1
     title: Azimuth API
+  balm:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar
+        kind: provider
+        pin:
+          project:
+            project: MBAkmtvl
+            provider: modrinth
+          selection:
+            id: b9HO7oBA
+            provider: modrinth
+        slot: balm-neoforge-1.21.1-21.0.68.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: be8a1146d9d551edb115096c3045711360775fb0
+          sha512: >-
+            a581c766b6a286e8534f7a5a18d12850e24f7665daa4a74c39bfb44c44cc93ba2b1e6f8ee3ef621040fde4436f17ab15a43741668eeee8f1b4774e0a99a0c760
+        size: 786009
+      placements:
+      - destination: mods/balm-neoforge-1.21.1-21.0.68.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: be8a1146d9d551edb115096c3045711360775fb0
+          sha512: >-
+            a581c766b6a286e8534f7a5a18d12850e24f7665daa4a74c39bfb44c44cc93ba2b1e6f8ee3ef621040fde4436f17ab15a43741668eeee8f1b4774e0a99a0c760
+        location: MBAkmtvl
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: MBAkmtvl
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: MBAkmtvl
+        provider: modrinth
+      selection:
+        id: b9HO7oBA
+        provider: modrinth
+    source-selector: null
+    title: Balm
   bellsandwhistles:
     content: mod
     files:
@@ -5177,6 +5236,61 @@ dependencies:
       provider: modrinth
       selector: Aqlf1Shp
     title: Forgified Fabric API
+  fragmentum:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/49C5QgTK/versions/7eF6sqOL/fragmentum-5.6.0%2B1.21.1-neoforge.jar
+        kind: provider
+        pin:
+          project:
+            project: 49C5QgTK
+            provider: modrinth
+          selection:
+            id: 7eF6sqOL
+            provider: modrinth
+        slot: fragmentum-5.6.0+1.21.1-neoforge.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: f45259ce47f103f353420f20d78b863e49cd0ffb
+          sha512: >-
+            08705dad6f71a55b6d87dc16894c8400b7c7a8435cd12cd91581360c49d9657ef2b65f67d65380147d6312ed03ce8875c91f70d06caafe4fd7879c9d6d0d29d6
+        size: 8066262
+      placements:
+      - destination: mods/fragmentum-5.6.0+1.21.1-neoforge.jar
+        environment:
+          client: required
+          server: unsupported
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: f45259ce47f103f353420f20d78b863e49cd0ffb
+          sha512: >-
+            08705dad6f71a55b6d87dc16894c8400b7c7a8435cd12cd91581360c49d9657ef2b65f67d65380147d6312ed03ce8875c91f70d06caafe4fd7879c9d6d0d29d6
+        location: 49C5QgTK
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: 49C5QgTK
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: 49C5QgTK
+        provider: modrinth
+      selection:
+        id: 7eF6sqOL
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: fragmentum
+    title: Fragmentum
   framework:
     content: mod
     files:
@@ -5444,6 +5558,43 @@ dependencies:
       provider: modrinth
       selector: fresh-animations-quivers
     title: "Fresh Animations: Quivers"
+  fresh-variants-and-ventures:
+    content: resource-pack
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/hbqvkk71/versions/Kg1L8En2/Fresh%20Patch%20-%20Variants%20and%20Ventures.zip
+        kind: url
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: 063c27492ad20ce92428b9dac89e90b66d4ea16b
+          sha512: >-
+            720ca7bd8248d5325523ff15c96aa73d3d0ad877bdff2730b47b344708eac6fa27eb47122810ed9c27addb5ace3d7f668ab12729caa984b7909a27480b717e20
+        size: null
+      placements:
+      - destination: resourcepacks/Fresh Patch - Variants and Ventures.zip
+        environment:
+          client: required
+          server: unsupported
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: 063c27492ad20ce92428b9dac89e90b66d4ea16b
+          sha512: >-
+            720ca7bd8248d5325523ff15c96aa73d3d0ad877bdff2730b47b344708eac6fa27eb47122810ed9c27addb5ace3d7f668ab12729caa984b7909a27480b717e20
+        location: null
+        source: url-file
+      slot: primary
+    identity:
+      key: fresh-variants-and-ventures
+      kind: url
+    incompatibilities: []
+    selection: null
+    source-selector: null
+    title: fresh-variants-and-ventures
   fresh-vines:
     content: resource-pack
     files:
@@ -6957,6 +7108,61 @@ dependencies:
       provider: modrinth
       selector: jrftl
     title: Just Another Rotten Flesh to Leather Mod
+  just-enough-structures:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/FLDP7V2S/versions/8Vu713UG/JustEnoughStructures-neoforge-1.21.1-1.3.1.jar
+        kind: provider
+        pin:
+          project:
+            project: FLDP7V2S
+            provider: modrinth
+          selection:
+            id: 8Vu713UG
+            provider: modrinth
+        slot: JustEnoughStructures-neoforge-1.21.1-1.3.1.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: 75ecce0686c6b71ce7d780fce2e8fa8ff782a71a
+          sha512: >-
+            4a3f684d215398f3e853a70527a05d82f860a3e285f77e432e33776a7c9c75cabdc399f5ac0476cc4c838c95c4f0904a889ec9045799ceef9479161224ce65be
+        size: 1288916
+      placements:
+      - destination: mods/JustEnoughStructures-neoforge-1.21.1-1.3.1.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: 75ecce0686c6b71ce7d780fce2e8fa8ff782a71a
+          sha512: >-
+            4a3f684d215398f3e853a70527a05d82f860a3e285f77e432e33776a7c9c75cabdc399f5ac0476cc4c838c95c4f0904a889ec9045799ceef9479161224ce65be
+        location: FLDP7V2S
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: FLDP7V2S
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: FLDP7V2S
+        provider: modrinth
+      selection:
+        id: 8Vu713UG
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: just-enough-structures
+    title: Just Enough Structures
   kaleidoscope-cookery:
     content: mod
     files:
@@ -7175,6 +7381,61 @@ dependencies:
         provider: modrinth
     source-selector: null
     title: Kiwi 🥝
+  kleeslabs:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/7uh75ruZ/versions/p2xTwdDd/kleeslabs-neoforge-1.21.1-21.1.11.jar
+        kind: provider
+        pin:
+          project:
+            project: 7uh75ruZ
+            provider: modrinth
+          selection:
+            id: p2xTwdDd
+            provider: modrinth
+        slot: kleeslabs-neoforge-1.21.1-21.1.11.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: 5ecf68d5989a7f8eb4551dbe4f821eadb08c5416
+          sha512: >-
+            d0294689ed20082d04fc88d8a2fda7ec08211f51b9358ed4feff14a13604d36a9cbc35ca7470cbb0fb3b4e6ea08a9567190120e6bafac08f543c2791a673adc9
+        size: 310304
+      placements:
+      - destination: mods/kleeslabs-neoforge-1.21.1-21.1.11.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: 5ecf68d5989a7f8eb4551dbe4f821eadb08c5416
+          sha512: >-
+            d0294689ed20082d04fc88d8a2fda7ec08211f51b9358ed4feff14a13604d36a9cbc35ca7470cbb0fb3b4e6ea08a9567190120e6bafac08f543c2791a673adc9
+        location: 7uh75ruZ
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: 7uh75ruZ
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: 7uh75ruZ
+        provider: modrinth
+      selection:
+        id: p2xTwdDd
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: kleeslabs
+    title: KleeSlabs
   kotlin-for-forge:
     content: mod
     files:
@@ -7706,6 +7967,61 @@ dependencies:
       provider: modrinth
       selector: lithostitched
     title: Lithostitched
+  loot-journal:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/OJ6ZYz5L/versions/5QsbbVYz/loot_journal-7.1.0%2B1.21.1-neoforge.jar
+        kind: provider
+        pin:
+          project:
+            project: OJ6ZYz5L
+            provider: modrinth
+          selection:
+            id: 5QsbbVYz
+            provider: modrinth
+        slot: loot_journal-7.1.0+1.21.1-neoforge.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: 9ee50167f4b99054a14f56ec15a44064e98ab2a2
+          sha512: >-
+            dcaed1b8b8d21fffead02be97e7d279bd8bf157172df09198828dbecdd63b541b089ea9da2663c2966f3e8682e3607b74b0d09f97a518bc94998121f9fe63f50
+        size: 589452
+      placements:
+      - destination: mods/loot_journal-7.1.0+1.21.1-neoforge.jar
+        environment:
+          client: required
+          server: unsupported
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: 9ee50167f4b99054a14f56ec15a44064e98ab2a2
+          sha512: >-
+            dcaed1b8b8d21fffead02be97e7d279bd8bf157172df09198828dbecdd63b541b089ea9da2663c2966f3e8682e3607b74b0d09f97a518bc94998121f9fe63f50
+        location: OJ6ZYz5L
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: OJ6ZYz5L
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: OJ6ZYz5L
+        provider: modrinth
+      selection:
+        id: 5QsbbVYz
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: loot-journal
+    title: "Loot Journal: Pickup Notifier"
   lootr:
     content: mod
     files:
@@ -9021,61 +9337,6 @@ dependencies:
       provider: modrinth
       selector: photon-shader
     title: Photon Shaders
-  pick-up-notifier:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/ZX66K16c/versions/5NZounJc/PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar
-        kind: provider
-        pin:
-          project:
-            project: ZX66K16c
-            provider: modrinth
-          selection:
-            id: 5NZounJc
-            provider: modrinth
-        slot: PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 90d3fe207c95a3a5d849ebf8d70ffa885694e30f
-          sha512: >-
-            9754f44f3bf084f45b47c88c3830dc37ffc68b4b5d6cf03ca5015177611068e8c1725670d20c0ed4674fb619227b18ccbff39cfc687a46f5258caf91c96db6db
-        size: 97094
-      placements:
-      - destination: mods/PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar
-        environment:
-          client: required
-          server: unsupported
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 90d3fe207c95a3a5d849ebf8d70ffa885694e30f
-          sha512: >-
-            9754f44f3bf084f45b47c88c3830dc37ffc68b4b5d6cf03ca5015177611068e8c1725670d20c0ed4674fb619227b18ccbff39cfc687a46f5258caf91c96db6db
-        location: ZX66K16c
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: ZX66K16c
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: ZX66K16c
-        provider: modrinth
-      selection:
-        id: 5NZounJc
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: pick-up-notifier
-    title: Pick Up Notifier
   ping-wheel:
     content: mod
     files:
@@ -9825,6 +10086,61 @@ dependencies:
       provider: modrinth
       selector: N9WucjHL
     title: Reliable EMI (REMI)
+  resource-pack-overrides:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/YsFycamt/versions/xf3H2eJV/ResourcePackOverrides-v21.1.0-1.21.1-NeoForge.jar
+        kind: provider
+        pin:
+          project:
+            project: YsFycamt
+            provider: modrinth
+          selection:
+            id: xf3H2eJV
+            provider: modrinth
+        slot: ResourcePackOverrides-v21.1.0-1.21.1-NeoForge.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: 42dddb70cc645a864596439ea95bd56e7a5561ed
+          sha512: >-
+            9a15db96ffc86bc93624392c22c2aaea4ad4a7267c20ff528ff2dd61d8d84b9db611fc24673fba5b5d0bac318b4ce1e9d1725085ce2fad68f4231afa6bbb43c4
+        size: 83035
+      placements:
+      - destination: mods/ResourcePackOverrides-v21.1.0-1.21.1-NeoForge.jar
+        environment:
+          client: required
+          server: unsupported
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: 42dddb70cc645a864596439ea95bd56e7a5561ed
+          sha512: >-
+            9a15db96ffc86bc93624392c22c2aaea4ad4a7267c20ff528ff2dd61d8d84b9db611fc24673fba5b5d0bac318b4ce1e9d1725085ce2fad68f4231afa6bbb43c4
+        location: YsFycamt
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: YsFycamt
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: YsFycamt
+        provider: modrinth
+      selection:
+        id: xf3H2eJV
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: resource-pack-overrides
+    title: Resource Pack Overrides
   resourceful-lib:
     content: mod
     files:
@@ -10649,16 +10965,14 @@ dependencies:
     content: mod
     files:
     - acquisition:
-        downloads:
-        - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.53.1/skyweave-compat-0.53.1-mc1.21.1-neoforge.jar
-        kind: url
+        kind: local
+        path: .local-artifacts/skyweave-compat-0.54.0-mc1.21.1-neoforge-79d1f04c6fe3.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 9a61c5f38acb5e01c888454667bd13a624a043e09ca4d25085ce22f49f808f5a
+          sha256: 79d1f04c6fe39424b5b18ea05e5b25e0ed95f17129bd03256759a7a058f896b6
           sha512: >-
-            be5d04f0c520dc4025ecca1c8c45db76b5db3a8bc72178cfbcbf1dde6e8c14e19f221176dae67ded7fe5a989dd58e3ff78174b2ea4b56bfeb65db9cc78b20fa4
+            9d378dd3bed20348cd29d15074f0098051c023c1408a3c8f12ed458960d9f12c59bb7ab74fc4db5cc1a8890297c7fc6c1f5048518d6d22be33bfb350c4a5678c
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -10667,17 +10981,20 @@ dependencies:
           server: required
         layer: common
       provenance:
-        conversions: []
+        conversions:
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 9a61c5f38acb5e01c888454667bd13a624a043e09ca4d25085ce22f49f808f5a
+          sha256: 79d1f04c6fe39424b5b18ea05e5b25e0ed95f17129bd03256759a7a058f896b6
           sha512: >-
-            be5d04f0c520dc4025ecca1c8c45db76b5db3a8bc72178cfbcbf1dde6e8c14e19f221176dae67ded7fe5a989dd58e3ff78174b2ea4b56bfeb65db9cc78b20fa4
+            9d378dd3bed20348cd29d15074f0098051c023c1408a3c8f12ed458960d9f12c59bb7ab74fc4db5cc1a8890297c7fc6c1f5048518d6d22be33bfb350c4a5678c
         location: null
-        source: url-file
+        source: local-file
       slot: primary
     identity:
       key: skyweave-compat
-      kind: url
+      kind: local
     incompatibilities: []
     selection: null
     source-selector: null
@@ -12452,7 +12769,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 1c1b6be5a54c25d1d3e2553bb62987134ac5ea4783ee29f2b3a6c5b2fc8c6084
+intent-revision: 35051ac7063e51a09064d71bf1807573d5379df1dcc86fe380a08bef0b265c32
 java-policy:
   historical-minimum: 21
   id: empack-java-1
@@ -12583,6 +12900,8 @@ required-edges:
   - architectury-api
   jei:
   - mezzconfig
+  kleeslabs:
+  - balm
   libipn:
   - kotlin-for-forge
   linear-bearing:
@@ -12590,14 +12909,14 @@ required-edges:
   - create-aeronautics
   - linear-bearings-fix
   - sable
+  loot-journal:
+  - fragmentum
   mc2-interactive-foliage:
   - sway
   mezzconfiggui:
   - mezzconfig
   mt-ct-d:
   - fusion-connected-textures
-  pick-up-notifier:
-  - puzzles-lib
   pixelshot:
   - puzzles-lib
   power-grid:

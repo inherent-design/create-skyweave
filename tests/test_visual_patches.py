@@ -50,7 +50,7 @@ class VisualPatches(unittest.TestCase):
     def test_retained_output_keeps_groups_and_drops_elective_model_owners(self):
         import io
         from zipfile import ZipFile
-        groups = {'schema': 1, 'groups': [{'id': 'test/variants', 'label': 'Test variants',
+        groups = {'schema': 2, 'nativeOverrides': [], 'groups': [{'id': 'function/variants', 'label': 'Test variants',
                                          'members': ['example:one', 'example:two']}]}
         config = {'compatibility': {'fusion_pane_lighting': True}, 'credits': []}
         pane = 'assets/minecraft/models/block/mt-ct/glass_pane.json'
@@ -59,7 +59,7 @@ class VisualPatches(unittest.TestCase):
                 metadata={'pack': {'pack_format': 34}}, icon=b'icon', emi_groups=groups)
         with ZipFile(io.BytesIO(output)) as archive:
             self.assertIn(pane, archive.namelist())
-            self.assertIn('assets/create_skyweave/stack_groups/test/variants.json', archive.namelist())
+            self.assertIn('assets/create_skyweave/stack_groups/function/variants.json', archive.namelist())
             self.assertIn('assets/create_skyweave/lang/en_us.json', archive.namelist())
             self.assertFalse(any('/punchy' in name or '/visual_options/' in name for name in archive.namelist()))
         with self.assertRaisesRegex(ValueError, 'Retired elective'):

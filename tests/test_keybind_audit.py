@@ -55,6 +55,20 @@ class KeybindAuditTest(unittest.TestCase):
             with self.subTest(field=field), self.assertRaises(ValueError):
                 value = self.capture(); value[field] = replacement; AUDIT.validate_capture(value)
 
+    def test_named_collector_is_attributed_and_excluded_from_runtime_artifacts(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory); self.sources(root); capture = self.capture()
+            capture['collectorArtifact'] = 'title-probe.jar'
+            artifacts = {'title-probe.jar': 'a' * 64, 'sample.jar': 'b' * 64}
+            result = AUDIT.build_snapshot(capture, artifacts, root)
+            self.assertEqual(result['collector']['sha256'], 'a' * 64)
+            self.assertEqual(result['artifacts'], {'sample.jar': 'b' * 64})
+            with self.assertRaisesRegex(ValueError, 'missing from the launch map'):
+                AUDIT.build_snapshot(capture, {'sample.jar': 'b' * 64}, root)
+            capture['collectorArtifact'] = '../title-probe.jar'
+            with self.assertRaisesRegex(ValueError, 'basename'):
+                AUDIT.build_snapshot(capture, artifacts, root)
+
     def test_native_capture_must_match_authored_effective_binding(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory); self.sources(root); capture = self.capture()

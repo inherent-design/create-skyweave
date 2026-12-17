@@ -1,6 +1,8 @@
 # Prison dimension
 
-The prison is planned Create: Skyweave content. Its generator, node mechanics, transport, and presentation are not implemented. Nether access closure is a separate [dimension policy](team-world-progress.md#dimension-access-policy); an inaccessible Nether does not implement this dimension.
+The first prison milestone is an unreleased exit-only development candidate. A dedicated content module bundled with Compatibility Patches supplies the generator, personal return nodes, temporary operator access, and guarded player/gear travel; pack-owned data supplies the dimension, profile, loot, and provisional models. Scoped native checks pass, while final delivery checks and the short owner playtest remain separate.
+
+Use the [foundation operator guide](https://github.com/inherent-design/skyweave-compat/blob/main/docs/prison.md) for implemented commands and recovery, and the [content contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/prison.md) for current ownership, data, and qualification limits. The sections below retain the broader design; natural entrances, challenges, local warps, and finished seamless effects are later milestones. Nether access closure remains a separate [dimension policy](team-world-progress.md#dimension-access-policy).
 
 ## Experience and travel
 

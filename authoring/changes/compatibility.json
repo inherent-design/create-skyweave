@@ -6,25 +6,21 @@
         "overrides/common/config/skyweave/skyweave_compat-features.properties"
       ],
       "review": "reviewed",
-      "reason": "Enable reviewed terrain, machinery, journal, rendering and recovery adapters. Explicitly enable qualified IPN text ownership and Effortless/Power Grid native modifier consumers for the authored post-fix keymap; retain exact optional-provider admission. Glass corrections preserve material and axis boundaries after native Create/Fusion processing and finalize qualified Create/Copycats+ glass after shape assembly. Independent Copycat switches default on in Compat as well as this pack selection. Keep text displays and nametags readable with neutral Iris lighting and independent cast-shadow exclusions. DH caches use per-world identity. Independently enable the server-owned patrol probability, V&V ordinary per-emission mode and active-preset Murk local-water correction. Normalize Lithostitched’s two trial extension slots before V&V’s own updater, preserving its native switches and five-choice families. Opt into the Curios 9.6.0 slot-binding bridge for the pinned Accessories stack. Aeronautics 1.3.3 owns hot-air effect suppression with active Iris shaders; no Compat balloon switch is authored. Enable the three independently admitted Parachutist equipment/backpack/Red Bull adaptations for the selected canopy policy; retain all other explicit feature choices. Select the independently controlled FWA/Amendments cauldron and jukebox, Touch contact, Subtle particle handoff, and common dye-heat refresh for the reviewed cohort. Their shipped experimental defaults remain off in Compat; this pack opts in explicitly. The retired Redstone Tweaks model repair is not enabled.",
+      "reason": "Enable reviewed terrain, machinery, journal, rendering and recovery adapters. Explicitly enable qualified IPN text ownership and Effortless/Power Grid native modifier consumers for the authored post-fix keymap; retain exact optional-provider admission. Glass corrections preserve material and axis boundaries after native Create/Fusion processing and finalize qualified Create/Copycats+ glass after shape assembly. Independent Copycat switches default on in Compat as well as this pack selection. Keep text displays and nametags readable with neutral Iris lighting and independent cast-shadow exclusions. DH caches use per-world identity. Independently enable the server-owned patrol probability, V&V ordinary per-emission mode and active-preset Murk local-water correction. Normalize Lithostitched\u2019s two trial extension slots before V&V\u2019s own updater, preserving its native switches and five-choice families. Opt into the Curios 9.6.0 slot-binding bridge for the pinned Accessories stack. Aeronautics 1.3.3 owns hot-air effect suppression with active Iris shaders; no Compat balloon switch is authored. Enable the three independently admitted Parachutist equipment/backpack/Red Bull adaptations for the selected canopy policy; retain all other explicit feature choices. Select the independently controlled FWA/Amendments cauldron and jukebox, Touch contact, Subtle particle handoff, and common dye-heat refresh for the reviewed cohort. Their shipped experimental defaults remain off in Compat; this pack opts in explicitly. The retired Redstone Tweaks model repair is not enabled.",
       "reference": "docs/developers/compatibility.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/config/createredstonelinkgui-common.toml"
-      ],
+      "paths": ["overrides/common/config/createredstonelinkgui-common.toml"],
       "review": "reviewed",
       "reason": "Retain the native 24-block limit; Compat permits ordinary links within one coordinate frame.",
       "reference": "docs/developers/compatibility.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "resource-patches/data/moreculling/tags/block/dont_cull.json"
-      ],
+      "paths": ["resource-patches/data/moreculling/tags/block/dont_cull.json"],
       "review": "reviewed",
-      "reason": "Retain neighboring block faces beside the eleven regular Cookery tables through MoreCulling’s supported dont_cull tag. Native table noOcclusion remains unchanged; the independent full-cube cull-shape fallback otherwise hides the stone face below. Optional exact IDs preserve Cookery absence, merge existing tag entries, and exclude the distinct Eight Immortals table. Selection, collision, table storage, and other culling stay native.",
+      "reason": "Retain neighboring block faces beside the eleven regular Cookery tables through MoreCulling\u2019s supported dont_cull tag. Native table noOcclusion remains unchanged; the independent full-cube cull-shape fallback otherwise hides the stone face below. Optional exact IDs preserve Cookery absence, merge existing tag entries, and exclude the distinct Eight Immortals table. Selection, collision, table storage, and other culling stay native.",
       "reference": "docs/developers/patches.md#cookery-table-neighbor-faces",
       "family": "pack-rules"
     },
@@ -34,7 +30,7 @@
         "overrides/client/config/amendments-client.toml"
       ],
       "review": "reviewed",
-      "reason": "Disable Amendments surface swimming and its water-jump depth restriction. Keep the automatic-floating preference unchanged; it is inactive while surface swimming is disabled. Retain thrown fire-charge gravity and the selected native held-lantern posture. The swim keys belong under misc.treading_water_swim. Other Amendments features use upstream defaults until an explicit selection changes them; native held-item behavior remains authoritative. These are pack-owned behavior choices, not imported installation state. Retain the selected cohort’s native default-filled serialization, verified stable on subsequent fixture startups, so a first-load default fill does not manufacture a managed-file edit conflict. No host identity or player runtime state is imported.",
+      "reason": "Disable Amendments surface swimming and its water-jump depth restriction. Keep the automatic-floating preference unchanged; it is inactive while surface swimming is disabled. Retain thrown fire-charge gravity and the selected native held-lantern posture. The swim keys belong under misc.treading_water_swim. Other Amendments features use upstream defaults until an explicit selection changes them; native held-item behavior remains authoritative. These are pack-owned behavior choices, not imported installation state. Retain the selected cohort\u2019s native default-filled serialization, verified stable on subsequent fixture startups, so a first-load default fill does not manufacture a managed-file edit conflict. No host identity or player runtime state is imported.",
       "reference": "docs/developers/animation-compatibility.md",
       "family": "pack-rules"
     },
@@ -56,6 +52,18 @@
       "review": "reviewed",
       "reason": "Add only the three optional Create scaffolding IDs to Amendments native bubble-column passability tag. Extend rather than replace the native tag; missing optional blocks are allowed. Native bubble-column and swimming behavior remains with the provider, with the selected integration scope and remaining contexts recorded in the animation guide.",
       "reference": "docs/developers/animation-compatibility.md",
+      "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "resource-patches/data/minecraft/tags/item/swords.json",
+        "resource-patches/data/minecraft/tags/item/pickaxes.json",
+        "resource-patches/data/minecraft/tags/item/axes.json",
+        "resource-patches/data/minecraft/tags/item/shovels.json"
+      ],
+      "review": "reviewed",
+      "reason": "Restore the selected Ultramarine porcelain tools to their native vanilla tool-type tags. Their actual SwordItem, PickaxeItem, AxeItem and ShovelItem classes and tier enchantability support the repair. Append optional exact IDs so existing members and provider absence remain valid. Derived vanilla enchantment eligibility and Create/DnD axe-processing ingredient eligibility intentionally follow these tags; preserve tier, attributes, durability, repair material, recipes and acquisition. This is a common gameplay interoperability repair, separate from browsing-lens classification.",
+      "reference": "docs/developers/patches.md#ultramarine-porcelain-tool-tags",
       "family": "pack-rules"
     }
   ]

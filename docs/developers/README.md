@@ -42,6 +42,7 @@ Start with [contributing](contributing.md) for the source layout, tools, and che
 - [Encounters and settlement population](encounters.md): Illager, guard and biome-variant settings, spawn paths and integration limits.
 - [Building weights](weights.md): Classification policy, multipart decisions and native verification.
 - [Construction and markings](construction.md): Selected Offgrid placement, Chalk defaults, and integration ownership.
+- [EMI catalog](emi-catalog.md) and [grouping policy](emi-grouping-policy.md): Current resource ownership and the selected material/functional direction; catalog migration is pending.
 - [Furniture policy](construction.md#furniture-policy) and [original review](refurbished-furniture-review.md): Shipped restrictions and retained comparison; replacement acquisition recipes remain deferred.
 - [Construction candidates](construction-candidates.md): Amendments, Supplementaries, and FWA feature overlap and proposed trials.
 

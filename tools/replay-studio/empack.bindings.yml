@@ -732,7 +732,8 @@ policies:
   config/grapplemod-properties.json: managed
   config/jrftl-common.toml: managed
   config/variantsandventures.json: managed
-  config/pickupnotifier-client.toml: seed
+  config/obscuria/loot_journal-client.toml: seed
+  config/resourcepackoverrides.json: managed
   config/hmioutline.json: seed
   config/pixelshot-client.toml: seed
   config/ftbquests/quests/.skyweave-generated.json: managed

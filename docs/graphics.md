@@ -8,7 +8,7 @@ New client instances default to a 12-chunk view distance and 10-chunk simulation
 
 DH rendering is enabled by default. To restore it in an existing client, use DH's settings or, with the client stopped, set `rendererMode = "DEFAULT"` under `[client.advanced.debugging]` in `config/DistantHorizons.toml`.
 
-The pack's LOD radius is **256 chunks**. A server pregenerated to 1024 chunks does not automatically make the client draw that full radius. Raising the display radius increases the amount of terrain the client needs to load and render.
+The pack's LOD radius is **256 chunks**. Maximum horizontal detail is **TWO_BLOCKS**, with **two background workers at 50% duty time**. The horizon can fill and refine more slowly; its range is retained so distant islands remain discoverable. A server pregenerated to 1024 chunks does not automatically make the client draw that full radius. Raising the display radius increases the amount of terrain the client needs to load and render.
 
 Cave culling is disabled (`enableCaveCulling = false`) so its height-based cutoff does not hide low islands and undersides. Existing clients should check this setting if those surfaces disappear. Keep frustum culling enabled.
 
@@ -54,13 +54,15 @@ F8 reloads the selected shader. R remains available for recipe lookup and Power 
 
 ## Resource packs
 
-Main retains Fresh Animations, Details, Objects, Quivers, Bray’s zombie variants, Fresh Vines, Better Leaves, Luminous Lanterns, Simple 3D Bars, Ray’s 3D Ladders, and the unlisted weather, shield, fire, sky, and connected-texture selections. The generated Visual Patches pack stays last for Create/Create Deco bar extrusions, pane lighting, native large-chain audio, and EMI browsing groups.
+Main retains Fresh Animations, Details, Objects, Quivers, Bray’s zombie variants, Fresh Vines, Better Leaves, Luminous Lanterns, Simple 3D Bars, Ray’s 3D Ladders, and the unlisted weather, shield, fire, sky, and connected-texture selections. Fresh Variants & Ventures adds models and animation resources for Gelid, Thicket, Murk, and Verdant above Fresh Animations. The generated Visual Patches pack stays last for Create/Create Deco bar extrusions, pane lighting, native large-chain audio, and EMI browsing groups.
 
 The optional animation and selected 3D stack is preserved on `punched-3D`. Main omits Punchy/Moves, Fluid & Foolish, Punched Backpacks, Refined Tools/Torches/Buckets/Create Buckets, Just 3D Potions, Artifacts 3D, RAY’s Rails, 3D Crops/Sugar Cane, Fresh Flower Pots, and non-bar elective generated geometry. Native mod models and world animations remain selected.
 
 ### Model choices
 
-Main has no elective Visual Patches style-option tree. Use the retained packs' own settings where supported. Existing saved resource selections remain player preferences; an update removes managed pack files through empack rather than silently replacing options. The [resource maintenance guide](developers/visual-resources.md) records source ownership and the preserved branch.
+Main has no elective Visual Patches style-option tree. Use the retained packs' own settings where supported. Resource Pack Overrides supplies the authored default order when a selection is empty and permits one default-restoration attempt after a failed reload. Optional visuals remain editable, and their compatibility warnings remain visible.
+
+The internal Visual Patches pack is required, fixed at highest priority, and hidden from the selection screen. Existing nonempty selections keep their other preferences; adding a dependency does not automatically add an optional pack to an existing selection. Authorized local updates reconcile the changed entries explicitly. The [resource maintenance guide](developers/visual-resources.md) records source ownership and the preserved branch.
 
 ## Lootr: Styled
 
@@ -72,7 +74,7 @@ Local profiles live under `config/lootr_styled/`. Export makes an editable copy 
 
 ## Player and world effects
 
-For eye detection, manual marking, ordinary-skin fallback, and exporting a skin with face marks, see [animated faces and your skin](animated-faces.md).
+Main uses ordinary player skins; the former face editor is retained only with the archived animation stack. See [player-skin behavior](animated-faces.md).
 
 Interactive Foliage reacts to nearby entities through SWAY. Its supplied defaults use the GPU renderer and disable ambient foliage/leaves waving and weather wind, leaving ambient wind to shaders. Entity interactions remain available with shaders off. Use `config/mc2_interactivefoliage.json` to change these preferences; the CPU renderer remains a fallback for rendering issues. Shader and resource-model compatibility still needs qualification on the selected stack.
 

@@ -16,6 +16,14 @@ Name each platform's memory metric. On macOS, retain the accounted physical foot
 
 Separate fresh generated data, saved/reopened data, JIT warmup and operating-system cache warmth. State which condition was tested. Do not purge host caches just to label a run cold. Perform one bounded diagnostic run; use three comparable repetitions for a claimed improvement and retain individual results rather than only the best. Change one cause at a time.
 
+## Distant island visibility and throughput
+
+Preserve the owner's distant-landmark discovery requirement when tuning DH: islands should become visible before a player travels to them. Slower completion and coarser LODs are permitted trade-offs; dropping the horizon, disabling generation permanently, or silently omitting isolated/stacked islands is not an equivalent result. The current playtest profile keeps a 256-chunk radius and CHUNKS_ONLY / INTERNAL_SERVER, with TWO_BLOCKS maximum horizontal detail and two DH workers at 50% duty time. A thread duty ratio limits intended worker activity; it is not a global CPU or heap cap.
+
+Compare foreground frame/tick tails and allocation stalls alongside time to first coherent horizon, completion distance, island detection, top/underside silhouette, water boundaries, and saved-world agreement. Separate missing generation from delayed loading or rendering. A reduced maximum horizontal resolution does not necessarily reduce the real-chunk generation work performed by INTERNAL_SERVER; it primarily reduces requested display detail. Keep existing world and LOD data, and do not infer that a config edit re-encodes every saved tile immediately.
+
+Assess direct LOD generators against the actual Sky Archipelago generator and Compat modifications. Noise-based superclass membership or a sparse height probe alone cannot establish floating-island compatibility. Review volume/underside representation, native biome/surface/water/structure paths, cache identity, lifecycle, and actual renderer publication. Prefer a bounded adapter or native DH provider over duplicating an entire generator. An admission proposal does not authorize a dependency change or a private world-runtime integration.
+
 ## Choose the endpoint
 
 | Question | Workload and measured endpoint | Useful distinctions |
@@ -30,6 +38,16 @@ Separate fresh generated data, saved/reopened data, JIT warmup and operating-sys
 | Heavy server calculation | One reproducible operation at known input size | Pathfinding, machine/physics updates, searches, serialization and database work need separate cases |
 
 Use monotonic time within a process for intervals. For cross-process events, preserve timestamps, timezone and synchronization limits. Log timestamps alone cannot establish sub-millisecond latency. Minecraft's periodic average tick-time events are not an individual-tick histogram; do not derive p95/p99 tick latency from averages.
+
+## Dedicated-server interaction latency
+
+Audit the actual client and server together before treating an existing performance bench as equivalent. Check effective render/simulation distances, DH generation and synchronization, shader enablement, collectors, heap bounds, background map rendering, and worker policies. A bench's retained no-generation control can conceal work present in the playing client. First measure a no-player server, then a stationary player in saved terrain, and finally the reported interaction; record loaded/ticking chunks, entities, background requests, and useful completed work.
+
+For mining, distinguish input and client prediction, normal block-breaking progress, the final action packet, server network receipt, game-thread dispatch, authoritative removal/drop creation, response publication, and client application. Correlate packet sequences and one operation at a time. Measure round trips on the client and dispatch/handler intervals on the server; do not subtract unrelated JVM monotonic clocks to invent one-way transport latency. Tick-batched acknowledgements and entity tracking can delay publication after a fast handler, and client dispatch can add another frame or tick. Preserve native prediction and acknowledgement ordering rather than bypassing it to improve a timer.
+
+Record individual tick work and intervals between tick starts. Player-login callbacks and scheduled tasks can execute between tick hooks, so a short tick-work histogram alone can miss a long server stall. Correlate that gap with bounded CPU, park/monitor, class-loading, and GC evidence. “Can't keep up” reports accumulated scheduling lateness, not a single tick's duration. Inclusive climate, density, or event-bus frames identify a call path, not exclusive blame or additive per-mod cost.
+
+Use already-generated terrain and preserve personal construction. An automated mining fixture must validate every changed position before writing, stay in loaded terrain, retain original states and player records, and verify restoration after normal disconnect/stop. Record test changes to native statistics explicitly. Keep original negatives and distinguish completed save/stop events from actual JVM exit; a remaining non-daemon thread still owns a live process. Retire only an exactly identified owned diagnostic process after the supported shutdown path and relevant evidence have been reconciled.
 
 ## Measure phase costs
 

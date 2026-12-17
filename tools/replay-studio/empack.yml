@@ -445,6 +445,10 @@ dependencies:
   forgified-fabric-api:
     source: modrinth:Aqlf1Shp
     pin: C4eskNuR
+  fragmentum:
+    side: client
+    source: modrinth:fragmentum
+    pin: 7eF6sqOL
   fresh-animations:
     source: modrinth:fresh-animations
     type: resource-pack
@@ -473,6 +477,18 @@ dependencies:
       client: required
       server: unsupported
     pin: p6u9JdsO
+  fresh-variants-and-ventures:
+    type: resource-pack
+    source:
+      kind: url
+      downloads:
+      - https://cdn.modrinth.com/data/hbqvkk71/versions/Kg1L8En2/Fresh%20Patch%20-%20Variants%20and%20Ventures.zip
+    digests:
+      sha1: 063c27492ad20ce92428b9dac89e90b66d4ea16b
+      sha512: 720ca7bd8248d5325523ff15c96aa73d3d0ad877bdff2730b47b344708eac6fa27eb47122810ed9c27addb5ace3d7f668ab12729caa984b7909a27480b717e20
+    environment:
+      client: required
+      server: unsupported
   fresh-vines:
     source: modrinth:fresh-vines
     type: resource-pack
@@ -632,6 +648,9 @@ dependencies:
   jrftl:
     source: modrinth:jrftl
     pin: ZgbUilZH
+  just-enough-structures:
+    source: modrinth:just-enough-structures
+    pin: 8Vu713UG
   kaleidoscope-cookery:
     source: modrinth:kaleidoscope-cookery
     pin: COtTVhOl
@@ -642,6 +661,9 @@ dependencies:
     side: client
     source: modrinth:keybind-atlas
     pin: r5GwaT7L
+  kleeslabs:
+    source: modrinth:kleeslabs
+    pin: p2xTwdDd
   kotlin-for-forge:
     source: modrinth:ordsPcFz
     pin: 9ZlVvei8
@@ -686,6 +708,10 @@ dependencies:
   lithostitched:
     source: modrinth:lithostitched
     pin: cZu4cHY3
+  loot-journal:
+    side: client
+    source: modrinth:loot-journal
+    pin: 5QsbbVYz
   lootr:
     source: modrinth:EltpO5cN
     pin: SPOrIzX8
@@ -814,10 +840,6 @@ dependencies:
     source: modrinth:photon-shader
     type: shader-pack
     pin: BnGklH5y
-  pick-up-notifier:
-    source: modrinth:pick-up-notifier
-    side: client
-    pin: 5NZounJc
   ping-wheel:
     source: modrinth:ping-wheel
     environment:
@@ -899,6 +921,10 @@ dependencies:
     side: client
     source: modrinth:N9WucjHL
     pin: wARx7ChX
+  resource-pack-overrides:
+    side: client
+    source: modrinth:resource-pack-overrides
+    pin: xf3H2eJV
   respackopts:
     source: modrinth:TiF5QWZY
     environment:
@@ -962,12 +988,11 @@ dependencies:
     pin: 3InSHTOp
   skyweave-compat:
     source:
-      kind: url
-      downloads:
-      - https://github.com/inherent-design/skyweave-compat/releases/download/v0.53.1/skyweave-compat-0.53.1-mc1.21.1-neoforge.jar
+      kind: local
+      path: .local-artifacts/skyweave-compat-0.54.0-mc1.21.1-neoforge-79d1f04c6fe3.jar
     digests:
-      sha256: 9a61c5f38acb5e01c888454667bd13a624a043e09ca4d25085ce22f49f808f5a
-      sha512: be5d04f0c520dc4025ecca1c8c45db76b5db3a8bc72178cfbcbf1dde6e8c14e19f221176dae67ded7fe5a989dd58e3ff78174b2ea4b56bfeb65db9cc78b20fa4
+      sha256: 79d1f04c6fe39424b5b18ea05e5b25e0ed95f17129bd03256759a7a058f896b6
+      sha512: 9d378dd3bed20348cd29d15074f0098051c023c1408a3c8f12ed458960d9f12c59bb7ab74fc4db5cc1a8890297c7fc6c1f5048518d6d22be33bfb350c4a5678c
     type: mod
     side: both
   snow-real-magic:
