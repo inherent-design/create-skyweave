@@ -10965,8 +10965,10 @@ dependencies:
     content: mod
     files:
     - acquisition:
-        kind: local
-        path: .local-artifacts/skyweave-compat-0.54.0-mc1.21.1-neoforge-79d1f04c6fe3.jar
+        downloads:
+        - >-
+          https://github.com/inherent-design/skyweave-compat/releases/download/v0.54.0/skyweave-compat-0.54.0-mc1.21.1-neoforge.jar
+        kind: url
       expected:
         accepted-observation: null
         digests:
@@ -10981,20 +10983,17 @@ dependencies:
           server: required
         layer: common
       provenance:
-        conversions:
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
+        conversions: []
         declared-digests:
           sha256: 79d1f04c6fe39424b5b18ea05e5b25e0ed95f17129bd03256759a7a058f896b6
           sha512: >-
             9d378dd3bed20348cd29d15074f0098051c023c1408a3c8f12ed458960d9f12c59bb7ab74fc4db5cc1a8890297c7fc6c1f5048518d6d22be33bfb350c4a5678c
         location: null
-        source: local-file
+        source: url-file
       slot: primary
     identity:
       key: skyweave-compat
-      kind: local
+      kind: url
     incompatibilities: []
     selection: null
     source-selector: null
@@ -12769,7 +12768,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 35051ac7063e51a09064d71bf1807573d5379df1dcc86fe380a08bef0b265c32
+intent-revision: 248161e012e77baa4c0fa5c760a4ced5acdb0df65c25b23eefb7cb3557bf6aad
 java-policy:
   historical-minimum: 21
   id: empack-java-1

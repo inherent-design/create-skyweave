@@ -374,8 +374,10 @@ dependencies:
     content: other-file
     files:
     - acquisition:
-        kind: local
-        path: .local-artifacts/skyweave-compat-0.54.0-mc1.21.1-neoforge-79d1f04c6fe3.jar
+        downloads:
+        - >-
+          https://github.com/inherent-design/skyweave-compat/releases/download/v0.54.0/skyweave-compat-0.54.0-mc1.21.1-neoforge.jar
+        kind: url
       expected:
         accepted-observation: null
         digests:
@@ -390,25 +392,22 @@ dependencies:
           server: unsupported
         layer: common
       provenance:
-        conversions:
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
+        conversions: []
         declared-digests:
           sha256: 79d1f04c6fe39424b5b18ea05e5b25e0ed95f17129bd03256759a7a058f896b6
           sha512: >-
             9d378dd3bed20348cd29d15074f0098051c023c1408a3c8f12ed458960d9f12c59bb7ab74fc4db5cc1a8890297c7fc6c1f5048518d6d22be33bfb350c4a5678c
         location: null
-        source: local-file
+        source: url-file
       slot: content
     identity:
       key: shader-runner
-      kind: local
+      kind: url
     incompatibilities: []
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: 7976bfce613a610d4150ba8d74017f54d57e0dcb605f4d14a9966aeb5136ac95
+intent-revision: 66875e5335a4c5bea68ce1de64868ebbed1765f5f497c544cebcb743116cee60
 java-policy:
   historical-minimum: 21
   id: empack-java-1

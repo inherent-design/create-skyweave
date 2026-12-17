@@ -2,7 +2,7 @@
 
 Selections from `empack.yml` and `empack.lock`. Minecraft is 1.21.1 and NeoForge is 21.1.265. The manifest/lock are authoritative; this list excludes libraries bundled inside mods. Shader inputs are assembled on clients through the [shared shader engine](../tools/shader-lab/README.md). This inventory describes the selected source, which may be ahead of the latest [published pack notes](RELEASE_NOTES.md). Locked version IDs here identify content; they are not extra author pins.
 
-This inventory follows the locked source selections. The local Compatibility Patches candidate is a development artifact, not a public download. Starcatcher remains on 4.4. Updating these sources does not update or restart an existing installation.
+This inventory follows the locked source selections. Compatibility Patches selects the verified public 0.54.0 release. Starcatcher remains on 4.4. Updating these sources does not update or restart an existing installation.
 
 The [terrain and structure guide](developers/worldgen-candidates.md) records selected content, exclusions and integration limits.
 
@@ -219,7 +219,8 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Sinytra Connector | 2.0.0-beta.17+1.21.1 | [Exact version](https://modrinth.com/mod/connector/version/IITF0PRC) |
 | Sky Archipelago | 1.4 | [Exact version](https://modrinth.com/mod/sky-archipelago/version/XPc17YJD) |
 | Sky Villages | 1.0.6 | [Exact version](https://modrinth.com/mod/sky-villages/version/3InSHTOp) |
-| Skyweave: Compatibility Patches | 0.53.0 | [Public release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.53.0); public re:form 0.8.0 |
+| Skyweave: Compatibility Patches | 0.54.0 | [Public release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.54.0); public re:form 0.8.0 |
+| Skyweave: Prison | 0.1.0-dev.2 | Content module bundled with Compatibility Patches; [foundation guide](https://github.com/inherent-design/skyweave-compat/blob/v0.54.0/docs/prison.md) |
 | Skyweave: Resource Patches | 0.1.0 (local) | [Maintained sources](../resource-patches/) |
 | Skyweave: Visual Patches | Generated from pinned inputs | [Recipe and generator](developers/patches.md#visual-patch-boundaries) |
 | Snow Under Trees | 1.21.1-v1.7 | [Exact version](https://modrinth.com/mod/snow-under-trees/version/OYaUDns6) |

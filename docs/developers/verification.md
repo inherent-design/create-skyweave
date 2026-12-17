@@ -2,6 +2,14 @@
 
 Each section records its tested source or release and its limits. Historical pass counts and dependency versions do not describe every later working tree. Procedures live in [build and release](build.md), behavior in the domain guides, and exact selected content in the [inventory](../MODLIST.md).
 
+## 0.33.0 release preparation
+
+Root, Replay Studio, and Shader Lab select public [Compat 0.54.0](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.54.0), SHA-256 `79d1f04c6fe39424b5b18ea05e5b25e0ed95f17129bd03256759a7a058f896b6`, with required public re:form 0.8.0. All six anonymously downloaded Compat assets match their API digests and both checksum manifests; the three-platform Main checks and exact-artifact promotion pass. The public runtime is byte-identical to the locally qualified candidate, including the original Prison foundation module. [Compat verification](https://github.com/inherent-design/skyweave-compat/blob/v0.54.0/docs/developers/verification.md) owns its 945 Java tests, 47 tooling tests, two minimum-client controls, and carried Prison evidence and limits.
+
+Replacing the ignored local Compat sources changes only Compat among Root’s 249 and Studio’s 239 locked records, and the corresponding runner among Shader Lab’s eight. Other selected bytes and required relationships remain unchanged. All 343 pack tests, the 525-source configuration audit, Studio parent closure, and the three shader output build/check controls pass. The four local release-mode exports pass archive integrity, unique-entry, public Compat source/digest, release identity, side-placement, exact parent Resource Patches, and Empack 0.8.11-beta.1 bootstrap/invocation checks.
+
+The initial hosted content push cannot resolve the ignored local Compat input; this preparation replaces that source with the verified public URL. Final hosted pack validation and public asset checks are delivery steps, not conclusions of the local build. No personal installation update or new game run is part of this publication preparation. Broader catalog, Prison progression, multiplayer, GPU, and performance acceptance retain their separate scopes.
+
 ## Find evidence by task
 
 | Evidence | Scope |

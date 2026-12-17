@@ -1,6 +1,6 @@
-# Create: Skyweave 0.33.0 release candidate
+# Create: Skyweave 0.33.0
 
-This candidate is prepared for local DEV review and has not been published. Public pack delivery waits for the verified public Compatibility Patches 0.54.0 artifact and the final release checks.
+This release combines the Prison foundation, the broader item catalog, upkeep, and the lighter DH profile. It requires the verified public Skyweave: Compatibility Patches 0.54.0 artifact; private world-runtime and standalone Skyweave work remain excluded.
 
 ## Prison foundation
 
@@ -30,5 +30,5 @@ This candidate is prepared for local DEV review and has not been published. Publ
 
 - Stop the game before installing the complete export. Preserve worlds, LOD data, player preferences, access lists, and launcher settings. No world reset or automatic regeneration is required by this release.
 - If you maintain a copied startup feature file, remove the retired `punchy.*`, `punchy_moves.*`, and `iris.held_materials` keys while preserving your other choices. Unknown retired keys are reported rather than silently accepted.
-- Review the catalog and the Prison foundation in DEV before publication. Current local checks include 943 Java tests, 343 pack tests, packaging/resource checks, derived Studio closure, and the three shader-recipe build/check controls. Those checks do not establish a complete GPU, multiplayer, performance, or arbitrary third-party protection matrix.
-- The rejected single-page prototype and its framework field-mount failure are excluded from the selected menu. The native mod-first replacement passes its minimum-client edit/save/fresh-launch and layout checks on public re:form 0.8.0; owner DEV review and the hosted/public delivery gates remain open. Historical Prison foundation checks retain their original artifact and scenario limits; the included Prison module is byte-identical to that tested module.
+- Local qualification includes 945 Java tests and 47 tooling tests for Compat, 343 pack tests, packaging/resource checks, derived Studio closure, and the three shader-recipe build/check controls. Review the catalog and Prison foundation in DEV as part of continued playtesting. These checks do not establish a complete GPU, multiplayer, performance, or arbitrary third-party protection matrix.
+- The rejected single-page prototype and its framework field-mount failure are excluded from the selected menu. The native mod-first replacement passes its minimum-client edit/save/fresh-launch and layout checks on public re:form 0.8.0; broader owner review remains separate, and the release manifest/checksums identify the actual hosted/public delivery. Historical Prison foundation checks retain their original artifact and scenario limits; the included Prison module is byte-identical to that tested module.

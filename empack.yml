@@ -657,8 +657,9 @@ dependencies:
       server: unsupported
   skyweave-compat:
     source:
-      kind: local
-      path: .local-artifacts/skyweave-compat-0.54.0-mc1.21.1-neoforge-79d1f04c6fe3.jar
+      kind: url
+      downloads:
+      - https://github.com/inherent-design/skyweave-compat/releases/download/v0.54.0/skyweave-compat-0.54.0-mc1.21.1-neoforge.jar
     digests:
       sha256: 79d1f04c6fe39424b5b18ea05e5b25e0ed95f17129bd03256759a7a058f896b6
       sha512: 9d378dd3bed20348cd29d15074f0098051c023c1408a3c8f12ed458960d9f12c59bb7ab74fc4db5cc1a8890297c7fc6c1f5048518d6d22be33bfb350c4a5678c
