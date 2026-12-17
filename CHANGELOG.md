@@ -2,6 +2,16 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.33.0 · 2026-12-17
+
+### Features
+
+- Add prison and regroup item discovery ([37be87f](https://github.com/inherent-design/create-skyweave/commit/37be87f0372298658e9f3b2c33c9848c03a93edc))
+
+### Fixes
+
+- **dependencies:** Adopt public Compat 0.54.0 ([e4499b2](https://github.com/inherent-design/create-skyweave/commit/e4499b2a21f237580f99047177b16d223708c1cb))
+
 ## v0.32.3 · 2026-12-15
 
 ### Features
