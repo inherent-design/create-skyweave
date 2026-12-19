@@ -13,7 +13,7 @@ description='''Gameplay data, resource repairs, and journal assets for Create: S
 [[dependencies.skyweave_resource_patches]]
 modId="skyweave_compat"
 type="required"
-versionRange="[0.54.0,)"
+versionRange="[0.55.0,)"
 ordering="AFTER"
 side="BOTH"
 [[dependencies.skyweave_resource_patches]]
@@ -140,6 +140,6 @@ side="BOTH"
 [[dependencies.skyweave_resource_patches]]
 modId="skyweave_prison"
 type="required"
-versionRange="[0.1.0-dev.2,0.2)"
+versionRange="[0.2.0,0.3.0)"
 ordering="AFTER"
 side="BOTH"

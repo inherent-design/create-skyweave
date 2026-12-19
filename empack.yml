@@ -1,7 +1,7 @@
 schema: 6
 pack:
   name: Create - Skyweave
-  version: 0.33.0
+  version: 0.34.0
   id: create_skyweave
   description: Sky islands, airships and engineering. Requires Java 21. The default game heap can use 12 GiB; allow additional system memory for the operating system, graphics, and other applications.
   authors:
@@ -60,8 +60,14 @@ dependencies:
       sha512: 97ec529d8d420ebe68df851979f3544c1d290088c2c9ce1458ee046fb5011cfb12459f0bf78cf38e42b74dca1bae6986b89336b4e5764f0587ba13a3f3d437f7
   flashback-neoforge-fixed:
     side: client
-    source: modrinth:QaOcZcLU
-    pin: e2zzM5fK
+    # Catalog's exact Fabric core edge fails NeoForge filtering; preserve native Connector route.
+    source:
+      kind: url
+      downloads:
+        - https://cdn.modrinth.com/data/QaOcZcLU/versions/OJ7eMCXL/flashback_neoforge_fixed-1.0.26.jar
+    digests:
+      sha256: ef46b084bd6200628a4e0e44689f05ad80826b68d61ad70ef57fcc8056662ea7
+      sha512: 140778a71c0a46a6f8ae9a810c9bbaf99da1434422f4d89d9fb6762323e334d8d7a2352bda2c85c25475274c27fb3aa188008148b9037bb70c5c6a0f8869d169
   cmdcam:
     side: client
     source: modrinth:hZw3uqi3
@@ -319,10 +325,10 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/inherent-design/lootr-styled/releases/download/v0.6.2/lootr-styled-0.6.2-mc1.21.1-neoforge.jar
+      - https://github.com/inherent-design/lootr-styled/releases/download/v0.6.3/lootr-styled-0.6.3-mc1.21.1-neoforge.jar
     digests:
-      sha256: a74cbdd7d08184c4f58263596903776d62428c896ec536900d5eb2f60c56c927
-      sha512: 5532cec0fa2af7f3b537517a5b66ae7720974e442f5180eedfac890f6d9a362d064ea001afc07f4f2711feddcc0f39fc9e2139decb6a10ada50340fe9a63cae9
+      sha256: 118cf05bfec04670ed61f051ba7a9f2f7d0a55ab3d4439ec98f95a482f8c440b
+      sha512: c51b67d51c98a8238fe5659d571a7e88c6aaa8f5c5c4ee028a18ee410e49215db66328c17345ac46fa67a689e594ba6e923fe3bcc8eb945e58b343770f8c06da
     type: mod
     side: client
   macaws-doors:
@@ -665,14 +671,14 @@ dependencies:
     environment:
       client: required
       server: unsupported
-  # Selected Main Prison candidate; replace with a verified public artifact before release.
   skyweave-compat:
     source:
-      kind: local
-      path: .local-artifacts/skyweave-compat-0.55.0-provider-upgrade-dev.25-84807f667423.jar
+      kind: url
+      downloads:
+        - https://github.com/inherent-design/skyweave-compat/releases/download/v0.55.0/skyweave-compat-0.55.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: 84807f667423951844f00eccb54d203fcf7cfd8b54c2e6708775cc9691892761
-      sha512: 40ab85b770d35c798c27c07600cd11ef8cafafc1717c830395cb20124a5b15b8e1176bc59cdbb7d539979479bf43c80779bda3232c8f28b773b735f602bfc952
+      sha256: 688d0c3ca02d1181637e15dadbf8023a517700f4de03e6b60a311ed2b2836a79
+      sha512: 4b2fef374acd658ef6dc0c96c0346bc8c525e5dbdf6fac059895452d829afaf86b92c8be735b684dbdbce5393786c9bb1d3613f0b0e1454f8b443623cf3fb02e
     type: mod
     side: both
   reform:

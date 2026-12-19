@@ -98,7 +98,7 @@ coverage:
   fancytabsections: complete
   ferrite-core: complete
   flashback: unknown
-  flashback-neoforge-fixed: complete
+  flashback-neoforge-fixed: unknown
   flightspeed: unknown
   forgified-fabric-api: complete
   fragmentum: complete
@@ -5417,23 +5417,15 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/QaOcZcLU/versions/e2zzM5fK/flashback_neoforge_fixed-1.0.24.jar
-        kind: provider
-        pin:
-          project:
-            project: QaOcZcLU
-            provider: modrinth
-          selection:
-            id: e2zzM5fK
-            provider: modrinth
-        slot: flashback_neoforge_fixed-1.0.24.jar
+          https://cdn.modrinth.com/data/QaOcZcLU/versions/OJ7eMCXL/flashback_neoforge_fixed-1.0.26.jar
+        kind: url
       expected:
         accepted-observation: null
         digests:
-          sha1: a76b053ef329ac2cf85bc4f9dd66fa0fb1d3d97d
+          sha256: ef46b084bd6200628a4e0e44689f05ad80826b68d61ad70ef57fcc8056662ea7
           sha512: >-
-            224869e1bc76126f1e3ff304e7df3c258a33336735c4de29f40f2ef2ca7ada9a1032a859d4f440df39530e8ca80182049477972cfa12d391412b095d3ad95336
-        size: 390259
+            140778a71c0a46a6f8ae9a810c9bbaf99da1434422f4d89d9fb6762323e334d8d7a2352bda2c85c25475274c27fb3aa188008148b9037bb70c5c6a0f8869d169
+        size: null
       placements:
       - destination: mods/flashback-neoforge-fixed.jar
         environment:
@@ -5443,28 +5435,18 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: a76b053ef329ac2cf85bc4f9dd66fa0fb1d3d97d
+          sha256: ef46b084bd6200628a4e0e44689f05ad80826b68d61ad70ef57fcc8056662ea7
           sha512: >-
-            224869e1bc76126f1e3ff304e7df3c258a33336735c4de29f40f2ef2ca7ada9a1032a859d4f440df39530e8ca80182049477972cfa12d391412b095d3ad95336
-        location: QaOcZcLU
-        source: provider-catalog
+            140778a71c0a46a6f8ae9a810c9bbaf99da1434422f4d89d9fb6762323e334d8d7a2352bda2c85c25475274c27fb3aa188008148b9037bb70c5c6a0f8869d169
+        location: null
+        source: url-file
       slot: primary
     identity:
-      kind: provider
-      project:
-        project: QaOcZcLU
-        provider: modrinth
+      key: flashback-neoforge-fixed
+      kind: url
     incompatibilities: []
-    selection:
-      project:
-        project: QaOcZcLU
-        provider: modrinth
-      selection:
-        id: e2zzM5fK
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: QaOcZcLU
+    selection: null
+    source-selector: null
     title: Flashback Neoforge Fixed
   flightspeed:
     content: mod
@@ -8514,14 +8496,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/lootr-styled/releases/download/v0.6.2/lootr-styled-0.6.2-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/lootr-styled/releases/download/v0.6.3/lootr-styled-0.6.3-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: a74cbdd7d08184c4f58263596903776d62428c896ec536900d5eb2f60c56c927
+          sha256: 118cf05bfec04670ed61f051ba7a9f2f7d0a55ab3d4439ec98f95a482f8c440b
           sha512: >-
-            5532cec0fa2af7f3b537517a5b66ae7720974e442f5180eedfac890f6d9a362d064ea001afc07f4f2711feddcc0f39fc9e2139decb6a10ada50340fe9a63cae9
+            c51b67d51c98a8238fe5659d571a7e88c6aaa8f5c5c4ee028a18ee410e49215db66328c17345ac46fa67a689e594ba6e923fe3bcc8eb945e58b343770f8c06da
         size: null
       placements:
       - destination: mods/lootr-styled.jar
@@ -8532,9 +8514,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: a74cbdd7d08184c4f58263596903776d62428c896ec536900d5eb2f60c56c927
+          sha256: 118cf05bfec04670ed61f051ba7a9f2f7d0a55ab3d4439ec98f95a482f8c440b
           sha512: >-
-            5532cec0fa2af7f3b537517a5b66ae7720974e442f5180eedfac890f6d9a362d064ea001afc07f4f2711feddcc0f39fc9e2139decb6a10ada50340fe9a63cae9
+            c51b67d51c98a8238fe5659d571a7e88c6aaa8f5c5c4ee028a18ee410e49215db66328c17345ac46fa67a689e594ba6e923fe3bcc8eb945e58b343770f8c06da
         location: null
         source: url-file
       slot: primary
@@ -11506,14 +11488,16 @@ dependencies:
     content: mod
     files:
     - acquisition:
-        kind: local
-        path: .local-artifacts/skyweave-compat-0.55.0-provider-upgrade-dev.25-84807f667423.jar
+        downloads:
+        - >-
+          https://github.com/inherent-design/skyweave-compat/releases/download/v0.55.0/skyweave-compat-0.55.0-mc1.21.1-neoforge.jar
+        kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 84807f667423951844f00eccb54d203fcf7cfd8b54c2e6708775cc9691892761
+          sha256: 688d0c3ca02d1181637e15dadbf8023a517700f4de03e6b60a311ed2b2836a79
           sha512: >-
-            40ab85b770d35c798c27c07600cd11ef8cafafc1717c830395cb20124a5b15b8e1176bc59cdbb7d539979479bf43c80779bda3232c8f28b773b735f602bfc952
+            4b2fef374acd658ef6dc0c96c0346bc8c525e5dbdf6fac059895452d829afaf86b92c8be735b684dbdbce5393786c9bb1d3613f0b0e1454f8b443623cf3fb02e
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11522,27 +11506,17 @@ dependencies:
           server: required
         layer: common
       provenance:
-        conversions:
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
-        - Explicit acceptance of changed tracked bytes
+        conversions: []
         declared-digests:
-          sha256: 84807f667423951844f00eccb54d203fcf7cfd8b54c2e6708775cc9691892761
+          sha256: 688d0c3ca02d1181637e15dadbf8023a517700f4de03e6b60a311ed2b2836a79
           sha512: >-
-            40ab85b770d35c798c27c07600cd11ef8cafafc1717c830395cb20124a5b15b8e1176bc59cdbb7d539979479bf43c80779bda3232c8f28b773b735f602bfc952
+            4b2fef374acd658ef6dc0c96c0346bc8c525e5dbdf6fac059895452d829afaf86b92c8be735b684dbdbce5393786c9bb1d3613f0b0e1454f8b443623cf3fb02e
         location: null
-        source: local-file
+        source: url-file
       slot: primary
     identity:
       key: skyweave-compat
-      kind: local
+      kind: url
     incompatibilities: []
     selection: null
     source-selector: null
@@ -13372,7 +13346,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 71d2c9bdda80101913b7461fd9bdb989bf11b0db0cb3ff55a26015899c083564
+intent-revision: 101e55dd5f4b878ee8bf007ad641f775c7ad3af43b03cfc69ee037ba3774e6c9
 java-policy:
   historical-minimum: 21
   id: empack-java-1

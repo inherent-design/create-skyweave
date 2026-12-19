@@ -2,7 +2,7 @@
 
 Selections from `empack.yml` and `empack.lock`. Minecraft is 1.21.1 and NeoForge is 21.1.265. The manifest/lock are authoritative; this list excludes libraries bundled inside mods. Shader inputs are assembled on clients through the [shared shader engine](../tools/shader-lab/README.md). This inventory describes the selected source, which may be ahead of the latest [published pack notes](RELEASE_NOTES.md). Locked version IDs here identify content; they are not extra author pins.
 
-This inventory follows the locked source selections. Compatibility Patches currently selects a frozen local spatial-cleanup candidate, not a new public release. Starcatcher remains on 4.4. Updating these sources does not update or restart an existing installation.
+This inventory follows the locked source selections. Starcatcher remains on 4.4; Hands-On Fishing remains on 1.1.4. Updating source does not update or restart an existing installation.
 
 The [terrain and structure guide](developers/worldgen-candidates.md) records selected content, exclusions and integration limits.
 
@@ -107,7 +107,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Fancy World Animations (client only) | 1.3.17 | [Exact version](https://modrinth.com/mod/fwa/version/zqqhGJgc) |
 | FerriteCore | 7.0.3-neoforge | [Exact version](https://modrinth.com/mod/ferrite-core/version/x7kQWVju) |
 | Flashback (client only, through Connector) | 0.39.10 | [Exact version](https://modrinth.com/mod/flashback/version/nPzvTtsX) |
-| Flashback NeoForge Fixed (client only) | 1.0.24 | [Selected source](https://modrinth.com/mod/flashback-neoforge-fixed/version/e2zzM5fK) |
+| Flashback NeoForge Fixed (client only) | 1.0.26 | [Reviewed release](https://modrinth.com/mod/flashback-neoforge-fixed/version/OJ7eMCXL); verified upstream URL selected |
 | Flyspeed (client only, through Connector) | 1.0.3 | [Exact version](https://modrinth.com/mod/flightspeed/version/TMwZ8yFg) |
 | Forgified Fabric API | 0.116.15+2.3.6+1.21.1 | [Exact version](https://modrinth.com/mod/forgified-fabric-api/version/C4eskNuR) |
 | Fragmentum | 5.6.0 | [Exact version](https://modrinth.com/mod/fragmentum/version/7eF6sqOL) |
@@ -165,7 +165,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Lithostitched | 1.8.1-neoforge-21.1 | [Exact version](https://modrinth.com/mod/lithostitched/version/cZu4cHY3) |
 | Loot Journal | 7.1.0 | [Exact version](https://modrinth.com/mod/loot-journal/version/5QsbbVYz) |
 | Lootr | 1.21.1-1.11.38.128 | [Exact version](https://modrinth.com/mod/lootr/version/ptToQiRD) |
-| Lootr: Styled | 0.6.2 | [Published release](https://github.com/inherent-design/lootr-styled/releases/tag/v0.6.2); public re:form 0.9.x; verified GitHub release selected |
+| Lootr: Styled | 0.6.3 | [Published release](https://github.com/inherent-design/lootr-styled/releases/tag/v0.6.3); public re:form 0.9.x; verified GitHub release selected |
 | Low On Fire | 26.3 | [Exact version](https://modrinth.com/version/yQdcUfnr) |
 | Low Shield | 3.0.0 | [Exact version](https://modrinth.com/version/AV6Mwfm5) |
 | Luminous Lanterns x Punchy! | 1.1.1 | [Exact version](https://modrinth.com/resourcepack/luminous-lanterns/version/nMwRUjoE) |
@@ -220,7 +220,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Sinytra Connector | 2.0.0-beta.17+1.21.1 | [Exact version](https://modrinth.com/mod/connector/version/IITF0PRC) |
 | Sky Archipelago | 1.4 | [Exact version](https://modrinth.com/mod/sky-archipelago/version/XPc17YJD) |
 | Sky Villages | 1.0.6 | [Exact version](https://modrinth.com/mod/sky-villages/version/3InSHTOp) |
-| Skyweave: Compatibility Patches | 0.55.0-provider-upgrade-dev.25 (local) | [Source selection](../empack.yml); public re:form 0.9.0; publication remains unselected |
+| Skyweave: Compatibility Patches | 0.55.0 | [Published release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.55.0); bundled Prison 0.2.0 and public re:form 0.9.0 |
 | Skyweave: Prison | 0.1.0-spatial-dev.20 (local) | Bundled with the matching Compat candidate; [spatial-only contract and saved-world boundary](developers/prison.md) |
 | Skyweave: Resource Patches | 0.1.0 (local) | [Maintained sources](../resource-patches/) |
 | Skyweave: Visual Patches | Generated from pinned inputs | [Recipe and generator](developers/patches.md#visual-patch-boundaries) |

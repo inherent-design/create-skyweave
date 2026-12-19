@@ -1,6 +1,6 @@
 # Prison dimension
 
-The pack selects a shared protected spatial labyrinth through the content module bundled with Skyweave: Compatibility Patches. Operator entry and personal return-node testing remain available. Natural entrances, earned node progression, seamless effects, and the complete architectural grammar remain future work.
+The pack selects an alpha, shared protected spatial labyrinth through the content module bundled with Skyweave: Compatibility Patches. Operator entry and personal return-node testing remain available. Natural entrances, earned node progression, seamless effects, and the complete architectural grammar remain future work.
 
 The current source is a spatial-only successor. Earlier foundation/authored generators, the weighted/WFC experiment, and template-yard capture, preview, guide, and assembly tooling are retired. Axiom remains an independent building tool; placing or editing blocks does not alter procedural generation.
 
@@ -17,14 +17,6 @@ The current source is a spatial-only successor. Earlier foundation/authored gene
 Run `python3 scripts/prison_spatial.py` to regenerate, or add `--check` to inspect freshness without writes. Normal resource preparation invokes the same producer. Describe configuration rationale at the authored input; generated resources have no duplicate rationale ledger. Preserve the ordinary dimension ID/type `skyweave_prison:labyrinth` and the distinct generator type `skyweave_prison:spatial_labyrinth`.
 
 The generator emits procedural volume intersections rather than assembling templates: cells, corridors, large enclosed halls, galleries, bridges, stairs, and bounded seeded variants. Layout revision 2 remains the existing spatial study, with the same profile identity and palette. Matching borders, chunk-order independence, collision, negative coordinates, and saved identity belong to its runtime contract. No template catalog or WFC solver is required.
-
-## Saved-world boundary
-
-The earlier `skyweave_prison:labyrinth` and `skyweave_prison:authored_labyrinth` generator codecs are removed. Treat saves containing either as requiring their original runtime or a new world, including saves whose Prison terrain is still empty. Dimension descriptors may retain the old codec before a player enters it.
-
-There is no automatic migration, `level.dat` rewrite, marker replacement, or terrain conversion. Preserve complete backups and original artifacts. The prior public recovery pair is Create: Skyweave 0.33.0 and Compat 0.54.0; unpublished authored saves require their exact development cohort. A spatial save must retain its own profile and explicit layout revision. Preparation and installation ownership do not authorize modifying a save.
-
-Before playable delivery, qualify original old saves with and without Prison terrain, exact previous-artifact recovery, current spatial reopen, and changed-profile refusal. Source checks alone do not establish those outcomes. The unresolved upper-hall checker/void artifact also holds playable-default qualification until a relevant correction or explicit disposition.
 
 ## Current travel and personal state
 
@@ -44,6 +36,6 @@ The source cleanup does not resume that future programme, implement challenges, 
 
 ## Verification and delivery
 
-Earlier dedicated spatial writer/reader checks compared 36 complete chunks, collision, base queries, stair routes, and saved reuse without new noise generation. A prior full DEV reader checked the seven then-existing reference masters, entry/return, and arranged frames. These are attributable historical observations; their retired yard workflow is not a current feature, and they do not qualify the cleaned candidate.
+Earlier dedicated spatial writer/reader checks compared 36 complete chunks, collision, base queries, stair routes, and saved reuse without new noise generation. A prior full DEV reader checked the seven then-existing reference masters, entry/return, and arranged frames. The current DEV candidate also reopened the existing spatial review world and completed five arranged views with shaders on and off. The retired yard workflow is not a current feature.
 
-The current private Compat candidate must be frozen by content hash consistently in Root, Replay Studio, and Shader Lab. Public delivery requires separately qualified public artifacts and the normal [release procedure](releasing.md). A source cleanup, build, or successful export does not authorize publication, installation, world changes, or owner acceptance.
+Root, Replay Studio, and Shader Lab select the same verified public Compat artifact. Public pack delivery follows the normal [release procedure](releasing.md). A source cleanup, build, or successful export does not authorize publication, installation, world changes, or owner acceptance.

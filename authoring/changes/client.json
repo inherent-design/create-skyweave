@@ -294,6 +294,15 @@
       "reason": "Disable the selected Analoglib dependency and Analog Audio Lavaplayer welcome screens through their existing native client switches. Keep these mixed native preference files seed-owned; reconcile only the selected values in existing installations and retain playback, identity, and unrelated settings. This does not suppress errors or install dependencies.",
       "reference": "docs/developers/client-messages.md",
       "family": "host-settings"
+    },
+    {
+      "paths": [
+        "overrides/client/config/additionalplacements-client.toml"
+      ],
+      "review": "reviewed",
+      "reason": "Seed Additional Placements native client feedback preferences with the world/server login placement-state notice and placement grid/preview disabled. Keep native placement logic, block variants, key-toggle feedback, model/texture rules, server settings, tag mismatch checks and world-state repairs unchanged. The native client configuration writer expands and saves personal choices, so existing installations retain their other preferences; an authorized DEV leaf migration updates only these two booleans.",
+      "reference": "docs/developers/construction.md",
+      "family": "client-preferences"
     }
   ]
 }

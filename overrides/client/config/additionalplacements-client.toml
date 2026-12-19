@@ -1,0 +1,4 @@
+#Local placement feedback preferences; native placement logic stays enabled.
+[client]
+	login_placement_logic_state_message = false
+	enable_placement_highlights = false
