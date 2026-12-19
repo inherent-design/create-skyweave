@@ -8,6 +8,8 @@ from archive_output import archive_bytes, publish
 from pack_identity import METADATA, explanation, identity, render_metadata
 from conditional_block_loot import add_to as add_conditional_block_loot
 from refurbished_furniture import add_to as add_refurbished_furniture, verify_selected as verify_refurbished
+from resource_bundles import build as build_resource_bundles
+from content_retirements import add_to as add_content_retirements, verify_selected as verify_retirements
 
 
 def resource_entries(root):
@@ -31,6 +33,7 @@ def main():
     args = parser.parse_args()
     root = Path(__file__).resolve().parent.parent
     expected = identity(explanation(root), args.release_tag)
+    build_resource_bundles(root, args.check)
     subprocess.run([sys.executable, str(root / 'scripts/generate-quests.py'), '--check'], check=True)
     subprocess.run([sys.executable, str(root / 'scripts/generate-villages.py')] + (['--check'] if args.check else []), check=True)
     subprocess.run([sys.executable, str(root / 'scripts/prison_spatial.py')] + (['--check'] if args.check else []), check=True)
@@ -39,6 +42,9 @@ def main():
     furniture = json.loads((root / 'authoring/refurbished-furniture.json').read_text())
     verify_refurbished(root, furniture)
     add_refurbished_furniture(entries, furniture)
+    retirements = json.loads((root / 'authoring/content-retirements.json').read_text())
+    verify_retirements(root, retirements)
+    add_content_retirements(entries, retirements)
     add_conditional_block_loot(entries, json.loads((root / 'authoring/conditional-block-loot.json').read_text()))
     for notice in ('LICENSE', 'NOTICE'):
         data = (root / notice).read_bytes()

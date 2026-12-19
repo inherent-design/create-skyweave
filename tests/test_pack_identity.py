@@ -56,7 +56,7 @@ class PackIdentityTests(unittest.TestCase):
         with patch('pack_build.subprocess.run') as run, patch('pack_build.verify_export', return_value={}):
             build(Path('/fixture'), self.report())
         commands = [call.args[0] for call in run.call_args_list]
-        policy = next(i for i, command in enumerate(commands) if command[-1].endswith('/build-parachutist-policies.py'))
+        policy = next(i for i, command in enumerate(commands) if command[-1].endswith('/build-resource-patches.py'))
         export = next(i for i, command in enumerate(commands) if command[:2] == ['empack', 'build'])
         self.assertLess(policy, export)
 
@@ -70,7 +70,7 @@ class PackIdentityTests(unittest.TestCase):
             root = Path(folder)
             output = root / 'already-prepared.txt'
             def execute(command, **options):
-                if command[1].endswith('build-parachutist-policies.py'):
+                if command[1].endswith('build-resource-pack-repairs.py'):
                     output.write_text('completed output')
                 else:
                     raise subprocess.CalledProcessError(2, command)
@@ -79,7 +79,7 @@ class PackIdentityTests(unittest.TestCase):
                     prepare(root, self.report())
             self.assertEqual(output.read_text(), 'completed output')
             self.assertEqual(run.call_count, 2)
-        self.assertIn('completed: build-parachutist-policies.py', errors.getvalue())
+        self.assertIn('completed: build-resource-pack-repairs.py', errors.getvalue())
         self.assertIn('partial effects', errors.getvalue())
 
     def test_prepared_check_uses_verification_without_export(self):

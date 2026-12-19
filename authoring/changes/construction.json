@@ -2,31 +2,32 @@
   "schema": 2,
   "records": [
     {
-      "paths": [
-        "overrides/common/config/offgrid/common.toml"
-      ],
+      "paths": ["overrides/common/config/offgrid/common.toml"],
       "review": "reviewed",
       "reason": "Enable Offgrid's native surface offsets, multipart overlays, blocklogging, snow/carpet layering, and surface-attached frames/paintings. Preserve the native eligibility tags and maximum eight overlays per cell; broader modded-family curation remains separate work.",
       "reference": "docs/developers/construction.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/common/defaultconfigs/chalk-server.toml"
-      ],
+      "paths": ["overrides/common/defaultconfigs/chalk-server.toml"],
       "review": "reviewed",
       "reason": "Use Chalk for marking and navigation without its optional edible Strength buff. NeoForge copies the server-config default into newly initialized worlds; existing native world configs retain their own values.",
       "reference": "docs/developers/construction.md",
       "family": "pack-rules"
     },
     {
-      "paths": [
-        "overrides/client/config/axiom/axiom.json"
-      ],
+      "paths": ["overrides/client/config/axiom/axiom.json"],
       "review": "reviewed",
       "reason": "Seed operator preferences that opening Axiom tools must not switch game mode and empty-hand right-click must not reshape blocks or rotate logs: contextMenu.autoSwapToCreative=false and capabilities.tinker=false. Axiom 6.2.1 uses a native-written JSON file that also owns personal tool shortcuts, layouts, palettes, and tutorial progress; retain later native/user choices. Editor remains Right Shift, context menu is Shift+Left Alt in the existing options seed, and plain Left Alt remains Effortless. Runtime permissions, server edits, and other Axiom capabilities remain native.",
       "reference": "docs/developers/construction.md",
       "family": "client-preferences"
+    },
+    {
+      "paths": ["authoring/content-retirements.json"],
+      "review": "reviewed",
+      "reason": "Retire six Design n Decor catwalk material overlaps in favor of Deco, retaining DnD gold/netherite, and retire only Ultramarine wooden_crate. Keep saved IDs, storage recovery, legacy weights and unrelated features. Exact recipes/recipe-book advancements and optional item/block members compile through Resource Patches and the existing pack content-policy callback transport.",
+      "reference": "docs/developers/construction.md",
+      "family": "pack-rules"
     }
   ]
 }

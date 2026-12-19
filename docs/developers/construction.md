@@ -24,6 +24,12 @@ The pack disables Chalk's optional edible Strength buff through `defaultconfigs/
 
 ## Construction contracts
 
+The selected cross-provider cuts prefer Create Deco's andesite, brass, copper, industrial-iron, iron, and zinc catwalks over Design n' Decor's corresponding materials. DnD's gold and netherite catwalks remain because Deco has no matching materials. DnD's layerable thickness is intentionally relinquished for the six overlapping materials; Deco's stairs and railings remain separate useful forms. Ultramarine's wooden crate is retired independently of its other content. `authoring/content-retirements.json` owns the exact item, block, recipe, and recipe-book advancement identities.
+
+These cuts reuse the current pack content-policy callbacks and optional tags. Old block IDs, container contents recovery, and existing Sable weight classifications remain; no placed block is converted or deleted. Remove retired items from authored EMI families without regrouping unrelated materials or hiding unmatched variants.
+
+DnD and Deco also share andesite, brass, copper, iron, and zinc sheet-metal names. Those are review candidates, not selected cuts: compare their native shapes, connection behavior, and acquisition before choosing an owner. DnD's large chains/girders and Deco's supports/wedges have different forms and are not automatically equivalent.
+
 Additional Placements supplies extra orientations for existing slabs, stairs, carpets, and pressure plates. Offgrid retains mixed slabs, offsets, overlays, and blocklogging; its native Additional Placements adapter owns compatible mixed vertical slabs. Native material costs and recipe identities remain authoritative. Additional Placements is not a general quarter/eighth-block carving system; existing Copycats+ shapes retain their independent material and payment rules.
 
 The client seed `additionalplacements-client.toml` sets `login_placement_logic_state_message=false` and `enable_placement_highlights=false`. This hides AP’s join/create placement-state notice and its custom grid/preview while retaining native placement behavior and the ordinary Minecraft block outline. Toggle feedback and configuration/tag-mismatch diagnostics keep their native settings. This is a native-owned preference file: existing clients keep their choices unless explicitly reconciled during an authorized update.

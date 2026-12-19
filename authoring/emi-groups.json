@@ -577,8 +577,7 @@
         "refurbished_furniture:mangrove_crate",
         "refurbished_furniture:oak_crate",
         "refurbished_furniture:spruce_crate",
-        "refurbished_furniture:warped_crate",
-        "ultramarine:wooden_crate"
+        "refurbished_furniture:warped_crate"
       ]
     },
     {
@@ -2824,7 +2823,6 @@
         "createdeco:andesite_window",
         "createdeco:andesite_window_pane",
         "createdeco:locked_andesite_door",
-        "dndecor:andesite_catwalk",
         "dndecor:andesite_cross_bolt",
         "dndecor:andesite_dash_bolt",
         "dndecor:andesite_dot_bolt",
@@ -3726,7 +3724,6 @@
         "createdeco:brass_window",
         "createdeco:brass_window_pane",
         "createdeco:locked_brass_door",
-        "dndecor:brass_catwalk",
         "dndecor:brass_cross_bolt",
         "dndecor:brass_dash_bolt",
         "dndecor:brass_dot_bolt",
@@ -4743,7 +4740,6 @@
         "createdeco:copper_window",
         "createdeco:copper_window_pane",
         "createdeco:locked_copper_door",
-        "dndecor:copper_catwalk",
         "dndecor:copper_cross_bolt",
         "dndecor:copper_dash_bolt",
         "dndecor:copper_dot_bolt",
@@ -6758,7 +6754,6 @@
         "dndecor:diagonal_metal_support",
         "dndecor:gray_large_metal_girder",
         "dndecor:green_large_metal_girder",
-        "dndecor:industrial_catwalk",
         "dndecor:industrial_cross_bolt",
         "dndecor:industrial_dash_bolt",
         "dndecor:industrial_dot_bolt",
@@ -6803,7 +6798,6 @@
         "createdeco:iron_support_wedge",
         "createdeco:iron_window",
         "createdeco:iron_window_pane",
-        "dndecor:iron_catwalk",
         "dndecor:iron_cross_bolt",
         "dndecor:iron_dash_bolt",
         "dndecor:iron_dot_bolt",
@@ -10321,7 +10315,6 @@
         "createdeco:zinc_window_pane",
         "dndecor:large_zinc_chain",
         "dndecor:zinc_bricks",
-        "dndecor:zinc_catwalk",
         "dndecor:zinc_checker_tiles",
         "dndecor:zinc_cross_bolt",
         "dndecor:zinc_dash_bolt",

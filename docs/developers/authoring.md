@@ -10,6 +10,18 @@ The [shader lab](../../tools/shader-lab/README.md) owns BSL/Colorwheel, Compleme
 
 `authoring/refurbished-furniture.json` records the reviewed provider artifact and exact item, block, and recipe identities. `scripts/build-resource-patches.py` validates the selected artifact and compiles the optional restriction tags and retired recipes; edit the authoring source rather than generated JAR entries. The [construction policy](construction.md#furniture-policy) owns the selected behavior, and `authoring/emi-groups.json` keeps the retained furniture families together.
 
+`authoring/content-retirements.json` records the separate, exact cross-provider construction cuts. Its compiler validates the locked artifacts, retires selected recipes and recipe-book advancements, and extends the existing content-policy item/block tags without changing loot or saved identities. The legacy `disabled_furniture_items` and `disabled_furniture_blocks` wire IDs are namespace-independent inputs to the current Compat callbacks; retain them while that public consumer is selected. Keep the Refurbished content-policy adaptation enabled in this pack. Its explicit Off state restores runtime use but does not recreate pack-retired recipes or catalogue entries.
+
+## Conditional resource packs
+
+`authoring/resource-bundles.json` registers optional packs inside the Resource Patches JAR. Their canonical files live under `resource-patches/packs/<id>/`; they are isolated from the JAR's always-active root `data` and `assets`. Each record declares its resource side, owning Compat switch, and qualified content digest. The Resource Patches builder validates the complete registry and emits the shared JAR; use that producer for future conditional recipes, tags, or supporting assets instead of starting an independent archive script.
+
+Adding a registry entry packages its files; it does not invent a native feature or register another pack automatically. Reuse the corresponding Compat admission/registration owner, preserve its supported providers and Off path, and qualify the effective repository side and resource priority. The digest describes all relative filenames and their content, so additions, omissions, and changed bytes require deliberate readmission.
+
+The Parachutist equipment, Red Bull, and assembly-icon packs use this owner. Main Compat prefers their qualified directories inside Resource Patches, preserving the existing pack IDs and priority. Equipment and Red Bull enter server data only with their respective switches; icons enter client resources only with the equipment switch. A present but mismatched bundled pack is refused rather than silently replaced by an older external file. Changes to the qualified data require matching Compat admission.
+
+The held public Compat 0.55.0 loader still reads three external ZIPs. The same builder therefore emits byte-identical compatibility exports at their existing side-specific paths; these are transports from one canonical source, not separate policies. Keep their managed bindings until a qualified public bundled-pack consumer is selected, then remove the compatibility-export records, outputs, and bindings together. No second always-active copy of those recipes or icons may be added to the root resource tree.
+
 ## Quest source
 
 FTB Quests is the sole authoring target. The [quest design reference](journal.md) owns capability progression, completion evidence and reward budgets. An optional editor must use the same compiler-owned sources and stable IDs; there is no separate quest database. Questlog runtime definitions and language resources remain frozen during the trial.

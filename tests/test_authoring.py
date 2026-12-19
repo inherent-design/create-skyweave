@@ -185,6 +185,17 @@ class ConfigurationAuditTests(unittest.TestCase):
         result = subprocess.run([sys.executable, '-B', str(ROOT / 'scripts/audit-changes.py'), '--validate', '--root', str(self.root)], capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stderr)
 
+    def test_conditional_packs_and_content_cuts_have_registered_source_owners(self):
+        selected = {'authoring/content-retirements.json', 'authoring/resource-bundles.json'}
+        for relative in selected:
+            (self.root / relative).write_text('{}')
+        report = audit(self.root)
+        records = {row['path']: row for row in report['records']}
+        for relative in selected:
+            self.assertEqual(records[relative]['status'], 'present')
+            self.assertIsNone(records[relative]['policy'], 'Authoring inputs are not installed configs')
+            self.assertNotIn(relative, report['unregistered'])
+
     def test_duplicate_client_option_keys_rejected(self):
         path = self.root / 'overrides/client/options.txt'
         path.parent.mkdir(parents=True, exist_ok=True)

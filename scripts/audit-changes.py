@@ -9,6 +9,9 @@ from prison_spatial import owned_paths as prison_outputs
 ROOT = Path(__file__).resolve().parent.parent
 HOST_TEMPLATES = {'templates/server/game/server.properties.template',
                   'templates/server/game/user_jvm_args.txt.template'}
+AUTHORING_INPUTS = {'authoring/villages.json', 'authoring/prison-spatial.json',
+                    'authoring/conditional-block-loot.json', 'authoring/refurbished-furniture.json',
+                    'authoring/content-retirements.json', 'authoring/resource-bundles.json'}
 
 
 def read_register(source):
@@ -68,7 +71,7 @@ def source_paths(root):
     paths = set()
     for folder in ['overrides/common/config', 'overrides/client/config', 'overrides/server/config', 'overrides/common/defaultconfigs', 'overrides/client/defaultconfigs', 'overrides/server/defaultconfigs', 'overrides/client/shaderpacks', 'resource-patches/data']:
         paths.update(p.relative_to(root).as_posix() for p in (root / folder).rglob('*') if p.is_file())
-    paths.update(path for path in HOST_TEMPLATES | {'overrides/client/options.txt', 'authoring/villages.json', 'authoring/prison-spatial.json', 'authoring/conditional-block-loot.json', 'authoring/refurbished-furniture.json'}
+    paths.update(path for path in HOST_TEMPLATES | AUTHORING_INPUTS | {'overrides/client/options.txt'}
                  if (root / path).is_file())
     # Quest definitions have their own source/generation check. Legacy Questlog
     # definitions remain frozen during the runtime coexistence period.
@@ -99,7 +102,7 @@ def register_records(root):
                 raise ValueError(f'{source.name}: invalid ownership family rationale')
             for rel in paths:
                 candidate = root / rel
-                if not any(rel.startswith(prefix) for prefix in ['overrides/common/config/', 'overrides/client/config/', 'overrides/server/config/', 'overrides/common/defaultconfigs/', 'overrides/client/defaultconfigs/', 'overrides/server/defaultconfigs/', 'overrides/client/shaderpacks/', 'resource-patches/data/']) and rel not in {'overrides/client/options.txt', 'authoring/villages.json', 'authoring/prison-spatial.json', 'authoring/conditional-block-loot.json', 'authoring/refurbished-furniture.json'} | HOST_TEMPLATES:
+                if not any(rel.startswith(prefix) for prefix in ['overrides/common/config/', 'overrides/client/config/', 'overrides/server/config/', 'overrides/common/defaultconfigs/', 'overrides/client/defaultconfigs/', 'overrides/server/defaultconfigs/', 'overrides/client/shaderpacks/', 'resource-patches/data/']) and rel not in {'overrides/client/options.txt'} | AUTHORING_INPUTS | HOST_TEMPLATES:
                     raise ValueError(f'Path outside configuration inventory: {rel}')
                 if rel in seen or Path(rel).is_absolute() or '..' in Path(rel).parts or not candidate.resolve().is_relative_to(root.resolve()) or any(c in rel for c in '*?[\\'):
                     raise ValueError(f'Invalid or duplicate audit path: {rel}')

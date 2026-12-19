@@ -9,7 +9,6 @@ from pack_identity import explanation, identity, verify_export
 
 # One preparation order shared by local builds, CI, and derived consumers.
 PREPARERS = (
-    'build-parachutist-policies.py',
     'build-resource-pack-repairs.py',
     'build-resource-patches.py',
     'build-visual-patches.py',

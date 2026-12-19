@@ -72,6 +72,20 @@ The observed server file is `config/refurbished_furniture.server.toml`. These ar
 
 Appliance recipes can be retired through Resource Patches without unregistering saved blocks. Native configuration does not offer a blanket “decorative only” mode; retaining a powered lamp, removing food recipes, and disabling a mailbox service are different changes with different owners.
 
+## Cross-provider furniture overlap review
+
+The current authored catalogue has 58 chairs, 44 stools, 33 tables, 42 storage cabinets, and nine baskets. These counts describe reviewed group membership, not a fresh runtime census or a cost measurement. The following findings come from the selected native classes and resources; they propose no additional cuts.
+
+| Family | Actual differences | Review direction |
+| --- | --- | --- |
+| Chairs | Bits 'n' Bobs' sixteen colors and Interiors' sixteen colors plus kelp both derive from Create's seat implementation. Cookery has eleven wooden chairs with removable carpet upholstery; Refurbished has ten wooden chairs. Ultramarine's four chairs have distinct ornamental shapes and seating offsets. | Compare the two Create-seat palettes visually before choosing one. The wooden Cookery/Refurbished overlap is substantial, but Cookery's carpet interaction is a separate useful feature. |
+| Stools | Cookery supplies eleven woods, Tavern sixteen bar-stool colors, Refurbished sixteen cushioned colors, and Ultramarine one wooden stool. Tavern has a block-entity presentation path; Refurbished's stool uses a plain furniture block and a separate seat entity. | The two sixteen-color sets are the clearest next visual-overlap review. Different implementation paths alone do not establish a performance winner. |
+| Tables | Interiors' one wall-mounted table differs from freestanding furniture. Cookery has eleven wooden tables with item-display/carpet state and the distinct Eight Immortals table. Tavern supplies one table, Refurbished ten woods, and Ultramarine nine ornamental forms. | Preserve the wall-mounted and interactive display roles. Compare ordinary wooden tables separately from tea, chess, and other ornamental silhouettes. |
+| Storage cabinets | Refurbished's thirty-six variants participate in Hands-On's spatial storage. Tavern's bar/glass cabinets display two stacks; its cellar cabinet has nine slots. Ultramarine's ebony cabinet has 54 slots, while oak and warped cabinets have 27. | Compare storage roles and accessible contents, not facade names or physical-placement slot counts. No inventory shrink or contents migration is selected. |
+| Baskets | Cookery's eight-slot fruit basket stores contents in its item component and retains them through its block/item paths. Ultramarine's six produce baskets are stackable decorative half-blocks; its full/empty tea baskets instead use 27-slot food containers. | Keep the portable-container and produce-decoration roles distinct. Tea baskets are the meaningful container-overlap candidates. |
+
+Refurbished's ten 27-slot crates remain the selected broad wood-palette crate family; Ultramarine's single 27-slot crate is now retired independently of that provider's other furniture. Rechiseled's crate patterns are building surfaces without inventories, while Tide's three 27-slot loot crates retain their acquisition identity. These source comparisons do not qualify automation, moving assemblies, saved reopening, rendered appearance, or filled-container cost across every provider.
+
 ## Integration and preservation requirements
 
 Hands-On Furniture requires Refurbished Furniture 1.0.22 or newer and Diegesis beta.23 or newer. It adds physical storage and station interactions without registering a replacement furniture catalogue; dropping the base mod is therefore incompatible with the selected Hands-On dependency.
