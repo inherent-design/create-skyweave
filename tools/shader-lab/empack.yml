@@ -42,9 +42,9 @@ dependencies:
   shader-runner:
     source:
       kind: local
-      path: .local-artifacts/skyweave-compat-0.55.0-reform090-dev.22-efdd9e527a1f.jar
+      path: .local-artifacts/skyweave-compat-0.55.0-provider-upgrade-dev.25-84807f667423.jar
     digests:
-      sha256: efdd9e527a1ff065db0bc28fc316c005d83abe690482cecd755cac1eb1cfbb4e
-      sha512: 57e906b3199b4ee6625c3bd3893f6d33f735cf09930bb8a3e2079e8e4a4af599d0fa43251735a98e428488ecc9d2a28b20034fba8f0cf3e40eb709e92d833deb
+      sha256: 84807f667423951844f00eccb54d203fcf7cfd8b54c2e6708775cc9691892761
+      sha512: 40ab85b770d35c798c27c07600cd11ef8cafafc1717c830395cb20124a5b15b8e1176bc59cdbb7d539979479bf43c80779bda3232c8f28b773b735f602bfc952
     type: other-file
     side: client

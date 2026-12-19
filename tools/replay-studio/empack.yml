@@ -53,7 +53,7 @@ dependencies:
     pin: e8iYxxI3
   amendments:
     source: modrinth:amendments
-    pin: DrinyXMY
+    pin: f5AlVVcs
   analog-audio:
     source:
       kind: url
@@ -143,7 +143,7 @@ dependencies:
       sha512: 3101b106371c5f349f6e78781677ba0329ba9bcd6a397a3c2de6376526e365bf17aad2b5a877a4e40fce0b0853b7ef9f804558ef35cd7d3b29a79cf8e277ac8b
   chalk-mod:
     source: modrinth:chalk-mod
-    pin: KaChwzyu
+    pin: PQDWhBtq
   chat-heads:
     source: modrinth:chat-heads
     environment:
@@ -158,7 +158,7 @@ dependencies:
     pin: F8TicG1p
   cloth-config:
     source: modrinth:9s6osm5g
-    pin: izKINKFg
+    pin: hKRoaPL6
   cmdcam:
     side: client
     source: modrinth:hZw3uqi3
@@ -307,7 +307,7 @@ dependencies:
     pin: Hvlv9gb6
   create-redstone-link-gui:
     source: modrinth:create-redstone-link-gui
-    pin: s8Yw7I6l
+    pin: eAIprcf2
   create-touch-ups:
     source: modrinth:create-touch-ups
     type: resource-pack
@@ -335,7 +335,7 @@ dependencies:
   creativecore:
     side: client
     source: modrinth:OsZiaDHq
-    pin: 7vkRUaIC
+    pin: Z1K0Wxbf
   ct-overhaul-village:
     source: modrinth:ct-overhaul-village
     pin: hJfyJvWt
@@ -360,7 +360,7 @@ dependencies:
     source: curseforge:1790227
     type: mod
     side: both
-    pin: '10237194'
+    pin: '10422014'
   distanthorizons:
     source: modrinth:uCdwusMi
     pin: BoqqUsRP
@@ -415,7 +415,7 @@ dependencies:
     environment:
       client: required
       server: unsupported
-    pin: ds8cqZB1
+    pin: KzRgQ9YJ
   escalated:
     source: modrinth:LyOBYG8Q
     pin: vJ49zRJl
@@ -472,7 +472,7 @@ dependencies:
     environment:
       client: required
       server: unsupported
-    pin: eqPgdlCz
+    pin: cbE6u1ch
   fresh-animations-objects:
     source: modrinth:fresh-animations-objects
     type: resource-pack
@@ -533,11 +533,11 @@ dependencies:
   fusion-connected-textures:
     side: client
     source: modrinth:p19vrgc2
-    pin: bMsje0Q7
+    pin: OrZdS3zr
   fwa:
     side: client
     source: modrinth:fwa
-    pin: tlrGex4w
+    pin: zqqhGJgc
   fzzy-config:
     source: modrinth:hYykXjDp
     environment:
@@ -558,7 +558,7 @@ dependencies:
     pin: dCoBnf1L
   guard-villagers:
     source: modrinth:guard-villagers
-    pin: zRqiO7Nj
+    pin: QsyeOCGv
   hands-on-fishing:
     source: curseforge:hands-on-fishing
     pin: '10237359'
@@ -568,7 +568,7 @@ dependencies:
         project: '1809763'
         provider: curseforge
       kind: provider
-    pin: '10180160'
+    pin: '10270289'
   hoofprint:
     side: client
     source:
@@ -724,7 +724,7 @@ dependencies:
     pin: 5QsbbVYz
   lootr:
     source: modrinth:EltpO5cN
-    pin: SPOrIzX8
+    pin: ptToQiRD
   lootr-styled:
     source:
       kind: url
@@ -777,7 +777,7 @@ dependencies:
   mc2-interactive-foliage:
     source: modrinth:mc2-interactive-foliage
     side: client
-    pin: t2Ou9hM1
+    pin: GiF97NOl
   mcqoy:
     side: client
     source:
@@ -789,7 +789,7 @@ dependencies:
       sha512: 20c40e4bd4104069b65455065cbb9beac829efa314b6e9e960b269725727f0d4f9bed6946815e8b573223cd4a76feddd1e5fbfb17c7293fa6a25545299e1afbc
   mezzconfig:
     source: modrinth:7tEfOcA7
-    pin: 20M07wi0
+    pin: sCHar43R
   mezzconfiggui:
     source: modrinth:mezzconfiggui
     side: client
@@ -802,7 +802,7 @@ dependencies:
     pin: cy8BkRZc
   moonlight:
     source: modrinth:moonlight
-    pin: CJGi0ZRg
+    pin: RPo9xKin
   mouse-tweaks:
     source: modrinth:mouse-tweaks
     environment:
@@ -822,7 +822,7 @@ dependencies:
   omnidirectional-movement:
     side: client
     source: modrinth:omnidirectional-movement
-    pin: BnnlX11f
+    pin: AHxWqR9e
   outline-effects:
     source:
       kind: url
@@ -930,7 +930,7 @@ dependencies:
   reliable-emi:
     side: client
     source: modrinth:N9WucjHL
-    pin: wARx7ChX
+    pin: S2Tpgv5Q
   resource-pack-overrides:
     side: client
     source: modrinth:resource-pack-overrides
@@ -999,22 +999,22 @@ dependencies:
   skyweave-compat:
     source:
       kind: local
-      path: .local-artifacts/skyweave-compat-0.55.0-reform090-dev.22-efdd9e527a1f.jar
+      path: .local-artifacts/skyweave-compat-0.55.0-provider-upgrade-dev.25-84807f667423.jar
     digests:
-      sha256: efdd9e527a1ff065db0bc28fc316c005d83abe690482cecd755cac1eb1cfbb4e
-      sha512: 57e906b3199b4ee6625c3bd3893f6d33f735cf09930bb8a3e2079e8e4a4af599d0fa43251735a98e428488ecc9d2a28b20034fba8f0cf3e40eb709e92d833deb
+      sha256: 84807f667423951844f00eccb54d203fcf7cfd8b54c2e6708775cc9691892761
+      sha512: 40ab85b770d35c798c27c07600cd11ef8cafafc1717c830395cb20124a5b15b8e1176bc59cdbb7d539979479bf43c80779bda3232c8f28b773b735f602bfc952
     type: mod
     side: both
   snow-real-magic:
     source: modrinth:snow-real-magic
-    pin: zzSKIpOy
+    pin: fPiIkYkt
   snow-under-trees:
     source: modrinth:snow-under-trees
     pin: OYaUDns6
   sodium:
     side: client
     source: modrinth:AANobbMI
-    pin: EC6PqiQw
+    pin: npJ9iftz
   soft-weather:
     source: modrinth:soft-weather
     type: resource-pack
@@ -1053,7 +1053,7 @@ dependencies:
     pin: qKL9jM75
   supermartijn642s-core-lib:
     source: modrinth:rOUBggPv
-    pin: wKQxWsDV
+    pin: lmrx7kcu
   surveyor:
     source:
       downloads:
@@ -1065,10 +1065,10 @@ dependencies:
   sway:
     source: modrinth:sway
     side: client
-    pin: uGTq42kW
+    pin: aDDjgGP6
   swinging-lanterns:
     source: modrinth:swinging-lanterns
-    pin: Ac4BStmH
+    pin: oK9Ud5sL
   tide:
     source: modrinth:tide
     pin: 1ki6UyqV
@@ -1088,7 +1088,7 @@ dependencies:
     pin: DZxwgj6V
   travelersbackpack:
     source: modrinth:rlloIFEV
-    pin: 5LyI0fiz
+    pin: AhoYalvq
   treechop:
     source: modrinth:gHoB7SHO
     pin: iLXWmfax
@@ -1097,11 +1097,11 @@ dependencies:
     pin: Us19e7Vp
   variants-and-ventures:
     source: modrinth:variants-and-ventures
-    pin: Efvt97uC
+    pin: 5RByYYYw
   veil:
     source: modrinth:veil
-    pin: IpGnlNgK
     side: client
+    pin: MI5M3dWo
   visual-workbench:
     source: modrinth:visual-workbench
     pin: 3646RfLS
