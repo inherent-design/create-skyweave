@@ -320,7 +320,6 @@ def native_summary(raw, *, source_basis=None, expected_basis=None, expected_arch
             raise ValueError('Native registry has incomplete inspections: ' + kind)
     items = []
     classes = {}
-    groups = {}
     for row in value['items']:
         hierarchy = row.get('hierarchy')
         if not isinstance(hierarchy, list) or not hierarchy:
@@ -328,12 +327,7 @@ def native_summary(raw, *, source_basis=None, expected_basis=None, expected_arch
         owner = hierarchy[0]
         classes.setdefault(owner, {'hierarchy': hierarchy, 'useMethods': row.get('useMethods', []),
                                    'methodDeclarations': row.get('methodDeclarations')})
-        group = row.get('movesGroup', '')
-        groups[group] = groups.get(group, 0) + 1
-        actions = row.get('movesActionQueries', {})
         items.append({'id': row['id'], 'class': owner, 'useAnimation': row.get('useAnimation'),
-                      'movesGroup': group,
-                      'queriedMovesItemBindings': sorted(key for key, entry in actions.items() if entry.get('itemBinding') is True),
                       'customRenderer': row.get('customRenderer'),
                       'bakedModelClass': row.get('bakedModelClass'),
                       'namedItemResources': row.get('namedItemResources', []),
@@ -346,8 +340,6 @@ def native_summary(raw, *, source_basis=None, expected_basis=None, expected_arch
                        'firstPersonKindQueries': sum(row['firstPersonKindQueries'] is not None for row in items),
                        'touchBlockUseDefaultStateMatches': sum(bool(row.get('touchBlockUseDefaultStateMatches')) for row in value['blocks']),
                        'touchValuePanelOnlyMatches': sum(row.get('touchBlockUseDefaultStateMatches') == ['strm.touchnmotion.blockuse.create.ValuePanel'] for row in value['blocks'])},
-            'movesBetterCombatOverride': value.get('movesBetterCombatOverride'),
-            'movesGroups': dict(sorted(groups.items())),
             'qualification': {'joinedWorld': True, 'serverTicks': value['serverTicks'],
                               'visualFallbacks': False, 'actionExecution': False,
                               'touchGeometry': 'Block-use default-state predicates only; other providers, states, and contact geometry unresolved'},
@@ -363,7 +355,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument('--output', type=Path, required=True, help='Private JSON evidence path; no installed files are changed')
-    parser.add_argument('--native-capture', type=Path, help='Optional joined-world AnimationAudit capture; does not launch Minecraft')
+    parser.add_argument('--native-capture', type=Path, help='Optional source-bound joined-world registry capture; does not launch Minecraft')
     parser.add_argument('--native-basis', type=Path, help='Reviewed capture/source identity receipt required with --native-capture')
     args = parser.parse_args()
     if bool(args.native_capture) != bool(args.native_basis):

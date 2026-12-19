@@ -26,7 +26,7 @@ Start with [contributing](contributing.md) for the source layout, tools, and che
 - [Journal design and definitions](journal.md): Capabilities, reward budgets, conditions and update checks.
 - [Journal integrations](journal-integrations.md): EMI/JEI, translation and Ponder findings.
 - [Teams and world progress](team-world-progress.md): Initial spawn, deferred team/home policy, FTB Quests trial and dimension access.
-- [Prison dimension](prison.md): Planned protected liminal dimension and island-linked travel.
+- [Prison dimension](prison.md): Spatial generator, saved-world boundary, personal node testing, and deferred progression.
 - [Progression review](progression.md): Routes, overlaps and remaining play checks.
 - [Culinary integration](culinary.md): Flour/dough interoperability, milling decisions, trays, drink policy, and runtime repair boundaries.
 - [Equipment evaluation](equipment.md): Equipment families, Artifacts effects/acquisition and renderer decisions.
@@ -42,7 +42,7 @@ Start with [contributing](contributing.md) for the source layout, tools, and che
 - [Encounters and settlement population](encounters.md): Illager, guard and biome-variant settings, spawn paths and integration limits.
 - [Building weights](weights.md): Classification policy, multipart decisions and native verification.
 - [Construction and markings](construction.md): Selected Offgrid placement, Chalk defaults, and integration ownership.
-- [EMI catalog](emi-catalog.md) and [grouping policy](emi-grouping-policy.md): Current resource ownership and the selected material/functional direction; catalog migration is pending.
+- [EMI catalog](emi-catalog.md) and [grouping policy](emi-grouping-policy.md): Current resource ownership, acquisition/furniture/material priorities, and qualification limits.
 - [Furniture policy](construction.md#furniture-policy) and [original review](refurbished-furniture-review.md): Shipped restrictions and retained comparison; replacement acquisition recipes remain deferred.
 - [Construction candidates](construction-candidates.md): Amendments, Supplementaries, and FWA feature overlap and proposed trials.
 

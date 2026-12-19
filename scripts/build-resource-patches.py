@@ -33,6 +33,7 @@ def main():
     expected = identity(explanation(root), args.release_tag)
     subprocess.run([sys.executable, str(root / 'scripts/generate-quests.py'), '--check'], check=True)
     subprocess.run([sys.executable, str(root / 'scripts/generate-villages.py')] + (['--check'] if args.check else []), check=True)
+    subprocess.run([sys.executable, str(root / 'scripts/prison_spatial.py')] + (['--check'] if args.check else []), check=True)
     output = root / 'overrides/common/mods/skyweave-resource-patches-0.1.0.jar'
     entries = resource_entries(root / 'resource-patches')
     furniture = json.loads((root / 'authoring/refurbished-furniture.json').read_text())

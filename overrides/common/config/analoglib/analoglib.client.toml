@@ -31,5 +31,5 @@ streamOverlap = false
 transmissionMergeThresholdTicks = 100
 
 # Disables the welcome screen prompting you to install audio dependencies. Highly recommended you don't disable this unless you know what you're doing.
-dependencyWelcomeScreen = true
+dependencyWelcomeScreen = false
 

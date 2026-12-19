@@ -374,16 +374,14 @@ dependencies:
     content: other-file
     files:
     - acquisition:
-        downloads:
-        - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.54.0/skyweave-compat-0.54.0-mc1.21.1-neoforge.jar
-        kind: url
+        kind: local
+        path: .local-artifacts/skyweave-compat-0.55.0-spatial-cleanup-dev.21-f0305b77ec3c.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 79d1f04c6fe39424b5b18ea05e5b25e0ed95f17129bd03256759a7a058f896b6
+          sha256: f0305b77ec3c17cb5d87d77d99a741a2f233d7f624b0b3506aec7963452289b5
           sha512: >-
-            9d378dd3bed20348cd29d15074f0098051c023c1408a3c8f12ed458960d9f12c59bb7ab74fc4db5cc1a8890297c7fc6c1f5048518d6d22be33bfb350c4a5678c
+            1f7e3e5578a8ed143997f63a74d1aa0582f34659727ed1bea4db81dec812ef95f6205e4520506d91c63054a23018a3bc867506cacc444873ad2815e2a7cd73b4
         size: null
       placements:
       - destination: shader-tools/runner.jar
@@ -392,22 +390,29 @@ dependencies:
           server: unsupported
         layer: common
       provenance:
-        conversions: []
+        conversions:
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 79d1f04c6fe39424b5b18ea05e5b25e0ed95f17129bd03256759a7a058f896b6
+          sha256: f0305b77ec3c17cb5d87d77d99a741a2f233d7f624b0b3506aec7963452289b5
           sha512: >-
-            9d378dd3bed20348cd29d15074f0098051c023c1408a3c8f12ed458960d9f12c59bb7ab74fc4db5cc1a8890297c7fc6c1f5048518d6d22be33bfb350c4a5678c
+            1f7e3e5578a8ed143997f63a74d1aa0582f34659727ed1bea4db81dec812ef95f6205e4520506d91c63054a23018a3bc867506cacc444873ad2815e2a7cd73b4
         location: null
-        source: url-file
+        source: local-file
       slot: content
     identity:
       key: shader-runner
-      kind: url
+      kind: local
     incompatibilities: []
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: 66875e5335a4c5bea68ce1de64868ebbed1765f5f497c544cebcb743116cee60
+intent-revision: 9895c6a6cfbae1da0f7419c51935851d6b7eddd0188436776ebc221c2ed812e2
 java-policy:
   historical-minimum: 21
   id: empack-java-1

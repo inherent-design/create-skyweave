@@ -4,6 +4,16 @@ The Main construction selection targets Minecraft 1.21.1 / NeoForge 21.1.265 and
 
 ## Placement and marking policy
 
+### Axiom authoring tools
+
+Axiom is selected for operator building and template authoring through the existing Connector and Forgified Fabric API bridge. Keep the same Axiom protocol on an editing client and its server; the native permissions and game-mode checks still own editing. Main selects its exact Minecraft 1.21.1 artifact in the manifest and lock. This is a local development assembly with current Compat/Prison, not a new public release.
+
+Tap and release **Right Shift** alone to toggle the full editor. Other keys, mouse buttons, or scrolling cancel a held editor tap. Hold **Left Shift + Left Alt** for the builder/context menu; plain **Left Alt** remains Effortless's radial, and **Right Alt** remains Create's tool group. The context menu retains hold behavior. The client seed disables `contextMenu.autoSwapToCreative`, so opening tools does not change game mode. Axiom 6.2.1 reads `config/axiom/axiom.json`; older HOCON documentation is not this artifact's schema.
+
+NeoForge’s `KeyMapping.same` counts modifier overlaps as well as duplicate keys. In the reviewed DEV configuration, Axiom’s old warning listed fourteen Shift chords with different base keys. Compat’s optional `axiom.editor_modifier_tap` adaptation resolves those overlaps by cancelling chord-triggered editor taps and omits only their Axiom warning. True duplicate editor keys still warn. The inspected Axiom 6.2.1 is admitted; disabled or unsupported adaptations retain native immediate behavior and warnings. The global Controls screen and other input consumers are unchanged.
+
+The Axiom file is seed-owned because its native writer also stores personal shortcuts, palettes, layout, and tutorial progress. Distribute only the selected initial preference, not generated caches, hotbars, history, account data, or the yard save. Reconcile the selected preference deliberately in an existing installation and preserve other values. Keep native editor-local shortcuts initially; physical Control in Axiom's editor is distinct from the pack's platform-aware Mod shortcuts. See the [input index](keybinds.md) for qualification boundaries.
+
 Offgrid retains its native surface offsets, multipart overlays, blocklogging, layers, and freely surface-attached frames/paintings. Its six settings live in managed `config/offgrid/common.toml`. Eligibility remains native and selective; missing modded decorative families need data curation before promising universal support. Copycat material transfer, connected surfaces, and special Simulated variants need native-aware support rather than generic textured replacements. Offgrid's existing Create/Sable/SRM integrations remain the first owners. Independently optional Compat repairs address reproduced boundaries; see the contracts below.
 
 Chalk uses ordinary Use to draw on a full supported face; Sneak+Use selects an unlocked symbol. Its box supplies native color/glow selection. It adds no registered global keybind. Drawn marks occupy a non-colliding block adjacent to their support and store per-face data; they are not arbitrary freehand decals inside occupied blocks. Moving structures, foreign protection systems, and every modded surface are not qualified merely by successful placement on stone.

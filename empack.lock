@@ -12,6 +12,7 @@ coverage:
   appleskin: complete
   architectury-api: complete
   artifacts: complete
+  axiom: unknown
   azimuth-api: complete
   balm: complete
   bellsandwhistles: complete
@@ -876,6 +877,43 @@ dependencies:
       provider: modrinth
       selector: artifacts
     title: Artifacts
+  axiom:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/N6n5dqoA/versions/J4zMEDdi/Axiom-6.2.1-for-MC1.21.1.jar
+        kind: url
+      expected:
+        accepted-observation: null
+        digests:
+          sha256: 6314b0a9725fe46b7acc0853b858b1eea36c8111a0dcdd462059d25b0442de7f
+          sha512: >-
+            dcb9532224708acb9e2fcbd8ff9bf7a6e72b51d8d5842daacb55b64959d8673ee7fd5cec292252b4a15df5555810723c0f3c786d2b0d368c27f9e794c9ac35c7
+        size: null
+      placements:
+      - destination: mods/Axiom-6.2.1-for-MC1.21.1.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha256: 6314b0a9725fe46b7acc0853b858b1eea36c8111a0dcdd462059d25b0442de7f
+          sha512: >-
+            dcb9532224708acb9e2fcbd8ff9bf7a6e72b51d8d5842daacb55b64959d8673ee7fd5cec292252b4a15df5555810723c0f3c786d2b0d368c27f9e794c9ac35c7
+        location: null
+        source: url-file
+      slot: primary
+    identity:
+      key: axiom
+      kind: url
+    incompatibilities: []
+    selection: null
+    source-selector: null
+    title: axiom
   azimuth-api:
     content: mod
     files:
@@ -11470,16 +11508,14 @@ dependencies:
     content: mod
     files:
     - acquisition:
-        downloads:
-        - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.54.0/skyweave-compat-0.54.0-mc1.21.1-neoforge.jar
-        kind: url
+        kind: local
+        path: .local-artifacts/skyweave-compat-0.55.0-spatial-cleanup-dev.21-f0305b77ec3c.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 79d1f04c6fe39424b5b18ea05e5b25e0ed95f17129bd03256759a7a058f896b6
+          sha256: f0305b77ec3c17cb5d87d77d99a741a2f233d7f624b0b3506aec7963452289b5
           sha512: >-
-            9d378dd3bed20348cd29d15074f0098051c023c1408a3c8f12ed458960d9f12c59bb7ab74fc4db5cc1a8890297c7fc6c1f5048518d6d22be33bfb350c4a5678c
+            1f7e3e5578a8ed143997f63a74d1aa0582f34659727ed1bea4db81dec812ef95f6205e4520506d91c63054a23018a3bc867506cacc444873ad2815e2a7cd73b4
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11488,17 +11524,24 @@ dependencies:
           server: required
         layer: common
       provenance:
-        conversions: []
+        conversions:
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 79d1f04c6fe39424b5b18ea05e5b25e0ed95f17129bd03256759a7a058f896b6
+          sha256: f0305b77ec3c17cb5d87d77d99a741a2f233d7f624b0b3506aec7963452289b5
           sha512: >-
-            9d378dd3bed20348cd29d15074f0098051c023c1408a3c8f12ed458960d9f12c59bb7ab74fc4db5cc1a8890297c7fc6c1f5048518d6d22be33bfb350c4a5678c
+            1f7e3e5578a8ed143997f63a74d1aa0582f34659727ed1bea4db81dec812ef95f6205e4520506d91c63054a23018a3bc867506cacc444873ad2815e2a7cd73b4
         location: null
-        source: url-file
+        source: local-file
       slot: primary
     identity:
       key: skyweave-compat
-      kind: url
+      kind: local
     incompatibilities: []
     selection: null
     source-selector: null
@@ -13328,7 +13371,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: fecd2c1e2e4de3f584bdce69fa967d3b9b5e98f3ed7674dc48668e012c7f2e9d
+intent-revision: eac35c23b87469637b35e3cb5814225eee3aee90d751e03231f3cc85744c88d0
 java-policy:
   historical-minimum: 21
   id: empack-java-1

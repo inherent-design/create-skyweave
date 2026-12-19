@@ -2,18 +2,31 @@
   "schema": 2,
   "records": [
     {
-      "paths": ["overrides/common/config/offgrid/common.toml"],
+      "paths": [
+        "overrides/common/config/offgrid/common.toml"
+      ],
       "review": "reviewed",
       "reason": "Enable Offgrid's native surface offsets, multipart overlays, blocklogging, snow/carpet layering, and surface-attached frames/paintings. Preserve the native eligibility tags and maximum eight overlays per cell; broader modded-family curation remains separate work.",
       "reference": "docs/developers/construction.md",
       "family": "pack-rules"
     },
     {
-      "paths": ["overrides/common/defaultconfigs/chalk-server.toml"],
+      "paths": [
+        "overrides/common/defaultconfigs/chalk-server.toml"
+      ],
       "review": "reviewed",
       "reason": "Use Chalk for marking and navigation without its optional edible Strength buff. NeoForge copies the server-config default into newly initialized worlds; existing native world configs retain their own values.",
       "reference": "docs/developers/construction.md",
       "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "overrides/client/config/axiom/axiom.json"
+      ],
+      "review": "reviewed",
+      "reason": "Seed only the operator preference that opening Axiom tools must not switch game mode. Axiom6.2.1 uses a native-written JSON file that also owns personal tool shortcuts, layouts, palettes and tutorial progress; retain later native/user choices. Editor remains Right Shift, context menu is Shift+Left Alt in the existing options seed, and plain Left Alt remains Effortless. Runtime permissions, server edits, and gameplay rules remain native; no hidden Creative promotion.",
+      "reference": "docs/developers/construction.md",
+      "family": "client-preferences"
     }
   ]
 }

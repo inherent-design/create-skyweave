@@ -2,7 +2,9 @@
   "schema": 2,
   "records": [
     {
-      "paths": ["overrides/client/config/pixelshot-client.toml"],
+      "paths": [
+        "overrides/client/config/pixelshot-client.toml"
+      ],
       "review": "reviewed",
       "reason": "Seed the exact native-generated Pixelshot client preferences: 3840x2160 high-resolution images, tiled rendering off, 1024-pixel panorama tiles and the native orthographic zoom/rotation defaults. These are local camera/export preferences; players may adjust them, and the native writer owns later saves. Capture shortcuts live in the existing options.txt seed, with existing bindings and modifier metadata preserved. Isometric Renders exposes per-render controls and emits no global configuration file during title startup; do not invent one or distribute generated renders/history.",
       "reference": "docs/filming.md",
@@ -19,13 +21,17 @@
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/client/options.txt"],
+      "paths": [
+        "overrides/client/options.txt"
+      ],
       "review": "reviewed",
-      "reason": "Keep Fresh resources, Luminous Lanterns, Simple 3D Bars, Ray’s 3D Ladders, and unlisted packs. Punchy, Moves, Fluid & Foolish, Punched Backpacks, Refined Tools/Torches/Buckets/Create Buckets, Rails, selected plants/potions/artifacts, and donor artwork stay on punched-3D. Retain Create/Create Deco bar extrusions, pane/sound corrections, and EMI groups. Remove only absent providers’ key mappings. Existing options stay seeded player preferences.",
+      "reason": "Keep Fresh resources, Luminous Lanterns, Simple 3D Bars, Ray’s 3D Ladders, and unlisted packs. Punchy, Moves, Fluid & Foolish, Punched Backpacks, Refined Tools/Torches/Buckets/Create Buckets, Rails, selected plants/potions/artifacts, and donor artwork stay on punched-3D. Retain Create/Create Deco bar extrusions, pane/sound corrections, and EMI groups. Remove only absent providers’ key mappings. Existing options stay seeded player preferences. Seed GUI scale 5 for the current client review. Deliberate reseeding refreshes the Main-authored key mappings and GUI scale while preserving unrelated player options; Axiom uses Right Shift for its editor and Shift + Left Alt for its context menu, with automatic Creative switching off.",
       "reference": "docs/developers/input-remap.md"
     },
     {
-      "paths": ["overrides/common/config/DistantHorizons.toml"],
+      "paths": [
+        "overrides/common/config/DistantHorizons.toml"
+      ],
       "review": "reviewed",
       "reason": "Use the native DH 3.4 schema-6 configuration with the existing pack choices: multiplayer LOD transfers at 2048 KB/s, 64 fresh requests and 100 sync requests; 256-chunk rendering with TWO_BLOCKS maximum horizontal detail, two workers at 50% duty time, CHUNKS_ONLY/INTERNAL_SERVER generation and hidden progress. Disable height-based cave culling for island undersides and the native updater so the pack owns dependency updates. Retain the glow-lichen rendering exclusion from the DH 3.3.3 investigation pending a separate 3.4 visual check; native lichen stays visible. Include the new native block-model defaults, omit installation-specific serverId, and retain existing health warnings and presentation choices. LOD regeneration and native settings regeneration are accepted for this migration; no external converter or mandatory pregen is introduced. The reduced-throughput playtest profile preserves distant island discovery, existing LODs, and native render/simulation distances; it is an explicit quality/throughput trade-off, not a measured equivalent-performance improvement.",
       "reference": "docs/developers/compatibility.md#dh-multiplayer-cache-filling",
@@ -34,8 +40,6 @@
     {
       "paths": [
         "overrides/common/config/aeroworks-client.toml",
-        "overrides/common/config/analogaudio/analogaudio.client.toml",
-        "overrides/common/config/analoglib/analoglib.client.toml",
         "overrides/common/config/azimuth-client.toml",
         "overrides/common/config/climbable_ropes-client.toml",
         "overrides/common/config/copycats-client.toml",
@@ -85,21 +89,27 @@
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/common/config/create-client.toml"],
+      "paths": [
+        "overrides/common/config/create-client.toml"
+      ],
       "review": "reviewed",
       "reason": "Hide Create main-menu and pause-menu config buttons (row 0) to reduce clutter. Keep settings accessible through its Mods configuration entry; other preferences remain unchanged. Native editable client preferences remain seeded.",
       "reference": "docs/developers/authoring.md#configuration-register",
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/common/config/create_radar-client.toml"],
+      "paths": [
+        "overrides/common/config/create_radar-client.toml"
+      ],
       "review": "reviewed",
       "reason": "Retain existing radar display settings and accept native 5.0.2 Sable silhouette and sound-volume defaults. Debug overlays stay disabled.",
       "reference": "docs/developers/compatibility.md#dependency-constraints",
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/common/config/jei-server.toml"],
+      "paths": [
+        "overrides/common/config/jei-server.toml"
+      ],
       "review": "inherited",
       "reason": "Retained from the imported pack. Individual setting intent has not been reviewed.",
       "reference": "docs/developers/decisions.md",
@@ -127,21 +137,27 @@
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/client/config/invmove.json"],
+      "paths": [
+        "overrides/client/config/invmove.json"
+      ],
       "review": "reviewed",
       "reason": "Keep inventory movement and text-focus protection. Creative-flight descent is maintained only until its pre-existing sneak key is released; fresh GUI Shift presses do not start descent.",
       "reference": "docs/developers/compatibility.md#controls-and-resource-packs",
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/client/config/createredstonelinkgui-client.toml"],
+      "paths": [
+        "overrides/client/config/createredstonelinkgui-client.toml"
+      ],
       "review": "reviewed",
       "reason": "Keep ordinary slot interactions available; open the menu deliberately with an empty hand and Shift.",
       "reference": "docs/developers/compatibility.md",
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/client/config/MouseTweaks.cfg"],
+      "paths": [
+        "overrides/client/config/MouseTweaks.cfg"
+      ],
       "review": "reviewed",
       "reason": "Enable Mouse Tweaks left/right drag and wheel transfers; it owns these gestures instead of IPN.",
       "reference": "docs/getting-started.md#controls",
@@ -152,33 +168,41 @@
         "overrides/client/config/inventoryprofilesnext/inventoryprofiles.json"
       ],
       "review": "reviewed",
-      "reason": "Keep middle-click sorting, manual transfers and equipment profiles. Auto Refill protects tools at six durability points, reserves locked storage, matches bucket components and uses quieter notices. Its temporary tool-replacement bypass uses physical Right Control to avoid opening the Left Alt building radial; inventory lock gestures keep their separate context. Show Continuous Crafting unchecked. Mouse Tweaks owns wheel and drag. Hide the inventory settings and overlay-editor buttons. Armor refill and hotbar restock start off.",
+      "reason": "Keep middle-click sorting, manual transfers and equipment profiles. Auto Refill protects tools at six durability points, reserves locked storage, matches bucket components and uses quieter notices. Its temporary tool-replacement bypass uses physical Right Control to avoid opening the Left Alt building radial; inventory lock gestures keep their separate context. Show Continuous Crafting unchecked. Mouse Tweaks owns wheel and drag. Hide the inventory settings and overlay-editor buttons. Armor refill and hotbar restock start off. Disable the native IPN enable_updates_check notice preference; preserve input bindings, refill feedback, and unrelated background/session behavior.",
       "reference": "docs/getting-started.md#controls",
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/client/config/spyglass-improvements/settings.json"],
+      "paths": [
+        "overrides/client/config/spyglass-improvements/settings.json"
+      ],
       "review": "reviewed",
       "reason": "Use the player-reviewed spyglass overlay style 1 and hide its settings button; preserve the exported zoom, crosshair and camera preferences.",
       "reference": "docs/developers/authoring.md#configuration-register",
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/common/config/fabric/indigo-renderer.properties"],
+      "paths": [
+        "overrides/common/config/fabric/indigo-renderer.properties"
+      ],
       "review": "reviewed",
       "reason": "Client Indigo rendering and lighting preferences; its native properties writer updates the timestamp on startup. Preserve user-selected rendering modes instead of treating them as gameplay rules.",
       "reference": "docs/developers/authoring.md",
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/client/config/skinlayers.json"],
+      "paths": [
+        "overrides/client/config/skinlayers.json"
+      ],
       "review": "reviewed",
       "reason": "Preserve outer-skin depth, proportions and LOD preferences; target native 1.11.4 recognizes these fields and supplies newer compatibility defaults.",
       "reference": "docs/developers/patches.md#client-effect-defaults",
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/client/config/mc2_interactivefoliage.json"],
+      "paths": [
+        "overrides/client/config/mc2_interactivefoliage.json"
+      ],
       "review": "reviewed",
       "reason": "Use the native GPU renderer as selected by the owner; retain CPU as a fallback. Keep entity reactions while leaving ambient foliage/leaves waving and weather wind to shaders. Offscreen Mac shader compile/link passed; actual Iris, models, moving ships and performance still need qualification.",
       "reference": "docs/developers/patches.md#client-effect-defaults",
@@ -198,35 +222,45 @@
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/client/config/obscuria/loot_journal-client.toml"],
+      "paths": [
+        "overrides/client/config/obscuria/loot_journal-client.toml"
+      ],
       "review": "reviewed",
       "reason": "Seed a lower-right personal pickup HUD with five visible entries, a nine-entry queue, four-second display, no ray glow, and nearby-player tracking off. Loot Journal supplies resource-pack themes, filters, and an API; players own presentation choices.",
       "reference": "docs/inventory.md",
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/client/config/hmioutline.json"],
+      "paths": [
+        "overrides/client/config/hmioutline.json"
+      ],
       "review": "reviewed",
       "reason": "Seed native enchanted-item and armor outlines while retaining vanilla glint and the native rune/glow defaults. Native UI rewrites the preference file and keeps user presets; exact shader and framebuffer combinations require client checks.",
       "reference": "docs/graphics.md",
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/client/config/visualworkbench-client.toml"],
+      "paths": [
+        "overrides/client/config/visualworkbench-client.toml"
+      ],
       "review": "reviewed",
       "reason": "Seed native floating contents, result display and nearest-player orientation; model styles belong to Visual Patches.",
       "reference": "docs/developers/patches.md#workstation-models-and-resource-options",
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/client/config/lootr_styled/settings.json"],
+      "paths": [
+        "overrides/client/config/lootr_styled/settings.json"
+      ],
       "review": "reviewed",
       "reason": "Lootr: Styled owns reload-scoped Lootr geometry and optional Fresh adaptation. Seed independent model/artwork/AUTO choices as player preferences. Default offers barrel geometry and artwork independently; the pack seeds inherited artwork. Local profile drafts and the older permission-pending editor previews are not shipped as pack defaults.",
       "reference": "docs/graphics.md#lootr-styled",
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/client/config/sable_beyond/other.json"],
+      "paths": [
+        "overrides/client/config/sable_beyond/other.json"
+      ],
       "review": "reviewed",
       "reason": "Hide Sable Beyond main-menu and pause-menu config buttons while retaining its Mods configuration entry. This native file contains only the two local UI preferences; no mass or gameplay settings are copied. Seed player choices.",
       "reference": "docs/developers/client-messages.md",
@@ -243,11 +277,23 @@
       "family": "client-preferences"
     },
     {
-      "paths": ["overrides/client/config/resourcepackoverrides.json"],
+      "paths": [
+        "overrides/client/config/resourcepackoverrides.json"
+      ],
       "review": "reviewed",
       "reason": "Restore the authored default resource order only for empty selection or one failed-reload retry. Keep the internal Visual Patches pack required, fixed at highest priority, and hidden; optional visuals stay editable and compatibility warnings remain intact. Match defaults to authored options through the consistency check.",
       "reference": "docs/graphics.md",
       "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "overrides/common/config/analoglib/analoglib.client.toml",
+        "overrides/common/config/analogaudio/analogaudio.client.toml"
+      ],
+      "review": "reviewed",
+      "reason": "Disable the selected Analoglib dependency and Analog Audio Lavaplayer welcome screens through their existing native client switches. Keep these mixed native preference files seed-owned; reconcile only the selected values in existing installations and retain playback, identity, and unrelated settings. This does not suppress errors or install dependencies.",
+      "reference": "docs/developers/client-messages.md",
+      "family": "host-settings"
     }
   ]
 }

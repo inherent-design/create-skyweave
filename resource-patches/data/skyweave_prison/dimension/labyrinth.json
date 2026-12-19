@@ -1,49 +1,22 @@
 {
   "type": "skyweave_prison:labyrinth",
   "generator": {
-    "type": "skyweave_prison:labyrinth",
+    "type": "skyweave_prison:spatial_labyrinth",
+    "layout_revision": 2,
     "biome_source": {
       "type": "minecraft:fixed",
       "biome": "minecraft:the_void"
     },
     "profile": {
-      "identity": "skyweave_prison:foundation_v1",
+      "identity": "skyweave_prison:spatial_review",
       "schema": 1,
-      "floor_y": 80,
-      "door_width": 3,
-      "door_height": 4,
-      "salt": 1527,
-      "templates": {
-        "hall": {
-          "floor": "minecraft:polished_andesite",
-          "wall": "minecraft:deepslate_tiles",
-          "ceiling": "minecraft:smooth_stone",
-          "light": "minecraft:sea_lantern",
-          "height": 8
-        },
-        "room": {
-          "floor": "minecraft:birch_planks",
-          "wall": "minecraft:smooth_stone",
-          "ceiling": "minecraft:smooth_stone",
-          "light": "minecraft:sea_lantern",
-          "height": 8
-        },
-        "service": {
-          "floor": "minecraft:stone_bricks",
-          "wall": "minecraft:polished_deepslate",
-          "ceiling": "minecraft:smooth_stone",
-          "light": "minecraft:sea_lantern",
-          "height": 8
-        },
-        "courtyard": {
-          "floor": "minecraft:smooth_stone",
-          "wall": "minecraft:deepslate_tiles",
-          "ceiling": "minecraft:smooth_stone",
-          "light": "minecraft:sea_lantern",
-          "height": 12
-        }
-      }
-    },
-    "layout_revision": 1
+      "salt": 0,
+      "vertical_offset": 32,
+      "wall": "minecraft:stone_bricks",
+      "floor": "minecraft:polished_andesite",
+      "detail": "minecraft:polished_deepslate",
+      "light": "minecraft:sea_lantern",
+      "stairs": "minecraft:stone_brick_stairs"
+    }
   }
 }

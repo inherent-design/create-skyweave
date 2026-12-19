@@ -30,7 +30,7 @@ enablePlayerSuppliedAudio = false
 cassetteTapeDisclaimers = true
 
 # Disables the welcome screen prompting you to install Lavaplayer. Highly recommended you don't disable this unless you know what you're doing.
-lavaplayerWelcomeScreen = true
+lavaplayerWelcomeScreen = false
 
 # Whether a lavaplayer download attempt has been made.
 lavaplayerDownloadAttempted = true

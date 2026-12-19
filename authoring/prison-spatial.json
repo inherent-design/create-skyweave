@@ -1,0 +1,12 @@
+{
+  "identity": "skyweave_prison:spatial_review",
+  "schema": 1,
+  "layout_revision": 2,
+  "salt": 0,
+  "vertical_offset": 32,
+  "wall": "minecraft:stone_bricks",
+  "floor": "minecraft:polished_andesite",
+  "detail": "minecraft:polished_deepslate",
+  "light": "minecraft:sea_lantern",
+  "stairs": "minecraft:stone_brick_stairs"
+}

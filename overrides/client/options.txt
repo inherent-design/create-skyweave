@@ -15,7 +15,7 @@ prioritizeChunkUpdates:0
 fullscreen:false
 gamma:0.5
 graphicsMode:1
-guiScale:4
+guiScale:5
 maxFps:260
 mipmapLevels:4
 narrator:0
@@ -315,6 +315,8 @@ key_keybind.invmove.toggleMove:key.keyboard.unknown
 key_keybinds.bettercombat.feint:key.keyboard.v
 key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown
 key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown
+key_axiom.keybind.context:key.keyboard.left.alt:SHIFT
+key_axiom.keybind.toggle_editor_ui:key.keyboard.right.shift
 key_key.keybindatlas.open_keyboard:key.keyboard.f7
 key_key.keybindatlas.cycle_sets:key.keyboard.unknown
 key_key.keybindatlas.open_controller:key.keyboard.unknown

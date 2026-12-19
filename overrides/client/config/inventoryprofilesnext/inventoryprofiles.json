@@ -14,7 +14,8 @@
     }
   },
   "ModSettings": {
-    "first_run": false
+    "first_run": false,
+    "enable_updates_check": false
   },
   "SortSettings": {
     "restock_hotbar": {

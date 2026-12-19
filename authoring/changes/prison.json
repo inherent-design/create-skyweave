@@ -3,13 +3,20 @@
   "records": [
     {
       "paths": [
-        "resource-patches/data/skyweave_prison/dimension/labyrinth.json",
+        "authoring/prison-spatial.json"
+      ],
+      "review": "reviewed",
+      "reason": "Own the spatial-only Prison dimension defaults and palette. Layout revision 2 and its exact profile identity remain unchanged. Superseded foundation/authored generators and yard tooling are retired; old world descriptors require the previous release or a new world, never automatic terrain conversion. Natural entrances, progression, VFX and richer grammar remain future work.",
+      "reference": "docs/developers/prison.md",
+      "family": "pack-rules"
+    },
+    {
+      "paths": [
         "resource-patches/data/skyweave_prison/dimension_type/labyrinth.json",
-        "resource-patches/data/skyweave_prison/loot_table/chests/service.json",
         "resource-patches/data/skyweave_prison/tags/block/unsafe_landings.json"
       ],
       "review": "reviewed",
-      "reason": "Own the first exit-only prison foundation: its separate dimension, fixed generation profile and connectors, restrained paper/bread service loot, and additive unsafe-landing tag. Runtime registrations, personal mappings, transport, and protection belong to the bundled prison module and optional Compat guards. Natural entrances, challenges, local warps, and finished effects remain later milestones; occupied generation profiles are not silently replaced.",
+      "reason": "Own the Prison dimension environment and additive unsafe-landing tag. Runtime nodes, personal mappings, protection and operator travel retain their own authority. The retired foundation service-loot table has no retained generator consumer.",
       "reference": "docs/developers/prison.md",
       "family": "pack-rules"
     }
