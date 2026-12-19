@@ -375,13 +375,13 @@ dependencies:
     files:
     - acquisition:
         kind: local
-        path: .local-artifacts/skyweave-compat-0.55.0-spatial-cleanup-dev.21-f0305b77ec3c.jar
+        path: .local-artifacts/skyweave-compat-0.55.0-reform090-dev.22-efdd9e527a1f.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: f0305b77ec3c17cb5d87d77d99a741a2f233d7f624b0b3506aec7963452289b5
+          sha256: efdd9e527a1ff065db0bc28fc316c005d83abe690482cecd755cac1eb1cfbb4e
           sha512: >-
-            1f7e3e5578a8ed143997f63a74d1aa0582f34659727ed1bea4db81dec812ef95f6205e4520506d91c63054a23018a3bc867506cacc444873ad2815e2a7cd73b4
+            57e906b3199b4ee6625c3bd3893f6d33f735cf09930bb8a3e2079e8e4a4af599d0fa43251735a98e428488ecc9d2a28b20034fba8f0cf3e40eb709e92d833deb
         size: null
       placements:
       - destination: shader-tools/runner.jar
@@ -398,10 +398,11 @@ dependencies:
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: f0305b77ec3c17cb5d87d77d99a741a2f233d7f624b0b3506aec7963452289b5
+          sha256: efdd9e527a1ff065db0bc28fc316c005d83abe690482cecd755cac1eb1cfbb4e
           sha512: >-
-            1f7e3e5578a8ed143997f63a74d1aa0582f34659727ed1bea4db81dec812ef95f6205e4520506d91c63054a23018a3bc867506cacc444873ad2815e2a7cd73b4
+            57e906b3199b4ee6625c3bd3893f6d33f735cf09930bb8a3e2079e8e4a4af599d0fa43251735a98e428488ecc9d2a28b20034fba8f0cf3e40eb709e92d833deb
         location: null
         source: local-file
       slot: content
@@ -412,7 +413,7 @@ dependencies:
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: 9895c6a6cfbae1da0f7419c51935851d6b7eddd0188436776ebc221c2ed812e2
+intent-revision: df7fc12dc16ff6bdf54698f9b8bc9e000599fcc516e2f81b721c4e3f253f4c6b
 java-policy:
   historical-minimum: 21
   id: empack-java-1

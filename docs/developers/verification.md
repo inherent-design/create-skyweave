@@ -2,6 +2,14 @@
 
 Each section records its tested source or release and its limits. Historical pass counts and dependency versions do not describe every later working tree. Procedures live in [build and release](build.md), behavior in the domain guides, and exact selected content in the [inventory](../MODLIST.md).
 
+## Public re:form 0.9 consumer intake
+
+The local Main selection uses public re:form 0.9.0, Lootr: Styled 0.6.2, and Cooking: The Book 0.3.0, with local Compat `0.55.0-reform090-dev.22`. Anonymous downloads match each GitHub asset digest and exact release source; native descriptors require the same stable re:form 0.9 family. The selected Cookery JAR declares 1.7.0 despite its retained 1.6.0 filename, and the existing Diegesis beta.25 meets the book's beta.23 minimum. Neither provider is implicitly upgraded by this intake.
+
+Root and Replay Studio change exactly those four dependency records among 250 and 240 selections; Shader Lab changes only its runner among eight. All other locked records and required relationships are identical to the cleanup baseline. The 347 pack tests, shared preparation/currentness, configuration audit, Studio derivation/closure, three Empack checks, Markdown formatting, and local documentation links pass.
+
+Compat's [settings record](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/verification/settings.md#public-reform-09-intake) owns the exact API migration and passing disposable native edit/validate/save check. Styled and Cooking retain their independent public producer qualification; this minimum client does not qualify their full-pack appearance or gameplay. The spatial-only saved-world boundary and outstanding Prison/input release gates remain unchanged. Source acquisition does not update personal installations or publish the local Compat candidate.
+
 ## 0.33.0 release preparation
 
 Root, Replay Studio, and Shader Lab select public [Compat 0.54.0](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.54.0), SHA-256 `79d1f04c6fe39424b5b18ea05e5b25e0ed95f17129bd03256759a7a058f896b6`, with required public re:form 0.8.0. All six anonymously downloaded Compat assets match their API digests and both checksum manifests; the three-platform Main checks and exact-artifact promotion pass. The public runtime is byte-identical to the locally qualified candidate, including the original Prison foundation module. [Compat verification](https://github.com/inherent-design/skyweave-compat/blob/v0.54.0/docs/developers/verification.md) owns its 945 Java tests, 47 tooling tests, two minimum-client controls, and carried Prison evidence and limits.

@@ -2187,17 +2187,17 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/cooking-the-book/releases/download/v0.2.1/cooking-the-book-0.2.1-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/cooking-the-book/releases/download/v0.3.0/cooking-the-book-0.3.0-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 1aa2f92759fdab75a3e0d182e4c8e9621cdd67a33cd22da04cb3229738146dbd
+          sha256: a01567057faefe901230995cf6bf259d9b32c510c7289c9d0f01d851ea53aff8
           sha512: >-
-            806a888f1978c7bf39458d87f0cf34334e1c10d6665c3e7b04601f03a02ac42be38f23e6dec721a73c2894c2107bdc27090fdc9db5d50484c963b79bcfcd2076
+            051b7bc05fda8e34f73337b3d591ff7252972d8935263a859fb68846d7a87dd57711aee269b2c4e3339617d37cb69f4492b410d762564ec21d7df094c7b43395
         size: null
       placements:
-      - destination: mods/cooking-the-book-0.2.1-mc1.21.1-neoforge.jar
+      - destination: mods/cooking-the-book-0.3.0-mc1.21.1-neoforge.jar
         environment:
           client: required
           server: required
@@ -2205,9 +2205,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 1aa2f92759fdab75a3e0d182e4c8e9621cdd67a33cd22da04cb3229738146dbd
+          sha256: a01567057faefe901230995cf6bf259d9b32c510c7289c9d0f01d851ea53aff8
           sha512: >-
-            806a888f1978c7bf39458d87f0cf34334e1c10d6665c3e7b04601f03a02ac42be38f23e6dec721a73c2894c2107bdc27090fdc9db5d50484c963b79bcfcd2076
+            051b7bc05fda8e34f73337b3d591ff7252972d8935263a859fb68846d7a87dd57711aee269b2c4e3339617d37cb69f4492b410d762564ec21d7df094c7b43395
         location: null
         source: url-file
       slot: primary
@@ -8121,14 +8121,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/lootr-styled/releases/download/v0.6.1/lootr-styled-0.6.1-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/lootr-styled/releases/download/v0.6.2/lootr-styled-0.6.2-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: de3ac019049d9a1fe9acfa7d93bf0f22b51fe74468bad4fb132e64b1f29f51f3
+          sha256: a74cbdd7d08184c4f58263596903776d62428c896ec536900d5eb2f60c56c927
           sha512: >-
-            270bfba3836af67c3bcdf490ada7efe1539706a254926a69a2529226991f7c4d9a796747f2897eb0d8779169edb1c5d635eb559ad5b572437c7b75965efaaa80
+            5532cec0fa2af7f3b537517a5b66ae7720974e442f5180eedfac890f6d9a362d064ea001afc07f4f2711feddcc0f39fc9e2139decb6a10ada50340fe9a63cae9
         size: null
       placements:
       - destination: mods/lootr-styled.jar
@@ -8139,9 +8139,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: de3ac019049d9a1fe9acfa7d93bf0f22b51fe74468bad4fb132e64b1f29f51f3
+          sha256: a74cbdd7d08184c4f58263596903776d62428c896ec536900d5eb2f60c56c927
           sha512: >-
-            270bfba3836af67c3bcdf490ada7efe1539706a254926a69a2529226991f7c4d9a796747f2897eb0d8779169edb1c5d635eb559ad5b572437c7b75965efaaa80
+            5532cec0fa2af7f3b537517a5b66ae7720974e442f5180eedfac890f6d9a362d064ea001afc07f4f2711feddcc0f39fc9e2139decb6a10ada50340fe9a63cae9
         location: null
         source: url-file
       slot: primary
@@ -9987,14 +9987,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/reform/releases/download/v0.8.0/reform-0.8.0-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/reform/releases/download/v0.9.0/reform-0.9.0-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 75b5f4c7b526f3c1df150894ce14117b5de311693b4aef54e3cc2f1777c2b2c4
+          sha256: 408ae88ffcb60a2b1f2ec03037d10f2ec068a3fb12a1e4877361ce765343b95b
           sha512: >-
-            05bcd49d9c3a62bbce6f8a3451b174650b25fb3f036bffdd261d54d668fe831962ec99053095192b14cec2bde6f8e743125749dab6925af7f5e7b536033fdb2a
+            861560c1aab1034e05151069841301ccd130a269bb9dfa55250147623374180b1e704f53e43c216d04c05c1e571f186b664dff0597853cc7072da3b5c0abd48a
         size: null
       placements:
       - destination: mods/reform.jar
@@ -10005,9 +10005,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 75b5f4c7b526f3c1df150894ce14117b5de311693b4aef54e3cc2f1777c2b2c4
+          sha256: 408ae88ffcb60a2b1f2ec03037d10f2ec068a3fb12a1e4877361ce765343b95b
           sha512: >-
-            05bcd49d9c3a62bbce6f8a3451b174650b25fb3f036bffdd261d54d668fe831962ec99053095192b14cec2bde6f8e743125749dab6925af7f5e7b536033fdb2a
+            861560c1aab1034e05151069841301ccd130a269bb9dfa55250147623374180b1e704f53e43c216d04c05c1e571f186b664dff0597853cc7072da3b5c0abd48a
         location: null
         source: url-file
       slot: primary
@@ -11004,13 +11004,13 @@ dependencies:
     files:
     - acquisition:
         kind: local
-        path: .local-artifacts/skyweave-compat-0.55.0-spatial-cleanup-dev.21-f0305b77ec3c.jar
+        path: .local-artifacts/skyweave-compat-0.55.0-reform090-dev.22-efdd9e527a1f.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: f0305b77ec3c17cb5d87d77d99a741a2f233d7f624b0b3506aec7963452289b5
+          sha256: efdd9e527a1ff065db0bc28fc316c005d83abe690482cecd755cac1eb1cfbb4e
           sha512: >-
-            1f7e3e5578a8ed143997f63a74d1aa0582f34659727ed1bea4db81dec812ef95f6205e4520506d91c63054a23018a3bc867506cacc444873ad2815e2a7cd73b4
+            57e906b3199b4ee6625c3bd3893f6d33f735cf09930bb8a3e2079e8e4a4af599d0fa43251735a98e428488ecc9d2a28b20034fba8f0cf3e40eb709e92d833deb
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11027,10 +11027,11 @@ dependencies:
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: f0305b77ec3c17cb5d87d77d99a741a2f233d7f624b0b3506aec7963452289b5
+          sha256: efdd9e527a1ff065db0bc28fc316c005d83abe690482cecd755cac1eb1cfbb4e
           sha512: >-
-            1f7e3e5578a8ed143997f63a74d1aa0582f34659727ed1bea4db81dec812ef95f6205e4520506d91c63054a23018a3bc867506cacc444873ad2815e2a7cd73b4
+            57e906b3199b4ee6625c3bd3893f6d33f735cf09930bb8a3e2079e8e4a4af599d0fa43251735a98e428488ecc9d2a28b20034fba8f0cf3e40eb709e92d833deb
         location: null
         source: local-file
       slot: primary
@@ -12811,7 +12812,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: dc32989b955993f8972f16aaaae82161479f179cfd8c8a9b610da93063d1a762
+intent-revision: 0053740bd677f884a2b38bffcb7744d752073c0f9e9b67931ad65f2e9756b6fe
 java-policy:
   historical-minimum: 21
   id: empack-java-1
