@@ -1,5 +1,8 @@
 {
   "contextMenu": {
     "autoSwapToCreative": false
+  },
+  "capabilities": {
+    "tinker": false
   }
 }

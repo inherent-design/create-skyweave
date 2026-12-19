@@ -1,6 +1,8 @@
 # Building weights
 
-Sable assigns unclassified colliding blocks a mass of 1.0. Its built-in categories include 0.25 for lanterns, bars and wooden stairs, 0.5 for planks and stone stairs, 2.0 for natural stone and 4.0 for metal storage blocks. These are gameplay units, not physical material densities.
+Sable assigns unclassified colliding blocks a mass of 1.0. Its built-in categories include 0.25 for lanterns, bars and wooden stairs, 0.5 for planks and stone stairs, 2.0 for natural stone and 4.0 for most storage blocks. These are gameplay units, not physical material densities.
+
+The upstream `sable:super_heavy` tag includes `c:storage_blocks`. NeoForge includes dried kelp blocks in that storage tag, so dried kelp inherits mass 4.0 alongside diamond blocks; this is not a pack-authored kelp weight. A future weight review should distinguish stored materials and consider explicit exceptions or revised classification rules. No kelp or storage-block mass change is selected here; preserve current upstream behavior until that review.
 
 The shared resource JAR extends Sable's existing mass tiers through optional, additive block tags. Class inheritance, resolved tags, collision states and upstream counterparts determine membership; a missing explicit weight is not automatically a defect. The policy favors equivalent construction choices over physical density estimates.
 

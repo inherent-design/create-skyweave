@@ -103,7 +103,6 @@ class EmiGroupsTest(unittest.TestCase):
             'minecraft:bamboo': 'function/vegetative_starters',
             'minecraft:brown_mushroom': 'function/fungi',
             'refurbished_furniture:white_stool': 'function/stools',
-            'refurbished_furniture:white_cooler': 'function/coolers',
             'refurbished_furniture:white_kitchen_cabinetry': 'function/kitchen_cabinetry',
             'kaleidoscope_cookery:chair_oak': 'function/chairs',
             'ultramarine:ebony_chair': 'function/chairs',
@@ -136,7 +135,7 @@ class EmiGroupsTest(unittest.TestCase):
         groups = {g['id']: g['members'] for g in json.loads((ROOT / 'authoring/emi-groups.json').read_text())['groups']}
         colors = 'white orange magenta light_blue yellow lime pink gray light_gray cyan purple blue brown green red black'.split()
         for color in colors:
-            for suffix, family in [('stool', 'stools'), ('cooler', 'coolers'),
+            for suffix, family in [('stool', 'stools'),
                                    ('kitchen_cabinetry', 'kitchen_cabinetry')]:
                 self.assertIn(f'refurbished_furniture:{color}_{suffix}', groups['function/' + family])
             self.assertIn(f'dndecor:{color}_flywheel', groups['function/flywheels'])
@@ -146,6 +145,12 @@ class EmiGroupsTest(unittest.TestCase):
         self.assertEqual({'create', 'copycats', 'linearbearing', 'aeroworks', 'sim_copycats', 'createpropulsion'},
                          {i.split(':')[0] for i in copycat})
         self.assertNotIn('create_connected:copycat_block', copycat)
+        self.assertNotIn('function/coolers', groups)
+        self.assertNotIn('function/trampolines', groups)
+        members = {item for items in groups.values() for item in items}
+        for color in colors:
+            self.assertNotIn(f'refurbished_furniture:{color}_cooler', members)
+            self.assertNotIn(f'refurbished_furniture:{color}_trampoline', members)
 
 
 if __name__ == '__main__':

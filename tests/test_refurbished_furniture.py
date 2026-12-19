@@ -38,14 +38,14 @@ class RefurbishedFurnitureTests(unittest.TestCase):
                 if station or mentions(recipe):
                     expected.add('refurbished_furniture:' + name.split('/recipe/')[1][:-5])
         self.assertEqual(expected, set(self.policy['disabled_recipes']))
-        self.assertEqual(len(expected), 562)
+        self.assertEqual(len(expected), 594)
         self.assertTrue(all('refurbished_furniture:freezing/' + name in expected for name in ['ice', 'packed_ice', 'blue_ice']))
         self.assertEqual(len(construction), 444)
         self.assertTrue(construction.issubset(expected))
 
     def test_generated_restrictions_preserve_optional_saved_identities(self):
         output = entries(self.policy)
-        self.assertEqual(len(output), 564)
+        self.assertEqual(len(output), 596)
         for path, value in output.items():
             if '/recipe/' in path: self.assertEqual(value, DISABLED)
             else:
@@ -54,9 +54,24 @@ class RefurbishedFurnitureTests(unittest.TestCase):
         blocks = self.policy['disabled_blocks']
         self.assertIn('refurbished_furniture:light_freezer', blocks)
         self.assertNotIn('refurbished_furniture:light_freezer', self.policy['disabled_items'])
-        for kept in ['oak_storage_cabinet', 'oak_mail_box', 'post_box', 'oak_kitchen_sink', 'white_trampoline']:
+        for kept in ['oak_storage_cabinet', 'oak_mail_box', 'post_box', 'white_kitchen_sink', 'white_bath']:
             self.assertNotIn('refurbished_furniture:' + kept, blocks)
         self.assertFalse(any('loot_table' in path for path in output), 'Native contents recovery is not an acquisition purge')
+
+    def test_wooden_water_fixtures_coolers_and_trampolines_are_restricted(self):
+        woods = ['oak', 'spruce', 'birch', 'jungle', 'acacia', 'dark_oak', 'mangrove', 'cherry', 'crimson', 'warped']
+        colors = ['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray',
+                  'light_gray', 'cyan', 'purple', 'blue', 'brown', 'green', 'red', 'black']
+        selected = {f'refurbished_furniture:{wood}_{kind}' for wood in woods
+                    for kind in ['toilet', 'bath', 'kitchen_sink', 'basin']}
+        selected.update(f'refurbished_furniture:{color}_{kind}' for color in colors
+                        for kind in ['cooler', 'trampoline'])
+        self.assertEqual(len(selected), 72)
+        for field in ['disabled_items', 'disabled_blocks']:
+            self.assertTrue(selected.issubset(self.policy[field]))
+            for color in colors:
+                for kind in ['toilet', 'bath', 'kitchen_sink', 'basin', 'kitchen_cabinetry']:
+                    self.assertNotIn(f'refurbished_furniture:{color}_{kind}', self.policy[field])
 
     def test_policy_rejects_ambiguous_members_and_competing_resource_owners(self):
         for bad in ['minecraft:stone', '../escape', 'refurbished_furniture:../escape']:

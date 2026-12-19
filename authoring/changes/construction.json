@@ -24,7 +24,7 @@
         "overrides/client/config/axiom/axiom.json"
       ],
       "review": "reviewed",
-      "reason": "Seed only the operator preference that opening Axiom tools must not switch game mode. Axiom6.2.1 uses a native-written JSON file that also owns personal tool shortcuts, layouts, palettes and tutorial progress; retain later native/user choices. Editor remains Right Shift, context menu is Shift+Left Alt in the existing options seed, and plain Left Alt remains Effortless. Runtime permissions, server edits, and gameplay rules remain native; no hidden Creative promotion.",
+      "reason": "Seed operator preferences that opening Axiom tools must not switch game mode and empty-hand right-click must not reshape blocks or rotate logs: contextMenu.autoSwapToCreative=false and capabilities.tinker=false. Axiom 6.2.1 uses a native-written JSON file that also owns personal tool shortcuts, layouts, palettes, and tutorial progress; retain later native/user choices. Editor remains Right Shift, context menu is Shift+Left Alt in the existing options seed, and plain Left Alt remains Effortless. Runtime permissions, server edits, and other Axiom capabilities remain native.",
       "reference": "docs/developers/construction.md",
       "family": "client-preferences"
     }
