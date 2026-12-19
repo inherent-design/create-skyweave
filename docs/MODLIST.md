@@ -163,7 +163,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Linear Bearings Fix | 1.0.3 | [Exact version](https://modrinth.com/mod/linear-bearings-fix/version/MQ6XuOMQ) |
 | Lithium | mc1.21.1-0.15.4-neoforge | [Exact version](https://modrinth.com/mod/lithium/version/DDUrRVCA) |
 | Lithostitched | 1.8.1-neoforge-21.1 | [Exact version](https://modrinth.com/mod/lithostitched/version/cZu4cHY3) |
-| Loot Journal | 7.1.0 | [Exact version](https://modrinth.com/mod/loot-journal/version/5QsbbVYz) |
+| Loot Journal (client and server) | 7.1.0 | [Exact version](https://modrinth.com/mod/loot-journal/version/5QsbbVYz) |
 | Lootr | 1.21.1-1.11.38.128 | [Exact version](https://modrinth.com/mod/lootr/version/ptToQiRD) |
 | Lootr: Styled | 0.6.3 | [Published release](https://github.com/inherent-design/lootr-styled/releases/tag/v0.6.3); public re:form 0.9.x; verified GitHub release selected |
 | Low On Fire | 26.3 | [Exact version](https://modrinth.com/version/yQdcUfnr) |

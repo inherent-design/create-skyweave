@@ -5566,7 +5566,7 @@ dependencies:
       - destination: mods/fragmentum-5.6.0+1.21.1-neoforge.jar
         environment:
           client: required
-          server: unsupported
+          server: required
         layer: common
       provenance:
         conversions: []
@@ -8407,7 +8407,7 @@ dependencies:
       - destination: mods/loot_journal-7.1.0+1.21.1-neoforge.jar
         environment:
           client: required
-          server: unsupported
+          server: required
         layer: common
       provenance:
         conversions: []
@@ -13346,7 +13346,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 101e55dd5f4b878ee8bf007ad641f775c7ad3af43b03cfc69ee037ba3774e6c9
+intent-revision: ce273685771a761a907128042bff6f230d68c36f4a18f37fd6c061e1136897a7
 java-policy:
   historical-minimum: 21
   id: empack-java-1

@@ -461,7 +461,7 @@ dependencies:
     source: modrinth:Aqlf1Shp
     pin: C4eskNuR
   fragmentum:
-    side: client
+    side: both
     source: modrinth:fragmentum
     pin: 7eF6sqOL
   fresh-animations:
@@ -724,7 +724,7 @@ dependencies:
     source: modrinth:lithostitched
     pin: cZu4cHY3
   loot-journal:
-    side: client
+    side: both
     source: modrinth:loot-journal
     pin: 5QsbbVYz
   lootr:

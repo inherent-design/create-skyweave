@@ -1,7 +1,7 @@
 schema: 6
 pack:
   name: Create - Skyweave
-  version: 0.34.0
+  version: 0.34.1
   id: create_skyweave
   description: Sky islands, airships and engineering. Requires Java 21. The default game heap can use 12 GiB; allow additional system memory for the operating system, graphics, and other applications.
   authors:
@@ -969,10 +969,10 @@ dependencies:
   just-enough-structures: modrinth:just-enough-structures
   kleeslabs: modrinth:kleeslabs
   loot-journal:
-    side: client
+    side: both
     source: modrinth:loot-journal
   fragmentum:
-    side: client
+    side: both
     source: modrinth:fragmentum
   resource-pack-overrides:
     side: client
