@@ -2,6 +2,28 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.34.0 · 2026-12-19
+
+### Features
+
+- Select spatial Prison and retire old authoring ([c867e12](https://github.com/inherent-design/create-skyweave/commit/c867e120e76f4d55c04761d9d89c168cc582ddde))
+
+- Prepare spatial alpha and public integrations ([e3c3e0d](https://github.com/inherent-design/create-skyweave/commit/e3c3e0db6aa974f5c7f3190e81379e116fb5f02f))
+
+### Fixes
+
+- **packaging:** Carry Studio placement preference policy ([462f4f7](https://github.com/inherent-design/create-skyweave/commit/462f4f79a14cc184c7bd2f8b53a027e3b11ac44b))
+
+### Build and verification
+
+- **deps:** Adopt public form consumers ([5e6b5d7](https://github.com/inherent-design/create-skyweave/commit/5e6b5d7dd1e0dd11820cab774470d955e7537f36))
+
+### Maintenance
+
+- **docs:** Normalize historical release formatting ([af09f70](https://github.com/inherent-design/create-skyweave/commit/af09f706518e720adb469b530cad833a3aaa40b3))
+
+- Upgrade reviewed pack providers ([aa2a835](https://github.com/inherent-design/create-skyweave/commit/aa2a835a9e609984830a44a63c4b8274dc44c004))
+
 ## v0.33.0 · 2026-12-17
 
 ### Features
