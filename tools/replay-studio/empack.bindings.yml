@@ -416,6 +416,7 @@ bindings:
             server: unsupported
           layer: common
 policies:
+  config/additionalplacements-client.toml: seed
   config/axiom/axiom.json: seed
   config/refurbished_furniture.server.toml: managed
   config/amendments-common.toml: managed
