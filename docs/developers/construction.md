@@ -159,3 +159,7 @@ The selected pack defaults disable Propulsion's `powerHeatedMixers`, retain `hea
 This is separate from a future burner upgrade or boss progression. Native fuel/thermal ownership, other Create heat sources, and the independent boiler settings remain unchanged. See the [Compat construction contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/construction.md#propulsion-mixer-heat-policy).
 
 The material-only EMI families include the ten Compat-owned gold/netherite forms. Finite ID selectors safely match nothing while the public runtime lacks them; legacy DnD gold/netherite remain discoverable until the bridge replacement and retirement qualify. Do not create a competing catwalk shape or provider-only family.
+
+## Moving clear glass
+
+The retained Visual Patches producer uses native Fusion cutout metadata for the selected binary-alpha clear-glass sheet, including its clear-pane consumers. This keeps CT and Flywheel instancing; stained and tinted glass retain their native translucent metadata. The [visual resource contract](visual-resources.md#clear-glass-draw-layer) owns the input guard, native qualification, and remaining platform/appearance limits. No model offset or global Flywheel backend change is selected.

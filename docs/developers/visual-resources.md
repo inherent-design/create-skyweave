@@ -16,6 +16,14 @@ The selected external resources retain Fresh Animations/Details/Objects/Quivers,
 
 Build through `python3 scripts/build-pack.py --prepare-only` and verify with `--check-prepared`. This is the same preparation route used by exports and CI. Keep output ownership and [installation policies](authoring.md#installation-file-policies) explicit; changing seeds is not permission to overwrite a player's settings.
 
+## Clear glass draw layer
+
+The selected Midnighttigger clear-glass CT sheet has only alpha 0 and 255. `compatibility.fusion_clear_glass_cutout` changes that sheet’s native Fusion metadata from `translucent` to `cutout`. It retains the original texture, connecting model, predicates, and pieced layout. The sheet is shared by uncolored glass blocks and clear panes; stained and tinted glass use separate partially transparent sheets and keep their blending.
+
+This avoids the native Flywheel OIT path for those binary-alpha surfaces while retaining instancing. In the current Mac DEV control, both Fusion CT glass and a plain cube disappeared in the translucent pass; the same Fusion glass rendered from both sides after the metadata change, with Compat’s glass adaptations enabled. This is a selected content repair, not a general Flywheel transparency fix. It makes no FPS/RAM claim and does not establish all shaders or devices. Other genuinely translucent contraption materials may still exhibit the original Mac issue.
+
+The shared builder refuses changed Fusion metadata, a changed native clear-glass model/layout, or any partially transparent pixel. Review those inputs before accepting an upstream artwork change. Do not apply cutout to colored/tinted glass, and revisit the metadata override if a higher-priority custom pack replaces the clear sheet with partially transparent artwork. Owner review of CT appearance and filtering remains separate from the native control.
+
 ## Preserved visual stack
 
 The `punched-3D` branch retains Punchy, Moves, Fluid & Foolish, Punched Backpacks, the twelve selected 3D packs, their model/donor recipes, resource-option styles, Refined repairs, and exact-bundle grip/gesture builders. Use `git show punched-3D:authoring/visual-patches.json` or that branch's owning guides when reviewing them. The sibling worktree follows the layout in [AGENTS.md](../../AGENTS.md#checkout-layout).
@@ -42,7 +50,7 @@ Chest profile artwork retains the 64×64 atlas, native state filenames, Fresh pa
 
 ## Pane lighting
 
-The `fusion_pane_lighting` build selection repairs Midnighttigger's connected-pane models through `scripts/pane_lighting.py`. Its exact `mt-ct-d` input is pinned in `authoring/visual-patches.json`. Fusion model nodes use `ambient_occlusion`; vanilla models use `ambientocclusion`. The selected pack's nested pane-center models used the vanilla spelling inside Fusion definitions, enabling AO on their centers while their arms disabled it. The generator corrects that spelling in 68 effective pane models, retaining the authored boolean values, geometry, connections, UVs and textures. It does not disable global smooth lighting or change other modded pane materials.
+The `fusion_pane_lighting` build selection repairs Midnighttigger's connected-pane models through `scripts/pane_lighting.py`. Its `mt-ct-d` input is resolved from the Empack selection and lock through `authoring/visual-patches.json`. Fusion model nodes use `ambient_occlusion`; vanilla models use `ambientocclusion`. The selected pack's nested pane-center models used the vanilla spelling inside Fusion definitions, enabling AO on their centers while their arms disabled it. The generator corrects that spelling in 68 effective pane models, retaining the authored boolean values, geometry, connections, UVs and textures. It does not disable global smooth lighting or change other modded pane materials.
 
 Keep the generated Visual Patches pack above the connected-texture input. Inspect Fusion's parser and effective overlay models when either dependency changes; retire this correction when upstream uses the proper property. Conflicting properties fail generation instead of silently replacing an author's intent. This is separate from Compat's runtime pane-edge/backface ordering repair. Native resource-only A/B checks confirm the lighting flag change; the owner accepted the combined pack and Compat corrections in the playing client.
 

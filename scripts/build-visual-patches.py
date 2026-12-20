@@ -8,7 +8,7 @@ import zipfile
 from pathlib import Path
 from archive_output import archive_bytes, publish
 from resource_inputs import inputs as load_inputs, verify_bytes, resolve_sources
-from model_authoring import generate as generate_models, require, ModelRecipeError
+from model_authoring import generate as generate_models, require, ModelRecipeError, rgba
 from pane_lighting import build as build_pane_lighting
 from emi_groups import generate as build_emi_groups
 
@@ -30,6 +30,25 @@ def verify_output(output):
         require(json.loads(archive.read('pack.mcmeta'))['pack']['pack_format'] == 34,
                 'Unsupported resource archive format')
         require(archive.testzip() is None, 'Resource archive checksum failed')
+
+
+def clear_glass_cutout(archive):
+    """Keep native Fusion CT; the selected clear block/pane sheet has binary alpha."""
+    path = 'assets/minecraft/textures/block/mt-ct/glass.png.mcmeta'
+    metadata = json.loads(archive.read(path))
+    require(metadata.get('fusion') == {'type': 'connecting', 'render_type': 'translucent', 'layout': 'pieced'}
+            and 'animation' not in metadata, 'Clear glass Fusion metadata changed; review its render contract')
+    width, height, pixels = rgba(archive.read(path[:-7]))
+    require((width, height) == (80, 16) and {pixel[3] for row in pixels for pixel in row} == {0, 255},
+            'Clear glass now has partial alpha or a changed layout; preserve translucency and review')
+    model = json.loads(archive.read('fusion/assets/minecraft/models/block/glass.json'))
+    require(model.get('loader') == 'fusion:model' and model.get('type') == 'connecting'
+            and model.get('parent') == 'minecraft:block/cube_all'
+            and model.get('textures') == {'all': 'minecraft:block/mt-ct/glass'},
+            'Clear glass model changed; review its shared texture consumers')
+    # Preserve every native model, connection predicate, texture, and other metadata section.
+    metadata['fusion']['render_type'] = 'cutout'
+    return {path: metadata}
 
 
 def chain_sounds(archive):
@@ -74,7 +93,7 @@ def catwalk_textures(archives):
 def build(archives, config, *, metadata, icon, notices=None, emi_groups=None, recipes=None):
     require(metadata['pack']['pack_format'] == 34, 'Unsupported visual pack format')
     compatibility = config.get('compatibility', {})
-    require(set(compatibility) <= {'fusion_pane_lighting', 'dnd_chain_sounds', 'catwalk_texture_swap'},
+    require(set(compatibility) <= {'fusion_pane_lighting', 'fusion_clear_glass_cutout', 'dnd_chain_sounds', 'catwalk_texture_swap'},
             'Retired elective visual settings belong on the punched-3D branch')
     require(all(type(value) is bool for value in compatibility.values()),
             'Visual repair selections must be booleans')
@@ -86,6 +105,8 @@ def build(archives, config, *, metadata, icon, notices=None, emi_groups=None, re
                                            if recipe.get('delivery') != 'lootr-styled-profile']}
         additions, _ = generate_models(shipping, archives)
         entries.update(additions)
+    if compatibility.get('fusion_clear_glass_cutout', False):
+        entries.update(clear_glass_cutout(archives['mt-ct-d']))
     if compatibility.get('fusion_pane_lighting', False):
         entries.update(build_pane_lighting(archives['mt-ct-d']))
     if compatibility.get('dnd_chain_sounds', False):

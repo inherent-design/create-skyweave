@@ -26,10 +26,11 @@
   "compatibility": {
     "fusion_pane_lighting": true,
     "dnd_chain_sounds": true,
-    "catwalk_texture_swap": true
+    "catwalk_texture_swap": true,
+    "fusion_clear_glass_cutout": true
   },
   "credits": [
-    "Midnighttigger's Default Connected Textures — Midnighttigger: https://modrinth.com/resourcepack/mt-ct-d; preserve native Fusion pane-lighting properties.",
+    "Midnighttigger's Default Connected Textures — Midnighttigger: https://modrinth.com/resourcepack/mt-ct-d; preserve native Fusion pane-lighting properties. Binary-alpha clear glass and clear panes retain native Fusion connections with cutout rendering.",
     "Design n’ Decor — LopyLuna and contributors: https://modrinth.com/mod/create-design-n-decor; native large-chain events use vanilla chain sounds while the selected source has no corresponding audio.",
     "Create and Create Deco — simibubi, talrey, Ordana, Baileybun, and contributors: native bar textures extruded by Create: Skyweave; original textures remain in their required mods.",
     "Design n’ Decor — LopyLuna, DrMangoTea, and contributors: native catwalk artwork is referenced through atlas sprite aliases for Create Deco platforms; assets remain in the required mods and retain their original licenses."

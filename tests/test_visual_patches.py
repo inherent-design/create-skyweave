@@ -15,6 +15,58 @@ spec.loader.exec_module(patches)
 
 
 class VisualPatches(unittest.TestCase):
+    def test_clear_glass_cutout_preserves_native_metadata_and_has_an_off_path(self):
+        import io, json
+        from zipfile import ZipFile
+        from model_authoring import encode_rgba
+        metadata = {'fusion': {'type': 'connecting', 'render_type': 'translucent', 'layout': 'pieced'}, 'kept': {'value': 1}}
+        model = {'loader': 'fusion:model', 'type': 'connecting', 'parent': 'minecraft:block/cube_all',
+                 'textures': {'all': 'minecraft:block/mt-ct/glass'}, 'connections': {'all': {'type': 'is_same_block'}}}
+        stream = io.BytesIO()
+        with ZipFile(stream, 'w') as z:
+            z.writestr('assets/minecraft/textures/block/mt-ct/glass.png.mcmeta', json.dumps(metadata))
+            z.writestr('assets/minecraft/textures/block/mt-ct/glass.png', encode_rgba([[(255,255,255,0), (255,255,255,255)] * 40] * 16))
+            z.writestr('fusion/assets/minecraft/models/block/glass.json', json.dumps(model))
+        with ZipFile(stream) as native:
+            result = patches.clear_glass_cutout(native)
+            expected = {**metadata, 'fusion': {**metadata['fusion'], 'render_type': 'cutout'}}
+            path = 'assets/minecraft/textures/block/mt-ct/glass.png.mcmeta'
+            self.assertEqual(result, {path: expected})
+            output = patches.build({'mt-ct-d': native}, {'compatibility': {'fusion_clear_glass_cutout': True}},
+                                   metadata={'pack': {'pack_format': 34}}, icon=b'icon')
+        with ZipFile(io.BytesIO(output)) as z:
+            self.assertEqual(json.loads(z.read(path)), expected)
+            self.assertEqual(set(z.namelist()), {'pack.mcmeta', 'pack.png', path})
+        output = patches.build({}, {}, metadata={'pack': {'pack_format': 34}}, icon=b'icon')
+        with ZipFile(io.BytesIO(output)) as z:
+            self.assertNotIn(path, z.namelist())
+
+    def test_clear_glass_repair_refuses_partial_alpha_and_changed_native_contracts(self):
+        import json
+        from model_authoring import encode_rgba
+        class Native:
+            alpha = 0
+            render_type = 'translucent'
+            parent = 'minecraft:block/cube_all'
+            def read(self, path):
+                if path.endswith('.png'):
+                    return encode_rgba([[(255,255,255,self.alpha), (255,255,255,255)] * 40] * 16)
+                if path.endswith('.mcmeta'):
+                    return json.dumps({'fusion': {'type': 'connecting', 'render_type': self.render_type, 'layout': 'pieced'}})
+                return json.dumps({'loader': 'fusion:model', 'type': 'connecting', 'parent': self.parent,
+                                   'textures': {'all': 'minecraft:block/mt-ct/glass'}})
+        native = Native()
+        for alpha in (1, 102, 155, 163, 200, 254):
+            native.alpha = alpha
+            with self.assertRaisesRegex(ValueError, 'partial alpha'):
+                patches.clear_glass_cutout(native)
+        native.alpha = 0; native.render_type = 'cutout'
+        with self.assertRaisesRegex(ValueError, 'metadata changed'):
+            patches.clear_glass_cutout(native)
+        native.render_type = 'translucent'; native.parent = 'example:other'
+        with self.assertRaisesRegex(ValueError, 'model changed'):
+            patches.clear_glass_cutout(native)
+
     def test_catwalk_aliases_keep_native_connected_ids_without_copying_artwork(self):
         import io, json
         from zipfile import ZipFile
