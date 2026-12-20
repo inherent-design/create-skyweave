@@ -11,7 +11,8 @@ HOST_TEMPLATES = {'templates/server/game/server.properties.template',
                   'templates/server/game/user_jvm_args.txt.template'}
 AUTHORING_INPUTS = {'authoring/villages.json', 'authoring/prison-spatial.json',
                     'authoring/conditional-block-loot.json', 'authoring/refurbished-furniture.json',
-                    'authoring/content-retirements.json', 'authoring/resource-bundles.json'}
+                    'authoring/content-retirements.json', 'authoring/resource-bundles.json',
+                    'authoring/visual-patches.json'}
 
 
 def read_register(source):

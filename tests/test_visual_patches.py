@@ -15,6 +15,38 @@ spec.loader.exec_module(patches)
 
 
 class VisualPatches(unittest.TestCase):
+    def test_catwalk_aliases_keep_native_connected_ids_without_copying_artwork(self):
+        import io, json
+        from zipfile import ZipFile
+        root = Path(__file__).resolve().parents[1]
+        if not all((root / path).is_file() for path in
+                   ['pack/mods/createdeco-2.1.3.jar', 'pack/mods/Design-n-Decor-1.21.1-2.2b.jar']):
+            self.skipTest('Materialized providers unavailable; shared build still verifies locked inputs')
+        with ZipFile(root / 'pack/mods/createdeco-2.1.3.jar') as deco, \
+                ZipFile(root / 'pack/mods/Design-n-Decor-1.21.1-2.2b.jar') as dnd:
+            archives = {'create-deco': deco, 'create-design-n-decor': dnd}
+            output = patches.build(archives, {'compatibility': {'catwalk_texture_swap': True}},
+                                   metadata={'pack': {'pack_format': 34}}, icon=b'icon')
+            with ZipFile(io.BytesIO(output)) as z:
+                aliases = json.loads(z.read('assets/minecraft/atlases/blocks.json'))['sources']
+                self.assertEqual(len(aliases), 24)
+                self.assertEqual(len({a['sprite'] for a in aliases}), 24)
+                target = 'createdeco:block/palettes/catwalks/industrial_iron_catwalk_connected'
+                self.assertIn({'type': 'minecraft:single', 'resource': 'dndecor:block/catwalks/industrial_catwalk_connected',
+                               'sprite': target}, aliases)
+                self.assertFalse(any('/textures/' in n or '/models/' in n or '/blockstates/' in n for n in z.namelist()))
+                self.assertTrue(all(not any(k in a['sprite'] for k in ('gold', 'netherite', '_rail', '_stairs', '_support'))
+                                    for a in aliases))
+            output = patches.build(archives, {}, metadata={'pack': {'pack_format': 34}}, icon=b'icon')
+            with ZipFile(io.BytesIO(output)) as z:
+                self.assertNotIn('assets/minecraft/atlases/blocks.json', z.namelist())
+
+    def test_catwalk_aliases_refuse_changed_native_layout(self):
+        class Changed:
+            def read(self, name): return b'not the qualified PNG layout'
+        with self.assertRaisesRegex(ValueError, 'texture layout changed'):
+            patches.catwalk_textures({'create-design-n-decor': Changed(), 'create-deco': Changed()})
+
     def test_generation_rejects_changed_inputs_before_replacing_output(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

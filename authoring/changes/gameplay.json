@@ -469,7 +469,7 @@
         "authoring/refurbished-furniture.json"
       ],
       "review": "reviewed",
-      "reason": "Retire Refurbished generators and powered consumers, selected cooking/tools/electronics, wooden toilets/baths/sinks/basins, all coolers/trampolines, and their acquisition recipes. Keep colored water fixtures, saved identities, passive storage, and existing contents recovery. All workbench/station recipes remain retired; no replacement acquisition selected. Native zero mail queue, no free water, no campfire fallback, and zero recycle XP accompany the optional data-tagged content policy.",
+      "reason": "Retire Refurbished generators and powered consumers, selected cooking/tools/electronics, wooden toilets/baths/sinks/basins, all coolers/trampolines and ten wooden tables, and their acquisition recipes. Keep colored water fixtures, saved identities, passive storage, and existing contents recovery. All workbench/station recipes remain retired; no replacement acquisition selected. Native zero mail queue, no free water, no campfire fallback, and zero recycle XP accompany the optional data-tagged content policy.",
       "reference": "docs/developers/construction.md",
       "family": "pack-rules"
     }

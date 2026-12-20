@@ -41,6 +41,45 @@
       "reason": "Prefer Deco catwalks for overlapping finished materials; preserve unmatched gold and netherite. DnD layered placement is intentionally retired for these six materials."
     },
     {
+      "dependency": "create-deco",
+      "input_sha1": "93d9eff58b46c6953e907d071e6be4e3ce07be38",
+      "input_sha256": "edacf1ad0bd6b9f1667d711650dc0cde604356d91caca7ca1ec428c2f9400c6e",
+      "disabled_items": [
+        "createdeco:andesite_sheet_metal",
+        "createdeco:brass_sheet_metal",
+        "createdeco:copper_sheet_metal",
+        "createdeco:industrial_iron_sheet_metal",
+        "createdeco:iron_sheet_metal",
+        "createdeco:zinc_sheet_metal"
+      ],
+      "disabled_blocks": [
+        "createdeco:andesite_sheet_metal",
+        "createdeco:brass_sheet_metal",
+        "createdeco:copper_sheet_metal",
+        "createdeco:industrial_iron_sheet_metal",
+        "createdeco:iron_sheet_metal",
+        "createdeco:zinc_sheet_metal"
+      ],
+      "disabled_recipes": [
+        "createdeco:andesite_sheet_metal",
+        "createdeco:brass_sheet_metal",
+        "createdeco:copper_sheet_metal",
+        "createdeco:industrial_iron_sheet_metal",
+        "createdeco:iron_sheet_metal",
+        "createdeco:zinc_sheet_metal"
+      ],
+      "disabled_advancements": [
+        "createdeco:recipes/decorations/andesite_sheet_metal",
+        "createdeco:recipes/decorations/brass_sheet_metal",
+        "createdeco:recipes/decorations/copper_sheet_metal",
+        "createdeco:recipes/decorations/industrial_iron_sheet_metal",
+        "createdeco:recipes/decorations/iron_sheet_metal",
+        "createdeco:recipes/decorations/zinc_sheet_metal"
+      ],
+      "retained": [],
+      "reason": "Prefer Design n\u2019 Decor sheet-metal textures and preserve its native 1:2 stonecutting and colored-sheet acquisition. Catwalk selection is separate."
+    },
+    {
       "dependency": "ultramarine",
       "input_sha1": "dc134240c56a9fa6a0ab8db9c0e92d859d03b876",
       "input_sha256": "91537fe70699f6c44eea9d86c1b4ea0e1883dd38855b1d55e17018e7275f3d03",

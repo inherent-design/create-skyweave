@@ -15,6 +15,13 @@ class RefurbishedFurnitureTests(unittest.TestCase):
     def setUp(self):
         self.policy = json.loads((ROOT / 'authoring/refurbished-furniture.json').read_text())
 
+    def test_tables_retire_without_retiring_chairs_stools_or_cabinets(self):
+        woods = ['acacia', 'birch', 'cherry', 'crimson', 'dark_oak', 'jungle', 'mangrove', 'oak', 'spruce', 'warped']
+        for kind in ('disabled_items', 'disabled_blocks'):
+            disabled = set(self.policy[kind])
+            self.assertTrue({f'refurbished_furniture:{wood}_table' for wood in woods} <= disabled)
+            self.assertFalse(any(x.endswith(('_chair', '_stool', '_cabinet')) for x in disabled))
+
     def test_station_and_disabled_item_closure_matches_actual_native_resources(self):
         jar = ROOT / 'pack/mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar'
         if not jar.is_file():

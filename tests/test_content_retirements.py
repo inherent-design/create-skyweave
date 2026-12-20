@@ -20,11 +20,13 @@ class ContentRetirementTests(unittest.TestCase):
         resources, retired = entries(self.document)
         expected = {f'dndecor:{material}_catwalk' for material in ['andesite', 'brass', 'copper', 'industrial', 'iron', 'zinc']}
         expected.add('ultramarine:wooden_crate')
+        expected.update(f'createdeco:{material}_sheet_metal' for material in
+                        ['andesite', 'brass', 'copper', 'industrial_iron', 'iron', 'zinc'])
         self.assertEqual(retired['item'], expected)
         self.assertEqual(retired['block'], expected)
-        self.assertEqual(len(resources), 14)  # Seven recipes and their recipe-book advancements.
+        self.assertEqual(len(resources), 26)  # Thirteen recipes and their recipe-book advancements.
         self.assertFalse(any('loot_table' in path for path in resources))
-        self.assertFalse(any(item.startswith('createdeco:') for item in retired['item']))
+        self.assertFalse(any('catwalk' in item and item.startswith('createdeco:') for item in retired['item']))
         self.assertTrue({'dndecor:gold_catwalk', 'dndecor:netherite_catwalk'}.isdisjoint(retired['item']))
 
     def test_exact_native_recipe_outputs_and_selection_are_covered(self):
@@ -38,6 +40,9 @@ class ContentRetirementTests(unittest.TestCase):
                 self.skipTest('Materialized provider unavailable; builder still checks the lock contract')
             expected = set()
             with ZipFile(path) as archive:
+                for resource in group['disabled_advancements']:
+                    namespace, name = resource.split(':')
+                    self.assertIn(f'data/{namespace}/advancement/{name}.json', archive.namelist())
                 for name in archive.namelist():
                     if '/recipe/' not in name or not name.endswith('.json'): continue
                     recipe = json.loads(archive.read(name))

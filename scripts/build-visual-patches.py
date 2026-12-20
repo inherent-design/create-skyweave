@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import struct
 import sys
 import zipfile
 from pathlib import Path
@@ -48,10 +49,32 @@ def chain_sounds(archive):
     return result
 
 
+def catwalk_textures(archives):
+    """Swap native sprite inputs while retaining Deco's model and CT sprite identities."""
+    sources = []
+    for material in ('andesite', 'brass', 'copper', 'industrial', 'iron', 'zinc'):
+        deco = 'industrial_iron' if material == 'industrial' else material
+        for suffix, size in (('', (16, 16)), ('_connected', (128, 128))):
+            donor = f'dndecor:block/catwalks/{material}_catwalk{suffix}'
+            recipient = f'createdeco:block/palettes/catwalks/{deco}_catwalk{suffix}'
+            for owner, resource in (('create-design-n-decor', donor), ('create-deco', recipient)):
+                namespace, path = resource.split(':')
+                data = archives[owner].read(f'assets/{namespace}/textures/{path}.png')
+                require(data[:8] == b'\x89PNG\r\n\x1a\n' and len(data) >= 24
+                        and struct.unpack('>II', data[16:24]) == size,
+                        'Native catwalk texture layout changed; review sprite aliases')
+                require(f'assets/{namespace}/textures/{path}.png.mcmeta' not in archives[owner].namelist(),
+                        'Native catwalk animation changed; review sprite aliases')
+            # Resource names identify files, not other atlas aliases: this is not recursive.
+            sources.extend([{'type': 'minecraft:single', 'resource': donor, 'sprite': recipient},
+                            {'type': 'minecraft:single', 'resource': recipient, 'sprite': donor}])
+    return {'assets/minecraft/atlases/blocks.json': {'sources': sources}}
+
+
 def build(archives, config, *, metadata, icon, notices=None, emi_groups=None, recipes=None):
     require(metadata['pack']['pack_format'] == 34, 'Unsupported visual pack format')
     compatibility = config.get('compatibility', {})
-    require(set(compatibility) <= {'fusion_pane_lighting', 'dnd_chain_sounds'},
+    require(set(compatibility) <= {'fusion_pane_lighting', 'dnd_chain_sounds', 'catwalk_texture_swap'},
             'Retired elective visual settings belong on the punched-3D branch')
     require(all(type(value) is bool for value in compatibility.values()),
             'Visual repair selections must be booleans')
@@ -67,6 +90,8 @@ def build(archives, config, *, metadata, icon, notices=None, emi_groups=None, re
         entries.update(build_pane_lighting(archives['mt-ct-d']))
     if compatibility.get('dnd_chain_sounds', False):
         entries['assets/dndecor/sounds.json'] = chain_sounds(archives['create-design-n-decor'])
+    if compatibility.get('catwalk_texture_swap', False):
+        entries.update(catwalk_textures(archives))
     if emi_groups is not None:
         groups = build_emi_groups(emi_groups)
         require(not entries.keys() & groups.keys(), 'EMI group resources collide with a visual repair')
