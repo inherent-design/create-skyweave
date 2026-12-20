@@ -2,6 +2,12 @@
 
 The Main construction selection targets Minecraft 1.21.1 / NeoForge 21.1.265 and includes Additional Placements, Ultramarine, Refurbished Furniture, Hands-On Furniture, and Framework alongside Offgrid, Chalk, Rechiseled, Create, and Copycats+. Exact selections remain in `empack.yml` and `empack.lock`. Amendments and Freshly Updated Animations are also selected; Supplementaries and Quark remain deferred. Published and installed versions retain their own release and installation evidence.
 
+## Effortless batch placement
+
+Effortless Building 4.2’s original server handler mixes the first hit’s world X/Z with each target’s Y. Additional Placements then resolves the hit outside most target cells, turning intended slab floors into vertical slabs. Compat source Main adds the optional `effortlessbuilding.placement_context` correction at the two native BlockItem contexts. It translates the complete hit to each target, preserving exact top/bottom boundaries and intentional vertical placement. Native materials, tool costs, permissions, randomization, and history remain their existing owners.
+
+[Compat’s construction contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/construction.md#batch-hit-coordinates) owns implementation, admission, opt-out, and qualification. This source change is not present in the pack’s held public 0.55.0 artifact. No pack-level AP workaround or provider upgrade is required; admit a qualified released Compat artifact through the ordinary dependency procedure when publication is selected. Personal instances are not updated by these source changes.
+
 ## Placement and marking policy
 
 ### Axiom authoring tools
