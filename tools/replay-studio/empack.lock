@@ -2187,17 +2187,17 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/cooking-the-book/releases/download/v0.3.0/cooking-the-book-0.3.0-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/cooking-the-book/releases/download/v0.3.1/cooking-the-book-0.3.1-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: a01567057faefe901230995cf6bf259d9b32c510c7289c9d0f01d851ea53aff8
+          sha256: 7420f396432bbdb1fa268f34e487331c502e239b71fb6209204f1cd36883ca36
           sha512: >-
-            051b7bc05fda8e34f73337b3d591ff7252972d8935263a859fb68846d7a87dd57711aee269b2c4e3339617d37cb69f4492b410d762564ec21d7df094c7b43395
+            0b98057beecf8712fe4b9c949c75b1f27da2087bc310ac298825b7dbce442d77f92a9b1401c02f99bab19b7233ec33d6cd39e3aa82bfe0f66c7641d58327a069
         size: null
       placements:
-      - destination: mods/cooking-the-book-0.3.0-mc1.21.1-neoforge.jar
+      - destination: mods/cooking-the-book-0.3.1-mc1.21.1-neoforge.jar
         environment:
           client: required
           server: required
@@ -2205,9 +2205,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: a01567057faefe901230995cf6bf259d9b32c510c7289c9d0f01d851ea53aff8
+          sha256: 7420f396432bbdb1fa268f34e487331c502e239b71fb6209204f1cd36883ca36
           sha512: >-
-            051b7bc05fda8e34f73337b3d591ff7252972d8935263a859fb68846d7a87dd57711aee269b2c4e3339617d37cb69f4492b410d762564ec21d7df094c7b43395
+            0b98057beecf8712fe4b9c949c75b1f27da2087bc310ac298825b7dbce442d77f92a9b1401c02f99bab19b7233ec33d6cd39e3aa82bfe0f66c7641d58327a069
         location: null
         source: url-file
       slot: primary
@@ -9967,14 +9967,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/reform/releases/download/v0.9.0/reform-0.9.0-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/reform/releases/download/v0.9.1/reform-0.9.1-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 408ae88ffcb60a2b1f2ec03037d10f2ec068a3fb12a1e4877361ce765343b95b
+          sha256: c55e33d1ecbaa49cba41ff9654bffe1b0614ca0d85b0a86928dc7cbb992d72fd
           sha512: >-
-            861560c1aab1034e05151069841301ccd130a269bb9dfa55250147623374180b1e704f53e43c216d04c05c1e571f186b664dff0597853cc7072da3b5c0abd48a
+            24e13b650cd1e6268a3dce6ac3fd1d802e5ef95f985fc716c6b2c37c6485354e1f7cac88285e53dc3852fb9537cbfcbec74196456956268e4d1a797b00eb8a85
         size: null
       placements:
       - destination: mods/reform.jar
@@ -9985,9 +9985,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 408ae88ffcb60a2b1f2ec03037d10f2ec068a3fb12a1e4877361ce765343b95b
+          sha256: c55e33d1ecbaa49cba41ff9654bffe1b0614ca0d85b0a86928dc7cbb992d72fd
           sha512: >-
-            861560c1aab1034e05151069841301ccd130a269bb9dfa55250147623374180b1e704f53e43c216d04c05c1e571f186b664dff0597853cc7072da3b5c0abd48a
+            24e13b650cd1e6268a3dce6ac3fd1d802e5ef95f985fc716c6b2c37c6485354e1f7cac88285e53dc3852fb9537cbfcbec74196456956268e4d1a797b00eb8a85
         location: null
         source: url-file
       slot: primary
@@ -12786,7 +12786,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: cb513b6ca59e70df0be10f2e8a9d0d066ec0877c6da75e8a3c51b425514e717d
+intent-revision: 0565fd4ece1d942018b6a1851a57e017f639b18230197a2f9acf1fbfa10b7fd1
 java-policy:
   historical-minimum: 21
   id: empack-java-1

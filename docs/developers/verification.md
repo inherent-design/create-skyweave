@@ -2,6 +2,16 @@
 
 Each section records its tested source or release and its limits. Historical pass counts and dependency versions do not describe every later working tree. Procedures live in [build and release](build.md), behavior in the domain guides, and exact selected content in the [inventory](../MODLIST.md).
 
+## Public cookbook and settings patch intake
+
+The intake based on Main `f392d76` selects public [Cooking: The Book 0.3.1](https://github.com/inherent-design/cooking-the-book/releases/tag/v0.3.1), source `63373da`, and [re:form 0.9.1](https://github.com/inherent-design/reform/releases/tag/v0.9.1), source `470bc06`. Anonymous downloads match both release checksum manifests, tag sources, and archive CRCs. The book requires stable re:form `[0.9.1,0.10.0)`; public Compat 0.55.0 and Styled 0.6.3 already admit the library patch. Native Cookery 1.7.0 and Diegesis beta.28 meet the book’s requirements.
+
+Only those two dependency records change among Root’s 250 and Replay Studio’s 240 selections. All other records and required relationships remain identical; Shader Lab’s eight-selection manifest and lock remain byte-identical. Both materializations contain the exact public JARs on both sides, without the superseded cookbook. All 358 pack tests, the 529-source configuration audit, shared preparation/currentness, Studio derivation/closure, three Empack checks, and changed-document formatting pass.
+
+A structural comparison finds no removed public/protected symbols or changed superclass/interface lists across re:form’s 1,173 public classes and 8,484 declared symbols. This is a scoped API review, not a complete behavioral or binary-compatibility proof. Cooking’s producer owns the public-library query, settings, compact tray, and save/reopen controls; the pack adds no new game run or whole-pack visual qualification.
+
+Cookbook preferences remain native-owned, including schema-1 choices migrated to schema 2. This source intake does not update personal installations or publish a pack.
+
 ## Public re:form 0.9 consumer intake
 
 The earlier consumer-intake snapshot selected public re:form 0.9.0, Lootr: Styled 0.6.2, and Cooking: The Book 0.3.0, with local Compat `0.55.0-reform090-dev.22`. Anonymous downloads match each GitHub asset digest and exact release source; native descriptors require the same stable re:form 0.9 family. The selected Cookery JAR declares 1.7.0 despite its retained 1.6.0 filename, and the existing Diegesis beta.25 meets the book's beta.23 minimum. Neither provider is implicitly upgraded by this intake.

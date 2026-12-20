@@ -48,7 +48,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Complementary Unbound (input) | r5.10.1 | [Exact version](https://modrinth.com/version/6R8q1g3h) |
 | Concurrent Chunk Management Engine (NeoForge) | 0.4.0-alpha.0.124+1.21.1 | [Exact version](https://modrinth.com/mod/c2me-neoforge/version/VACgDPOc) |
 | Controlling | 19.0.7 | [Exact version](https://modrinth.com/mod/controlling/version/oxEkNE0l) |
-| Cooking: The Book | 0.3.0 | [Published release](https://github.com/inherent-design/cooking-the-book/releases/tag/v0.3.0); requires Cookery 1.7.x, Diegesis beta.23+, and public re:form 0.9.x |
+| Cooking: The Book | 0.3.1 | [Published release](https://github.com/inherent-design/cooking-the-book/releases/tag/v0.3.1); requires Cookery 1.7.x, Diegesis beta.23+, and public re:form [0.9.1,0.10.0) |
 | Cool Rain Reforged | 1.0.2 | [Exact version](https://modrinth.com/mod/cool-rain-reforged/version/SwSSfJQQ) |
 | Copycat Bar Extrusion | 0.1.0 | [Exact release](https://github.com/mannie-exe/copycat-bar-extrusion/releases/tag/v0.1.0) |
 | Create | 6.0.10+mc1.21.1 | [Exact version](https://modrinth.com/mod/create/version/UjX6dr61) |
@@ -198,7 +198,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Ponder | 1.0.92+mc1.21.1 | [Exact artifact](https://maven.createmod.net/net/createmod/ponder/ponder-neoforge/1.0.92+mc1.21.1/ponder-neoforge-1.0.92+mc1.21.1.jar) |
 | Puzzles Lib | 21.1.65 | [Exact version](https://modrinth.com/mod/puzzles-lib/version/kiX1lfse) |
 | Questlog | 3.6.0-1.21.1-neoforge | [Exact version](https://modrinth.com/mod/questlog/version/hL0zIzdh) |
-| re:form | 0.9.0 | [Published release](https://github.com/inherent-design/reform/releases/tag/v0.9.0) |
+| re:form | 0.9.1 | [Published release](https://github.com/inherent-design/reform/releases/tag/v0.9.1) |
 | Rechiseled | 1.2.6-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/rechiseled/version/6muGRqvu) |
 | Rechiseled: Create | 1.1.1-neoforge-mc1.21 | [Exact version](https://modrinth.com/mod/rechiseled-create/version/VnOezhJR) |
 | Redden's Stone Lanterns | 1.0.4 | [Exact version](https://modrinth.com/mod/reddens-stone-lanterns/version/uehlsDrT) |
@@ -220,7 +220,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Sinytra Connector | 2.0.0-beta.17+1.21.1 | [Exact version](https://modrinth.com/mod/connector/version/IITF0PRC) |
 | Sky Archipelago | 1.4 | [Exact version](https://modrinth.com/mod/sky-archipelago/version/XPc17YJD) |
 | Sky Villages | 1.0.6 | [Exact version](https://modrinth.com/mod/sky-villages/version/3InSHTOp) |
-| Skyweave: Compatibility Patches | 0.55.0 | [Published release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.55.0); bundled Prison 0.2.0 and public re:form 0.9.0 |
+| Skyweave: Compatibility Patches | 0.55.0 | [Published release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.55.0); bundled Prison 0.2.0; admits public re:form [0.9.0,0.10.0), with 0.9.1 selected by the pack |
 | Skyweave: Prison | 0.1.0-spatial-dev.20 (local) | Bundled with the matching Compat candidate; [spatial-only contract and saved-world boundary](developers/prison.md) |
 | Skyweave: Resource Patches | 0.1.0 (local) | [Maintained sources](../resource-patches/) |
 | Skyweave: Visual Patches | Generated from pinned inputs | [Recipe and generator](developers/patches.md#visual-patch-boundaries) |

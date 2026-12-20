@@ -118,6 +118,10 @@ The five candied skewers also retain native placement and retrieval. Secondary u
 
 [Dependency selection](patches.md#dependency-selection) owns provider admission and coupled update policy. Keep both-side Cooking: The Book installation coherent; preserve book UUIDs, item components, favorites, and source choices. The alpha namespace change from `cookery_stock_aid` to `cooking_the_book` deliberately has no automatic conversion or coinstallation route; old books and their contents may be lost. New books use the new namespace. Recipe selection is session-local. Return stored items before removal or downgrade; the Auto source state has no qualified downgrade conversion.
 
+The selected public pair is Cooking: The Book 0.3.1 and re:form 0.9.1. The book requires stable re:form `[0.9.1,0.10.0)`; existing Compat and Styled ranges already admit that library patch. Preferences are native-owned: schema 2 preserves all six valid schema-1 choices and adds Book size 100, Tray size 100, and Tray gap 12. New documents default the drawer closed, while existing explicit drawer choices survive.
+
+Do not distribute a replacement preference file or reset books, tray items, favorites, or source choices during adoption. Size changes apply when reopening the book.
+
 Focused producer checks cover normal/flexible wok and stockpot suggestions, keyboard flow, item custody, settings save/fresh-reader persistence, and a dedicated-server writer/reconnect control. They do not qualify every recipe, remote lifecycle, localization, accessibility case, or whole-pack interaction. Record exact executed subjects and limits in [pack verification](verification.md); a metadata-admitted successor needs affected checks before adoption.
 
 ## Updating and verification
