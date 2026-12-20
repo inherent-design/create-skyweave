@@ -28,6 +28,14 @@ Use the owning generator to refresh derived content. Retain third-party attribut
 
 Exact-byte policy/profile bundles and source-specific archive repairs are [reviewed exceptions](patches.md#retained-delivery-exceptions), not additional user-facing patch systems. The same preparation implementation serves local builds and CI; there is no separate seven-command CI recipe to maintain.
 
+## Trace a change to the installed pack
+
+A dependency update can leave an unchanged patch incompatible with the pack. Compare the selection in `empack.yml` and `empack.lock` with the mod version and the intervals in [Resource Patches metadata](../../resource-patches/META-INF/neoforge.mods.toml). Check both endpoints. An exclusive upper bound rejects a release exactly on that boundary.
+
+Follow a changed file through its [installation policy](authoring.md#installation-file-policies) to the affected client or server export. Which value does a new installation receive? Which local value survives an update? Check the answer before describing a new default to players or giving replacement instructions to server operators.
+
+For a release, follow the README through installation, first launch, and recovery. Compare the candidate exports with those instructions and identify any step verified only from source. Keep pack-specific fixes here and report upstream mismatches with the version and behavior that exposed them.
+
 ## Check the change
 
 Run the checks relevant to the edited owner. The [verification index](verification.md) records their coverage and limits; [release preparation](releasing.md) owns distribution gates.

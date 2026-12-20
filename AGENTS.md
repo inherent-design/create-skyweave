@@ -81,6 +81,8 @@ Keep the main checkout at `~/production/mc/create-skyweave/main`. When a task ne
 
 ## Writing and commits
 
+At a dependency, configuration, or delivery checkpoint, [trace the change to the installed pack](docs/developers/contributing.md#trace-a-change-to-the-installed-pack). Check both new installs and upgrades where file policies differ. Keep a release review separate from permission to update a running instance.
+
 Keep README complete for players and server operators: purpose, requirements, installation, controls, updates, recovery, and support, with useful developer links at the bottom. Put player and server-operation guides under `docs/`; contribution, authoring, testing, publishing, research, and verification belong under `docs/developers/`. Keep published release history attributable. Repair affected source references, script paths, generated-index locations, and navigation when moving documentation.
 
 Keep Markdown prose unwrapped; do not insert line breaks to meet a fixed width. Preserve intentional hard breaks and code blocks. Use the repository-local pinned Prettier with `--prose-wrap never`: run `pnpm install --frozen-lockfile`, then `pnpm exec prettier --prose-wrap never --write <files>` from the repository root and verify with `--check`. Atlas is an optional separate project, not a build or documentation-tool prerequisite.
