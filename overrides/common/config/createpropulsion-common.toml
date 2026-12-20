@@ -215,11 +215,11 @@
 #Burners.
 [burners]
 	#If true, solid and liquid burners can heat mixers, allowing pre-nether brass.
-	powerHeatedMixers = true
+	powerHeatedMixers = false
 	#Allow propulsion burners to heat Create steam engines.
 	heatSteamEngines = true
 	#Allow seething burners to count as superheated for steam engines.
-	superheatSteamEngines = true
+	superheatSteamEngines = false
 	#Allow vanilla blaze burners under stirling engines to provide heat.
 	blazeBurnersHeatStirlingEngines = true
 	#Fuel consumption multiplier for solid burners. Higher values make inserted items burn faster.

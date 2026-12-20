@@ -22,6 +22,12 @@ The Parachutist equipment, Red Bull, and assembly-icon packs use this owner. Mai
 
 The held public Compat 0.55.0 loader still reads three external ZIPs. The same builder therefore emits byte-identical compatibility exports at their existing side-specific paths; these are transports from one canonical source, not separate policies. Keep their managed bindings until a qualified public bundled-pack consumer is selected, then remove the compatibility-export records, outputs, and bindings together. No second always-active copy of those recipes or icons may be added to the root resource tree.
 
+## Compat-owned registered content
+
+The DnD/Deco catwalk bridge is an explicit content-ownership exception to pack-level static patch authoring. Its required new block/state/model/recipe definitions ship with Compat, alongside the native Deco/DnD/Create admission and saved-content contract. It does not need a second content artifact or a provider-free clone. Reference the providers' native geometry/artwork and reuse native authoring facilities; do not move its necessary definitions into an independently required pack export.
+
+The pack still owns its existing six-material appearance aliases, curation/retirement inventory, and material-based EMI policy through the current producers. Keep the held public Compat pin truthful: Source-Main bridge development does not silently change current public exports or retire their unmatched gold/netherite platforms. Final conditional retirement and catalog updates must follow the actually admitted bridge.
+
 ## Quest source
 
 FTB Quests is the sole authoring target. The [quest design reference](journal.md) owns capability progression, completion evidence and reward budgets. An optional editor must use the same compiler-owned sources and stable IDs; there is no separate quest database. Questlog runtime definitions and language resources remain frozen during the trial.

@@ -2,7 +2,7 @@
 
 Debug World is a generated, empty-world fixture for inspecting registered blocks, entities and maintained resources. It uses colored floating districts at different heights, a teleport directory, enlarged labels and group reset buttons. Terrain and structure-generation surveys remain separate.
 
-Neighboring districts have at least eight-block flight lanes and floors at Y 152, 160 or 168. Specimen cells are 13 blocks wide, retaining the largest recipe’s ±6-block footprint without overlap. Group headers use an eight-block band rather than a full specimen row. Districts are packed into five columns, and the hub groups destinations under six inspection concerns. District headings, specimen names and directory destinations use platform-matched colors on black; IDs and neutral controls use black on white. Backgrounds are 96% opaque, with fully opaque text. Label colors use lighter shades of dark platform hues for contrast; these roles and colors are editable in `world.json`.
+Neighboring districts have at least eight-block flight lanes and floors at Y 152, 160 or 168. Specimen cells are 13 blocks wide, retaining the largest recipe’s ±6-block footprint without overlap. Group headers use an eight-block band rather than a full specimen row. Newly compiled districts have eight specimen columns; additive updates retain the earlier districts’ layout, and the hub groups destinations under six inspection concerns. District headings, specimen names and directory destinations use platform-matched colors on black; IDs and neutral controls use black on white. Backgrounds are 96% opaque, with fully opaque text. Label colors use lighter shades of dark platform hues for contrast; these roles and colors are editable in `world.json`.
 
 Labels use native `text_display` brightness overrides of block 15 and sky 15. This keeps their lightmap full-bright without a renderer patch. Shaders can still apply fog, tone mapping and shadow-pass behavior; brightness does not exclude labels from casting shader shadows.
 
@@ -15,7 +15,7 @@ Text scales are 2.1 for specimen names, 1.1 for IDs, 3.4 for district headings a
 | `authoring/debug-world/world.json` | Layout, hub, label roles and fixture gamerules |
 | `authoring/debug-world/profiles.json` | Runtime and district selection |
 | `authoring/debug-world/districts/*.json` | Curated subjects, state choices and placement recipes |
-| `web/tools/exporter/DebugRegistry.java` | Exact registry properties, inheritance, tags and build bounds |
+| Atlas `web/tools/exporter/DebugRegistry.java`, or the optional DEV observation probe | Exact registry properties, inheritance, tags, and build bounds; both emit the compiler’s registry schema |
 | `scripts/debug_world/` | Planning, native commands, save verification and installation |
 | `.cache/debug-world/` | Disposable captures, compiled packs, native runs and generated saves; ignored |
 
@@ -30,13 +30,14 @@ The profiles are `create_skyweave`, `smoke` and `vanilla`. Smoke exercises place
 Run from the repository root. Use the pack Python environment with NumPy installed for saved-state verification (`python3 -m pip install numpy`). The read-only Anvil decoder lives in `scripts/debug_world/anvil.py` and does not require Atlas. Java must be 21. The native runtime must match the captured registry's adjacent `snapshot.json`; generation rejects different JAR inventories. The current runner targets Minecraft 1.21.1 and selects the exact NeoForge 21.1 version recorded by the registry capture. Missing or mismatched loader libraries stop generation rather than selecting another version. If the playing server is on an older release, prepare a separate server-reference installation and use its game directory as `--server`; do not upgrade the playing server merely to generate this fixture.
 
 ```sh
-PY=web/.cache/python/bin/python
+PY=.venv/bin/python
+ATLAS="$HOME/production/mc/mc-modpack-atlas"
 JAVA=/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin/java
 SERVER="$HOME/production/mc/instances/create-skyweave-dev/game"
 REGISTRY=.cache/debug-world/runtime/debug_registry.json
 
 # Copies configuration into an isolated exporter; never mounts playing-world chunks.
-$PY web/scripts/runtime.py --debug-registry-only --output .cache/debug-world/runtime --work .cache/debug-world/capture
+(cd "$ATLAS" && web/.cache/python/bin/python web/scripts/runtime.py --debug-registry-only --output "$OLDPWD/.cache/debug-world/runtime" --work "$OLDPWD/.cache/debug-world/capture")
 $PY scripts/debug-world.py plan --registry "$REGISTRY" --profile create_skyweave
 $PY scripts/debug-world.py compile --registry "$REGISTRY" --profile create_skyweave --output .cache/debug-world/compiled
 $PY scripts/debug-world.py generate --compiled .cache/debug-world/compiled --output .cache/debug-world/world --work .cache/debug-world/native --server "$SERVER" --java "$JAVA"
@@ -78,7 +79,21 @@ Useful commands:
 
 Group IDs and case positions are in `datapacks/debug_world/debug-world-manifest.json`. Resets rebuild only that group's strips and tagged specimens; they do not move players or erase other districts. Lootr containers begin unopened. Open an interaction specimen to compare its looted state; the separate reference group stays unopened until interacted with. Reset creates fresh containers.
 
-First load initializes the fixture once. Unchanged reloads preserve interactions. A changed compiled pack does not silently wipe an existing world: generate a new save for layout changes. `/function debug_world:build/start` explicitly rebuilds the current compiled layout; use it only in this disposable fixture. Native construction loads one bounded strip, waits for chunks, places it, checks states and releases its temporary loads. A failed stage cannot mark the world complete.
+First load initializes the fixture once. Unchanged reloads preserve interactions. A changed compiled pack does not silently wipe an existing world. Use a new generated save for a full layout change, or append a district with the existing manifest as described below. `/function debug_world:build/start` explicitly rebuilds the current compiled layout; use it only in this disposable fixture. Native construction loads one bounded strip, waits for chunks, places it, checks states and releases its temporary loads. A failed stage cannot mark the world complete.
+
+## Add a district to the existing world
+
+For an additive review, capture the current loaded registry, then compile with `--base-manifest` pointing at the existing marked save’s `datapacks/debug_world/debug-world-manifest.json`. This retains every existing district, case ID, and position, adds only new districts, and refuses a changed layout, hub geometry, profile, or overlapping footprint. It reuses the existing compiled case functions rather than reinterpreting old IDs against a newer registry. Existing specimens, including any stale-provider limitations, are not rebuilt or revalidated by this operation.
+
+Save and leave the debug world before replacing its compiled datapack. Retain the old pack, hold the existing native world lock, and confirm the base manifest’s source hash before replacement. Reopen the same save, check that the new district is unoccupied, and invoke the manifest’s `extensionFunction`. That bounded build places the new district and refreshes the hub directory; its namespaced builder leaves the previous case/reset functions intact. An interrupted build resumes through the existing saved build state. Do not invoke the original `debug_world:build/start` for an additive update or replace the save directory. The generated manifest and native build state record placement separately from compiling and installing the pack.
+
+`construction-review` collects the #40 additions in one destination: native brass and the gold/netherite catwalk families, an unpowered rope-pulley glass/button bay, and the three native burner models. Each catwalk family shows its five forms together, with connected decking and room to walk underneath. The elevator supplies glue, wrench, transmitter, and a plain button; attaching the transmitter and driving the glued cabin remain native player actions. Its group reset refuses an assembled Create contraption in the bay. Stop and disassemble it before reset.
+
+```mcfunction
+/function debug_world:travel/construction-review
+/function debug_world:reset/construction-review/catwalk-families
+/function debug_world:reset/construction-review/pulley-glass
+```
 
 ## Extend and maintain
 
@@ -100,9 +115,9 @@ The earlier `modpack-testing/projects/create-sky-resources/fixture.py` layout an
 
 ## Coverage
 
-The refreshed Create: Skyweave profile contains **1,132 comparison cases in 19 districts**. Its six concern headings organize related destinations; districts remain independently resettable. All 1,059 earlier case identities are retained. The inferred earlier registry had 9,266 blocks; the current registry has 13,941. New coverage targets changed mechanisms and representative native content rather than expanding every generated shape, color, or furniture wood.
+The last full generated baseline contains **1,132 comparison cases in 19 districts**. The optional `construction-review` district adds seven authored cases when its providers qualify; the installed manifest owns the actual admitted count. Its six concern headings organize related destinations; districts remain independently resettable. All 1,059 earlier case identities are retained. The inferred earlier registry had 9,266 blocks; the current registry has 13,941. New coverage targets changed mechanisms and representative native content rather than expanding every generated shape, color, or furniture wood.
 
-Total district floor area falls from 368,648 to 324,432 blocks, about 12%, despite the 73 added cases. Layout changes require a newly generated debug save; they do not migrate a player world. The generated manifest owns exact cases, positions, input hashes, and omissions.
+Total district floor area falls from 368,648 to 324,432 blocks, about 12%, despite the 73 added cases. Full layout changes require a newly generated debug save; additive district updates preserve the existing layout. Neither operation migrates a player world. The generated manifest owns exact cases, positions, input hashes, and omissions.
 
 | Concern | Cases | Destinations and additions |
 | --- | --: | --- |

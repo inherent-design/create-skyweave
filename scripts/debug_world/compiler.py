@@ -64,7 +64,7 @@ def label(
 
 
 class Compiler:
-    def __init__(self, plan, registry, names=None):
+    def __init__(self, plan, registry, names=None, base_manifest=None):
         self.plan, self.registry, self.names = (
             copy.deepcopy(plan),
             registry,
@@ -77,6 +77,7 @@ class Compiler:
         self.inventory = []
         self.connections = []
         self.tiles = []
+        self.retained_districts = {d["id"] for d in base_manifest["plan"]["districts"]} if base_manifest else set()
         self.compiler_hash = fingerprint(
             {
                 p.name: hashlib.sha256(p.read_bytes()).hexdigest()
@@ -316,6 +317,8 @@ class Compiler:
         width = layout["columns"] * size
         height = layout["clearHeight"]
         for district in self.plan["districts"]:
+            if district["id"] in self.retained_districts:
+                continue
             x, y, z = district["anchor"]
             tag = "dwd_" + district["id"]
             self.function(
@@ -436,9 +439,19 @@ class Compiler:
             if group == "hub":
                 continue
             name = "reset/" + group
+            guards = []
+            authored = next(g for d in self.plan["districts"] for g in d["groups"] if g["id"] == group)
+            if any(case.get("recipe", authored["recipe"]) == "pulley_glass" for case in authored["cases"]):
+                strips = [self.stages[index]["bounds"] for index in indices]
+                lo = [min(a[axis] for a in strips) for axis in range(3)]
+                hi = [max(a[axis + 3] for a in strips) for axis in range(3)]
+                region = f"x={lo[0]},y={lo[1]},z={lo[2]},dx={hi[0]-lo[0]},dy={hi[1]-lo[1]},dz={hi[2]-lo[2]}"
+                message = text("Stop and disassemble the elevator before resetting this group.", "yellow")
+                for entity in ("create:contraption", "create:stationary_contraption"):
+                    guards.append(f"execute if entity @e[type={entity},{region}] run return run tellraw @s {message}")
             self.function(
                 name,
-                [
+                guards + [
                     "execute in minecraft:overworld unless data storage debug_world:state {busy:1b} run function debug_world:reset_begin/"
                     + group
                 ],
@@ -591,18 +604,46 @@ class Compiler:
         }
 
 
-def compile_pack(plan, registry, output, names=None):
+def compile_pack(plan, registry, output, names=None, base_pack=None):
     if Path(output).is_symlink():
         raise ValueError("Refuse symlink output")
     output = Path(output).resolve()
     output.parent.mkdir(parents=True, exist_ok=True)
-    compiler = Compiler(plan, registry, names)
+    base_manifest = None
+    if base_pack is not None:
+        base_pack = Path(base_pack).resolve()
+        base_manifest = json.loads((base_pack / "debug-world-manifest.json").read_text())
+        if base_manifest["sourceSha256"] != plan.get("baseSourceSha256"):
+            raise ValueError("Base pack differs from the retained layout manifest")
+        if any(p.is_symlink() for p in base_pack.rglob("*")):
+            raise ValueError("Refuse linked files in the existing compiled pack")
+    elif plan.get("layoutMode") == "append-districts":
+        raise ValueError("Append compilation requires the existing compiled pack")
+    compiler = Compiler(plan, registry, names, base_manifest)
     manifest = compiler.build()
+    extension = "extensions/" + compiler.source_hash[:16] + "/"
+    if base_manifest:
+        manifest["extensionFunction"] = "debug_world:" + extension + "build/start"
+        manifest["preservedSourceSha256"] = base_manifest["sourceSha256"]
+        merged_blocks = {tuple(row["position"]): row for row in base_manifest["blocks"]}
+        merged_blocks.update({tuple(row["position"]): row for row in manifest["blocks"]})
+        manifest["blocks"] = list(merged_blocks.values())
+        for key in ("entities", "inventory", "tiles", "connections"):
+            manifest[key] = base_manifest[key] + manifest[key]
+        manifest["stages"] = base_manifest["stages"] + [{**row, "functionRoot": extension + "build"} for row in manifest["stages"]]
     with tempfile.TemporaryDirectory(
         dir=output.parent, prefix=".debug-world-"
     ) as directory:
         stage = Path(directory)
+        if base_pack:
+            shutil.copytree(base_pack, stage, dirs_exist_ok=True)
         for name, commands in compiler.functions.items():
+            if base_manifest:
+                if name == "load":
+                    continue
+                if name.startswith("build/"):
+                    name = extension + name
+                commands = [command.replace("debug_world:build/", "debug_world:" + extension + "build/") for command in commands]
             p = stage / "data/debug_world/function" / (name + ".mcfunction")
             p.parent.mkdir(parents=True, exist_ok=True)
             p.write_text("\n".join(commands) + "\n", encoding="utf-8")

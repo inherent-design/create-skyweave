@@ -143,7 +143,7 @@
     {
       "paths": ["overrides/common/config/createpropulsion-common.toml"],
       "review": "reviewed",
-      "reason": "Use Propulsion 2.1 native configuration for the alpha trial, including fuel-free RCS and optional hydrazine. Keep lava enabled at efficiency 75 and burn rate 100 in its native fuels.lava section. Retire the old 1.x schema and 533.333333333 thrust tuning rather than carrying obsolete balance assumptions.",
+      "reason": "Use Propulsion 2.1 native configuration for the alpha trial, including fuel-free RCS and optional hydrazine. Keep lava enabled at efficiency 75 and burn rate 100 in its native fuels.lava section. Retire the old 1.x schema and 533.333333333 thrust tuning rather than carrying obsolete balance assumptions. Keep Propulsion burner mixing disabled while ordinary boiler heat remains enabled and seething boiler contribution is capped to normal heat. Compat's optional mixer heat policy repairs the 2.1 already-hot-state bypass at the basin consumer without changing stored heat, fuel, or boiler callbacks.",
       "reference": "docs/developers/progression.md",
       "family": "pack-rules"
     },

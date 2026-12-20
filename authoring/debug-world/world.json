@@ -3,17 +3,9 @@
   "minecraft": "1.21.1",
   "dataPackFormat": 48,
   "hub": {
-    "anchor": [
-      0,
-      160,
-      0
-    ],
+    "anchor": [0, 160, 0],
     "color": "white",
-    "spawn": [
-      0.5,
-      161,
-      -24.5
-    ]
+    "spawn": [0.5, 161, -24.5]
   },
   "layout": {
     "columns": 8,
@@ -73,52 +65,32 @@
   "directory": [
     {
       "title": "Transparency and connected surfaces",
-      "districts": [
-        "glass",
-        "windows",
-        "panes",
-        "mesh"
-      ]
+      "districts": ["glass", "windows", "panes", "mesh"]
     },
     {
       "title": "Materials and placement",
       "districts": [
         "construction",
         "partials",
-        "architecture"
+        "architecture",
+        "construction-review"
       ]
     },
     {
       "title": "Furniture and acquisition",
-      "districts": [
-        "storage",
-        "workstations",
-        "props",
-        "furniture"
-      ]
+      "districts": ["storage", "workstations", "props", "furniture"]
     },
     {
       "title": "Interaction, signals and effects",
-      "districts": [
-        "redstone",
-        "interactions",
-        "fluids"
-      ]
+      "districts": ["redstone", "interactions", "fluids"]
     },
     {
       "title": "Machines and transport",
-      "districts": [
-        "mechanisms"
-      ]
+      "districts": ["mechanisms"]
     },
     {
       "title": "Living content and lighting",
-      "districts": [
-        "crops",
-        "pots",
-        "lighting",
-        "entities"
-      ]
+      "districts": ["crops", "pots", "lighting", "entities"]
     }
   ]
 }

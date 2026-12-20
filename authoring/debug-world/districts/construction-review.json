@@ -1,0 +1,79 @@
+{
+  "id": "construction-review",
+  "title": "Construction integrations",
+  "anchor": [300, 160, 48],
+  "color": "yellow",
+  "groups": [
+    {
+      "id": "catwalk-families",
+      "title": "Catwalks: native shapes and finishes",
+      "recipe": "catwalk_family",
+      "optional": true,
+      "cases": [
+        {
+          "block": "createdeco:brass_catwalk",
+          "blocks": [
+            "createdeco:brass_catwalk",
+            "createdeco:brass_catwalk_railing",
+            "createdeco:brass_catwalk_stairs",
+            "createdeco:brass_support",
+            "createdeco:brass_support_wedge"
+          ],
+          "variant": "Native brass reference"
+        },
+        {
+          "block": "skyweave_compat:gold_catwalk",
+          "blocks": [
+            "skyweave_compat:gold_catwalk",
+            "skyweave_compat:gold_catwalk_railing",
+            "skyweave_compat:gold_catwalk_stairs",
+            "skyweave_compat:gold_support",
+            "skyweave_compat:gold_support_wedge"
+          ],
+          "variant": "DnD gold on Deco"
+        },
+        {
+          "block": "skyweave_compat:netherite_catwalk",
+          "blocks": [
+            "skyweave_compat:netherite_catwalk",
+            "skyweave_compat:netherite_catwalk_railing",
+            "skyweave_compat:netherite_catwalk_stairs",
+            "skyweave_compat:netherite_support",
+            "skyweave_compat:netherite_support_wedge"
+          ],
+          "variant": "DnD netherite on Deco"
+        }
+      ]
+    },
+    {
+      "id": "pulley-glass",
+      "title": "Elevator glass and buttons",
+      "recipe": "pulley_glass",
+      "optional": true,
+      "cases": [
+        {
+          "block": "create:rope_pulley",
+          "tools": [
+            "create:super_glue",
+            "create:wrench",
+            "create_connected:linked_transmitter",
+            "minecraft:stone_button"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burner-models",
+      "title": "Mixer and boiler heat sources",
+      "recipe": "block",
+      "selector": {
+        "ids": [
+          "create:blaze_burner",
+          "createpropulsion:solid_burner",
+          "createpropulsion:liquid_burner"
+        ],
+        "optional": true
+      }
+    }
+  ]
+}

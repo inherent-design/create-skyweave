@@ -6546,7 +6546,12 @@
         "rechiseled:gold_block_tiles_slab",
         "rechiseled:gold_block_tiles_slab_connecting",
         "rechiseled:gold_block_tiles_stairs",
-        "rechiseled:gold_block_tiles_stairs_connecting"
+        "rechiseled:gold_block_tiles_stairs_connecting",
+        "skyweave_compat:gold_catwalk",
+        "skyweave_compat:gold_catwalk_railing",
+        "skyweave_compat:gold_catwalk_stairs",
+        "skyweave_compat:gold_support",
+        "skyweave_compat:gold_support_wedge"
       ]
     },
     {
@@ -7722,7 +7727,12 @@
         "rechiseled:netherite_block_small_tiles_stairs_connecting",
         "rechiseled:netherite_block_smooth",
         "rechiseled:netherite_block_smooth_slab",
-        "rechiseled:netherite_block_smooth_stairs"
+        "rechiseled:netherite_block_smooth_stairs",
+        "skyweave_compat:netherite_catwalk",
+        "skyweave_compat:netherite_catwalk_railing",
+        "skyweave_compat:netherite_catwalk_stairs",
+        "skyweave_compat:netherite_support",
+        "skyweave_compat:netherite_support_wedge"
       ]
     },
     {

@@ -1,6 +1,7 @@
 """Deterministic authored cases and nonoverlapping district rows."""
 
 import hashlib
+import copy
 import json
 import re
 from pathlib import Path
@@ -12,6 +13,37 @@ def fingerprint(value):
     return hashlib.sha256(
         json.dumps(value, sort_keys=True, separators=(",", ":")).encode()
     ).hexdigest()
+
+
+def append_districts(plan, base_manifest):
+    """Add authored districts without reflowing an existing marked review world's cases."""
+    base = base_manifest["plan"]
+    if base_manifest.get("schema") != 1 or base["profile"] != plan["profile"]:
+        raise ValueError("Existing Debug World profile/schema differs")
+    for key in ("minecraft", "loader"):
+        if base[key] != plan[key]:
+            raise ValueError("Existing Debug World runtime family differs")
+    if base["settings"]["layout"] != plan["settings"]["layout"] or base["settings"]["hub"] != plan["settings"]["hub"]:
+        raise ValueError("Append districts cannot change the existing layout or hub geometry")
+    old_ids = {district["id"] for district in base["districts"]}
+    if not old_ids <= {district["id"] for district in plan["districts"]}:
+        raise ValueError("Append districts cannot remove an existing district")
+    result = copy.deepcopy(plan)
+    additions = [district for district in result["districts"] if district["id"] not in old_ids]
+    for district in additions:
+        a = district["bounds"]
+        for previous in base["districts"]:
+            b = previous["bounds"]
+            if a[0] <= b[3] and b[0] <= a[3] and a[2] <= b[5] and b[2] <= a[5]:
+                raise ValueError("New district overlaps existing " + previous["id"])
+    result["districts"] = copy.deepcopy(base["districts"]) + additions
+    result["caseCount"] = sum(len(group["cases"]) for district in result["districts"] for group in district["groups"])
+    if result["caseCount"] > result["settings"]["layout"]["maxCases"]:
+        raise ValueError("Appended case count exceeds layout budget")
+    result["baseSourceSha256"] = base_manifest["sourceSha256"]
+    result["layoutMode"] = "append-districts"
+    result["configSha256"] = fingerprint({"authored": plan["configSha256"], "base": base_manifest["sourceSha256"]})
+    return result
 
 
 def make_plan(config, registry, profile):
@@ -84,6 +116,8 @@ def make_plan(config, registry, profile):
         "circuit",
         "palette",
         "placement",
+        "catwalk_family",
+        "pulley_glass",
     }
     for district_id in selected["districts"]:
         if not re.fullmatch("[a-z][a-z0-9_-]{0,40}", district_id):

@@ -8,6 +8,12 @@ Effortless Building 4.2’s original server handler mixes the first hit’s worl
 
 [Compat’s construction contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/construction.md#batch-hit-coordinates) owns implementation, admission, opt-out, and qualification. This source change is not present in the pack’s held public 0.55.0 artifact. No pack-level AP workaround or provider upgrade is required; admit a qualified released Compat artifact through the ordinary dependency procedure when publication is selected. Personal instances are not updated by these source changes.
 
+## DnD/Deco bridge development
+
+Compat Source Main develops gold/netherite platforms, railings, stairs, supports, and wedges using Deco's native classes/placement rules and DnD finishes. Both providers, Create, and their applicable required dependencies are required for this bridge. All necessary new content definitions ship with Compat; it is not a separate installed content mod. The [Compat contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/construction.md#dnd-deco-catwalks) owns stable identities, provider admission, native recovery, and affected-save refusal/restoration.
+
+The pack's held public 0.55.0 artifact does not supply these additions. Its existing six platform retirements and unmatched DnD gold/netherite remain the public-artifact fallback. The developed bridge conditionally retires all eight legacy platform acquisition, discovery, and new-placement paths; this does not change the public pin. Preserve all legacy placed states/items and generic supports; final conditional acquisition/discovery/new-placement retirement is separate from deleting saved blocks or migrating worlds. Existing pack-level Visual Patches/Resource Patches authoring retains its curation role. The [Debug World construction destination](debug-world.md#add-a-district-to-the-existing-world) owns the cohesive native/brass and gold/netherite review bays, pulley scene, and burner models; temporary inspection platforms are not another maintained layout.
+
 ## Placement and marking policy
 
 ### Axiom authoring tools
@@ -145,3 +151,11 @@ The original Flashback recorder and NeoForge Fixed bridge can record and export 
 With Studio's replay/DH feature enabled, the archive reader also observes the current native replay level mapped into DH, actual rendering and uploaded geometry, and retirement on normal replay closure. All 25 observed VBO generations are deleted through native owners and confirmed absent in the original GL context; pending uploads and the shared DH world are empty at the title screen. This covers one native level across paused seeks and normal return to the owned world. It does not establish dimension replacement, continuous interpolation, every rig/shader, optical export fidelity, or total GPU-memory reclamation. The replay references the existing source world's DH database; it is not a portable archive of historical distant terrain.
 
 The post-P5 candidate is prepared as bundled client/server snapshots with the matching derived Studio and Shader Lab inputs. Local candidate manifests reference ignored, content-addressed JARs; source alone does not contain those bytes. Keep the candidate payload and its exact manifest/lock together. Publication, Main integration, personal-instance synchronization, and user playtesting remain separate operations.
+
+## Propulsion burner consumers
+
+The selected pack defaults disable Propulsion's `powerHeatedMixers`, retain `heatSteamEngines`, and disable `superheatSteamEngines`; the solid fuel multiplier remains 1.0. Ordinary boiler heat remains available. Compat's source candidate repairs Propulsion 2.1's already-hot-state mixer bypass at the basin consumer, for both solid and liquid burners, without changing actual heat storage or fuel behavior. Public Compat 0.55.0 does not include this candidate repair; its native mixer switch alone cannot establish denial for a previously hot burner.
+
+This is separate from a future burner upgrade or boss progression. Native fuel/thermal ownership, other Create heat sources, and the independent boiler settings remain unchanged. See the [Compat construction contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/construction.md#propulsion-mixer-heat-policy).
+
+The material-only EMI families include the ten Compat-owned gold/netherite forms. Finite ID selectors safely match nothing while the public runtime lacks them; legacy DnD gold/netherite remain discoverable until the bridge replacement and retirement qualify. Do not create a competing catwalk shape or provider-only family.

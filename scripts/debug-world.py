@@ -7,7 +7,7 @@ from pathlib import Path
 import sys
 
 from debug_world.registry import Registry, read_json, vanilla_registry
-from debug_world.plan import make_plan
+from debug_world.plan import make_plan, append_districts
 from debug_world.compiler import compile_pack
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -22,6 +22,7 @@ def main():
         p.add_argument("--registry", type=Path, required=True)
         p.add_argument("--profile", required=True)
         p.add_argument("--names", type=Path)
+        p.add_argument("--base-manifest", type=Path, help="Append new districts while retaining existing case positions")
         p.add_argument("--output", type=Path, required=operation == "compile")
     p = sub.add_parser("vanilla-registry")
     p.add_argument("--reports", type=Path, required=True)
@@ -48,6 +49,8 @@ def main():
     if args.operation in ("plan", "compile"):
         registry = Registry(args.registry)
         plan = make_plan(args.config, registry, args.profile)
+        if args.base_manifest:
+            plan = append_districts(plan, read_json(args.base_manifest))
         if args.operation == "plan":
             result = {
                 "profile": args.profile,
@@ -70,7 +73,8 @@ def main():
             print(json.dumps(result, indent=2))
             return
         manifest = compile_pack(
-            plan, registry, args.output, read_json(args.names) if args.names else None
+            plan, registry, args.output, read_json(args.names) if args.names else None,
+            base_pack=args.base_manifest.parent if args.base_manifest else None,
         )
         print(
             json.dumps(

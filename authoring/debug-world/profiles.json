@@ -22,7 +22,8 @@
         "crops",
         "pots",
         "lighting",
-        "entities"
+        "entities",
+        "construction-review"
       ]
     },
     "vanilla": {
@@ -48,15 +49,11 @@
         "lighting",
         "entities"
       ],
-      "namespaces": [
-        "minecraft"
-      ]
+      "namespaces": ["minecraft"]
     },
     "smoke": {
       "loader": "neoforge",
-      "districts": [
-        "validation"
-      ]
+      "districts": ["validation"]
     }
   }
 }

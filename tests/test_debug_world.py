@@ -178,6 +178,70 @@ class DebugWorld(unittest.TestCase):
             (a / "data/debug_world/function/reset/test/blocks.mcfunction").read_text(),
         )
 
+    def test_catwalk_family_and_unpowered_pulley_use_native_parts(self):
+        from debug_world.recipes import build_case
+        ids = ["createdeco:brass_" + form for form in
+               ("catwalk", "catwalk_railing", "catwalk_stairs", "support", "support_wedge")]
+        for identifier in ids + ["minecraft:stone", "minecraft:chest", "create:rope_pulley",
+                                 "create:rope", "create:pulley_magnet", "create:creative_motor"]:
+            self.registry.blocks[identifier] = {"id": identifier, "properties": {}}
+        self.registry.blocks["minecraft:stone_button"]["properties"] = {"face": ["wall", "floor"], "facing": ["north", "south"]}
+        for identifier in ("minecraft:chest", "create:creative_motor"):
+            self.registry.blocks[identifier]["properties"] = {"facing": ["north", "east"]}
+        group = {"id": "test/native", "recipe": "catwalk_family"}
+        case = {"id": "native", "tag": "dw_native", "position": [0, 128, 0], "block": ids[0], "blocks": ids}
+        family = build_case(self.registry, group, case)
+        self.assertEqual(8, len(family.blocks))
+        self.assertEqual(set(ids), {row["id"] for row in family.blocks.values()})
+        self.assertTrue(all(row["position"][1] == 131 for row in family.blocks.values()))
+        group["recipe"] = "pulley_glass"
+        case.update(block="create:rope_pulley", tools=[])
+        pulley = build_case(self.registry, group, case)
+        self.assertEqual(6, sum(row["id"] == "minecraft:glass" for row in pulley.blocks.values()))
+        self.assertEqual(2, sum(row["id"] == "minecraft:stone_button" for row in pulley.blocks.values()))
+        self.assertTrue(any('"ScrollValue":0' in command for command in pulley.commands))
+        self.assertFalse(any("summon" in command for command in pulley.commands))
+        self.assertTrue(any("disassemble" in note for note in pulley.notes))
+
+    def test_append_districts_preserves_cases_and_refuses_layout_reinterpretation(self):
+        from debug_world.plan import append_districts
+        plan = make_plan(self.config, self.registry, "test")
+        base = {"schema": 1, "sourceSha256": "retained-source", "plan": copy.deepcopy(plan)}
+        changed = copy.deepcopy(plan)
+        changed["districts"][0]["groups"][0]["cases"][0]["position"][0] += 13
+        extra = copy.deepcopy(plan["districts"][0]); extra["id"] = "addition"
+        extra["bounds"] = [v + 500 if axis in (0, 3) else v for axis, v in enumerate(extra["bounds"])]
+        changed["districts"].append(extra)
+        result = append_districts(changed, base)
+        self.assertEqual(base["plan"]["districts"], result["districts"][:1])
+        self.assertEqual("retained-source", result["baseSourceSha256"])
+        self.assertEqual(2, result["caseCount"])
+        changed["settings"]["layout"]["cellSize"] += 1
+        with self.assertRaisesRegex(ValueError, "layout or hub"):
+            append_districts(changed, base)
+
+    def test_append_compilation_reuses_retained_functions_without_reinterpreting_old_ids(self):
+        from debug_world.plan import append_districts
+        old_plan = make_plan(self.config, self.registry, "test")
+        base_dir = self.root / "base-pack"
+        base = compile_pack(old_plan, self.registry, base_dir)
+        fresh = copy.deepcopy(old_plan)
+        district = copy.deepcopy(fresh["districts"][0]); district["id"] = "extra"
+        district["anchor"][0] += 500
+        for axis in (0, 3): district["bounds"][axis] += 500
+        group = district["groups"][0]; group["id"] = "extra/blocks"
+        case = group["cases"][0]; case.update(id="extra/blocks/stone", tag="dw_extra", block="minecraft:smooth_stone")
+        case["position"][0] += 500
+        fresh["districts"].append(district)
+        self.registry.blocks.pop("minecraft:glass")
+        result = compile_pack(append_districts(fresh, base), self.registry, self.root / "appended", base_pack=base_dir)
+        old_case = base["plan"]["districts"][0]["groups"][0]["cases"][0]
+        for relative in ("data/debug_world/function/build/start.mcfunction",
+                         "data/debug_world/function/cases/" + old_case["tag"] + ".mcfunction"):
+            self.assertEqual((base_dir / relative).read_bytes(), (self.root / "appended" / relative).read_bytes())
+        self.assertTrue(result["extensionFunction"].startswith("debug_world:extensions/"))
+        self.assertEqual(base["sourceSha256"], result["preservedSourceSha256"])
+
     def test_native_loader_uses_the_capture_without_falling_back(self):
         for version in ("21.1.264", "21.1.265"):
             args = (

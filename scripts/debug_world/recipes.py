@@ -112,6 +112,49 @@ def placement(s, case):
     s.notes.append("Use native tools/placement. Compare offset panes, support, drops and history refusals; no fabricated Offgrid cell NBT.")
 
 
+def catwalk_family(s, case):
+    """One raised native family, with connected decking and a walkable underside view."""
+    blocks = case["blocks"]
+    if len(blocks) != 5 or case["block"] != blocks[0]:
+        raise ValueError("Catwalk family needs platform, railing, stair, support and wedge")
+    names = ("Platform", "Railing", "Stairs", "Support", "Wedge")
+    for x, block, name in zip((-4, -2, 0, 2, 4), blocks, names):
+        s.block(x, 3, 0, block)
+        s.labels.append({"position": [s.case["position"][0] + x + .5,
+                                      s.case["position"][1] + 1, s.case["position"][2] - 1],
+                         "text": name})
+    for x, z in ((-3, 0), (-4, 1), (-3, 1)):
+        s.block(x, 3, z, blocks[0])
+    s.notes.append("Native Deco shapes and placement rules. Walk underneath for backfaces; compare brass with DnD gold/netherite finishes.")
+
+
+def pulley_glass(s, case):
+    """Unpowered, reusable native elevator bay; manual glue and drive remain visible."""
+    if case["block"] != "create:rope_pulley":
+        raise ValueError("Pulley glass recipe requires the native rope pulley")
+    for x in range(-1, 2):
+        for z in range(-1, 2):
+            s.block(x, 1, z, "minecraft:stone")
+            s.block(x, 4, z, "minecraft:stone")
+        for y in (2, 3):
+            s.block(x, y, -1, "minecraft:glass")
+    for y in (2, 3):
+        s.block(-1, y, 1, "minecraft:stone")
+    for x in (0, 1):
+        s.block(x, 3, 0, "minecraft:stone_button", {"face": "wall", "facing": "south"})
+    s.block(0, 5, 0, "create:pulley_magnet")
+    for y in (6, 7):
+        s.block(0, y, 0, "create:rope")
+    s.block(0, 8, 0, "create:rope_pulley")
+    s.block(-1, 8, 0, "create:creative_motor", {"facing": "east"}, {"ScrollValue": 0})
+    s.block(-4, 0, 3, "minecraft:chest", {"facing": "north"})
+    s.items(-4, 0, 3, case["tools"])
+    s.labels.append({"position": [s.case["position"][0] + .5,
+                                  s.case["position"][1] + 5.5, s.case["position"][2] - 4],
+                     "text": "Glass / plain and linked buttons"})
+    s.notes.append("Supplies: attach the transmitter to one button; glue only the cabin, then set motor to 1 RPM. Compare through glass, reverse view, and shaders Off/On. Stop and disassemble before resetting the group.")
+
+
 def glass(s, case):
     id = case["block"]
     for x, z in [(x, 0) for x in range(-2, 3)] + [(2, 1), (2, 2)]:
@@ -674,6 +717,8 @@ RECIPES = {
         "circuit",
         "palette",
         "placement",
+        "catwalk_family",
+        "pulley_glass",
     }
 }
 RECIPES["block"] = basic
