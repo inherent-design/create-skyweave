@@ -69,6 +69,7 @@ Keep these compatibility exceptions until their own clearing events are met:
 
 | Dependency | Held version | Blocking issue and clearing event |
 | --- | --- | --- |
+| SubElevators | 1.0.0 | Compat’s unloaded-floor guard targets the inspected packet handler exactly. Review the successor’s native Create/Sable requirements and handler, then keep, adapt, or retire the guard before changing this file pin. |
 | Hands-On Fishing | 1.1.4 | The selected 1.1.7 target requires Starcatcher 5. The SC4 specimen/team/counter port is explicitly outside this pass; retain the coherent existing fishing pair. |
 | Flashback NeoForge Fixed | 1.0.26 | Selected migration target. Upstream owns the entity/timelapse history fix; Compat retains sound and separately gated experimental recording adapters. Keep core Flashback 0.39.10 through Connector. Qualify a later bridge successor separately. |
 | Starcatcher | 4.4 | HOF 1.1.4 still calls three SC4 counter/tournament members removed or changed in SC5. Retain SC4 until a coherent upstream or explicitly selected Compat bridge and the affected landing/record/tournament migration qualify. The fishing intent designs for both versions; Compat implements one canonical target, currently SC4. |

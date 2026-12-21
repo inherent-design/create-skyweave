@@ -376,14 +376,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.56.0/skyweave-compat-0.56.0-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/skyweave-compat/releases/download/v0.57.0/skyweave-compat-0.57.0-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 62c2e2810f8a368ceae6ac0c2ac74229ba0ae745a8c2203bc3ad5347996846bc
+          sha256: f611039fbc8436ed6364d676c7962154139f2337e7a585af464d5de73672351e
           sha512: >-
-            b098a34c642181ff25b620b9e88e1b0770abce5f1ce8e6d1209a84c31053290fc4487247074d5e4e25bfb2e79429664d517ed7bb81ef71c872ab6b4a343b5963
+            1ceccd25fd41cdd9d8d9adb67ac632db1b6a98a8cc6cfeacf9cbd4c25e92945a79ee54a3d5b35e1b50a01021343d6e7f8aae734ade83ad8e913dda7318cc2839
         size: null
       placements:
       - destination: shader-tools/runner.jar
@@ -394,9 +394,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 62c2e2810f8a368ceae6ac0c2ac74229ba0ae745a8c2203bc3ad5347996846bc
+          sha256: f611039fbc8436ed6364d676c7962154139f2337e7a585af464d5de73672351e
           sha512: >-
-            b098a34c642181ff25b620b9e88e1b0770abce5f1ce8e6d1209a84c31053290fc4487247074d5e4e25bfb2e79429664d517ed7bb81ef71c872ab6b4a343b5963
+            1ceccd25fd41cdd9d8d9adb67ac632db1b6a98a8cc6cfeacf9cbd4c25e92945a79ee54a3d5b35e1b50a01021343d6e7f8aae734ade83ad8e913dda7318cc2839
         location: null
         source: url-file
       slot: content
@@ -407,7 +407,7 @@ dependencies:
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: 02f703ebf4cda5568aea915db27341a49a29d42081654012201546a93b718549
+intent-revision: 5c8767b0e01d3fe6061216f28f2b195a49541f78ba6f65ba010aab43e75156bc
 java-policy:
   historical-minimum: 21
   id: empack-java-1

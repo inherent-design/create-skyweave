@@ -317,6 +317,7 @@ key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown
 key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown
 key_axiom.keybind.context:key.keyboard.left.alt:SHIFT
 key_axiom.keybind.toggle_editor_ui:key.keyboard.right.shift
+key_axiom.keybind.toggle_replace_mode_cap:key.keyboard.unknown
 key_key.keybindatlas.open_keyboard:key.keyboard.f7
 key_key.keybindatlas.cycle_sets:key.keyboard.unknown
 key_key.keybindatlas.open_controller:key.keyboard.unknown

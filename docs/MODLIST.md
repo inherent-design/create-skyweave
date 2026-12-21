@@ -82,6 +82,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Create: Radars | 5.1.3-1.21.1 | [Exact version](https://modrinth.com/mod/create-radars/version/ayKJWhGv) |
 | Create: Redstone Additions | 1.0.6-1.21.1-neoforge | [Exact version](https://modrinth.com/mod/create-redstone-additions/version/Hvlv9gb6) |
 | Create: Redstone Link GUI | 1.21.1-1.9.3 | [Exact version](https://modrinth.com/mod/create-redstone-link-gui/version/eAIprcf2) |
+| Create: SubElevators | 1.0.0 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/create-subelevators/files/9556678) |
 | Create: Transmission! | 1.2.2+neoforge-create6-1.21.1 | [Exact version](https://modrinth.com/mod/create-transmission/version/dOsq88jX) |
 | Create: Vibrant Vaults | 0.3.2 | [Exact version](https://modrinth.com/mod/create-vibrant-vaults/version/t17qYXjn) |
 | CreativeCore (client only) | 2.13.59 | [Exact version](https://modrinth.com/mod/creativecore/version/Z1K0Wxbf) |
@@ -221,7 +222,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Sinytra Connector | 2.0.0-beta.17+1.21.1 | [Exact version](https://modrinth.com/mod/connector/version/IITF0PRC) |
 | Sky Archipelago | 1.4 | [Exact version](https://modrinth.com/mod/sky-archipelago/version/XPc17YJD) |
 | Sky Villages | 1.0.6 | [Exact version](https://modrinth.com/mod/sky-villages/version/3InSHTOp) |
-| Skyweave: Compatibility Patches | 0.56.0 | [Published release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.56.0); bundled Prison 0.2.0; admits public re:form [0.9.0,0.10.0), with 0.9.1 selected by the pack |
+| Skyweave: Compatibility Patches | 0.57.0 | [Published release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.57.0); bundled Prison 0.2.0; admits public re:form [0.9.0,0.10.0), with 0.9.1 selected by the pack |
 | Skyweave: Prison | 0.1.0-spatial-dev.20 (local) | Bundled with the matching Compat candidate; [spatial-only contract and saved-world boundary](developers/prison.md) |
 | Skyweave: Resource Patches | 0.1.0 (local) | [Maintained sources](../resource-patches/) |
 | Skyweave: Visual Patches | Generated from pinned inputs | [Recipe and generator](developers/patches.md#visual-patch-boundaries) |

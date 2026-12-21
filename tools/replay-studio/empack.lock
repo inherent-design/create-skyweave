@@ -66,6 +66,7 @@ coverage:
   create-radars: complete
   create-redstone-additions: complete
   create-redstone-link-gui: complete
+  create-subelevators: complete
   create-touch-ups: complete
   create-transmission: complete
   create-vibrant-vaults: unknown
@@ -3696,6 +3697,59 @@ dependencies:
       provider: modrinth
       selector: create-redstone-link-gui
     title: "Create: Redstone Link GUI"
+  create-subelevators:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://edge.forgecdn.net/files/9556/678/create-subelevators-neoforge-1.21.1-1.0.0.jar
+        kind: provider
+        pin:
+          project:
+            project: "1798221"
+            provider: curseforge
+          selection:
+            id: "9556678"
+            provider: curseforge
+        slot: create-subelevators-neoforge-1.21.1-1.0.0.jar
+      expected:
+        accepted-observation: null
+        digests:
+          md5: b3a5941c7f6a68847a8e380c2cb7159c
+          sha1: 331700bca16db18b0ed3fcc7b9b0fccdae05a01c
+        size: 72498
+      placements:
+      - destination: mods/create-subelevators-neoforge-1.21.1-1.0.0.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          md5: b3a5941c7f6a68847a8e380c2cb7159c
+          sha1: 331700bca16db18b0ed3fcc7b9b0fccdae05a01c
+        location: "1798221"
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: "1798221"
+        provider: curseforge
+    incompatibilities: []
+    selection:
+      project:
+        project: "1798221"
+        provider: curseforge
+      selection:
+        id: "9556678"
+        provider: curseforge
+    source-selector:
+      provider: curseforge
+      selector: create-subelevators
+    title: "Create: SubElevators"
   create-touch-ups:
     content: resource-pack
     files:
@@ -11056,14 +11110,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.56.0/skyweave-compat-0.56.0-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/skyweave-compat/releases/download/v0.57.0/skyweave-compat-0.57.0-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 62c2e2810f8a368ceae6ac0c2ac74229ba0ae745a8c2203bc3ad5347996846bc
+          sha256: f611039fbc8436ed6364d676c7962154139f2337e7a585af464d5de73672351e
           sha512: >-
-            b098a34c642181ff25b620b9e88e1b0770abce5f1ce8e6d1209a84c31053290fc4487247074d5e4e25bfb2e79429664d517ed7bb81ef71c872ab6b4a343b5963
+            1ceccd25fd41cdd9d8d9adb67ac632db1b6a98a8cc6cfeacf9cbd4c25e92945a79ee54a3d5b35e1b50a01021343d6e7f8aae734ade83ad8e913dda7318cc2839
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11074,9 +11128,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 62c2e2810f8a368ceae6ac0c2ac74229ba0ae745a8c2203bc3ad5347996846bc
+          sha256: f611039fbc8436ed6364d676c7962154139f2337e7a585af464d5de73672351e
           sha512: >-
-            b098a34c642181ff25b620b9e88e1b0770abce5f1ce8e6d1209a84c31053290fc4487247074d5e4e25bfb2e79429664d517ed7bb81ef71c872ab6b4a343b5963
+            1ceccd25fd41cdd9d8d9adb67ac632db1b6a98a8cc6cfeacf9cbd4c25e92945a79ee54a3d5b35e1b50a01021343d6e7f8aae734ade83ad8e913dda7318cc2839
         location: null
         source: url-file
       slot: primary
@@ -12857,7 +12911,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 4ae103fdb96ec50d0c8d8b7ff5dfff1cd1b99d25ea0e85aaf9252f057b735674
+intent-revision: c7ceb210b8982bf29d58aeb083814b85dc3825e58bc6d76657f689593f9228ad
 java-policy:
   historical-minimum: 21
   id: empack-java-1
