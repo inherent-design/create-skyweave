@@ -13471,7 +13471,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: c23a89c91bcd8290de2aecb754e3ac1d9e18cd7677353973acebc6e29ff41231
+intent-revision: 2b8a8fe88bad366b3c9e69475a674c73f589fdb52c31656352f694e7f4cc750d
 java-policy:
   historical-minimum: 21
   id: empack-java-1

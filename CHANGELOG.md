@@ -2,6 +2,18 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.36.0 · 2026-12-21
+
+### Features
+
+- **content:** Admit Bits n Tracks CE ([b962aed](https://github.com/inherent-design/create-skyweave/commit/b962aed92c025573cdbf9dc4f327eb269ca7154f))
+
+- **pack:** Admit guarded physics elevators and editor history ([6caacd4](https://github.com/inherent-design/create-skyweave/commit/6caacd44fb2b28f9a583eee5422ae02dc68b820f))
+
+### Documentation
+
+- Align included Compat version ([551102c](https://github.com/inherent-design/create-skyweave/commit/551102cf5486844a87b70b1ac5f70e44de15cc82))
+
 ## v0.35.0 · 2026-12-21
 
 ### Features
