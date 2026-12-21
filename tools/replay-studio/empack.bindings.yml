@@ -424,9 +424,6 @@ policies:
   config/fwa.json: managed
   config/swinginglanterns/swinginglanterns.json: managed
   defaultconfigs/parachutist-server.toml: managed
-  config/skyweave/data-packs/canopy-assembly-icons.zip: managed
-  config/skyweave/data-packs/parachutist-red-bull-removal.zip: managed
-  config/skyweave/data-packs/parachutist-equipment.zip: managed
   defaultconfigs/chalk-server.toml: managed
   config/offgrid/common.toml: managed
   config/snowrealmagic-common.yaml: managed

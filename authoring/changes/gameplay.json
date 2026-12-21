@@ -411,13 +411,10 @@
     {
       "paths": [
         "authoring/resource-bundles.json",
-        "overrides/common/config/skyweave/data-packs/parachutist-equipment.zip",
-        "overrides/common/config/skyweave/data-packs/parachutist-red-bull-removal.zip",
-        "overrides/client/config/skyweave/data-packs/canopy-assembly-icons.zip",
         "resource-patches/data/create_skyweave/tags/item/flight_equipment.json"
       ],
       "review": "reviewed",
-      "reason": "Resource Patches owns the conditional Parachutist packs under resource-patches/packs, registered in authoring/resource-bundles.json and prepared by build-resource-patches.py. Equipment/assembly recipes and Back eligibility, independent Red Bull retirement, and client-only assembly icons keep their feature switches and side boundaries. Byte-identical external ZIP exports remain required for the held public Compat 0.55.0 consumer; remove those transports only with a qualified public consumer migration. The optional flight-equipment tag retains the shared acquisition target without changing quest progress or rewards.",
+      "reason": "Resource Patches owns the conditional Parachutist packs under resource-patches/packs, registered in authoring/resource-bundles.json and prepared by build-resource-patches.py. Equipment/assembly recipes and Back eligibility, independent Red Bull retirement, and client-only assembly icons keep their feature switches and side boundaries. Compat 0.56.0 consumes the qualified bundled directories; obsolete external ZIP transports and their managed bindings are retired. The optional flight-equipment tag retains the shared acquisition target without changing quest progress or rewards.",
       "reference": "docs/developers/equipment.md#parachutist-wingsuits-and-canopies",
       "family": "pack-rules"
     },

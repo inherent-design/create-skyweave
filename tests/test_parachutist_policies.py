@@ -24,16 +24,35 @@ EXPECTED = {
 
 
 class ParachutistPolicyTests(unittest.TestCase):
-    def fixture(self, root):
+    def fixture(self, root, legacy=True):
         shutil.copytree(ROOT / 'resource-patches/packs', root / 'resource-patches/packs')
         (root / 'authoring').mkdir()
         shutil.copy2(ROOT / 'authoring/resource-bundles.json', root / 'authoring/resource-bundles.json')
+        if legacy:
+            path = root / 'authoring/resource-bundles.json'
+            document = json.loads(path.read_text())
+            for bundle in document['bundles']:
+                side, _, stamp, compression, mode, digest = EXPECTED[bundle['id']]
+                bundle['compatibility_export'] = dict(
+                    path=f"overrides/{side}/config/skyweave/data-packs/{bundle['id']}.zip",
+                    timestamp=stamp, compression='stored' if compression == zipfile.ZIP_STORED else 'deflated',
+                    mode=mode, sha256=digest)
+            path.write_text(json.dumps(document))
 
     def build(self, root, name, check=False):
         side, folder, stamp, compression, mode, digest = EXPECTED[name]
         with redirect_stdout(io.StringIO()):
             POLICIES.build(root, check)
         return root / 'overrides' / side / 'config/skyweave/data-packs' / (name + '.zip')
+
+    def test_current_bundled_consumer_has_no_external_transport(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.fixture(root, legacy=False)
+            document = POLICIES.build(root, check=True)
+            self.assertEqual({b['id'] for b in document['bundles']}, set(EXPECTED))
+            self.assertTrue(all('compatibility_export' not in b for b in document['bundles']))
+            self.assertFalse((root / 'overrides').exists())
 
     def test_exact_admitted_bytes_and_client_only_icons(self):
         with tempfile.TemporaryDirectory() as directory:

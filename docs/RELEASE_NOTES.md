@@ -1,30 +1,27 @@
-# Create: Skyweave 0.34.0
+# Create: Skyweave 0.35.0
 
-This alpha release introduces the spatial Prison, Axiom controls, public re:form 0.9 consumers, and the reviewed provider upgrades. It uses Skyweave: Compatibility Patches 0.55.0 with bundled Prison 0.2.0. Private world-runtime and standalone Skyweave development remain excluded.
+This alpha release uses Skyweave: Compatibility Patches 0.56.0. It adds gold/netherite Deco-style construction pieces, repairs Effortless batch placement and Propulsion mixer policy, and keeps clear connected glass visible on the reviewed instanced elevator. The Prison remains the same spatial alpha; future progression and standalone world-runtime work are excluded.
 
-## Prison and building
+## Building and resources
 
-- Select the shared `spatial_labyrinth`: cells, corridors, monumental halls, galleries, bridges, stairs, and personal return-node testing. The old template yard and WFC authoring experiment are removed.
-- Keep operator entry and guarded return travel. Natural entrances, earned progression, final effects, and future architectural work remain unfinished.
-- Include Axiom 6.2.1 without automatic Creative switching. Tap Right Shift alone for the editor; hold Left Shift + Left Alt for builder/context. Other keys or mouse actions cancel the solo modifier tap.
+- Add ten gold/netherite platforms, railings, stairs, supports, and wedges using Deco's native behavior and DnD finishes. All eight old DnD platform acquisition, catalogue, and new-placement paths are retired when the bridge is active. Existing blocks, stored items, recovery, and generic DnD supports remain.
+- Correct Effortless Building's batch hit coordinates so AP receives the intended hit at each target. Materials, tool costs, permissions, deliberate orientations, and history remain native.
+- Honor Propulsion's disabled mixer setting for already-hot solid and liquid burners. Ordinary boiler heat stays enabled; superheating steam engines remains disabled.
+- Add a cohesive construction review district to the existing Debug World authoring tools. `/function debug_world:travel/construction-review` reaches it in an authored Debug World; playable worlds are not regenerated or populated by an update.
+- Use cutout rendering only for the binary-alpha clear connected-glass sprite, retaining Fusion connections and Flywheel instancing. Stained and tinted glass keep their blended materials. This addresses the reviewed clear-glass case, not all Mac translucent rendering; button flicker and unspecified furniture arrangements remain unconfirmed.
+- Read Parachutist equipment, Red Bull, and assembly-icon policies from their existing conditional packs inside Resource Patches. Remove the three redundant external ZIP transports without changing policy contents or switches.
 
-## Controls and client defaults
+## Other changes since 0.34.0
 
-- Suppress Axiom onboarding and Effortless Building's per-world welcome while preserving their optional switches and native Off behavior. Quiet Analog's welcome/dependency notices and IPN's update notice.
-- Disable Additional Placements' login hint and placement highlight by default; placement mechanics remain enabled. These are seeded player preferences, so an existing client keeps its saved settings unless changed deliberately.
-- Preserve GUI scale 5, Wayfinder Mod+X, Effortless Left Alt, and player-owned bindings.
+- Include Loot Journal on both client and server, matching its native networking contract.
+- Retire the selected Refurbished wooden water features, coolers, trampolines, and tables, plus Ultramarine's crate. Keep chairs, stools, cabinets, and baskets. Favor DnD sheet metal and catwalk finishes with Deco placement and railings.
+- Keep Axiom operator-only and seed Effortless tool/durability use while preserving existing limits. Disable Amendments' Creative block-shaping and log-rotation actions by default.
+- Adopt public re:form 0.9.1 and Cooking: The Book 0.3.1; retain Lootr: Styled 0.6.3. Other dependencies and deliberate holds remain unchanged.
 
-## Compatibility and dependencies
+## Updating
 
-- Adopt public re:form 0.9.0, Cooking: The Book 0.3.0, and Lootr: Styled 0.6.3. Keep native mod → host → feature settings navigation and existing document/save ownership.
-- Update Flashback NeoForge Fixed to 1.0.26 with core Flashback 0.39.10. Its native keyframe history fix replaces the duplicate Compat hook; independent sound and experimental action features retain their own switches. The separate Replay programme remains paused.
-- Update Veil 4.6.0, Sodium 0.8.15, and Sodium Extra 0.9.7 together. Veil owns the fluid-normal correction; Compat retains its independently required framebuffer restoration.
-- Adapt Fancy World Animations 1.3.17 to its current distance and cauldron model APIs. Create: Redstone Link GUI 1.9.3 owns break-event posting; Compat retains permission, captured-target, Sable frame, and zero-range protection.
-- Include the other reviewed updates listed in [Included content](MODLIST.md), including Fresh Animations: Details 2.4.2, Swinging Lanterns 2.1.5, SWAY 2.5.0, REMI 4.10.0, and Hands-On Furniture 1.4.0.
-- Keep Dynamic Waters 13.1.0, Starcatcher 4.4, Hands-On Fishing 1.1.4, Minecraft 1.21.1, and NeoForge 21.1.265. The removed Punchy/Moves/Fluid & Foolish stack stays excluded.
+Stop the client/server and install the complete matching export. Preserve worlds, LODs, preferences, and access lists. There is no world conversion or regeneration. Existing seeded preferences remain local unless deliberately reconciled; managed policy files update through the installer.
 
-## Updating and verification
+A save opened with the new catwalk bridge enabled requires Compat, Create, Create Deco, Design n' Decor, and their required dependencies on subsequent opens, even before a new catwalk is placed. Current Compat refuses marked saves when that cohort is unavailable or the bridge is Off. Removing Compat or downgrading to code without this guard cannot protect those saved identities; keep the cohort and a backup.
 
-- Close the client/server before installing the complete export. Preserve personal worlds, LODs, preferences, and access lists. No automatic world conversion or regeneration is performed.
-- Required local Compat checks pass with 946 Core and 28 Prison tests, plus 54 tooling tests. The 347 pack tests pass. DEV history persistence and arranged spatial views pass at their recorded scope; broader replay, multiplayer, visual, and performance coverage remains separate.
-- The old prototype2 wall observation is historical and unconfirmed on the current generator. This release makes no claim that every optical artifact or future Prison feature is resolved.
+Required source and packaging checks accompany the bounded native placement, payment/recovery, save/reopen, provider-refusal, heat-policy, and clear-glass controls. These checks do not establish every multiplayer arrangement, stained-glass rendering path, or a performance improvement. The removed Punchy/Moves/Fluid & Foolish stack stays excluded; Dynamic Waters 13.1.0, Starcatcher 4.4, and Hands-On Fishing 1.1.4 remain held.

@@ -1,7 +1,7 @@
 schema: 6
 pack:
   name: Create - Skyweave
-  version: 0.34.1
+  version: 0.35.0
   id: create_skyweave
   description: Sky islands, airships and engineering. Requires Java 21. The default game heap can use 12 GiB; allow additional system memory for the operating system, graphics, and other applications.
   authors:
@@ -675,10 +675,10 @@ dependencies:
     source:
       kind: url
       downloads:
-        - https://github.com/inherent-design/skyweave-compat/releases/download/v0.55.0/skyweave-compat-0.55.0-mc1.21.1-neoforge.jar
+        - https://github.com/inherent-design/skyweave-compat/releases/download/v0.56.0/skyweave-compat-0.56.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: 688d0c3ca02d1181637e15dadbf8023a517700f4de03e6b60a311ed2b2836a79
-      sha512: 4b2fef374acd658ef6dc0c96c0346bc8c525e5dbdf6fac059895452d829afaf86b92c8be735b684dbdbce5393786c9bb1d3613f0b0e1454f8b443623cf3fb02e
+      sha256: 62c2e2810f8a368ceae6ac0c2ac74229ba0ae745a8c2203bc3ad5347996846bc
+      sha512: b098a34c642181ff25b620b9e88e1b0770abce5f1ce8e6d1209a84c31053290fc4487247074d5e4e25bfb2e79429664d517ed7bb81ef71c872ab6b4a343b5963
     type: mod
     side: both
   reform:

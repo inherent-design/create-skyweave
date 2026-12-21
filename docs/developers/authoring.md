@@ -18,15 +18,15 @@ The [shader lab](../../tools/shader-lab/README.md) owns BSL/Colorwheel, Compleme
 
 Adding a registry entry packages its files; it does not invent a native feature or register another pack automatically. Reuse the corresponding Compat admission/registration owner, preserve its supported providers and Off path, and qualify the effective repository side and resource priority. The digest describes all relative filenames and their content, so additions, omissions, and changed bytes require deliberate readmission.
 
-The Parachutist equipment, Red Bull, and assembly-icon packs use this owner. Main Compat prefers their qualified directories inside Resource Patches, preserving the existing pack IDs and priority. Equipment and Red Bull enter server data only with their respective switches; icons enter client resources only with the equipment switch. A present but mismatched bundled pack is refused rather than silently replaced by an older external file. Changes to the qualified data require matching Compat admission.
+The Parachutist equipment, Red Bull, and assembly-icon packs use this owner. Compat 0.56.0 consumes their qualified directories inside Resource Patches, preserving the existing pack IDs and priority. Equipment and Red Bull enter server data only with their respective switches; icons enter client resources only with the equipment switch. A present but mismatched bundled pack is refused rather than silently replaced by an older external file. Changes to the qualified data require matching Compat admission.
 
-The held public Compat 0.55.0 loader still reads three external ZIPs. The same builder therefore emits byte-identical compatibility exports at their existing side-specific paths; these are transports from one canonical source, not separate policies. Keep their managed bindings until a qualified public bundled-pack consumer is selected, then remove the compatibility-export records, outputs, and bindings together. No second always-active copy of those recipes or icons may be added to the root resource tree.
+The pack requires Compat 0.56.0 or later and no longer exports the three external ZIP transports or their managed bindings. Keep one canonical bundled source; a second always-active copy of those recipes or icons must not be added to the root resource tree. The builder retains explicit compatibility-export support for consumers that actually need it, with exact-byte and side checks, but the current registry selects none.
 
 ## Compat-owned registered content
 
 The DnD/Deco catwalk bridge is an explicit content-ownership exception to pack-level static patch authoring. Its required new block/state/model/recipe definitions ship with Compat, alongside the native Deco/DnD/Create admission and saved-content contract. It does not need a second content artifact or a provider-free clone. Reference the providers' native geometry/artwork and reuse native authoring facilities; do not move its necessary definitions into an independently required pack export.
 
-The pack still owns its existing six-material appearance aliases, curation/retirement inventory, and material-based EMI policy through the current producers. Keep the held public Compat pin truthful: Source-Main bridge development does not silently change current public exports or retire their unmatched gold/netherite platforms. Final conditional retirement and catalog updates must follow the actually admitted bridge.
+The pack still owns its existing six-material appearance aliases, curation/retirement inventory, and material-based EMI policy through the current producers. Keep the artifact pin, required content cohort, conditional retirement, and catalog entries aligned when updating the bridge.
 
 ## Quest source
 
