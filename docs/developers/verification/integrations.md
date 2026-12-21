@@ -1,6 +1,6 @@
 # Retained integration observations
 
-These records were separated from the compatibility reference at source `022186b`. They preserve reported tests, source inspections, artifact identities, and limits. They were not rerun by the documentation rewrite. Where an original entry omits a complete artifact set or date, do not infer it from the current lock. Private capture availability is not re-established here. Use [current constraints](../compatibility.md) for selected behavior and [pack verification](../verification.md) for release subjects.
+Earlier records were separated from the compatibility reference at source `022186b`; they retain their original evidence and limits, without a new execution by that documentation rewrite. Later dated entries identify their own checks. Private capture availability is not re-established here. Use [current constraints](../compatibility.md) for selected behavior and [pack verification](../verification.md) for release subjects.
 
 ## Island water and environment
 
@@ -147,6 +147,14 @@ Keep the pack's reviewed Create 6.0.10, Sable 2.0.6 and Aeronautics/Simulated 1.
 The 2026-10-27 Atlas world sample contains ten modded terrain block IDs: Create's zinc ores and stone families, and Create Propulsion's platinum ores. Their installed models inherit vanilla `cube_all`, including the randomized Create stone variants. The physical-client DH conversion retained opaque colors, valid texture sprites and full test-column heights for all ten types, with stone, deepslate and grass controls. No missing terrain adapter was identified. The sample is not an inventory of every structure or runtime-placed block.
 
 Animated machinery, moving ships and specialized container renderers are outside this DH pass: their detailed behavior is not required for distant natural island terrain. This is a scope decision, not a claim that DH reproduces those renderers.
+
+## Tracked vehicles and physics elevators
+
+The December 20 full-pack DEV trial used Bits ’n’ Tracks CE 3.1.0 (`6b3dbe089175b8710ab5bb6400b9ba3ab6335e64b2545056013038f8e083efa5`) and SubElevators 1.0.0 (`f31a295a0c43864d6883bbd5e295cd996e517e790640e957acff91600859b59b`). Create 6.0.10, Sable 2.0.6, Bits n’ Bobs 2.3.5, and Aeronautics Bundle 1.3.3 retained the pack's existing native mechanics. Both candidates loaded in the complete client, and the loaded recipe manager resolved the reviewed acquisition inputs. The managed Bits ’n’ Tracks configuration matched native output byte for byte after a second startup.
+
+Two industrial-belt loops paid two belts each in Survival, transmitted 16 RPM, and drove a physical tracked body on a level pad. An initial drive beyond the small pad was a fixture-boundary failure; the corrected bounded drive retained stable height. On Apple Silicon with shaders off and Flywheel instancing, the same assembled wheels/belts were visible, hidden by an opaque wall, and visible again after wall removal. A suspension piece consumed one item, survived a fresh process, and returned exactly one item through native Sneak+Use. These controls do not establish every track variant, terrain, specialist tool, GPU, or stress/balance case.
+
+A three-pulley SubElevators cabin travelled between two contacts. A Survival rider remained on the platform with unchanged health and drank milk during ascent; the bucket returned normally. Cabin identity, supports, and the tracked body survived normal save and fresh-process reopening. Public Compat 0.56.0 reproduced an unloaded floor request loading its submitted target chunk; spectator requests did not. The local guard candidate retained both refusals without loading and accepted the loaded Sable control's target change from 211 to 200; the rider arrived at the lower floor. The guard control invokes the actual integrated-server handler, not a remote TCP client. Dedicated multiplayer and ordinary Create elevator jitter remain separate. SubElevators is held from the distributed selection pending the fixed public Compat artifact; DEV's original cohort, Debug World, and temporary control settings were restored after testing.
 
 ## Hoofprint upstream zoom
 

@@ -375,6 +375,18 @@ Hostile Skies automatic raids and departure explosions are disabled; capture is 
 
 The [patch maintenance guide](patches.md) owns recipe, loot, tag and generation overrides and their update/removal procedures. Almost Unified retains geological ore identity while preferring interchangeable manufactured materials. Questlog mechanics and client integration are owned by [journal definitions](journal.md) and [journal integrations](journal-integrations.md).
 
+## Tracked vehicles and physics elevators
+
+Bits ’n’ Tracks Community Edition 3.1.0 is selected on both client and server, with Create 6.0.10, Sable 2.0.6, Aeronautics Bundle 1.3.3, and Bits n’ Bobs 2.3.5. SubElevators 1.0.0 passed the scoped full-pack trial but remains outside the distributed selection until the qualified loaded-control repair has a public Compat artifact. Its CurseForge relationship list omits native Create/Sable requirements, so provider resolution alone is insufficient. [Executed addon checks](verification/integrations.md#tracked-vehicles-and-physics-elevators) separate those results from wider gameplay and multiplayer coverage.
+
+Bits ’n’ Tracks extends Bits n’ Bobs' flanged-cogwheel chain system with ground-contact tracks, suspension, grip, braking, and load-related stress. Keep Bits n’ Bobs and native force/stress defaults. Its native common configuration disables optional team heads, joke recipes, and their advancements; existing head blocks remain registered. The explicit provider file-role binding installs only the primary runtime JAR, not the published sources JAR. The newer 3.2 alpha's Apple Silicon rendering and physics changes are not part of this stable selection.
+
+The twelve usable flanged cogwheels join the existing Cogwheels REMI family. Industrial belts and tank treads form Vehicle tracks; grousers, suspension pieces, specialist tools, and the single zinc elevator pulley remain individual. Hidden legacy cogwheel blocks are not admitted as ordinary items. These catalog choices change browsing, not acquisition or machinery behavior.
+
+SubElevators creates a real Sable cabin instead of a normal moving Create contraption. Multiple zinc pulleys support its cabin; its physical constraints, contact geometry, and marked-cabin split suppression remain native. This is an alternative machine, not a qualified fix for ordinary rope-pulley rider jitter or bottom-stop disassembly. The implemented Compat loaded-control guard prevents an unloaded floor packet from requesting a chunk while retaining native floor and projected-reach checks. The public 0.56.0 baseline does not contain that repair; do not mistake the completed trial for a distributed addon selection.
+
+The loaded recipe manager resolves the reviewed zinc/iron, andesite machinery, kelp, belt, spring, and suspension inputs. Create's sturdy-sheet chain uses obsidian powder and lava; quartz has existing diorite/prismarine crushing routes. Tank treads require the existing brass/electron-tube Mechanical Crafter tier, whose acquisition remains unchanged. No replacement progression, Nether bypass, or new terrain generation is added.
+
 ## Unselected candidates
 
 ### Loconautics candidate

@@ -914,10 +914,10 @@ dependencies:
     source:
       kind: url
       downloads:
-      - https://github.com/inherent-design/cooking-the-book/releases/download/v0.3.1/cooking-the-book-0.3.1-mc1.21.1-neoforge.jar
+      - https://github.com/inherent-design/cooking-the-book/releases/download/v0.3.2/cooking-the-book-0.3.2-mc1.21.1-neoforge.jar
     digests:
-      sha256: 7420f396432bbdb1fa268f34e487331c502e239b71fb6209204f1cd36883ca36
-      sha512: 0b98057beecf8712fe4b9c949c75b1f27da2087bc310ac298825b7dbce442d77f92a9b1401c02f99bab19b7233ec33d6cd39e3aa82bfe0f66c7641d58327a069
+      sha256: f2d69ea4864086e343a529f88681855c8759f479df8a3a82a2397c21552cd97c
+      sha512: 064f22d082ad201dd392e27e7daec07a5a273d7ea5a60668d2ab8dfee684b282fc4c56c6e5a8ae291abdf01d44c4479a8bebcc6c87fd7ba1adf53ba62fca37cc
     type: mod
     side: both
   diegesis-api:
@@ -977,6 +977,7 @@ dependencies:
   resource-pack-overrides:
     side: client
     source: modrinth:resource-pack-overrides
+  bits-n-tracks-ce: modrinth:bits-n-tracks-ce
 
 build:
   default:

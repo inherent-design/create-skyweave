@@ -48,7 +48,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Complementary Unbound (input) | r5.10.1 | [Exact version](https://modrinth.com/version/6R8q1g3h) |
 | Concurrent Chunk Management Engine (NeoForge) | 0.4.0-alpha.0.124+1.21.1 | [Exact version](https://modrinth.com/mod/c2me-neoforge/version/VACgDPOc) |
 | Controlling | 19.0.7 | [Exact version](https://modrinth.com/mod/controlling/version/oxEkNE0l) |
-| Cooking: The Book | 0.3.1 | [Published release](https://github.com/inherent-design/cooking-the-book/releases/tag/v0.3.1); requires Cookery 1.7.x, Diegesis beta.23+, and public re:form [0.9.1,0.10.0) |
+| Cooking: The Book | 0.3.2 | [Published release](https://github.com/inherent-design/cooking-the-book/releases/tag/v0.3.2); requires Cookery 1.7.x, Diegesis beta.23+, and public re:form [0.9.1,0.10.0) |
 | Cool Rain Reforged | 1.0.2 | [Exact version](https://modrinth.com/mod/cool-rain-reforged/version/SwSSfJQQ) |
 | Copycat Bar Extrusion | 0.1.0 | [Exact release](https://github.com/mannie-exe/copycat-bar-extrusion/releases/tag/v0.1.0) |
 | Create | 6.0.10+mc1.21.1 | [Exact version](https://modrinth.com/mod/create/version/UjX6dr61) |
@@ -68,6 +68,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Create: Aeroworks | 1.5.0+mc1.21.1 | [Exact version](https://modrinth.com/mod/create-aeroworks/version/6kk7ruR3) |
 | Create: Ballast | 0.1.1 | [Exact version](https://modrinth.com/mod/create-ballast/version/XzlV3NlT) |
 | Create: Bells & Whistles | v0.4.7-1.21.1 | [Exact version](https://modrinth.com/mod/bellsandwhistles/version/w0mifib8) |
+| Create: Bits ’n’ Tracks CE | 3.1.0 | [Exact version](https://modrinth.com/mod/bits-n-tracks-ce/version/tLjuPKdl) |
 | Create: Bits 'n' Bobs | 2.3.5 | [Exact version](https://modrinth.com/mod/create-bits-n-bobs/version/g9Lmjjc5) |
 | Create: Connected | 1.3.4-mc1.21.1 | [Exact version](https://modrinth.com/mod/create-connected/version/nu0SRAzo) |
 | Create: Copycats+ | 3.0.11+mc.1.21.1-neoforge | [Exact version](https://modrinth.com/mod/copycats/version/zLlVJXf0) |

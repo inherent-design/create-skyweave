@@ -335,6 +335,18 @@
       "members": [
         "bits_n_bobs:large_flanged_cogwheel",
         "bits_n_bobs:small_flanged_cogwheel",
+        "bits_n_tracks:flanged_cogwheel",
+        "bits_n_tracks:industrial_flanged_cogwheel",
+        "bits_n_tracks:industrial_tiny_flanged_cogwheel",
+        "bits_n_tracks:intermediate_flanged_cogwheel",
+        "bits_n_tracks:intermediate_industrial_flanged_cogwheel",
+        "bits_n_tracks:large_flanged_cogwheel",
+        "bits_n_tracks:large_industrial_flanged_cogwheel",
+        "bits_n_tracks:medium_flanged_cogwheel",
+        "bits_n_tracks:medium_industrial_flanged_cogwheel",
+        "bits_n_tracks:medium_large_flanged_cogwheel",
+        "bits_n_tracks:medium_large_industrial_flanged_cogwheel",
+        "bits_n_tracks:tiny_flanged_cogwheel",
         "create:cogwheel",
         "create:large_cogwheel",
         "dndecor:black_cogwheel",
@@ -10310,6 +10322,11 @@
         "dndecor:zinc_flat_bolt",
         "dndecor:zinc_floor"
       ]
+    },
+    {
+      "id": "function/vehicle_tracks",
+      "label": "Vehicle tracks",
+      "members": ["bits_n_tracks:industrial_belt", "bits_n_tracks:tank_tread"]
     }
   ],
   "nativeOverrides": [

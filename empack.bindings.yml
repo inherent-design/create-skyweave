@@ -434,6 +434,15 @@ bindings:
             client: required
             server: unsupported
           layer: common
+  bits-n-tracks-ce:
+    placement:
+      files:
+        primary:
+        - destination: mods/bits-n-tracks-ce.jar
+          environment:
+            client: required
+            server: required
+          layer: common
 policies:
   config/additionalplacements-client.toml: seed
   config/axiom/axiom.json: seed
@@ -552,6 +561,7 @@ policies:
   config/fabric/indigo-renderer.properties: seed
   config/farm_and_charm-common.toml: managed
   config/ferritecore-mixin.toml: managed
+  config/bits_n_tracks-common.toml: managed
   config/flywheel-client.toml: seed
   config/fml.toml: seed
   config/fzzy_config/keybinds.toml: seed

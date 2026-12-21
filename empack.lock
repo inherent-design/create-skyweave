@@ -21,6 +21,7 @@ coverage:
   better-leaves: complete
   better-third-person: complete
   better-village: complete
+  bits-n-tracks-ce: complete
   bluemap: complete
   brays-zombie-overhaul-fresh-animations: complete
   bsl-shaders: complete
@@ -1350,6 +1351,76 @@ dependencies:
       provider: modrinth
       selector: better-village
     title: Better Villages
+  bits-n-tracks-ce:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - https://cdn.modrinth.com/data/g9koB07q/versions/tLjuPKdl/bits_n_tracks-3.1.0.jar
+        kind: provider
+        pin:
+          project:
+            project: g9koB07q
+            provider: modrinth
+          selection:
+            id: tLjuPKdl
+            provider: modrinth
+        slot: bits_n_tracks-3.1.0.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: b475d00624dd4be7f6027e4caca56d95ca32ebd1
+          sha512: >-
+            0db40e76d49517461dd04694e0d03491f8033374a4f3e08c4fdde56b0f9a4f96a99067a331b59ab93c45ae7c3ca126adc9f7a420fe0c2ab351a04afd7e1770aa
+        size: 1413200
+      placements:
+      - destination: mods/bits-n-tracks-ce.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: b475d00624dd4be7f6027e4caca56d95ca32ebd1
+          sha512: >-
+            0db40e76d49517461dd04694e0d03491f8033374a4f3e08c4fdde56b0f9a4f96a99067a331b59ab93c45ae7c3ca126adc9f7a420fe0c2ab351a04afd7e1770aa
+        location: g9koB07q
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: g9koB07q
+        provider: modrinth
+    incompatibilities:
+    - project:
+        project: Ury9FNlf
+        provider: modrinth
+      selection: null
+    - project:
+        project: E8eHF2Yl
+        provider: modrinth
+      selection: null
+    - project:
+        project: wYkiNwv2
+        provider: modrinth
+      selection: null
+    - project:
+        project: iPv9VoMI
+        provider: modrinth
+      selection: null
+    selection:
+      project:
+        project: g9koB07q
+        provider: modrinth
+      selection:
+        id: tLjuPKdl
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: bits-n-tracks-ce
+    title: "Create: Bits 'n' Tracks Community Edition"
   bluemap:
     content: mod
     files:
@@ -2307,17 +2378,17 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/cooking-the-book/releases/download/v0.3.1/cooking-the-book-0.3.1-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/cooking-the-book/releases/download/v0.3.2/cooking-the-book-0.3.2-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: 7420f396432bbdb1fa268f34e487331c502e239b71fb6209204f1cd36883ca36
+          sha256: f2d69ea4864086e343a529f88681855c8759f479df8a3a82a2397c21552cd97c
           sha512: >-
-            0b98057beecf8712fe4b9c949c75b1f27da2087bc310ac298825b7dbce442d77f92a9b1401c02f99bab19b7233ec33d6cd39e3aa82bfe0f66c7641d58327a069
+            064f22d082ad201dd392e27e7daec07a5a273d7ea5a60668d2ab8dfee684b282fc4c56c6e5a8ae291abdf01d44c4479a8bebcc6c87fd7ba1adf53ba62fca37cc
         size: null
       placements:
-      - destination: mods/cooking-the-book-0.3.1-mc1.21.1-neoforge.jar
+      - destination: mods/cooking-the-book-0.3.2-mc1.21.1-neoforge.jar
         environment:
           client: required
           server: required
@@ -2325,9 +2396,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 7420f396432bbdb1fa268f34e487331c502e239b71fb6209204f1cd36883ca36
+          sha256: f2d69ea4864086e343a529f88681855c8759f479df8a3a82a2397c21552cd97c
           sha512: >-
-            0b98057beecf8712fe4b9c949c75b1f27da2087bc310ac298825b7dbce442d77f92a9b1401c02f99bab19b7233ec33d6cd39e3aa82bfe0f66c7641d58327a069
+            064f22d082ad201dd392e27e7daec07a5a273d7ea5a60668d2ab8dfee684b282fc4c56c6e5a8ae291abdf01d44c4479a8bebcc6c87fd7ba1adf53ba62fca37cc
         location: null
         source: url-file
       slot: primary
@@ -13346,7 +13417,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: b3f490c81aa4ec8cd25043a1be4f8c47b56df792169542a7775ac8b9613d7d72
+intent-revision: ef4bffd763335c1f31cbc7c153442aa7281499fe0cb3dfa7498067f83ef34df1
 java-policy:
   historical-minimum: 21
   id: empack-java-1
@@ -13376,6 +13447,11 @@ required-edges:
   - playeranimator
   better-village:
   - library-ferret
+  bits-n-tracks-ce:
+  - create
+  - create-aeronautics
+  - create-bits-n-bobs
+  - sable
   brays-zombie-overhaul-fresh-animations:
   - entity-model-features
   - entitytexturefeatures
