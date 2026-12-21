@@ -2,6 +2,36 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.35.0 · 2026-12-21
+
+### Features
+
+- **pack:** Consolidate resource policies and retire overlaps ([c228688](https://github.com/inherent-design/create-skyweave/commit/c22868846142f31af2a438f4e450f7f88e48c014))
+
+- **pack:** Favor DnD finishes and Cookery tables ([f392d76](https://github.com/inherent-design/create-skyweave/commit/f392d76b20d5cf7f4f433053bc8d47f9a2629475))
+
+- **construction:** Add an authored review district ([677b6b7](https://github.com/inherent-design/create-skyweave/commit/677b6b71cdc0a4f4fe0c4dc8839488850c845c3d))
+
+- **pack:** Deliver construction refinements ([dc881b5](https://github.com/inherent-design/create-skyweave/commit/dc881b5316dc3e368d46673cd9db4ca91909dbf9))
+
+### Fixes
+
+- **pack:** Include pickup notifications on the server ([e2b93ea](https://github.com/inherent-design/create-skyweave/commit/e2b93eaa914444e75fb04dc33b2a10189f3af963))
+
+- **pack:** Retire selected furniture and seed builder preferences ([8993659](https://github.com/inherent-design/create-skyweave/commit/8993659c705311dc514c975dd0e2abad4c8ae32d))
+
+- **resources:** Keep clear CT glass instanced ([4a10fa3](https://github.com/inherent-design/create-skyweave/commit/4a10fa3e84f2a329c49bf9132a2e30c1808654e9))
+
+### Documentation
+
+- **construction:** Record batch placement boundary ([7977829](https://github.com/inherent-design/create-skyweave/commit/7977829e83a4c121edd475ec97b545aaaba9de49))
+
+- Follow dependency and file changes into the installed pack ([5eeafd8](https://github.com/inherent-design/create-skyweave/commit/5eeafd81df4bed3f04af7a1cd79ade7640346100))
+
+### Maintenance
+
+- **deps:** Adopt public cookbook and settings updates ([5577ff4](https://github.com/inherent-design/create-skyweave/commit/5577ff497a6469401b73e7aee22d447d18d90121))
+
 ## v0.34.0 · 2026-12-19
 
 ### Features
