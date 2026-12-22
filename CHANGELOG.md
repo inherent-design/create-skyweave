@@ -2,6 +2,16 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.37.0 · 2026-12-22
+
+### Features
+
+- **input:** Share Left Alt between Create and Effortless and move Axiom context to Mod+F7 ([9fbd61d](https://github.com/inherent-design/create-skyweave/commit/9fbd61d3628fa085d21eabf40efd8544e7c7cf03))
+
+- **config:** Set the Sky Radar minimum operating height to Y 220 ([c19806c](https://github.com/inherent-design/create-skyweave/commit/c19806c3b2c83f93adbd3ffc1dd27323bcb3d652))
+
+- **worldgen:** Expand island ore bands and add mining and travel commands ([c4f23ee](https://github.com/inherent-design/create-skyweave/commit/c4f23eef33a0097d511b0d6d4d311a6f5a753aa4))
+
 ## v0.36.0 · 2026-12-21
 
 ### Features
