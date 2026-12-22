@@ -136,7 +136,7 @@
     {
       "paths": ["overrides/common/config/create_radar-server.toml"],
       "review": "reviewed",
-      "reason": "Radar controls retain pack choices; directional jamming uses native full-power RPM and onset fractions.",
+      "reason": "Sky Radar requires Y 220 to reflect the taller island world. Other radar controls retain pack choices, and directional jamming uses native full-power RPM and onset fractions.",
       "reference": "docs/developers/decisions.md",
       "family": "pack-rules"
     },

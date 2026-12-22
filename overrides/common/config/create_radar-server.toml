@@ -435,7 +435,7 @@ targetTrackingLeadTicks = 3
 	#The minimum Y level for a sky radar to function
 	# Default: 85
 	# Range: -64 ~ 256
-	skyRadarMinY = 85
+	skyRadarMinY = 220
 	#.
 	#Range increase per dish block in blocks for the sky radar
 	# Default: 64
