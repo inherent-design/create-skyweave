@@ -18,6 +18,12 @@
       "type": "server_data",
       "feature": "parachutist.red_bull_removal",
       "tree_sha256": "8b9ae131519614f8ee6868cf8ad1282310eb55bee9abb0ccaf29184582598e41"
+    },
+    {
+      "id": "island-ores",
+      "type": "server_data",
+      "feature": "terrain.ore_placement",
+      "tree_sha256": "457d8e3eb406b917651dd3c357f001099db8689bf7b3350b8388c5e83e07b00b"
     }
   ]
 }

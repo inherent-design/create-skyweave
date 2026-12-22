@@ -1,0 +1,10 @@
+{
+  "schema": 2,
+  "feature": "minecraft:ore_redstone_lower",
+  "family": "minecraft:redstone",
+  "required": true,
+  "action": "ADAPT",
+  "profile": "create_skyweave:deep",
+  "expectedCount": 8,
+  "attempts": 10
+}

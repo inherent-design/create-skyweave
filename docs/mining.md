@@ -1,0 +1,58 @@
+# Mining floating islands
+
+For diamonds, platinum, and redstone, start under the broad middle of a main island. Follow a staircase into solid deepslate and dig a short test branch. If you break through to open sky, back up and try a higher level or move toward the center. The island narrows as you descend.
+
+**You can start without knowing the island’s exact height.** For gold, try the lower half of the deepslate. For lapis, work near the change from deepslate to stone. Look for iron above that transition and copper closer to the surface. Use the Y coordinate at your feet when comparing tunnels.
+
+## Pick a mining level
+
+Run `/islands` or `/skyweave islands here` on the island. It shows your height, the island’s reference levels, and suggested mining heights. You can use it in survival. If you’re over a gap, move back over solid ground.
+
+Every island cluster has two reference heights. **B** marks the bottom of the main island’s rock on the generation plan. **S** marks its plateau. A cave floor, the edge of a cliff, and the top of a mountain can all differ from those heights. Smaller companion islands share the main island’s scale and may have little rock at the depth you want.
+
+If you know both numbers, subtract B from S to get the span. Multiply the span by the fraction in the table, then add B. For example, with B = −34 and S = 246, the span is 280 blocks. One eighth of the way up is **Y1**. On another island, the same fraction can give a very different Y.
+
+| What you want | Where to start, measured up from B | Example with B = −34 and S = 246 |
+| --- | --- | --- |
+| Diamond and platinum | ⅛ to ⅕ of the span | Y1–22 |
+| Redstone | Start at ⅛. Try lower where the rock stays thick. | Y1–22, then Y−20 to −1 |
+| A mix of deep ores with more room to dig | ¼ to ⅓ | Y36–59 |
+| Gold | ⅜ to ½ | Y71–106, especially near Y81 |
+| Lapis lazuli and jade | Around ½ | Y106 |
+| Magnesite | Just above ½ | Y127 |
+| Iron and hematite | Around ⅝ | Y141 |
+| Copper | Around ⅞ | Y211 |
+| Zinc | Search along other mining routes. It has a broad range. | From near the bottom to just above Y246 |
+| Coal | Upper slopes and high exposed rock | Start near Y246 and look uphill. |
+| Emerald | High rock in mountain biomes | Try mountain slopes where the island rises above Y246. |
+
+These are starting points for the current island ore rules. You can find ore outside them. Your island may run out of rock before reaching a mountain ore’s preferred height. Use `/skyweave islands here` to check your own position. Only operators can [search for distant islands](operator-tools.md#find-islands-and-structures).
+
+## Dig a strip mine
+
+1. Cut a level main passage with a staircase back to the surface. Mark the return direction with torches on one side.
+2. Dig one-block-wide, two-block-high branches off the passage. Leave two solid columns between parallel branches so each exposes a fresh wall.
+3. Try several branches about 48 blocks long. Check the floor and ceiling as well as both walls. Some veins form less often next to open air, so a bare cave wall can hide ore.
+4. If you keep crossing cavities, change direction or climb a few blocks. If you have plenty of solid rock but little redstone, try a lower level. Keep a floor under you and probe ahead before extending a drill.
+
+## Translate a vanilla mining guide
+
+A [Minecraft 1.21 ore guide](https://progameguides.com/minecraft/minecraft-1-21-ore-distribution-best-level-for-all-ores-diamonds-gold-restone-and-more/) gives heights for a continuous Overworld. On an island, vanilla Y−64 maps to B and Y64 maps to S. The usual diamond target of Y−58 lands very close to the underside. Moving higher often gives you more room for long tunnels.
+
+| Vanilla target | Example island with original rules | Same island with current rules |
+| --- | --: | --: |
+| Diamond and redstone, Y−58 | Y−21 | Y−20 |
+| Ordinary gold, Y−16 | Y71 | Y81 |
+| Lapis, Y0 | Y106 | Y106 |
+| Underground iron, Y16 | Y141 | Y141 |
+| Copper, Y48 | Y211 | Y211 |
+
+To translate another underground target, add 64 to the vanilla Y, multiply by the span, divide by 128, and round down. Add B. Above vanilla Y64, add the height above 64 directly to S.
+
+The current rules stretch the diamond, platinum, redstone, and ordinary gold ranges upward while keeping the same bottom. They also give ordinary diamond, platinum, and redstone more chances to form.
+
+For these four ores, add a small lift to the translated level. Divide the span by 20, round down, and cap the result at 16 blocks. At vanilla Y0 and above, use the full lift. Between Y−64 and Y0, multiply the lift by (vanilla Y + 64) / 64 and round down before adding it. Extra gold in badlands uses the original scale.
+
+The table shows where a vein can start. It can spread through neighboring levels.
+
+Worlds created before these rules keep their original distribution, even in unexplored chunks. Updating the pack won’t refill old mines.

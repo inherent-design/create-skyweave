@@ -1,0 +1,10 @@
+{
+  "schema": 2,
+  "feature": "createpropulsion:ore_platinum",
+  "family": "createpropulsion:platinum",
+  "required": false,
+  "action": "ADAPT",
+  "profile": "create_skyweave:deep",
+  "expectedCount": 7,
+  "attempts": 11
+}

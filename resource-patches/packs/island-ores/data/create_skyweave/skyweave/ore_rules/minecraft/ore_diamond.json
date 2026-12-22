@@ -1,0 +1,10 @@
+{
+  "schema": 2,
+  "feature": "minecraft:ore_diamond",
+  "family": "minecraft:diamond",
+  "required": true,
+  "action": "ADAPT",
+  "profile": "create_skyweave:deep",
+  "expectedCount": 7,
+  "attempts": 11
+}

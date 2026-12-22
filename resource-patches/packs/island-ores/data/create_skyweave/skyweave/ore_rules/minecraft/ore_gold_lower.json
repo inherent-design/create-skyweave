@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "feature": "minecraft:ore_gold_lower",
+  "family": "minecraft:gold",
+  "required": true,
+  "action": "ADAPT",
+  "profile": "create_skyweave:deep"
+}

@@ -22,6 +22,18 @@ The Parachutist equipment, Red Bull, and assembly-icon packs use this owner. Com
 
 The pack requires Compat 0.56.0 or later and no longer exports the three external ZIP transports or their managed bindings. Keep one canonical bundled source; a second always-active copy of those recipes or icons must not be added to the root resource tree. The builder retains explicit compatibility-export support for consumers that actually need it, with exact-byte and side checks, but the current registry selects none.
 
+### Island ore rules
+
+Use the server bundle in `resource-patches/packs/island-ores`. The Compat ore adapter checks its content digest when enabled. Keep the bundle and `authoring/resource-bundles.json` in sync with the consumer. No separate ZIP is needed. The [mining guide](../mining.md) describes the effect for players.
+
+Under `data/create_skyweave/skyweave`, choose a single schema 1 policy in `ore_policy`. LEGACY keeps the original tags. REVIEWED applies explicit rules. AUTOMATIC also accepts ordinary unlisted underground ores with known stone predicates, recognized ore outputs and a supported placement chain. Leave an absent optional provider out of the running roster. A required rule must match its placed feature.
+
+To review another ore, inspect the effective biome attachment, configured targets and modifier order. Add one file to `ore_rules` using a neighboring example. Set the full placed feature and family IDs. Keep optional mod rules optional. Use ADAPT with a named `ore_profiles` entry for an ordinary ore, LEGACY for prior behavior or NATIVE to leave both remaps off. The latter two need an empty profile. A feature can have only one rule. Schema 2 profiles set upward expansion, cover, minimum thickness and bounded search. The deep profile keeps the lowest origin, extends the range by 10% of its original depth up to 16 blocks, and requires no extra cover on either face. Reference profiles keep the geological band. Rarity, filters, size variants and discard chance remain upstream.
+
+Rule schema 1 keeps the provider count. Rule schema 2 adds two required integers for a reviewed ADAPT root. Set `expectedCount` to the original fixed count and `attempts` to the higher repeat count (maximum 256). A changed provider count, uniform range or rarity filter fails admission. The four tuned rules raise ordinary diamond and platinum from 7 to 11, ordinary redstone from 4 to 6 and lower redstone from 8 to 10. These values enter saved generation identity. Restore matching rules for previously admitted saves.
+
+Run the bundle tests and build Resource Patches. Compare actual attached roots, distribution and exact reopened positions on disposable worlds. Keep Create zinc behind its native config filter. Keep extra badlands gold separate and leave Nether cobalt untouched. Never migrate a populated world by editing its marker.
+
 ## Compat-owned registered content
 
 The DnD/Deco catwalk bridge is an explicit content-ownership exception to pack-level static patch authoring. Its required new block/state/model/recipe definitions ship with Compat, alongside the native Deco/DnD/Create admission and saved-content contract. It does not need a second content artifact or a provider-free clone. Reference the providers' native geometry/artwork and reuse native authoring facilities; do not move its necessary definitions into an independently required pack export.

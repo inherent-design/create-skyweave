@@ -4,6 +4,10 @@ The pack selects an alpha, shared protected spatial labyrinth through the conten
 
 The current source is a spatial-only successor. Earlier foundation/authored generators, the weighted/WFC experiment, and template-yard capture, preview, guide, and assembly tooling are retired. Axiom remains an independent building tool; placing or editing blocks does not alter procedural generation.
 
+## Operator return
+
+Use `/prison enter` from a stable floor. Inside, `/prison exit` returns to your own saved position and facing after a safety check. A blocked landing preserves the return across retries and restarts. A successful return clears it. The entry record is separate from node bindings and visits. `/prison status`, `/prison visits`, and `/prison cancel` concern only the caller. All commands also work under `/skyweave prison`.
+
 ## Source ownership
 
 | Surface | Owner |

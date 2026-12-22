@@ -32,6 +32,8 @@ class ParachutistPolicyTests(unittest.TestCase):
             path = root / 'authoring/resource-bundles.json'
             document = json.loads(path.read_text())
             for bundle in document['bundles']:
+                if bundle['id'] == 'island-ores':
+                    continue
                 side, _, stamp, compression, mode, digest = EXPECTED[bundle['id']]
                 bundle['compatibility_export'] = dict(
                     path=f"overrides/{side}/config/skyweave/data-packs/{bundle['id']}.zip",
@@ -50,7 +52,7 @@ class ParachutistPolicyTests(unittest.TestCase):
             root = Path(directory)
             self.fixture(root, legacy=False)
             document = POLICIES.build(root, check=True)
-            self.assertEqual({b['id'] for b in document['bundles']}, set(EXPECTED))
+            self.assertEqual({b['id'] for b in document['bundles']}, set(EXPECTED) | {'island-ores'})
             self.assertTrue(all('compatibility_export' not in b for b in document['bundles']))
             self.assertFalse((root / 'overrides').exists())
 

@@ -1,0 +1,10 @@
+{
+  "schema": 2,
+  "expansionPercent": 10,
+  "maxExpansion": 16,
+  "thickness": 64,
+  "above": 0,
+  "below": 0,
+  "alternatives": 3,
+  "radius": 8
+}

@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "feature": "create:zinc_ore",
+  "family": "create:zinc",
+  "required": false,
+  "action": "LEGACY",
+  "profile": ""
+}

@@ -12,6 +12,7 @@ Start with [client setup](getting-started.md) to import the pack, select Java an
 
 ## Explore, build, and progress
 
+- [Mining floating islands](mining.md) covers ore bands, strip mining, and translating vanilla Y levels.
 - [Movement and combat](movement-combat.md) and [inventory controls](inventory.md).
 - [Harvesting and cooking](cooking.md), [fishing](fishing.md), and [quests and rewards](journal.md).
 - [Flight machinery](propulsion.md) and [filming](filming.md).

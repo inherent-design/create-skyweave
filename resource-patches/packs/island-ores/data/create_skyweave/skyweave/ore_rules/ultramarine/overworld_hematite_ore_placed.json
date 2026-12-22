@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "feature": "ultramarine:overworld_hematite_ore_placed",
+  "family": "ultramarine:hematite",
+  "required": false,
+  "action": "ADAPT",
+  "profile": "create_skyweave:reference"
+}
