@@ -4,9 +4,19 @@ The pack selects an alpha, shared protected spatial labyrinth through the conten
 
 Earlier foundation/authored generators, the weighted/WFC experiment, and template-yard capture, preview, guide, and assembly tooling are retired. Axiom remains an independent building tool; placing or editing blocks does not alter procedural generation.
 
+## DEV walkthrough
+
+Use the matching bundled Prism and server exports from this branch with a fresh Sky Archipelago world, seed `42`. Check the Compat JAR against the branch pin on both sides. The pack version alone cannot identify a private build. Leave existing saves on their original profiles.
+
+1. As an operator, run `/prison courts 0 0 housing`. Choose a court with an upper exit. Land on clear, solid ground on its listed Overworld main island outside spectator mode. Wait a moment for the server to record your visit. `/prison visits` shows personal totals.
+2. Send the suggested entry command for that court. Use `/prison status` beside the white block to check this destination. Stay clear of the block until you want to leave.
+3. Open the room directory and follow **Entry to hall** down to Y49. Compare the enclosed night ceiling with shaders off and on. Walk through housing, find a communal room, and follow the return directions. Check the stairs for missing steps, blind turns, and unexpected falls.
+4. In survival, mark a turn with Chalk and press **G** to ping a landmark. Check the marker from another angle. On a shared channel, have a second player confirm whether they see it.
+5. Walk into the white block and stay there while the island loads. Check that you arrive on safe ground. Have a second operator who has never visited that island enter the same court from safe ground elsewhere. They should discover the exit and stay in Prison. Compare both players’ records after reconnecting.
+
 ## Operator return
 
-Use `/prison enter` from a stable floor. Inside, `/prison exit` returns to your own saved position and facing after a safety check. A blocked landing preserves the return across retries and restarts. A successful return clears it. The entry record is separate from node bindings and visits. `/prison status`, `/prison visits`, and `/prison cancel` concern only the caller. All commands also work under `/skyweave prison`.
+Use `/skyweave prison enter` from a stable floor. Inside, `/skyweave prison exit` returns to your own saved position and facing after a safety check. A blocked landing preserves the return across retries and restarts. A successful return clears it. The entry record is separate from node bindings and visits. `/prison status`, `/prison visits`, and `/prison cancel` concern only the caller. Use `/prison` as a short alias for `/skyweave prison`.
 
 ## Source ownership
 
@@ -32,7 +42,7 @@ At a second intact table check the saved ingredient and peer withdrawal. In this
 
 Run `python3 scripts/prison_spatial.py` to regenerate, or add `--check` to inspect freshness without writes. Normal resource preparation invokes the same producer. Describe configuration rationale at the authored input; generated resources have no duplicate rationale ledger. Preserve the ordinary dimension ID/type `skyweave_prison:labyrinth` and the distinct generator type `skyweave_prison:spatial_labyrinth`.
 
-New review worlds select `skyweave_prison:court_network` at layout revision 3. Use a matching experimental Compat build on both sides. This branch selects a frozen local Compat candidate for that codec. Obtain the exact producer handoff, copy its verified JAR to the ignored project-relative path declared in `empack.yml`, and compare its SHA-256 with the declared digest before running `empack sync --materialize --yes`. The local file is an additional build input; Git alone does not supply it. Keep occupied worlds with their recorded profiles and matching content. Never replace a generation marker to make a different layout load.
+New review worlds use the `skyweave_prison:spatial_labyrinth` generator with the `skyweave_prison:court_network` profile at layout revision 3 and construction version 8. Use a matching experimental Compat build on both sides. This branch selects a frozen local Compat candidate for that profile. Obtain the exact producer handoff, copy its verified JAR to the ignored project-relative path declared in `empack.yml`, and compare its SHA-256 with the declared digest before running `empack sync --materialize --yes`. The local file is an additional build input; Git alone does not supply it. Keep occupied worlds with their recorded profiles and matching content. Never replace a generation marker to make a different layout load.
 
 The construction settings weight reference and monumental courts, leaving the remaining percentage for tall courts. Adjust the floor light interval from 6 to 12 blocks. DnD sheet metal trims the guard walls, and the crossing uses native Deco platforms. Construction versions 2 through 8 place Cookery oak tables and stoves, white Refurbished sanitation, and oak desks in the room bands. Version 1 retains the unfurnished court. Use a new disposable world to compare these versions.
 
@@ -42,7 +52,7 @@ Use a fresh construction 8 island writer and cold reader before a new restroom w
 
 In `construction.node_levels`, `middle_percent` selects a candidate floor at Y72 and `upper_percent` selects Y96. The remaining share uses Y48. The selected weights are 45, 35 and 20 percent respectively. Use positive whole percentages that leave a positive ground share. Short links to neighboring destinations can lower a chamber to keep walking distances within budget. The exit stands one block above its floor. Keep older worlds on their original policy.
 
-In a new review world, list a district with `/prison courts 0 0 housing` and try nearby districts for other heights. Each exit has its own operator entry command. Click the command under the chosen exit, confirm the middle coordinate is 49, 73 or 97 and send it. Check the white block at that location, descend to the ground hall and follow the housing directions. Region-only entry selects the first chamber. Neither listing nor arrival grants discovery or an Overworld visit.
+In a new review world, list a district with `/prison courts 0 0 housing` and try nearby districts for other heights. Before entry, land on clear, solid ground on the selected main island outside spectator mode. Wait a moment for visit sampling. Check personal totals with `/prison visits` and the selected exit with `/prison status` after entry. Each exit has its own operator entry command. Click the command under the chosen exit, confirm the middle coordinate is 49, 73 or 97 and send it. Check the white block at that location, descend to the ground hall and follow the housing directions. Region-only entry selects the first chamber. Neither listing nor arrival grants discovery or an Overworld visit.
 
 Versions 5 through 8 require `construction.cell_masonry` for the Create small andesite bricks framing cell fronts, dormitory shelves and radial observation booths. Gallery housing has three tiers of cells. Only the middle tier rolls the existing cell cache chance. The other tiers count against the bay limit and add no storage.
 
