@@ -2,6 +2,16 @@
 
 Generated from Git history. Player-facing release summaries are in [release notes](docs/RELEASE_NOTES.md).
 
+## v0.38.0 · 2026-12-23
+
+### Features
+
+- **pack:** Remove Ultramarine and update Compatibility Patches to 0.59.0 ([57cc70f](https://github.com/inherent-design/create-skyweave/commit/57cc70f6529c680c7d65d087f58040a9ce1d3c22))
+
+### Documentation
+
+- **mining:** Distinguish large veins from ordinary ore deposits ([498df92](https://github.com/inherent-design/create-skyweave/commit/498df9205fa239c725e2d71a15e15ef462124d7d))
+
 ## v0.37.0 · 2026-12-22
 
 ### Features
