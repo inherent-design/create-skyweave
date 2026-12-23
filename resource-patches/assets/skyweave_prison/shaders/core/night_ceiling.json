@@ -1,0 +1,26 @@
+{
+  "vertex": "skyweave_prison:night_ceiling",
+  "fragment": "skyweave_prison:night_ceiling",
+  "attributes": ["Position"],
+  "samplers": [],
+  "uniforms": [
+    {
+      "name": "SkyView",
+      "type": "matrix4x4",
+      "count": 16,
+      "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+    },
+    {
+      "name": "SkyProjection",
+      "type": "matrix4x4",
+      "count": 16,
+      "values": [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+    },
+    {
+      "name": "SkyPixel",
+      "type": "float",
+      "count": 2,
+      "values": [0, 0]
+    }
+  ]
+}

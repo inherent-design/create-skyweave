@@ -1,5 +1,5 @@
 {
-  "identity": "skyweave_prison:spatial_review",
+  "identity": "skyweave_prison:court_network",
   "schema": 1,
   "salt": 0,
   "vertical_offset": 32,
@@ -7,5 +7,42 @@
   "floor": "minecraft:polished_andesite",
   "detail": "minecraft:polished_deepslate",
   "light": "minecraft:sea_lantern",
-  "stairs": "minecraft:stone_brick_stairs"
+  "stairs": "minecraft:stone_brick_stairs",
+  "construction": {
+    "version": 8,
+    "node_levels": {
+      "middle_percent": 45,
+      "upper_percent": 35
+    },
+    "cell_masonry": "create:small_andesite_bricks",
+    "reference_percent": 20,
+    "monumental_percent": 20,
+    "lamp_interval": 10,
+    "trim": "dndecor:andesite_sheet_metal",
+    "deck": "createdeco:industrial_iron_catwalk",
+    "table": "kaleidoscope_cookery:table_oak",
+    "basin": "refurbished_furniture:white_basin",
+    "sink": "refurbished_furniture:white_kitchen_sink",
+    "toilet": "refurbished_furniture:white_toilet",
+    "rooms": {
+      "communal_percent": 40,
+      "controlled_percent": 40,
+      "third_wing_percent": 50,
+      "execution_percent": 5,
+      "cell_cache_interval": 12,
+      "stove": "kaleidoscope_cookery:stove",
+      "desk": "refurbished_furniture:oak_desk"
+    },
+    "routes": {
+      "edge_spread": 32,
+      "raised_percent": 70,
+      "upper_crossing_percent": 50,
+      "paired_percent": 65
+    },
+    "galleries": {
+      "masonry": "create:cut_andesite_bricks",
+      "iron": "create:industrial_iron_block",
+      "bench": "minecraft:oak_slab"
+    }
+  }
 }

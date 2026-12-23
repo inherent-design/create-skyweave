@@ -6,17 +6,32 @@
         "authoring/prison-spatial.json"
       ],
       "review": "reviewed",
-      "reason": "Own the spatial-only Prison dimension defaults and palette. Layout revision 2 and its exact profile identity remain unchanged. Superseded foundation/authored generators and yard tooling are retired; old world descriptors require the previous release or a new world, never automatic terrain conversion. Natural entrances, progression, VFX and richer grammar remain future work.",
+      "reason": "Select revision 3 with construction version 8 for new review worlds. Turn the white toilet tanks toward the rear walls in restrooms and isolation cells. Pair 65 percent of eligible raised regional crossings with another gallery, a connecting stair and a glazed light well above the ground passage. Try the middle landing for 45 percent of anchors and the upper landing for 35 percent. Keep a ground-level share and shorten stairs for close destinations. Retain stacked cell galleries and radial observation walks. Frame the housing with Create small andesite bricks. Keep upper galleries, iron supports and passive oak slab benches. Keep the saved structural palette separate from fitting roles. Occupied layouts require their matching recorded generator and profile.",
       "reference": "docs/developers/prison.md",
       "family": "pack-rules"
     },
     {
       "paths": [
         "resource-patches/data/skyweave_prison/dimension_type/labyrinth.json",
+        "resource-patches/data/skyweave_prison/prison_policy/visits.json",
+        "resource-patches/data/skyweave_prison/prison_policy/landings.json",
         "resource-patches/data/skyweave_prison/tags/block/unsafe_landings.json"
       ],
       "review": "reviewed",
-      "reason": "Own the Prison dimension environment and additive unsafe-landing tag. Runtime nodes, personal mappings, protection and operator travel retain their own authority. The retired foundation service-loot table has no retained generator consumer.",
+      "reason": "Own the Prison dimension environment and additive unsafe-landing tag. Set the automatic main-island visit margins independently of saved geometry and personal records. After an eligible return exhausts its center chunk, allow at most three additional dry previews to request a landing chunk on that same main island within 64 blocks on each horizontal axis. Runtime nodes, personal mappings, protection and operator travel retain their own authority. The retired foundation service-loot table has no retained generator consumer.",
+      "reference": "docs/developers/prison.md",
+      "family": "pack-rules"
+    },
+    {
+      "paths": [
+        "resource-patches/data/skyweave_prison/loot_table/rooms/food.json",
+        "resource-patches/data/skyweave_prison/loot_table/rooms/laundry.json",
+        "resource-patches/data/skyweave_prison/loot_table/rooms/medical.json",
+        "resource-patches/data/skyweave_prison/loot_table/rooms/service.json",
+        "resource-patches/data/skyweave_prison/loot_table/rooms/staff.json"
+      ],
+      "review": "reviewed",
+      "reason": "Stock native, one-time Prison barrels with ordinary rations and work supplies. Reserve the limited shears and Healing I rolls for staff and medical stores respectively.",
       "reference": "docs/developers/prison.md",
       "family": "pack-rules"
     }
