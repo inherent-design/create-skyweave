@@ -25,7 +25,7 @@
     {
       "paths": ["authoring/content-retirements.json"],
       "review": "reviewed",
-      "reason": "Retire six DnD catwalk material overlaps in favor of Deco placement/railings, retaining DnD gold/netherite. Swap the six native platform/connected sprite pairs in Visual Patches without copying artwork or changing models. Retire all six Deco sheet-metal blocks in favor of DnD native 1:2 stonecutting and colors; retire only Ultramarine wooden_crate. Preserve saved identities, storage recovery, weights and unrelated features through existing content-policy callbacks.",
+      "reason": "Retire six DnD catwalk material overlaps in favor of Deco placement/railings, retaining DnD gold/netherite. Swap the six native platform/connected sprite pairs in Visual Patches without copying artwork or changing models. Retire all six Deco sheet-metal blocks in favor of DnD native 1:2 stonecutting and colors. Preserve saved identities, storage recovery, weights and unrelated features through existing content-policy callbacks.",
       "reference": "docs/developers/construction.md",
       "family": "pack-rules"
     },

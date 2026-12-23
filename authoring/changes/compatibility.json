@@ -53,18 +53,6 @@
       "reason": "Add only the three optional Create scaffolding IDs to Amendments native bubble-column passability tag. Extend rather than replace the native tag; missing optional blocks are allowed. Native bubble-column and swimming behavior remains with the provider, with the selected integration scope and remaining contexts recorded in the animation guide.",
       "reference": "docs/developers/animation-compatibility.md",
       "family": "pack-rules"
-    },
-    {
-      "paths": [
-        "resource-patches/data/minecraft/tags/item/swords.json",
-        "resource-patches/data/minecraft/tags/item/pickaxes.json",
-        "resource-patches/data/minecraft/tags/item/axes.json",
-        "resource-patches/data/minecraft/tags/item/shovels.json"
-      ],
-      "review": "reviewed",
-      "reason": "Restore the selected Ultramarine porcelain tools to their native vanilla tool-type tags. Their actual SwordItem, PickaxeItem, AxeItem and ShovelItem classes and tier enchantability support the repair. Append optional exact IDs so existing members and provider absence remain valid. Derived vanilla enchantment eligibility and Create/DnD axe-processing ingredient eligibility intentionally follow these tags; preserve tier, attributes, durability, repair material, recipes and acquisition. This is a common gameplay interoperability repair, separate from browsing-lens classification.",
-      "reference": "docs/developers/patches.md#ultramarine-porcelain-tool-tags",
-      "family": "pack-rules"
     }
   ]
 }

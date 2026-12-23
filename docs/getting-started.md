@@ -58,6 +58,8 @@ Traveler's Backpack does not create a competing death block. Its storage, equipm
 
 ## Existing installations
 
+**Upgrading from 0.37.0 or earlier?** Keep a complete backup with the old pack. [0.38.0 removes Ultramarine](RELEASE_NOTES.md#existing-worlds), so opening an existing world can lose blocks and stored items. Start a new world for this version.
+
 Read the target release's notes and back up local data before updating. Stop the client/server before replacing files. Preserve saves, generation configuration, player settings, and other installation-local files. An ordinary update does not require terrain regeneration or DH cache deletion.
 
 Install the complete selected mod set. Do not leave obsolete JARs beside replacements or update DH independently of the Compat integration qualified for that release. Shader presets are separate files; replacing only a JAR does not apply them. Reference installs need the matching launcher/bootstrap assets as well as game content; see [installation maintenance](developers/installations.md#update-a-reference-installation). [Server updates](server.md#updates) additionally cover access lists, world data, and SQLite/WAL handling.

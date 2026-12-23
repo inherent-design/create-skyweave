@@ -1,5 +1,9 @@
 # Browse structures and find landing places
 
+## Export an island survey
+
+Level 4 operators can run `/skyweave debug atlas` from the survey center or specify the spacing in blocks, such as `/skyweave debug atlas 4`. Use `/skyweave debug atlas cancel` to stop sampling. Keep the [survey file](https://github.com/inherent-design/skyweave-compat/blob/v0.59.0/docs/configuration/operator-tools.md#island-atlas) private because it includes the seed and coordinates.
+
 ## Browse structures
 
 Open Just Enough Structures with **F12**, grouped with the capture/debug tool shortcuts. Browse registered structures, inspect their preview, and use its EMI integration to find structure loot. A preview is generated through the structure provider; it does not locate or guarantee a particular placed structure in your world.

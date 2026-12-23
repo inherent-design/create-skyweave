@@ -115,14 +115,14 @@ The earlier `modpack-testing/projects/create-sky-resources/fixture.py` layout an
 
 ## Coverage
 
-The last full generated baseline contains **1,132 comparison cases in 19 districts**. The optional `construction-review` district adds seven authored cases when its providers qualify; the installed manifest owns the actual admitted count. Its six concern headings organize related destinations; districts remain independently resettable. All 1,059 earlier case identities are retained. The inferred earlier registry had 9,266 blocks; the current registry has 13,941. New coverage targets changed mechanisms and representative native content rather than expanding every generated shape, color, or furniture wood.
+The earlier full baseline, before the architecture and furniture selections changed, contained **1,132 comparison cases in 19 districts**. The optional `construction-review` district adds seven authored cases when its providers qualify; the installed manifest owns the actual admitted count. Its six concern headings organize related destinations; districts remain independently resettable. All 1,059 earlier case identities are retained. The inferred earlier registry had 9,266 blocks; the current registry has 13,941. New coverage targets changed mechanisms and representative native content rather than expanding every generated shape, color, or furniture wood.
 
 Total district floor area falls from 368,648 to 324,432 blocks, about 12%, despite the 73 added cases. Full layout changes require a newly generated debug save; additive district updates preserve the existing layout. Neither operation migrates a player world. The generated manifest owns exact cases, positions, input hashes, and omissions.
 
 | Concern | Cases | Destinations and additions |
 | --- | --: | --- |
 | Transparency and connected surfaces | 494 | Glass, frames, panes, and mesh; exposed Copycat glass/stone controls |
-| Materials and placement | 179 | Construction materials, partial blocks, native offset/drop/history bed, Copycat door CT modes, bridge parts, and Ultramarine/Rechiseled wall palettes |
+| Materials and placement | 179 | Construction materials, partial blocks, native offset/drop/history bed, Copycat door CT modes, bridge parts, and Rechiseled wall palettes |
 | Furniture and acquisition | 97 | Storage, workstations, props, Cookery/Tavern and Refurbished/Hands-On Furniture, native power/crafting, and fishing displays/crates |
 | Interaction, signals and effects | 86 | Redstone, native use/fill states, jukebox, fluids, and effects |
 | Machines and transport | 53 | Create mechanisms, addons, flight parts, Linear Bearing, and linkage |

@@ -1,8 +1,0 @@
-{
-  "schema": 1,
-  "feature": "ultramarine:overworld_jade_ore_placed",
-  "family": "ultramarine:jade",
-  "required": false,
-  "action": "ADAPT",
-  "profile": "create_skyweave:reference"
-}

@@ -22,7 +22,7 @@ The whitelist is enabled and enforced. Files live under `game/`, with the defaul
 
 New worlds use `skyweave_compat:islands_v1`. Keep the matching Compat artifact and generation configuration with the save. Changing `level-type` does not convert an existing world, and incompatible changes to a marked generation identity are rejected.
 
-The server template sets `allow-nether=false`. Compat's default-on policy also prevents portal activation and Nether entry in marked Skyweave worlds, including singleplayer. Fire, inert ruins, saved dimension/player data, and unmarked worlds retain their own behavior. Do not delete Nether files to apply this policy. Existing server properties remain local until the operator changes them; [dimension policy](developers/team-world-progress.md#dimension-access-policy) describes the boundaries.
+The server template sets `allow-nether=false`. Compat's default-on policy also prevents Nether portal activation and Nether entry in marked Skyweave worlds, including singleplayer. Fire, inert ruins, saved dimension/player data, and unmarked worlds retain their own behavior. Do not delete Nether files to apply this policy. Existing server properties remain local until the operator changes them; [dimension policy](developers/team-world-progress.md#dimension-access-policy) describes the boundaries.
 
 <a id="garbage-collection"></a>
 
@@ -57,6 +57,8 @@ The Overworld map covers saved chunks, including unvisited pregenerated terrain,
 Files under `game/config/bluemap/` are seeded, preserving operator edits. If retaining an older map's horizontal crop, remove its active `min-x`, `max-x`, `min-z`, and `max-z` only when deliberately expanding it, then restart. Console command `bluemap` shows status; newly saved chunks are picked up automatically. [BlueMap integration](developers/compatibility.md#bluemap-model-parsing) describes rendering limits.
 
 ## Updates
+
+**Upgrading from 0.37.0 or earlier?** Keep a complete backup with the old pack. [0.38.0 removes Ultramarine](RELEASE_NOTES.md#existing-worlds), so opening an existing world can lose blocks and stored items. Start a new world for this version.
 
 Stop the server cleanly and follow [reference-installation maintenance](developers/installations.md#update-a-reference-installation). Preserve:
 

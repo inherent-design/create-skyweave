@@ -16,15 +16,14 @@ class ContentRetirementTests(unittest.TestCase):
     def setUp(self):
         self.document = json.loads((ROOT / 'authoring/content-retirements.json').read_text())
 
-    def test_only_the_selected_material_overlaps_and_crate_are_retired(self):
+    def test_only_the_selected_material_overlaps_are_retired(self):
         resources, retired = entries(self.document)
         expected = {f'dndecor:{material}_catwalk' for material in ['andesite', 'brass', 'copper', 'industrial', 'iron', 'zinc']}
-        expected.add('ultramarine:wooden_crate')
         expected.update(f'createdeco:{material}_sheet_metal' for material in
                         ['andesite', 'brass', 'copper', 'industrial_iron', 'iron', 'zinc'])
         self.assertEqual(retired['item'], expected)
         self.assertEqual(retired['block'], expected)
-        self.assertEqual(len(resources), 26)  # Thirteen recipes and their recipe-book advancements.
+        self.assertEqual(len(resources), 24)  # Twelve recipes and their recipe-book advancements.
         self.assertFalse(any('loot_table' in path for path in resources))
         self.assertFalse(any('catwalk' in item and item.startswith('createdeco:') for item in retired['item']))
         self.assertTrue({'dndecor:gold_catwalk', 'dndecor:netherite_catwalk'}.isdisjoint(retired['item']))
@@ -57,7 +56,7 @@ class ContentRetirementTests(unittest.TestCase):
         members = json.loads(output['data/skyweave_compat/tags/item/disabled_furniture_items.json'])['values']
         ids = {member['id'] for member in members}
         self.assertIn('refurbished_furniture:white_cooler', ids)
-        self.assertIn('ultramarine:wooden_crate', ids)
+        self.assertTrue(entries(self.document)[1]['item'].issubset(ids))
         self.assertTrue(all(not member['required'] for member in members))
         self.assertFalse(any('/loot_table/' in key for key in output))
         owners = {item for group in json.loads((ROOT / 'authoring/emi-groups.json').read_text())['groups'] for item in group['members']}

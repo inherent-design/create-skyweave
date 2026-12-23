@@ -26,14 +26,11 @@ class IslandOresTest(unittest.TestCase):
             if rule['action'] == 'ADAPT':
                 self.assertIn(rule['profile'], profiles)
             rules[key] = rule
-        self.assertEqual(17, len(rules))
+        self.assertEqual(14, len(rules))
         self.assertEqual({
             'minecraft:ore_diamond': (7, 11), 'createpropulsion:ore_platinum': (7, 11),
             'minecraft:ore_redstone': (4, 6), 'minecraft:ore_redstone_lower': (8, 10),
         }, {key: (row['expectedCount'], row['attempts']) for key, row in rules.items() if row['schema'] == 2})
         for key in ['minecraft:ore_gold_extra', 'create:zinc_ore']:
             self.assertEqual('LEGACY', rules[key]['action'])
-        for mineral in ['hematite', 'jade', 'magnesite']:
-            self.assertEqual('create_skyweave:reference', rules[f'ultramarine:overworld_{mineral}_ore_placed']['profile'])
         self.assertEqual(4, sum(row['family'] == 'createpropulsion:platinum' for row in rules.values()))
-        self.assertNotIn('ultramarine:nether_cobalt_ore_placed', rules)

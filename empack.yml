@@ -1,7 +1,7 @@
 schema: 6
 pack:
   name: Create - Skyweave
-  version: 0.37.0
+  version: 0.38.0
   id: create_skyweave
   description: Sky islands, airships and engineering. Requires Java 21. The default game heap can use 12 GiB; allow additional system memory for the operating system, graphics, and other applications.
   authors:
@@ -675,10 +675,10 @@ dependencies:
     source:
       kind: url
       downloads:
-        - https://github.com/inherent-design/skyweave-compat/releases/download/v0.58.0/skyweave-compat-0.58.0-mc1.21.1-neoforge.jar
+        - https://github.com/inherent-design/skyweave-compat/releases/download/v0.59.0/skyweave-compat-0.59.0-mc1.21.1-neoforge.jar
     digests:
-      sha256: c7a7773e616185723fe2e3527fc18a46b2924088a85296667bbff7de456bf987
-      sha512: 1b5e49a33f6b7f0fface6daf12a9af0904488d181773f15d6bdc4116aa162aff23b171239a2bd14a605968391c7bccede991ea1055ee8a1b62de488cfbd11387
+      sha256: 99ca695e17aa60be515709df4505e89dd018a66162d6bd0ddbc79e40d04d0bc0
+      sha512: d21023a16862046820b1ff4f64f58d1c5f8222eba90475fdc32b98a52c51db966545e9196ab6ae717ca0fbdf7a5ae0d6bfc1f757f62e892de25f5a4141bba13d
     type: mod
     side: both
   reform:
@@ -951,7 +951,6 @@ dependencies:
   hands-on-fishing:
     source: curseforge:hands-on-fishing
     pin: "10237359"
-  ultramarine: modrinth:ultramarine
   hands-on-furniture:
     source:
       identity:

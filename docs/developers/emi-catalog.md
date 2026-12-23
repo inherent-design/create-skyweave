@@ -30,18 +30,18 @@ The [integration records](verification/integrations.md#emi-domain-lens-catalog-1
 
 ## Catalog boundaries and review inventory
 
-The source contains 193 pack families (87 material palettes and 106 functional/acquisition families), 9,277 distinct pack-owned item IDs, and 26 native replacements. Exact IDs in `authoring/emi-groups.json` are the maintained membership inventory; this table describes its boundaries rather than duplicating that source.
+The source contains 158 pack families (78 material palettes and 80 functional/acquisition families), 8,631 distinct pack-owned item IDs, and 26 native replacements. Exact IDs in `authoring/emi-groups.json` are the maintained membership inventory; this table describes its boundaries rather than duplicating that source.
 
 | Collection | Current boundary |
 | --- | --- |
-| Architecture | Cross-provider finished-material palettes, including vanilla/Macaw's/Rechiseled/AP/Create/DnD/Ultramarine forms. Include base, cut, and layered blocks as well as slabs/stairs. A diamond paving pattern does not make an andesite path Diamond. |
+| Architecture | Cross-provider finished-material palettes, including vanilla/Macaw's/Rechiseled/AP/Create/DnD forms. Include base, cut, and layered blocks as well as slabs/stairs. A diamond paving pattern does not make an andesite path Diamond. |
 | Copycat | 89 effective building items across Create, Copycats+, Linear Bearing, Aeroworks, Simulated Copycats, and Propulsion. Grouping does not qualify their rendering or placement. |
 | Furniture | Complete chairs, stools, floor chairs, tables, desks, sofas, cabinets, kitchen cabinetry/drawers, sinks/basins, baths, toilets, coolers, crates, jars, and related object families across suitable providers. Type precedes wood/color; no second material owner. |
 | Mechanisms and logistics | Flywheels, fans, cogwheels, millstones, crushing wheels, boilers, display boards, containers/vaults, package handlers, and other repeated objects. Native abilities remain distinct children. Unique production machinery stays individual. |
 | Cookery | 106 prepared dishes/servings and nine drinks. Defining cooking recipes plus reviewed special/served outputs supply membership; raw meat, dough, dried tea ingredients, seeds, and furniture do not inherit the umbrella. |
 | Fishing | 241 effective catch IDs across eight groups: basic, lakes/rivers, ocean, underground, Nether, lava, void, and air/End skies. Tide supplies explicit journal categories. Starcatcher guide dimension/fluid/biome labels receive shallow reconciliation; there is no new habitat solver. Shared vanilla catches follow Tide's category. Rods, bait, buckets, and incidental junk stay outside these catches. |
 | Propagation | 16 seeds/crop starters including cocoa and pitcher pods, five fungi/wart, and ten vegetative starters; native saplings retain tree propagules. Raw carrots/potatoes intentionally have the planting owner. These are viewer memberships, not new gameplay seed tags. |
-| Equipment and components | Proper native tools, reviewed armor slots, backpacks, Chalk colors, tackle boxes/boats, wingsuits, parachutes, and appropriate repeated equipment. The porcelain tool-tag repair feeds native tool groups; no tool roster is frozen in viewer resources. |
+| Equipment and components | Proper native tools, reviewed armor slots, backpacks, Chalk colors, tackle boxes/boats, wingsuits, parachutes, and appropriate repeated equipment. Native tags supply the tool groups. |
 | Former groups | Every current member from both the earlier 469-family source and the rejected 90-family iteration is accounted for. Retired Bridges items remain absent; the sole remaining individual former member is polished Ebony plank stock, with no second architectural Ebony peer after furniture moves to type families. |
 
 The largest current family is Bricks at 278 IDs. That is a source count, not a one-page usability claim. No numerical/alphabetical subdivisions or duplicate shape groups are used to conceal its size. Owner review should check large palettes and representatives as well as the newly covered families.

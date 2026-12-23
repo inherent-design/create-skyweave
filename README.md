@@ -36,6 +36,8 @@ The [documentation home](docs/README.md) links all player guides. [Included cont
 
 ## Update or recover
 
+**Upgrading from 0.37.0 or earlier?** Keep a complete backup with the old pack. [0.38.0 removes Ultramarine](docs/RELEASE_NOTES.md#existing-worlds), so opening an existing world can lose blocks and stored items. Start a new world for this version.
+
 Read the target release's instructions, back up local data, and stop the client or server before updating. Keep matching client/server content, preserve worlds and preferences, and use the complete launcher/bootstrap payload with its game files. Follow [client updates](docs/getting-started.md#existing-installations) or [server updates](docs/server.md#updates); ordinary updates do not require world regeneration or deleting DH data.
 
 Right-click your own YiGD grave to recover its contents. Authored defaults retain void graves and prefer the last grounded position, while supported graves on Sable decks can move with the ship. If recovery remains pending, ask the operator; [death and recovery](docs/getting-started.md#death-and-recovery) explains the limits and equipped backpack behavior.

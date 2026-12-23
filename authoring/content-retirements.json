@@ -78,17 +78,6 @@
       ],
       "retained": [],
       "reason": "Prefer Design n\u2019 Decor sheet-metal textures and preserve its native 1:2 stonecutting and colored-sheet acquisition. Catwalk selection is separate."
-    },
-    {
-      "dependency": "ultramarine",
-      "input_sha1": "dc134240c56a9fa6a0ab8db9c0e92d859d03b876",
-      "input_sha256": "91537fe70699f6c44eea9d86c1b4ea0e1883dd38855b1d55e17018e7275f3d03",
-      "disabled_items": ["ultramarine:wooden_crate"],
-      "disabled_blocks": ["ultramarine:wooden_crate"],
-      "disabled_recipes": ["ultramarine:wooden_crate"],
-      "disabled_advancements": ["ultramarine:recipes/decorations/wooden_crate"],
-      "retained": [],
-      "reason": "Retire only the general-purpose wooden crate; preserve Ultramarine and its other containers."
     }
   ]
 }

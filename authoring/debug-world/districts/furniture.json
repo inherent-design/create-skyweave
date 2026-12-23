@@ -65,10 +65,7 @@
       "selector": {
         "ids": [
           "refurbished_furniture:workbench",
-          "refurbished_furniture:dark_electricity_generator",
-          "ultramarine:chisel_table",
-          "ultramarine:brick_kiln",
-          "ultramarine:woodworking_workbench"
+          "refurbished_furniture:dark_electricity_generator"
         ],
         "optional": true
       }

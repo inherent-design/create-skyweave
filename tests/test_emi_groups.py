@@ -87,7 +87,7 @@ class EmiGroupsTest(unittest.TestCase):
         self.assertNotEqual(owner['createdeco:brass_bars'], owner['createdeco:copper_bars'])
         for item in ['create:mechanical_press', 'create:andesite_casing', 'minecraft:oak_boat',
                      'starcatcher:bottled_letter', 'starcatcher:message_in_a_bottle', 'starcatcher:broken_bottle',
-                     'starcatcher:starcaught_bucket', 'ultramarine:woodworking_workbench']:
+                     'starcatcher:starcaught_bucket']:
             self.assertNotIn(item, owner)
         self.assertEqual('function/tackle_boxes', owner['starcatcher:tackle_box_blue'])
         self.assertEqual('function/tackle_box_boats', owner['starcatcher:oak_tackle_box_boat'])
@@ -105,7 +105,6 @@ class EmiGroupsTest(unittest.TestCase):
             'refurbished_furniture:white_stool': 'function/stools',
             'refurbished_furniture:white_kitchen_cabinetry': 'function/kitchen_cabinetry',
             'kaleidoscope_cookery:chair_oak': 'function/chairs',
-            'ultramarine:ebony_chair': 'function/chairs',
             'kaleidoscope_tavern:white_bar_stool': 'function/stools',
             'dndecor:white_flywheel': 'function/flywheels',
             'dndecor:white_large_fan': 'function/fans',

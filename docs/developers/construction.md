@@ -1,6 +1,6 @@
 # Construction and physical markings
 
-The Main construction selection targets Minecraft 1.21.1 / NeoForge 21.1.265 and includes Additional Placements, Ultramarine, Refurbished Furniture, Hands-On Furniture, and Framework alongside Offgrid, Chalk, Rechiseled, Create, and Copycats+. Exact selections remain in `empack.yml` and `empack.lock`. Amendments and Freshly Updated Animations are also selected; Supplementaries and Quark remain deferred. Published and installed versions retain their own release and installation evidence.
+The Main construction selection targets Minecraft 1.21.1 / NeoForge 21.1.265 and includes Additional Placements, Refurbished Furniture, Hands-On Furniture, and Framework alongside Offgrid, Chalk, Rechiseled, Create, and Copycats+. Exact selections remain in `empack.yml` and `empack.lock`. Amendments and Freshly Updated Animations are also selected; Supplementaries and Quark remain deferred. Published and installed versions retain their own release and installation evidence.
 
 ## Effortless batch placement
 
@@ -36,7 +36,7 @@ The pack disables Chalk's optional edible Strength buff through `defaultconfigs/
 
 ## Construction contracts
 
-The selected cross-provider cuts prefer Create Deco's andesite, brass, copper, industrial-iron, iron, and zinc catwalks over Design n' Decor's corresponding materials. DnD's gold and netherite catwalks remain because Deco has no matching materials. DnD's layerable thickness is intentionally relinquished for the six overlapping materials; Deco's stairs and railings remain separate useful forms. Ultramarine's wooden crate is retired independently of its other content. `authoring/content-retirements.json` owns the exact item, block, recipe, and recipe-book advancement identities.
+The selected cross-provider cuts prefer Create Deco's andesite, brass, copper, industrial-iron, iron, and zinc catwalks over Design n' Decor's corresponding materials. DnD's gold and netherite catwalks remain because Deco has no matching materials. DnD's layerable thickness is intentionally relinquished for the six overlapping materials; Deco's stairs and railings remain separate useful forms. `authoring/content-retirements.json` owns the exact item, block, recipe, and recipe-book advancement identities.
 
 These cuts reuse the current pack content-policy callbacks and optional tags. Old block IDs, container contents recovery, and existing Sable weight classifications remain; no placed block is converted or deleted. Remove retired items from authored EMI families without regrouping unrelated materials or hiding unmatched variants.
 
@@ -72,25 +72,15 @@ Managed `config/refurbished_furniture.server.toml` sets the native delivery queu
 
 The trampoline restriction removes acquisition, discovery, and new placement. It does not intercept collision callbacks on trampolines already placed in a save; their native bouncing remains. Setting the native maximum bounce height to zero would still leave the separate boat-bounce path and fall handling. Fully neutralizing existing trampolines needs a separately qualified Compat extension, rather than a misleading configuration-only claim or automatic world edits.
 
-Cookery's shelf, food processing, and furniture retain their existing identities and storage semantics. Ultramarine keeps separate chisel-table template/material/color inputs, woodworking, composite smelting, and architectural materials; it is not folded into Rechiseled's chisel or CNM's material switcher.
+Cookery's shelf, food processing, and furniture retain their existing identities and storage semantics.
 
 The [Refurbished Furniture audit](refurbished-furniture-review.md) retains the original comparison and proposals. The selected policy above supersedes its power and recipe recommendations; recipe redesign remains deferred.
-
-Ultramarine’s brick kiln accepts fuel from above, ingredients horizontally, and output extraction below. A full output stack preserves the inputs; freeing one space permits one native craft. The optional `ultramarine.kiln_output_components` Compat guard also requires existing output components to match the recipe result. Without it, the native kiln can consume an ordinary result into a named output stack and give that result the existing name. With the guard enabled, incompatible output leaves the ingredients and fuel untouched. Explicit false restores native behavior. These checks use registered sided handlers and actual processing ticks; hopper entities and fresh-process persistence remain separate checks.
-
-The porcelain tool-type data repair restores their standard native tags without changing Ultramarine’s tier, recipes, or acquisition. See [tool-tag maintenance](patches.md#ultramarine-porcelain-tool-tags) for affected enchantment/automation consumers and the outstanding native qualification gate.
 
 Cookery's kitchen shelf stores up to 256 matching items, including their components. Its native serializer stores the item exemplar separately from the count, and its block-drop path splits the contents into ordinary stack sizes. Normal interaction transfers one item; sneaking requests a bulk transfer. Tables preserve displayed items and carpet color, while chairs and stools use native seat entities. These source-reviewed contracts remain distinct from simple decorative shapes and Hands-On Furniture cabinets. Their full automation, seating, and recovery journeys are not newly qualified by this review.
 
 Hands-On Furniture uses Diegesis's focused station interaction for the cabinet. A repeated native client journey placed one named item separately and the remaining four in slot 159, beyond Refurbished's original 27 menu slots. Native serialization retained both stacks, and native block recovery returned the cabinet and all five items. This supports the inspected extended-storage path; it does not establish every appliance, hopper, full-container, downgrade, or moving-frame behavior. The closed-cabinet captures do not establish interior item rendering or door animation.
 
-The chisel-table player path uses a material, a reusable template, and the recipe's colors in separate slots. A repeated native client journey for black/white/blue carved wood consumed one log and one of each required dye, kept a named template, returned the remaining inputs when the menu closed, and recovered the placed table through native drops and pickup. Use the recipe viewer for each template and color combination; this representative journey does not establish every recipe's resource supply or all workstation behavior. The reviewed native menu showed the material, template, colors, and result without missing textures.
-
-The woodworking workbench retains its native recipe selector and material costs. A repeated client journey selected the acacia-bracket recipe, consumed one acacia log, returned seven unused logs, and recovered the workbench. The cabinet's native door control also opened the inspected interior while preserving the storage/recovery checks. These are representative operations; broader recipe access and moving-frame behavior remain separate checks.
-
-The brick kiln keeps native two-input processing and fuel costs. A repeated client journey first retained both ingredients without fuel, then consumed one unfired roof tile, one black dye powder, and one of three coal to make one black roof tile after 20 native ticks. Menu recovery preserved the two named leftover coal, and native block recovery returned the kiln with one point of wear on the named iron pickaxe. This establishes the inspected recipe/menu path; full-output, automation, saved reopening, and natural ingredient supply remain separate checks.
-
-Ultramarine's porcelain tools keep their native behavior for the first playtest. The inspected tier is fast and fragile, with 16 durability, and the current native harvest check accepts obsidian. No iron-tier restriction is selected.
+The cabinet’s native door control also opened the inspected interior while preserving storage and recovery.
 
 The earlier native baseline, before the selected workbench/electricity restrictions, required electricity for Refurbished's construction workbench. That inspected journey first refused crafting without power, connected a generator with the native wrench, supplied coal through Hands-On Furniture, and enabled the generator. Crafting one oak storage cabinet consumed eight planks and one iron ingot. Recovery returned both machines through native drops and pickup with a named iron pickaxe that took two durability. The generator requires a suitable tool; barehand destruction is not a recovery route. One observed generator sound handle became inactive after removal. This does not establish every appliance, electrical network, audible transition, or remote interaction.
 
@@ -142,7 +132,7 @@ See [fWA integration and proposed repairs](construction-candidates.md#fwa-integr
 
 A small native Sable assembly retains exact Copycat material and consumed-item components, Refurbished cabinet contents, and Offgrid half-block offset and logged-pane data through real translation, tilt, and native landing. The offset comes from a native placement candidate, and its support travels with the assembly. A separate gravity/contact journey reaches the original bell collision callback, then drops and lands the assembly through native simulation. Native mass, collision boxes, and prototype volumes remain their own quantities; an offset cell's collision union is not assumed to equal its prototype volume. These checks do not establish every collision shape or shaders in motion.
 
-A native writer and fresh-process reader preserve the selected materials, cabinet contents, and cell data, together with the kiln’s incompatible named output, without consuming its inputs or fuel. This is saved reopening of the selected specimen, not every furniture inventory or automated processing route.
+A native writer and fresh-process reader preserve the selected materials, cabinet contents, and cell data. This is saved reopening of the selected specimen, not every furniture inventory or automated processing route.
 
 A native Create motor and mechanical bearing also carry the selected mixed specimen through a real rotation and return, preserving both Copycat consumed-material components, cabinet contents, and the native Offgrid carried-cell offset and logged pane. Plain assemblies before and after the mixed case retain their data as well. This covers the inspected horizontal bearing and payload; it does not establish every contraption type or rendering during replay. The unpaid test fixture accounts for native returned materials separately from player harvesting.
 

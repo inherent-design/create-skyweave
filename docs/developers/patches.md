@@ -179,16 +179,6 @@ Compat's default-on `snow_real_magic.island_climate` and `snow_under_trees.islan
 
 The [snow consumer contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/adapters.md#optional-snow-consumers) owns the query boundaries and missing-context policy. On provider or generator updates, compare actual warm/cold placement and melting, precipitation classification, nested queries, saved reopening, explicit-off and valid foreign-world controls. Neither high physical altitude nor a warm biome name alone establishes the intended island temperature.
 
-## Ultramarine porcelain tool tags
-
-Resource Patches appends the selected Ultramarine porcelain sword, pickaxe, axe, and shovel to `minecraft:swords`, `minecraft:pickaxes`, `minecraft:axes`, and `minecraft:shovels` respectively. Each resource merges existing values and names one optional item ID, so absent Ultramarine does not make a tag entry mandatory. Do not add browsing-only planting or food membership to common gameplay tags as part of this repair.
-
-Ultramarine 0.7 constructs ordinary vanilla tool classes with a tier enchantability of 24 but omits these native tool types. Repairing them intentionally restores derived vanilla enchantment eligibility, native EMI tool-family membership, and tag-based Create/DnD axe-processing eligibility. Tool tier, damage attributes, durability, repair material, recipe costs/results, and acquisition remain native. The repair does not add a recipe, bypass progression, or change held-tool retention policy.
-
-On provider updates, inspect the four actual registrations and effective native tags. Retire these entries when upstream supplies equivalent membership; a version change alone is insufficient. Prepare with the [owning build wrapper](build.md), then check current client/server tool membership, supported and unsupported enchantments, Create/DnD deployer recipe matches and preserved held-tool components, and native optional-entry behavior with the provider missing. The prepared native fixture uses an existing owned bench; a source/build pass does not establish those live behaviors.
-
-The [verification record](verification/integrations.md#ultramarine-porcelain-tool-tag-repair) separates completed source/build checks from the remaining native gate. Installation and publication are separate selections.
-
 ## Staged structure and biome additions
 
 The [candidate review](worldgen-candidates.md) owns the selected YUNG's, Lithostitched, village and Geophilic additions, exclusions, generated controls and unqualified seams. Recheck shared structure-family admission, native versus replacement starts, custom pieces and heights, resolved pool/template ownership and loot schemas together. CTOV's automatic injections are disabled in favor of the generated unified sets; Towns and Towers' source schedules are replaced while compatible regional profiles remain; Better Villages supplies selected replacement template paths with its own placement override disabled. Regenerate through `authoring/villages.json` and the Resource Patches builder. Cristel Lib's town/tower source toggles must stay inert, or its runtime pack rebuilds the old schedules. Do not use only a vanilla resource diff to qualify these different boundaries.

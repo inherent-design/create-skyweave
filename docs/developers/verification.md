@@ -2,6 +2,14 @@
 
 Each section records its tested source or release and its limits. Historical pass counts and dependency versions do not describe every later working tree. Procedures live in [build and release](build.md), behavior in the domain guides, and exact selected content in the [inventory](../MODLIST.md).
 
+## 0.38.0 upgrade checks
+
+A disposable dedicated server used the Skyweave Islands preset, seed 42, Java 21, NeoForge 21.1.265, and the exported 12 GiB heap setting. The fixture paired the 0.59.0 runtime with the 0.38.0 Resource Patches and added a test observer. It used loopback networking and a fresh save. The server admitted 12 ore decisions across 40 roots, saved, and reopened with the same generation file digest. Simulated players activated both portal orientations and resolved both destinations on each run. These checks do not cover a player crossing, visuals, or conversion of existing saves.
+
+All 167 server mod files matched the release-mode reference export by SHA-256. The observer was separate. The Prism, server, Modrinth, and Replay Studio exports shared one Resource Patches payload and pointed to the same public Compat runtime. The pack tests passed all 363 cases. These checks did not launch a graphical client or upgrade a personal installation.
+
+The previous 0.37.0 server log and the new startup log contained the same 295 distinct missing tag references by ID and provider, including Axiom entries. Both reported the unknown Copycats catwalk in Sable and the unavailable accelerated Power Grid backend. These diagnostics remain open.
+
 ## Public cookbook and settings patch intake
 
 The intake based on Main `f392d76` selects public [Cooking: The Book 0.3.1](https://github.com/inherent-design/cooking-the-book/releases/tag/v0.3.1), source `63373da`, and [re:form 0.9.1](https://github.com/inherent-design/reform/releases/tag/v0.9.1), source `470bc06`. Anonymous downloads match both release checksum manifests, tag sources, and archive CRCs. The book requires stable re:form `[0.9.1,0.10.0)`; public Compat 0.55.0 and Styled 0.6.3 already admit the library patch. Native Cookery 1.7.0 and Diegesis beta.28 meet the book’s requirements.

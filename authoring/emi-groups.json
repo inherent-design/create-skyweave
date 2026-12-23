@@ -2,32 +2,6 @@
   "schema": 2,
   "groups": [
     {
-      "id": "function/architectural_motifs",
-      "label": "Architectural motifs",
-      "members": [
-        "ultramarine:blue_fangxin_pattern",
-        "ultramarine:blue_fangxin_pattern_edge",
-        "ultramarine:carved_zhaotou_pattern",
-        "ultramarine:circular_yellow_carved_pattern",
-        "ultramarine:flame_arch_wall_pattern",
-        "ultramarine:glazed_central_wall_pattern",
-        "ultramarine:golden_dragon_fangxin_pattern",
-        "ultramarine:grass_lucky_motif_1",
-        "ultramarine:grass_lucky_motif_2",
-        "ultramarine:grass_lucky_motif_3",
-        "ultramarine:green_fangxin_pattern",
-        "ultramarine:green_fangxin_pattern_edge",
-        "ultramarine:large_yellow_carved_pattern",
-        "ultramarine:long_yellow_carved_zhaotou_pattern",
-        "ultramarine:medium_yellow_carved_pattern",
-        "ultramarine:qing_golden_dragon_ceiling",
-        "ultramarine:yellow_carved_fangxin_edge_pattern",
-        "ultramarine:yellow_carved_fangxin_pattern",
-        "ultramarine:yellow_carved_pattern",
-        "ultramarine:yellow_carved_zhaotou_pattern"
-      ]
-    },
-    {
       "id": "function/backpacks",
       "label": "Backpacks",
       "members": [
@@ -78,21 +52,6 @@
       ]
     },
     {
-      "id": "function/baskets",
-      "label": "Baskets",
-      "members": [
-        "kaleidoscope_cookery:fruit_basket",
-        "ultramarine:apple_basket",
-        "ultramarine:bamboo_tea_basket",
-        "ultramarine:cabbage_basket",
-        "ultramarine:celery_basket",
-        "ultramarine:eggplant_basket",
-        "ultramarine:empty_bamboo_tea_basket",
-        "ultramarine:orange_basket",
-        "ultramarine:pear_basket"
-      ]
-    },
-    {
       "id": "function/baths",
       "label": "Baths",
       "members": [
@@ -133,9 +92,7 @@
         "minecraft:purple_bed",
         "minecraft:red_bed",
         "minecraft:white_bed",
-        "minecraft:yellow_bed",
-        "ultramarine:ebony_bed",
-        "ultramarine:oak_bed"
+        "minecraft:yellow_bed"
       ]
     },
     {
@@ -162,36 +119,6 @@
       ]
     },
     {
-      "id": "function/bonsai",
-      "label": "Bonsai",
-      "members": [
-        "ultramarine:bamboo_bonsai",
-        "ultramarine:green_porcelain_vase_bonsai",
-        "ultramarine:large_bonsai",
-        "ultramarine:large_greeting_pine_bonsai",
-        "ultramarine:large_white_porcelain_vase_bonsai",
-        "ultramarine:medium_bonsai",
-        "ultramarine:medium_greeting_pine_bonsai",
-        "ultramarine:medium_white_porcelain_vase_bonsai",
-        "ultramarine:red_coral_bonsai",
-        "ultramarine:red_plum_bonsai",
-        "ultramarine:small_green_porcelain_vase_bonsai",
-        "ultramarine:small_greeting_pine_bonsai",
-        "ultramarine:small_white_porcelain_vase_bonsai",
-        "ultramarine:tall_blue_and_white_porcelain_bonsai",
-        "ultramarine:tall_blue_vase_bonsai"
-      ]
-    },
-    {
-      "id": "function/bookshelves",
-      "label": "Bookshelves",
-      "members": [
-        "minecraft:bookshelf",
-        "ultramarine:bookshelf",
-        "ultramarine:bookshelf_variant"
-      ]
-    },
-    {
       "id": "function/boots",
       "label": "Boots",
       "members": [
@@ -206,33 +133,6 @@
         "minecraft:netherite_boots",
         "tide:dragonfin_boots"
       ]
-    },
-    {
-      "id": "function/brick_ingredients",
-      "label": "Brick ingredients",
-      "members": [
-        "ultramarine:black_brick",
-        "ultramarine:brownish_red_stone_brick",
-        "ultramarine:cyan_brick",
-        "ultramarine:fired_brick",
-        "ultramarine:unfired_black_brick",
-        "ultramarine:unfired_brownish_red_stone_brick",
-        "ultramarine:unfired_clay_brick",
-        "ultramarine:unfired_cyan_brick"
-      ]
-    },
-    {
-      "id": "function/candlesticks",
-      "label": "Candlesticks",
-      "members": [
-        "ultramarine:jade_candlestick",
-        "ultramarine:tricolor_candlestick"
-      ]
-    },
-    {
-      "id": "function/censers",
-      "label": "Censers",
-      "members": ["ultramarine:bronze_censer", "ultramarine:royal_censer"]
     },
     {
       "id": "function/chairs",
@@ -291,11 +191,7 @@
         "refurbished_furniture:mangrove_chair",
         "refurbished_furniture:oak_chair",
         "refurbished_furniture:spruce_chair",
-        "refurbished_furniture:warped_chair",
-        "ultramarine:chair_with_yellow_cushion",
-        "ultramarine:ebony_chair",
-        "ultramarine:painted_chair",
-        "ultramarine:porcelain_inlaid_grand_chair"
+        "refurbished_furniture:warped_chair"
       ]
     },
     {
@@ -311,22 +207,6 @@
         "minecraft:iron_chestplate",
         "minecraft:leather_chestplate",
         "minecraft:netherite_chestplate"
-      ]
-    },
-    {
-      "id": "function/chisel_templates",
-      "label": "Chisel templates",
-      "members": [
-        "ultramarine:architrave_template",
-        "ultramarine:caihua_template",
-        "ultramarine:carved_wood_template",
-        "ultramarine:carved_wool_template",
-        "ultramarine:fangxin_edge_template",
-        "ultramarine:fangxin_template",
-        "ultramarine:gutou_template",
-        "ultramarine:rafter_end_template",
-        "ultramarine:rafter_template",
-        "ultramarine:zhaotou_template"
       ]
     },
     {
@@ -664,13 +544,7 @@
         "mcwwindows:purple_curtain",
         "mcwwindows:red_curtain",
         "mcwwindows:white_curtain",
-        "mcwwindows:yellow_curtain",
-        "ultramarine:bamboo_curtain",
-        "ultramarine:large_blue_curtain",
-        "ultramarine:medium_blue_curtain",
-        "ultramarine:red_curtain",
-        "ultramarine:red_curtain_corner",
-        "ultramarine:small_blue_curtain"
+        "mcwwindows:yellow_curtain"
       ]
     },
     {
@@ -692,10 +566,7 @@
         "interiors:purple_cushion",
         "interiors:red_cushion",
         "interiors:white_cushion",
-        "interiors:yellow_cushion",
-        "ultramarine:back_cushion",
-        "ultramarine:long_pillow",
-        "ultramarine:yellow_cushion"
+        "interiors:yellow_cushion"
       ]
     },
     {
@@ -722,37 +593,6 @@
         "createdeco:decal_top_right",
         "createdeco:decal_up",
         "createdeco:decal_warning"
-      ]
-    },
-    {
-      "id": "function/decorative_ivy",
-      "label": "Decorative ivy",
-      "members": [
-        "ultramarine:large_green_ivy",
-        "ultramarine:large_red_ivy",
-        "ultramarine:large_yellow_ivy",
-        "ultramarine:medium_green_ivy",
-        "ultramarine:medium_red_ivy",
-        "ultramarine:medium_yellow_ivy",
-        "ultramarine:small_green_ivy",
-        "ultramarine:small_red_ivy",
-        "ultramarine:small_yellow_ivy"
-      ]
-    },
-    {
-      "id": "function/decorative_lotus",
-      "label": "Decorative lotus",
-      "members": [
-        "ultramarine:large_lotus_leaf",
-        "ultramarine:lotus_bud",
-        "ultramarine:lotus_leaves_bowl",
-        "ultramarine:medium_lotus",
-        "ultramarine:medium_lotus_leaf",
-        "ultramarine:medium_lotus_leaf_cluster",
-        "ultramarine:small_dark_green_lotus_leaf",
-        "ultramarine:small_lotus_leaf",
-        "ultramarine:small_lotus_leaf_cluster",
-        "ultramarine:tilted_lotus_leaf"
       ]
     },
     {
@@ -795,11 +635,6 @@
       ]
     },
     {
-      "id": "function/dolls",
-      "label": "Dolls",
-      "members": ["ultramarine:clay_doll_female", "ultramarine:clay_doll_male"]
-    },
-    {
       "id": "function/drawers",
       "label": "Drawers",
       "members": [
@@ -813,29 +648,6 @@
         "refurbished_furniture:oak_drawer",
         "refurbished_furniture:spruce_drawer",
         "refurbished_furniture:warped_drawer"
-      ]
-    },
-    {
-      "id": "function/dye_powders",
-      "label": "Dye powders",
-      "members": [
-        "ultramarine:black_dye_powder",
-        "ultramarine:blue_dye_powder",
-        "ultramarine:brown_dye_powder",
-        "ultramarine:cyan_dye_powder",
-        "ultramarine:gold_dye_powder",
-        "ultramarine:gray_dye_powder",
-        "ultramarine:green_dye_powder",
-        "ultramarine:light_blue_dye_powder",
-        "ultramarine:light_gray_dye_powder",
-        "ultramarine:lime_dye_powder",
-        "ultramarine:magenta_dye_powder",
-        "ultramarine:orange_dye_powder",
-        "ultramarine:pink_dye_powder",
-        "ultramarine:purple_dye_powder",
-        "ultramarine:red_dye_powder",
-        "ultramarine:white_dye_powder",
-        "ultramarine:yellow_dye_powder"
       ]
     },
     {
@@ -1197,17 +1009,6 @@
       ]
     },
     {
-      "id": "function/flowerpots",
-      "label": "Flowerpots",
-      "members": [
-        "minecraft:flower_pot",
-        "ultramarine:black_iron_flowerpot",
-        "ultramarine:blue_and_white_porcelain_flowerpot",
-        "ultramarine:blue_porcelain_flowerpot",
-        "ultramarine:terracotta_flowerpot"
-      ]
-    },
-    {
       "id": "function/flywheels",
       "label": "Flywheels",
       "members": [
@@ -1228,19 +1029,6 @@
         "dndecor:red_flywheel",
         "dndecor:white_flywheel",
         "dndecor:yellow_flywheel"
-      ]
-    },
-    {
-      "id": "function/food_displays",
-      "label": "Food displays",
-      "members": [
-        "ultramarine:food_hamper",
-        "ultramarine:plated_fish",
-        "ultramarine:plated_ham",
-        "ultramarine:plated_mooncakes",
-        "ultramarine:plated_mung_bean_cakes",
-        "ultramarine:scattered_carrots",
-        "ultramarine:xiaolongbao"
       ]
     },
     {
@@ -1288,17 +1076,6 @@
       ]
     },
     {
-      "id": "function/guardian_lions",
-      "label": "Guardian lions",
-      "members": [
-        "ultramarine:small_green_glazed_guardian_lion",
-        "ultramarine:small_jade_guardian_lion",
-        "ultramarine:small_stone_guardian_lion",
-        "ultramarine:small_wooden_guardian_lion",
-        "ultramarine:small_yellow_glazed_guardian_lion"
-      ]
-    },
-    {
       "id": "function/hedges",
       "label": "Hedges",
       "members": [
@@ -1340,11 +1117,6 @@
       ]
     },
     {
-      "id": "function/icicles",
-      "label": "Icicles",
-      "members": ["ultramarine:icicle", "ultramarine:large_icicle"]
-    },
-    {
       "id": "function/incense",
       "label": "Incense",
       "members": [
@@ -1355,8 +1127,7 @@
         "kaleidoscope_tavern:pine_incense",
         "kaleidoscope_tavern:sakura_incense",
         "kaleidoscope_tavern:snow_incense",
-        "kaleidoscope_tavern:spore_incense",
-        "ultramarine:incense"
+        "kaleidoscope_tavern:spore_incense"
       ]
     },
     {
@@ -1520,22 +1291,7 @@
         "minecraft:jack_o_lantern",
         "minecraft:lantern",
         "minecraft:sea_lantern",
-        "minecraft:soul_lantern",
-        "ultramarine:octagonal_palace_lantern",
-        "ultramarine:red_sky_lantern",
-        "ultramarine:small_red_lantern",
-        "ultramarine:square_palace_lantern",
-        "ultramarine:white_sky_lantern",
-        "ultramarine:yellow_sky_lantern"
-      ]
-    },
-    {
-      "id": "function/leaf_decorations",
-      "label": "Leaf decorations",
-      "members": [
-        "ultramarine:large_leaf_pile",
-        "ultramarine:medium_leaf_pile",
-        "ultramarine:small_leaf_pile"
+        "minecraft:soul_lantern"
       ]
     },
     {
@@ -1712,20 +1468,7 @@
         "kaleidoscope_tavern:tartaric_acid_painting",
         "kaleidoscope_tavern:unknown_painting",
         "kaleidoscope_tavern:van_gogh_self_portrait_painting",
-        "kaleidoscope_tavern:ysbb_painting",
-        "ultramarine:couplet",
-        "ultramarine:couplet_top",
-        "ultramarine:damaged_landscape_painting",
-        "ultramarine:fu_mark",
-        "ultramarine:horizontal_calligraphy",
-        "ultramarine:horizontal_landscape_painting",
-        "ultramarine:horizontal_old_landscape_painting",
-        "ultramarine:long_hanging_painting",
-        "ultramarine:long_yellow_hanging_painting",
-        "ultramarine:painting_scroll",
-        "ultramarine:portrait",
-        "ultramarine:sincere_calligraphy",
-        "ultramarine:white_landscape_painting"
+        "kaleidoscope_tavern:ysbb_painting"
       ]
     },
     {
@@ -1782,14 +1525,6 @@
       ]
     },
     {
-      "id": "function/porcelain_plates",
-      "label": "Porcelain plates",
-      "members": [
-        "ultramarine:black_porcelain_plate",
-        "ultramarine:blue_and_white_porcelain_plate"
-      ]
-    },
-    {
       "id": "function/portable_engines",
       "label": "Portable engines",
       "members": [
@@ -1809,16 +1544,6 @@
         "simulated:red_portable_engine",
         "simulated:white_portable_engine",
         "simulated:yellow_portable_engine"
-      ]
-    },
-    {
-      "id": "function/pottery_blanks",
-      "label": "Pottery blanks",
-      "members": [
-        "ultramarine:clay_bowl",
-        "ultramarine:clay_plate",
-        "ultramarine:clay_pot",
-        "ultramarine:tall_clay_pot"
       ]
     },
     {
@@ -1856,18 +1581,6 @@
       ]
     },
     {
-      "id": "function/roof_tile_stock",
-      "label": "Roof-tile stock",
-      "members": [
-        "ultramarine:black_roof_tile",
-        "ultramarine:blue_roof_tile",
-        "ultramarine:cyan_roof_tile",
-        "ultramarine:gray_roof_tile",
-        "ultramarine:green_roof_tile",
-        "ultramarine:yellow_roof_tile"
-      ]
-    },
-    {
       "id": "function/sails",
       "label": "Sails",
       "members": [
@@ -1894,14 +1607,6 @@
         "kaleidoscope_tavern:torchflower_sandwich_board",
         "kaleidoscope_tavern:tulip_sandwich_board",
         "kaleidoscope_tavern:wither_rose_sandwich_board"
-      ]
-    },
-    {
-      "id": "function/screens",
-      "label": "Folding screens",
-      "members": [
-        "ultramarine:large_landscape_painting_screen",
-        "ultramarine:painted_screen"
       ]
     },
     {
@@ -2067,14 +1772,6 @@
       ]
     },
     {
-      "id": "function/standing_lamps",
-      "label": "Standing lamps",
-      "members": [
-        "ultramarine:small_standing_lamp",
-        "ultramarine:standing_lamp"
-      ]
-    },
-    {
       "id": "function/stock_links",
       "label": "Stock links",
       "members": [
@@ -2143,8 +1840,7 @@
         "refurbished_furniture:purple_stool",
         "refurbished_furniture:red_stool",
         "refurbished_furniture:white_stool",
-        "refurbished_furniture:yellow_stool",
-        "ultramarine:wooden_stool"
+        "refurbished_furniture:yellow_stool"
       ]
     },
     {
@@ -2189,10 +1885,7 @@
         "refurbished_furniture:warped_kitchen_storage_cabinet",
         "refurbished_furniture:warped_storage_cabinet",
         "refurbished_furniture:white_kitchen_storage_cabinet",
-        "refurbished_furniture:yellow_kitchen_storage_cabinet",
-        "ultramarine:ebony_cabinet",
-        "ultramarine:oak_cabinet",
-        "ultramarine:warped_cabinet"
+        "refurbished_furniture:yellow_kitchen_storage_cabinet"
       ]
     },
     {
@@ -2209,15 +1902,6 @@
         "refurbished_furniture:oak_storage_jar",
         "refurbished_furniture:spruce_storage_jar",
         "refurbished_furniture:warped_storage_jar"
-      ]
-    },
-    {
-      "id": "function/streetlights",
-      "label": "Streetlights",
-      "members": [
-        "ultramarine:hanging_red_lantern_streetlight",
-        "ultramarine:red_lantern_streetlight",
-        "ultramarine:streetlight_pole"
       ]
     },
     {
@@ -2260,16 +1944,7 @@
         "kaleidoscope_cookery:table_oak",
         "kaleidoscope_cookery:table_spruce",
         "kaleidoscope_cookery:table_warped",
-        "kaleidoscope_tavern:table",
-        "ultramarine:censer_table",
-        "ultramarine:chess_table",
-        "ultramarine:high_table_with_white_top",
-        "ultramarine:large_table",
-        "ultramarine:large_tea_table",
-        "ultramarine:long_table",
-        "ultramarine:porcelain_inlaid_table",
-        "ultramarine:small_ebony_table",
-        "ultramarine:small_table"
+        "kaleidoscope_tavern:table"
       ]
     },
     {
@@ -2391,25 +2066,6 @@
         "refurbished_furniture:red_sofa",
         "refurbished_furniture:white_sofa",
         "refurbished_furniture:yellow_sofa"
-      ]
-    },
-    {
-      "id": "function/vases",
-      "label": "Vases",
-      "members": [
-        "ultramarine:blue_and_white_porcelain_vase",
-        "ultramarine:large_blue_and_white_porcelain_vase",
-        "ultramarine:large_clay_vase",
-        "ultramarine:large_white_porcelain_vase",
-        "ultramarine:medium_clay_vase",
-        "ultramarine:medium_green_porcelain_vase",
-        "ultramarine:medium_white_porcelain_vase",
-        "ultramarine:small_clay_vase",
-        "ultramarine:small_green_porcelain_vase",
-        "ultramarine:small_white_porcelain_vase",
-        "ultramarine:tall_blue_and_white_porcelain_vase",
-        "ultramarine:tall_blue_porcelain_vase",
-        "ultramarine:tall_clay_vase"
       ]
     },
     {
@@ -2680,9 +2336,7 @@
         "rechiseledcreate:acacia_window_tiles",
         "rechiseledcreate:acacia_window_tiles_connecting",
         "refurbished_furniture:acacia_lattice_fence",
-        "refurbished_furniture:acacia_lattice_fence_gate",
-        "ultramarine:acacia_bracket",
-        "ultramarine:polished_acacia_plank"
+        "refurbished_furniture:acacia_lattice_fence_gate"
       ]
     },
     {
@@ -3453,9 +3107,7 @@
         "rechiseledcreate:birch_window_tiles",
         "rechiseledcreate:birch_window_tiles_connecting",
         "refurbished_furniture:birch_lattice_fence",
-        "refurbished_furniture:birch_lattice_fence_gate",
-        "ultramarine:birch_bracket",
-        "ultramarine:polished_birch_plank"
+        "refurbished_furniture:birch_lattice_fence_gate"
       ]
     },
     {
@@ -3987,27 +3639,7 @@
         "mcwwindows:bricks_pane_window",
         "mcwwindows:bricks_window",
         "mcwwindows:bricks_window2",
-        "minecraft:bricks",
-        "ultramarine:black_brick_slab",
-        "ultramarine:black_brick_stairs",
-        "ultramarine:black_brick_wall",
-        "ultramarine:black_bricks",
-        "ultramarine:brownish_red_stone_brick_slab",
-        "ultramarine:brownish_red_stone_brick_stairs",
-        "ultramarine:brownish_red_stone_brick_wall",
-        "ultramarine:brownish_red_stone_bricks",
-        "ultramarine:cyan_brick_slab",
-        "ultramarine:cyan_brick_stairs",
-        "ultramarine:cyan_brick_wall",
-        "ultramarine:cyan_bricks",
-        "ultramarine:green_weathered_brick_slab",
-        "ultramarine:green_weathered_brick_stairs",
-        "ultramarine:green_weathered_brick_wall",
-        "ultramarine:green_weathered_bricks",
-        "ultramarine:white_and_pink_mixed_brick_slab",
-        "ultramarine:white_and_pink_mixed_brick_stairs",
-        "ultramarine:white_and_pink_mixed_brick_wall",
-        "ultramarine:white_and_pink_mixed_bricks"
+        "minecraft:bricks"
       ]
     },
     {
@@ -4249,9 +3881,7 @@
         "rechiseled:cherry_planks_woven_stairs",
         "rechiseled:cherry_planks_woven_stairs_connecting",
         "refurbished_furniture:cherry_lattice_fence",
-        "refurbished_furniture:cherry_lattice_fence_gate",
-        "ultramarine:cherry_bracket",
-        "ultramarine:polished_cherry_plank"
+        "refurbished_furniture:cherry_lattice_fence_gate"
       ]
     },
     {
@@ -5201,9 +4831,7 @@
         "rechiseledcreate:crimson_window_tiles",
         "rechiseledcreate:crimson_window_tiles_connecting",
         "refurbished_furniture:crimson_lattice_fence",
-        "refurbished_furniture:crimson_lattice_fence_gate",
-        "ultramarine:crimson_bracket",
-        "ultramarine:polished_crimson_plank"
+        "refurbished_furniture:crimson_lattice_fence_gate"
       ]
     },
     {
@@ -5471,20 +5099,7 @@
         "rechiseledcreate:dark_oak_window_tiles",
         "rechiseledcreate:dark_oak_window_tiles_connecting",
         "refurbished_furniture:dark_oak_lattice_fence",
-        "refurbished_furniture:dark_oak_lattice_fence_gate",
-        "ultramarine:carved_dark_oak_beam",
-        "ultramarine:carved_dark_oak_beam_edge",
-        "ultramarine:dark_oak_bracket",
-        "ultramarine:gilded_dark_oak_bracket",
-        "ultramarine:gilded_dark_oak_pillar_head_variant_1",
-        "ultramarine:gilded_dark_oak_pillar_head_variant_2",
-        "ultramarine:gilded_dark_oak_pillar_head_variant_3",
-        "ultramarine:gilded_dark_oak_pillar_head_variant_4",
-        "ultramarine:gilded_dark_oak_pillar_head_variant_5",
-        "ultramarine:gilded_dark_oak_slab",
-        "ultramarine:gilded_dark_oak_stairs",
-        "ultramarine:polished_dark_oak_plank",
-        "ultramarine:stripped_dark_oak_pillar_base"
+        "refurbished_furniture:dark_oak_lattice_fence_gate"
       ]
     },
     {
@@ -5594,8 +5209,7 @@
         "rechiseled:dark_prismarine_woven_slab",
         "rechiseled:dark_prismarine_woven_slab_connecting",
         "rechiseled:dark_prismarine_woven_stairs",
-        "rechiseled:dark_prismarine_woven_stairs_connecting",
-        "ultramarine:dark_prismarine_chiwei"
+        "rechiseled:dark_prismarine_woven_stairs_connecting"
       ]
     },
     {
@@ -6373,56 +5987,6 @@
       ]
     },
     {
-      "id": "material/glazed_roof_tiles",
-      "label": "Glazed roof tiles",
-      "members": [
-        "ultramarine:black_main_roof_ridge_connection",
-        "ultramarine:black_main_roof_ridge_panel",
-        "ultramarine:black_main_roof_ridge_plate",
-        "ultramarine:black_main_roof_ridge_slab",
-        "ultramarine:black_main_roof_ridge_stairs",
-        "ultramarine:black_roof_ridge_connection",
-        "ultramarine:black_roof_ridge_lower",
-        "ultramarine:black_roof_ridge_upper",
-        "ultramarine:black_roof_ridge_upper_slab",
-        "ultramarine:black_roof_tile_edge",
-        "ultramarine:black_roof_tile_stairs",
-        "ultramarine:black_roof_tiles",
-        "ultramarine:blue_roof_tile_edge",
-        "ultramarine:blue_roof_tile_stairs",
-        "ultramarine:blue_roof_tiles",
-        "ultramarine:cyan_roof_tile_edge",
-        "ultramarine:cyan_roof_tile_stairs",
-        "ultramarine:cyan_roof_tiles",
-        "ultramarine:glazed_tile_grid_window",
-        "ultramarine:golden_glazed_roof_charm",
-        "ultramarine:golden_glazed_roof_charm_accessory",
-        "ultramarine:gray_roof_tile_edge",
-        "ultramarine:gray_roof_tile_stairs",
-        "ultramarine:gray_roof_tiles",
-        "ultramarine:green_glazed_roof_charm",
-        "ultramarine:green_glazed_tile_slab",
-        "ultramarine:green_glazed_tile_stairs",
-        "ultramarine:green_glazed_tiles",
-        "ultramarine:green_roof_tile_edge",
-        "ultramarine:green_roof_tile_stairs",
-        "ultramarine:green_roof_tiles",
-        "ultramarine:yellow_green_glazed_top_layer_eaves",
-        "ultramarine:yellow_main_roof_ridge_connection",
-        "ultramarine:yellow_main_roof_ridge_panel",
-        "ultramarine:yellow_main_roof_ridge_plate",
-        "ultramarine:yellow_main_roof_ridge_slab",
-        "ultramarine:yellow_main_roof_ridge_stairs",
-        "ultramarine:yellow_roof_ridge_connection",
-        "ultramarine:yellow_roof_ridge_lower",
-        "ultramarine:yellow_roof_ridge_upper",
-        "ultramarine:yellow_roof_ridge_upper_slab",
-        "ultramarine:yellow_roof_tile_edge",
-        "ultramarine:yellow_roof_tile_stairs",
-        "ultramarine:yellow_roof_tiles"
-      ]
-    },
-    {
       "id": "material/glowstone",
       "label": "Glowstone",
       "members": [
@@ -6715,7 +6279,10 @@
     {
       "id": "material/gravel",
       "label": "Gravel",
-      "members": ["mcwpaths:gravel_path_block", "minecraft:gravel"]
+      "members": [
+        "mcwpaths:gravel_path_block",
+        "minecraft:gravel"
+      ]
     },
     {
       "id": "material/industrial_iron",
@@ -7111,9 +6678,7 @@
         "rechiseledcreate:jungle_window_tiles",
         "rechiseledcreate:jungle_window_tiles_connecting",
         "refurbished_furniture:jungle_lattice_fence",
-        "refurbished_furniture:jungle_lattice_fence_gate",
-        "ultramarine:jungle_bracket",
-        "ultramarine:polished_jungle_plank"
+        "refurbished_furniture:jungle_lattice_fence_gate"
       ]
     },
     {
@@ -7471,17 +7036,7 @@
         "rechiseledcreate:mangrove_window_tiles",
         "rechiseledcreate:mangrove_window_tiles_connecting",
         "refurbished_furniture:mangrove_lattice_fence",
-        "refurbished_furniture:mangrove_lattice_fence_gate",
-        "ultramarine:mangrove_bracket",
-        "ultramarine:polished_mangrove_plank"
-      ]
-    },
-    {
-      "id": "material/marble",
-      "label": "Marble",
-      "members": [
-        "ultramarine:white_marble_railing",
-        "ultramarine:white_marble_railing_slant"
+        "refurbished_furniture:mangrove_lattice_fence_gate"
       ]
     },
     {
@@ -8046,9 +7601,7 @@
         "rechiseledcreate:oak_window_tiles",
         "rechiseledcreate:oak_window_tiles_connecting",
         "refurbished_furniture:oak_lattice_fence",
-        "refurbished_furniture:oak_lattice_fence_gate",
-        "ultramarine:oak_bracket",
-        "ultramarine:polished_oak_plank"
+        "refurbished_furniture:oak_lattice_fence_gate"
       ]
     },
     {
@@ -8205,202 +7758,11 @@
       ]
     },
     {
-      "id": "material/painted_wood",
-      "label": "Painted wood",
-      "members": [
-        "ultramarine:acacia_rafter",
-        "ultramarine:acacia_rafter_end",
-        "ultramarine:birch_rafter",
-        "ultramarine:birch_rafter_end",
-        "ultramarine:black_white_blue_carved_wood",
-        "ultramarine:black_white_green_carved_wood",
-        "ultramarine:blue_and_green_chuihua",
-        "ultramarine:blue_and_green_double_layered_zhaotou",
-        "ultramarine:blue_and_green_fangxin_edge",
-        "ultramarine:blue_and_green_zhaotou",
-        "ultramarine:blue_and_red_carved_wood",
-        "ultramarine:blue_and_white_fangxin",
-        "ultramarine:blue_and_yellow_carved_wood_variant_1",
-        "ultramarine:blue_and_yellow_carved_wood_variant_2",
-        "ultramarine:blue_and_yellow_carved_wood_variant_3",
-        "ultramarine:blue_and_yellow_gutou",
-        "ultramarine:blue_carved_tiger_eye_rafter",
-        "ultramarine:blue_carved_tiger_eye_rafter_end",
-        "ultramarine:blue_carved_wood",
-        "ultramarine:blue_carved_wooden_bracket",
-        "ultramarine:blue_carved_wooden_bracket_stairs",
-        "ultramarine:blue_carved_wooden_slab",
-        "ultramarine:blue_carved_wooden_stairs",
-        "ultramarine:blue_cyan_blue_fangxin_edge",
-        "ultramarine:blue_cyan_red_fangxin",
-        "ultramarine:blue_cyan_red_fangxin_edge",
-        "ultramarine:blue_fangxin",
-        "ultramarine:blue_fangxin_edge",
-        "ultramarine:blue_green_red_zhaotou",
-        "ultramarine:blue_green_yellow_gutou",
-        "ultramarine:blue_tiger_eye_rafter",
-        "ultramarine:blue_tiger_eye_rafter_end",
-        "ultramarine:blue_white_red_carved_wood",
-        "ultramarine:blue_zhaotou_edge",
-        "ultramarine:carved_red_pillar",
-        "ultramarine:carved_red_pillar_base",
-        "ultramarine:carved_red_pillar_head",
-        "ultramarine:carved_stone_queti",
-        "ultramarine:carved_stone_queti_part",
-        "ultramarine:carved_wooden_door",
-        "ultramarine:carved_wooden_door_panel",
-        "ultramarine:carved_wooden_railing",
-        "ultramarine:central_gilded_dark_oak_queti",
-        "ultramarine:cherry_rafter",
-        "ultramarine:cherry_rafter_end",
-        "ultramarine:chiseled_gilded_dark_oak",
-        "ultramarine:crimson_rafter",
-        "ultramarine:crimson_rafter_end",
-        "ultramarine:cyan_and_blue_fangxin",
-        "ultramarine:cyan_and_blue_fangxin_edge",
-        "ultramarine:cyan_and_blue_fangxin_edge_variant",
-        "ultramarine:cyan_and_blue_zhaotou",
-        "ultramarine:cyan_and_red_zhaotou",
-        "ultramarine:cyan_and_white_decorated_pillar",
-        "ultramarine:cyan_and_white_pillar_base",
-        "ultramarine:cyan_and_white_pillar_head",
-        "ultramarine:cyan_and_yellow_chuihua",
-        "ultramarine:cyan_and_yellow_fangxin_edge",
-        "ultramarine:cyan_blue_cyan_fangxin",
-        "ultramarine:cyan_blue_white_fangxin",
-        "ultramarine:cyan_blue_white_fangxin_edge",
-        "ultramarine:cyan_carved_wood",
-        "ultramarine:cyan_carved_wooden_bracket",
-        "ultramarine:cyan_carved_wooden_slab",
-        "ultramarine:cyan_carved_wooden_stairs",
-        "ultramarine:dark_blue_and_dark_green_carved_wood",
-        "ultramarine:dark_blue_fangxin",
-        "ultramarine:dark_blue_fangxin_edge",
-        "ultramarine:dark_green_and_dark_blue_carved_wood",
-        "ultramarine:dark_oak_rafter",
-        "ultramarine:dark_oak_rafter_end",
-        "ultramarine:empty_tuanhua_slab",
-        "ultramarine:full_tuanhua_slab",
-        "ultramarine:gilded_dark_oak",
-        "ultramarine:gilded_dark_oak_beam_head",
-        "ultramarine:gilded_dark_oak_chuihua",
-        "ultramarine:gilded_dark_oak_rafter",
-        "ultramarine:gilded_dark_oak_rafter_end",
-        "ultramarine:gray_black_red_zhaotou",
-        "ultramarine:green_and_blue_carved_wood",
-        "ultramarine:green_and_blue_zhaotou",
-        "ultramarine:green_and_dark_blue_fangxin",
-        "ultramarine:green_and_yellow_zhaotou",
-        "ultramarine:green_blue_black_gutou",
-        "ultramarine:green_carved_wanzi_rafter",
-        "ultramarine:green_carved_wanzi_rafter_end",
-        "ultramarine:green_carved_wood",
-        "ultramarine:green_carved_wooden_bracket",
-        "ultramarine:green_carved_wooden_slab",
-        "ultramarine:green_carved_wooden_stairs",
-        "ultramarine:green_fangxin",
-        "ultramarine:green_fangxin_edge",
-        "ultramarine:green_tiger_eye_rafter",
-        "ultramarine:green_tiger_eye_rafter_end",
-        "ultramarine:green_wanzi_rafter",
-        "ultramarine:green_wanzi_rafter_end",
-        "ultramarine:green_white_red_carved_wood",
-        "ultramarine:horizontal_gilded_dark_oak_queti",
-        "ultramarine:jungle_rafter",
-        "ultramarine:jungle_rafter_end",
-        "ultramarine:large_gray_su_style_caihua",
-        "ultramarine:large_green_su_style_caihua",
-        "ultramarine:large_white_su_style_caihua",
-        "ultramarine:large_wooden_gualuo",
-        "ultramarine:large_wooden_gualuo_edge",
-        "ultramarine:large_wooden_queti_edge",
-        "ultramarine:light_blue_su_style_caihua",
-        "ultramarine:light_yellow_su_style_caihua",
-        "ultramarine:long_gilded_dark_oak_queti",
-        "ultramarine:long_gilded_dark_oak_queti_edge",
-        "ultramarine:loong_tuanhua",
-        "ultramarine:mangrove_rafter",
-        "ultramarine:mangrove_rafter_end",
-        "ultramarine:medium_su_style_caihua",
-        "ultramarine:ming_blue_gilded_jinzhuomo_shinianyu_xuanzi_fangxin",
-        "ultramarine:ming_blue_gilded_jinzhuomo_shinianyu_xuanzi_fangxin_edge",
-        "ultramarine:ming_blue_jinzhuomo_shinianyu_xuanzi_fangxin_edge",
-        "ultramarine:ming_green_gilded_jinzhuomo_shinianyu_xuanzi_fangxin",
-        "ultramarine:ming_green_gilded_jinzhuomo_shinianyu_xuanzi_fangxin_edge",
-        "ultramarine:ming_yanzhuomo_shinianyu_outer_gutou_edge",
-        "ultramarine:ming_yanzhuomo_shinianyu_outer_zhaotou",
-        "ultramarine:ming_yanzhuomo_shinianyu_outer_zhaotou_edge",
-        "ultramarine:oak_rafter",
-        "ultramarine:oak_rafter_end",
-        "ultramarine:orange_and_blue_carved_wood",
-        "ultramarine:orange_and_green_carved_wood",
-        "ultramarine:qing_blue_plain_jinzhuomo_shinianyu_fangxin",
-        "ultramarine:qing_green_beam_head",
-        "ultramarine:red_and_blue_carved_architrave",
-        "ultramarine:red_and_blue_carved_architrave_slab",
-        "ultramarine:red_and_blue_zhaotou",
-        "ultramarine:red_and_cyan_carved_architrave",
-        "ultramarine:red_and_cyan_carved_architrave_slab",
-        "ultramarine:red_and_cyan_tuanhua_slab",
-        "ultramarine:red_and_green_carved_wood",
-        "ultramarine:red_blue_red_fangxin",
-        "ultramarine:red_carved_architrave",
-        "ultramarine:red_carved_wood",
-        "ultramarine:red_carved_wooden_slab",
-        "ultramarine:red_carved_wooden_stairs",
-        "ultramarine:red_cyan_blue_fangxin",
-        "ultramarine:red_cyan_blue_fangxin_edge",
-        "ultramarine:red_green_blue_zhaotou",
-        "ultramarine:short_glazed_queti",
-        "ultramarine:short_thick_glazed_queti",
-        "ultramarine:spruce_rafter",
-        "ultramarine:spruce_rafter_end",
-        "ultramarine:tall_wooden_queti_edge",
-        "ultramarine:thick_carved_queti",
-        "ultramarine:vertical_gilded_dark_oak_queti",
-        "ultramarine:warped_rafter",
-        "ultramarine:warped_rafter_end",
-        "ultramarine:white_and_blue_fangxin",
-        "ultramarine:white_and_blue_fangxin_edge",
-        "ultramarine:white_and_cyan_fangxin",
-        "ultramarine:white_and_cyan_fangxin_edge",
-        "ultramarine:white_and_red_slab",
-        "ultramarine:white_blue_green_zhaotou",
-        "ultramarine:wooden_gualuo",
-        "ultramarine:wooden_queti",
-        "ultramarine:wooden_queti_edge",
-        "ultramarine:yellow_and_green_carved_wood",
-        "ultramarine:yellow_and_green_fangxin_edge",
-        "ultramarine:yellow_green_blue_carved_wood",
-        "ultramarine:yellow_su_style_caihua",
-        "ultramarine:yuan_green_nianyuzhuang_fangxin",
-        "ultramarine:yuan_green_nianyuzhuang_fangxin_edge",
-        "ultramarine:yuan_green_wuchaizhuang_fangxin",
-        "ultramarine:yuan_green_wuchaizhuang_fangxin_edge",
-        "ultramarine:yuan_nianyuzhuang_fangxin",
-        "ultramarine:yuan_nianyuzhuang_fangxin_edge",
-        "ultramarine:yuan_nianyuzhuang_gutou",
-        "ultramarine:yuan_nianyuzhuang_zhaotou",
-        "ultramarine:yuan_nianyuzhuang_zhaotou_connection",
-        "ultramarine:yuan_patterned_nianyuzhuang_fangxin",
-        "ultramarine:yuan_patterned_nianyuzhuang_fangxin_edge",
-        "ultramarine:yuan_patterned_wuchaizhuang_fangxin",
-        "ultramarine:yuan_patterned_wuchaizhuang_fangxin_edge"
-      ]
-    },
-    {
       "id": "material/podzol",
       "label": "Podzol",
-      "members": ["mcwpaths:podzol_path_block", "minecraft:podzol"]
-    },
-    {
-      "id": "material/porcelain",
-      "label": "Porcelain",
       "members": [
-        "ultramarine:blue_and_white_porcelain_bowl",
-        "ultramarine:porcelain_teapot",
-        "ultramarine:short_blue_and_white_porcelain_pot",
-        "ultramarine:tall_blue_and_white_porcelain_pot"
+        "mcwpaths:podzol_path_block",
+        "minecraft:podzol"
       ]
     },
     {
@@ -8869,7 +8231,10 @@
     {
       "id": "material/red_sand",
       "label": "Red sand",
-      "members": ["mcwpaths:red_sand_path_block", "minecraft:red_sand"]
+      "members": [
+        "mcwpaths:red_sand_path_block",
+        "minecraft:red_sand"
+      ]
     },
     {
       "id": "material/red_sandstone",
@@ -9062,28 +8427,12 @@
       ]
     },
     {
-      "id": "material/rosewood",
-      "label": "Rosewood",
-      "members": [
-        "ultramarine:large_rosewood_panel",
-        "ultramarine:large_rosewood_panel_edge",
-        "ultramarine:polished_rosewood_plank",
-        "ultramarine:rosewood_door_panel",
-        "ultramarine:rosewood_fence",
-        "ultramarine:rosewood_panel",
-        "ultramarine:rosewood_planks",
-        "ultramarine:rosewood_slab",
-        "ultramarine:rosewood_stairs",
-        "ultramarine:royal_rosewood_window",
-        "ultramarine:tall_royal_rosewood_window",
-        "ultramarine:varnished_rosewood",
-        "ultramarine:varnished_rosewood_bracket"
-      ]
-    },
-    {
       "id": "material/sand",
       "label": "Sand",
-      "members": ["mcwpaths:sand_path_block", "minecraft:sand"]
+      "members": [
+        "mcwpaths:sand_path_block",
+        "minecraft:sand"
+      ]
     },
     {
       "id": "material/sandstone",
@@ -9283,15 +8632,6 @@
         "dndecor:white_sheet_metal",
         "dndecor:yellow_sheet_metal",
         "dndecor:zinc_sheet_metal"
-      ]
-    },
-    {
-      "id": "material/silk",
-      "label": "Silk",
-      "members": [
-        "ultramarine:green_silk_fabric_roll",
-        "ultramarine:purple_silk_fabric_roll",
-        "ultramarine:red_silk_fabric_roll"
       ]
     },
     {
@@ -9516,10 +8856,7 @@
         "rechiseledcreate:spruce_window_tiles",
         "rechiseledcreate:spruce_window_tiles_connecting",
         "refurbished_furniture:spruce_lattice_fence",
-        "refurbished_furniture:spruce_lattice_fence_gate",
-        "ultramarine:polished_spruce_plank",
-        "ultramarine:spruce_bracket",
-        "ultramarine:spruce_pillar_base"
+        "refurbished_furniture:spruce_lattice_fence_gate"
       ]
     },
     {
@@ -9749,18 +9086,7 @@
         "reddensstonelantern:stone_pillar_thin_b_short",
         "reddensstonelantern:stone_pillar_thin_c_short",
         "reddensstonelantern:thin_stone_lantern_block_light",
-        "refurbished_furniture:stone_stepping_stones",
-        "ultramarine:carved_stone_beam",
-        "ultramarine:carved_stone_panel",
-        "ultramarine:carved_stone_panel_center",
-        "ultramarine:carved_stone_panel_edge",
-        "ultramarine:pale_yellow_stone_slab",
-        "ultramarine:pale_yellow_stone_stairs",
-        "ultramarine:stone_flower_window",
-        "ultramarine:stone_lamp",
-        "ultramarine:stone_pedestal",
-        "ultramarine:stone_pillar_base",
-        "ultramarine:xumi_stone_monolith"
+        "refurbished_furniture:stone_stepping_stones"
       ]
     },
     {
@@ -9784,57 +9110,6 @@
         "dndecor:stone_metal",
         "dndecor:white_stone_metal",
         "dndecor:yellow_stone_metal"
-      ]
-    },
-    {
-      "id": "material/stone_tiles",
-      "label": "Stone tiles",
-      "members": [
-        "ultramarine:black_floor_tiles",
-        "ultramarine:black_floor_tiles_little_mossy",
-        "ultramarine:black_floor_tiles_moderate_mossy",
-        "ultramarine:black_floor_tiles_very_mossy",
-        "ultramarine:blue_and_black_tile",
-        "ultramarine:blue_and_black_tile_slab",
-        "ultramarine:blue_and_black_tile_stairs",
-        "ultramarine:blue_and_black_tile_wall",
-        "ultramarine:chiseled_cyan_floor_tile",
-        "ultramarine:cut_cyan_floor_tiles",
-        "ultramarine:cyan_floor_tile",
-        "ultramarine:cyan_floor_tile_slab",
-        "ultramarine:cyan_floor_tile_stairs",
-        "ultramarine:cyan_floor_tile_wall",
-        "ultramarine:dark_cyan_floor_tile",
-        "ultramarine:dark_cyan_floor_tile_slab",
-        "ultramarine:dark_cyan_floor_tile_stairs",
-        "ultramarine:dark_cyan_floor_tile_wall",
-        "ultramarine:green_weathered_stone",
-        "ultramarine:layered_cyan_floor_tiles",
-        "ultramarine:light_cyan_floor_tile",
-        "ultramarine:light_cyan_floor_tile_slab",
-        "ultramarine:light_cyan_floor_tile_stairs",
-        "ultramarine:light_cyan_floor_tile_wall",
-        "ultramarine:mixed_cyan_floor_tiles",
-        "ultramarine:pale_yellow_stone",
-        "ultramarine:polished_weathered_stone",
-        "ultramarine:polished_weathered_stone_slab",
-        "ultramarine:polished_weathered_stone_stairs",
-        "ultramarine:polished_weathered_stone_wall",
-        "ultramarine:red_floor_tile",
-        "ultramarine:red_floor_tile_slab",
-        "ultramarine:red_floor_tile_stairs",
-        "ultramarine:red_floor_tile_wall",
-        "ultramarine:variegated_rock_slab",
-        "ultramarine:variegated_rock_stairs",
-        "ultramarine:variegated_rocks",
-        "ultramarine:vertical_cyan_floor_tiles",
-        "ultramarine:weathered_red_stone_tile",
-        "ultramarine:weathered_red_stone_tile_slab",
-        "ultramarine:weathered_red_stone_tile_stairs",
-        "ultramarine:weathered_red_stone_tile_wall",
-        "ultramarine:weathered_stone",
-        "ultramarine:weathered_stone_slab",
-        "ultramarine:weathered_stone_stairs"
       ]
     },
     {
@@ -9873,8 +9148,7 @@
         "minecraft:white_glazed_terracotta",
         "minecraft:white_terracotta",
         "minecraft:yellow_glazed_terracotta",
-        "minecraft:yellow_terracotta",
-        "ultramarine:terracotta_pot"
+        "minecraft:yellow_terracotta"
       ]
     },
     {
@@ -10201,9 +9475,7 @@
         "rechiseledcreate:warped_window_tiles",
         "rechiseledcreate:warped_window_tiles_connecting",
         "refurbished_furniture:warped_lattice_fence",
-        "refurbished_furniture:warped_lattice_fence_gate",
-        "ultramarine:polished_warped_plank",
-        "ultramarine:warped_bracket"
+        "refurbished_furniture:warped_lattice_fence_gate"
       ]
     },
     {
@@ -10229,18 +9501,6 @@
         "dndecor:small_weathered_limestone_bricks",
         "dndecor:weathered_limestone",
         "dndecor:weathered_limestone_pillar"
-      ]
-    },
-    {
-      "id": "material/wood",
-      "label": "Wood",
-      "members": [
-        "ultramarine:red_wooden_railing",
-        "ultramarine:red_wooden_railing_edge",
-        "ultramarine:song_wooden_door",
-        "ultramarine:song_wooden_window",
-        "ultramarine:wooden_railing",
-        "ultramarine:wooden_railing_variant"
       ]
     },
     {
@@ -10278,18 +9538,7 @@
         "minecraft:white_carpet",
         "minecraft:white_wool",
         "minecraft:yellow_carpet",
-        "minecraft:yellow_wool",
-        "ultramarine:blue_carved_carpet",
-        "ultramarine:red_carved_carpet"
-      ]
-    },
-    {
-      "id": "material/woven_mats",
-      "label": "Woven mats",
-      "members": [
-        "ultramarine:bamboo_mat",
-        "ultramarine:bamboo_mat_slab",
-        "ultramarine:bamboo_mat_stairs"
+        "minecraft:yellow_wool"
       ]
     },
     {
@@ -10326,7 +9575,10 @@
     {
       "id": "function/vehicle_tracks",
       "label": "Vehicle tracks",
-      "members": ["bits_n_tracks:industrial_belt", "bits_n_tracks:tank_tread"]
+      "members": [
+        "bits_n_tracks:industrial_belt",
+        "bits_n_tracks:tank_tread"
+      ]
     }
   ],
   "nativeOverrides": [
@@ -10540,8 +9792,7 @@
         "minecraft:copper_ingot",
         "minecraft:gold_ingot",
         "minecraft:iron_ingot",
-        "minecraft:netherite_ingot",
-        "ultramarine:bronze_ingot"
+        "minecraft:netherite_ingot"
       ]
     },
     {

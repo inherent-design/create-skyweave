@@ -108,14 +108,6 @@ A shader-off follow-up directly tests the final ZIP's native menu path rather th
 
 The inspected startup resource scan rejected eleven Macaw's Doors models for duplicate `particle` keys and Create Deco's `catwalk_bottom.json` for an invalid `EAST:` face direction. No other tile-generation exceptions were found in that BlueMap debug log; 24 sampled compressed tile files decoded successfully. This checks file integrity, not visual correctness of every block. Clearing tiles does not repair upstream model JSON. No broad resource overrides were added for this.
 
-## Ultramarine porcelain tool-tag repair
-
-Source inspection of selected Ultramarine 0.7 confirms vanilla sword, pickaxe, axe, and shovel classes and tier enchantability 24. The prior current-cohort native item census recorded no tags on these four items. Vanilla derived enchantment tags and selected Create/DnD axe-deploying ingredient predicates consume the missing tool types; both inspected deploying recipes retain `keep_held_item: true`.
-
-The source repair adds four optional, append-only tag fragments through Resource Patches. The local `0.32.4-tools-dev.1` review export differs from its EMI review baseline only in that common resource JAR, and its JAR differs by exactly those four tag entries. Other resources, dependency selections, recipes, metadata, and tool classes are byte-identical in the reviewed comparison. The 341 pack tests pass, including narrow member/optional-merge/native-family ownership regression checks.
-
-Native qualification is **pending**. The prepared integrated client/server fixture checks effective tool types, positive and negative `Enchantment.canEnchant` results, actual Create/DnD `Recipe.matches`, held-tool component/count preservation, and native TagFile/TagEntry optional-missing behavior. The fixture was not launched while desktop access was paused. Once access became available, the owner selected light checks and a DEV sync for personal playtesting instead of the automated game run. No automated live result is claimed; publication remains outside this operation. Do not describe this source/build result as dedicated-server, actual deployer-ticking, or saved-world gameplay acceptance.
-
 ## EMI material and functional catalog, 16 December 2026
 
 A local public-base upkeep candidate for Minecraft 1.21.1 and NeoForge 21.1.265 replaced the earlier 469 pack families with 74 material palettes and 16 functional families. The reviewed source contains 6,947 explicit pack-family IDs, retires 21 conflicting native definitions, and extends native Ingots and Buckets to 14 and 115 IDs respectively. Removed Bridges content stays absent. The `0.32.4-emi-dev.2` candidate changes only Visual Patches; other distributed runtime files match its upkeep baseline, excluding unpublished Prison work. The tested visual archive has SHA-256 `bc5fa97152eb408284ca67b14d05ea1e514d5b9fae9289f7bfa7d0da5be6dc22`.
@@ -294,6 +286,6 @@ The reopened eight-GiB dedicated diagnostic records one `System.gc()` full colle
 
 ## EMI domain-lens catalog, 16 December 2026
 
-The broader iteration replaces the rejected material-first coverage with 193 pack families / 9,277 explicit IDs and 26 native replacements. Source checks reuse the complete earlier effective catalog (12,559 component-bearing stacks / 11,869 IDs), exact selected recipe/journal resources, and the separate four-tool porcelain-tag repair. They resolve all existing source IDs and retired memberships, complete reported color/type siblings, reject duplicate authored owners, and preserve component-bearing membership by exact ID.
+The broader iteration replaces the rejected material-first coverage with 193 pack families / 9,277 explicit IDs and 26 native replacements. Source checks reuse the complete earlier effective catalog (12,559 component-bearing stacks / 11,869 IDs), exact selected recipe and journal resources. They resolve all existing source IDs and retired memberships, complete reported color/type siblings, reject duplicate authored owners, and preserve component-bearing membership by exact ID.
 
 This iteration uses light generator, coverage, Python, rationale, preparation, and coherent export checks, followed by stopped DEV adoption for owner playtest. It does not repeat the earlier nine-case native UI campaign. No new startup, RAM, pagination, transfer, multiplayer, or owner acceptance claim follows. The independent Copycat rendering/placement packet remains open; unpublished Prison is excluded from the DEV snapshot.

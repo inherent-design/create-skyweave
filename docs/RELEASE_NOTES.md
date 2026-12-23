@@ -1,19 +1,18 @@
-# Create: Skyweave 0.37.0
+# Create: Skyweave 0.38.0
 
-This alpha updates Skyweave: Compatibility Patches to 0.58.0. You can check your mining depth in survival, and new Skyweave Islands worlds gain more opportunities to find deep ores.
+Use a new world for this alpha. Before updating, stop the game and server and back up your worlds, settings, and previous installation together.
 
-## Mining
+## Existing worlds
 
-- Run `/islands` or `/skyweave islands here` for your island center, reference bottom and plateau, current depth, and suggested mining levels. Use `/islands ores` for mining bands. Remote searches still require operator access.
-- Find diamonds, platinum, redstone, and ordinary gold over a wider vertical range on new worlds. Diamond, platinum, and redstone also get more placement attempts. Thin shelves may still have little rock at the recommended depth.
-- Existing worlds keep their original ore rules, including in unexplored chunks. Updating will not replace terrain or refill mines. Keep a backup and install matching client and server versions.
+- Ultramarine 0.7 has been removed. Opening an old save without it can lose blocks, items, and container contents. Keep the previous pack with worlds you want to continue playing. There is no automatic conversion.
+- Install the same pack version on client and server. Skyweave: Compatibility Patches 0.59.0 and the updated Resource Patches belong together. Mixing versions can prevent an island world from loading.
 
-## Controls and travel
+## Building and mining
 
-- Run `/skyweave` to browse server commands. Check local recording issues with `/skyweave recording status`.
-- Operators can use `/prison enter` and return with `/prison exit`. A blocked landing keeps the return available.
-- Aim and press Mod + X or run `/skyweave wayfinder warp`. Repeat to retarget, even while falling. Use `/skyweave wayfinder cancel` to stop. Wayfinder now requires operator level 2 even if an older policy allowed everyone.
+- The pack drops the kiln fix, porcelain tool tags, wooden crate restrictions, and EMI groups that depended on Ultramarine. Remaining individual items are still searchable in EMI.
+- Island generation drops the hematite, jade, and magnesite rules. Mining bands and placement counts for the remaining ores are unchanged.
+- For playtesting, [Firelands](https://github.com/inherent-design/skyweave-compat/blob/v0.59.0/docs/firelands.md) provides access to Nether materials through a smooth basalt portal. The Nether stays disabled by default.
 
-- Use Left Alt for Create’s toolbox, Shift + Left Alt for Effortless Building, and Mod + F7 for Axiom’s context menu. Modified shortcuts take priority over the toolbox.
-- Existing players can change these three bindings in Controls. Updating preserves saved preferences.
-- Sky Radar now starts at Y220. The managed server configuration supplies this value.
+## Operator tools
+
+- Level 4 operators can run `/skyweave debug atlas` to export a local island survey. Keep the JSON private. It includes the world seed and coordinates.

@@ -32,7 +32,7 @@ Cooking and fishing are explicitly admitted acquisition-led domains. A Cookery d
 
 Fishing collections follow eligible catches and their actual acquisition conditions, independently of whether the catch is food. Incidental vanilla junk, rods, bait, tackle boxes, and fishing boats do not all become catches merely because fishing is involved. Evaluate those objects by their own first-class identity. A fish that is also equipment can retain its true equipment tags/behavior while the chosen browsing owner is Fishing.
 
-Do not promote Rechiseled, stonecutting, Create milling, or similar incidental processing distinctions over a building material palette. Acquisition-first treatment of Ultramarine is deferred: its architectural/decorative sets remain material-led, while the existing explicit furniture and ordinary-tool rules still apply. Its kiln, cobalt progression, and other acquisition mechanics require a later focused review before declaring another acquisition umbrella.
+Do not promote Rechiseled, stonecutting, Create milling, or similar incidental processing distinctions over a building material palette.
 
 ### Fishing journal categories
 
@@ -48,7 +48,7 @@ Inspect the actual finished material and representative models/roles. An oak-fra
 
 ## Semantic furniture and repeated objects
 
-Chairs, stools, benches, tables, sofas, cabinetry, drawers, coolers, and comparable families collect appropriate peers across Crayfish, Cookery, Tavern, Ultramarine, and other providers. Furniture type takes precedence over wood/color; no second Oak or Brass ownership is added. Native children retain capacity, behavior, and recipe differences, so a family does not imply interchangeable machinery or crafting ingredients.
+Chairs, stools, benches, tables, sofas, cabinetry, drawers, coolers, and comparable families collect appropriate peers across Crayfish, Cookery, Tavern, and other providers. Furniture type takes precedence over wood/color; no second Oak or Brass ownership is added. Native children retain capacity, behavior, and recipe differences, so a family does not imply interchangeable machinery or crafting ingredients.
 
 Review complete flywheel, fan, and similar repeated-object families across providers rather than excluding machinery wholesale. Decorative and working variants may share a recognizable object family when their child identities remain clear. Unique production machinery can remain individual. “Chairs” is a valid object family; generic “Slabs” is not a selected semantic exception for architecture.
 
@@ -95,11 +95,11 @@ Use concise material or functional labels and recognizable native representative
 | Colored tackle boxes | Functional Tackle boxes family | Preserve container/component differences. |
 | Tackle-box boats and rafts | Separate functional Tackle-box boats family | Preserve travel/storage behavior and wood variants. |
 | Bottle discoveries and fish buckets | Explicit functional assessment or individual entries | Preserve contents, written state, capacity, specimen data, and different actions. |
-| Furniture across Crayfish, Cookery, Tavern, Ultramarine, and other providers | Object type before material | Assess cabinetry, drawers, stools, coolers, chairs, tables, sofas, and other repeated families; do not stop after one provider or selected suffixes. |
+| Furniture across Crayfish, Cookery, Tavern, and other providers | Object type before material | Assess cabinetry, drawers, stools, coolers, chairs, tables, sofas, and other repeated families; do not stop after one provider or selected suffixes. |
 | DnD and related mechanism variants | Semantic flywheel, fan, and other reviewed object families | Cover the complete eligible family; distinguish child capabilities without using material as a reason to omit peers. |
 | Effective Copycat content | One synthetic Copycat material family | Reconcile enabled/deduplicated entries across providers; renderer qualification remains independent. |
 | Cocoa beans and pitcher pods | Extend seed/propagation browsing | Use viewer-only membership; native common-tag omissions are not a reason to omit known planting stock. |
-| Ultramarine and other ordinary tool types | Proper tool family; prefer a verified underlying tag repair | Audit standard classes and tag consumers, then qualify intended enchantment/recipe/automation effects. |
+| Ordinary tool types | Proper tool family; prefer a verified underlying tag repair | Audit standard classes and tag consumers, then qualify intended enchantment/recipe/automation effects. |
 | Cookery dishes | Admitted cooking-acquisition family before generic Food | Reconcile actual meal outputs, placed consumption, alternative routes, and non-meal exclusions. |
 | Fishing catches | Fishing acquisition using journal-level families | Use the journal category or a documented shallow reconciliation of guide labels; retain detailed conditions in the journal and preserve native food/equipment tags. |
 | Distinctive equipment and machines | Individual where no useful family exists | Give a concrete reason; do not treat every unreviewed item as a finished exclusion. |

@@ -229,7 +229,6 @@ coverage:
   towns-and-towers: complete
   travelersbackpack: complete
   treechop: complete
-  ultramarine: complete
   variants-and-ventures: complete
   veil: complete
   visual-workbench: complete
@@ -11110,14 +11109,14 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.58.0/skyweave-compat-0.58.0-mc1.21.1-neoforge.jar
+          https://github.com/inherent-design/skyweave-compat/releases/download/v0.59.0/skyweave-compat-0.59.0-mc1.21.1-neoforge.jar
         kind: url
       expected:
         accepted-observation: null
         digests:
-          sha256: c7a7773e616185723fe2e3527fc18a46b2924088a85296667bbff7de456bf987
+          sha256: 99ca695e17aa60be515709df4505e89dd018a66162d6bd0ddbc79e40d04d0bc0
           sha512: >-
-            1b5e49a33f6b7f0fface6daf12a9af0904488d181773f15d6bdc4116aa162aff23b171239a2bd14a605968391c7bccede991ea1055ee8a1b62de488cfbd11387
+            d21023a16862046820b1ff4f64f58d1c5f8222eba90475fdc32b98a52c51db966545e9196ab6ae717ca0fbdf7a5ae0d6bfc1f757f62e892de25f5a4141bba13d
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11128,9 +11127,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: c7a7773e616185723fe2e3527fc18a46b2924088a85296667bbff7de456bf987
+          sha256: 99ca695e17aa60be515709df4505e89dd018a66162d6bd0ddbc79e40d04d0bc0
           sha512: >-
-            1b5e49a33f6b7f0fface6daf12a9af0904488d181773f15d6bdc4116aa162aff23b171239a2bd14a605968391c7bccede991ea1055ee8a1b62de488cfbd11387
+            d21023a16862046820b1ff4f64f58d1c5f8222eba90475fdc32b98a52c51db966545e9196ab6ae717ca0fbdf7a5ae0d6bfc1f757f62e892de25f5a4141bba13d
         location: null
         source: url-file
       slot: primary
@@ -12187,61 +12186,6 @@ dependencies:
       provider: modrinth
       selector: gHoB7SHO
     title: HT's TreeChop
-  ultramarine:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/mlaQPFEe/versions/Us19e7Vp/ultramarine-1.21.1-0.7.jar
-        kind: provider
-        pin:
-          project:
-            project: mlaQPFEe
-            provider: modrinth
-          selection:
-            id: Us19e7Vp
-            provider: modrinth
-        slot: ultramarine-1.21.1-0.7.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: dc134240c56a9fa6a0ab8db9c0e92d859d03b876
-          sha512: >-
-            144f4bb33d1f679eeabe8c1bccbaa8f1dc094a42658da6e23730db1b7b481dd3d45a5debb004ef845e9fb38ad13b6f0c4c68ed68bab25aef9752c5ad65c7eee6
-        size: 4931591
-      placements:
-      - destination: mods/ultramarine-1.21.1-0.7.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: dc134240c56a9fa6a0ab8db9c0e92d859d03b876
-          sha512: >-
-            144f4bb33d1f679eeabe8c1bccbaa8f1dc094a42658da6e23730db1b7b481dd3d45a5debb004ef845e9fb38ad13b6f0c4c68ed68bab25aef9752c5ad65c7eee6
-        location: mlaQPFEe
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: mlaQPFEe
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: mlaQPFEe
-        provider: modrinth
-      selection:
-        id: Us19e7Vp
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: ultramarine
-    title: Ultramarine
   variants-and-ventures:
     content: mod
     files:
@@ -12911,7 +12855,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: d7a621c2f8b360a0a73bad45cee40b1f02d485592d88dab7e9df980bc8f7b95e
+intent-revision: 08aaba439d981ce4b437cb5f552517781a2d97957d298455c6c293696e28702b
 java-policy:
   historical-minimum: 21
   id: empack-java-1
