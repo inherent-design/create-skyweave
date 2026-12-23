@@ -8,7 +8,7 @@ Earlier foundation/authored generators, the weighted/WFC experiment, and templat
 
 Use the matching bundled Prism and server exports from this branch with a fresh Sky Archipelago world, seed `42`. Check the Compat JAR against the branch pin on both sides. The pack version alone cannot identify a private build. Leave existing saves on their original profiles.
 
-1. As an operator, run `/prison courts 0 0 housing`. Choose a court with an upper exit. Land on clear, solid ground on its listed Overworld main island outside spectator mode. Wait a moment for the server to record your visit. `/prison visits` shows personal totals.
+1. As an operator, run `/prison courts 0 2 housing`. Choose the exit at `213 97 726`. The listed Overworld center at `1709 478 5813` locates the island. Check the terrain before landing. Land on clear, solid ground on its listed Overworld main island outside spectator mode. Wait a moment for the server to record your visit. `/prison visits` shows personal totals.
 2. Send the suggested entry command for that court. Use `/prison status` beside the white block to check this destination. Stay clear of the block until you want to leave.
 3. Open the room directory and follow **Entry to hall** down to Y49. Compare the enclosed night ceiling with shaders off and on. Walk through housing, find a communal room, and follow the return directions. Check the stairs for missing steps, blind turns, and unexpected falls.
 4. In survival, mark a turn with Chalk and press **G** to ping a landmark. Check the marker from another angle. On a shared channel, have a second player confirm whether they see it.
