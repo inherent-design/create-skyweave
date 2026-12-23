@@ -18,9 +18,8 @@ If you know both numbers, subtract B from S to get the span. Multiply the span b
 | Redstone | Start at ⅛. Try lower where the rock stays thick. | Y1–22, then Y−20 to −1 |
 | A mix of deep ores with more room to dig | ¼ to ⅓ | Y36–59 |
 | Gold | ⅜ to ½ | Y71–106, especially near Y81 |
-| Lapis lazuli and jade | Around ½ | Y106 |
-| Magnesite | Just above ½ | Y127 |
-| Iron and hematite | Around ⅝ | Y141 |
+| Lapis lazuli | Around ½ | Y106 |
+| Iron | Around ⅝ | Y141 |
 | Copper | Around ⅞ | Y211 |
 | Zinc | Search along other mining routes. It has a broad range. | From near the bottom to just above Y246 |
 | Coal | Upper slopes and high exposed rock | Start near Y246 and look uphill. |
@@ -34,6 +33,19 @@ These are starting points for the current island ore rules. You can find ore out
 2. Dig one-block-wide, two-block-high branches off the passage. Leave two solid columns between parallel branches so each exposes a fresh wall.
 3. Try several branches about 48 blocks long. Check the floor and ceiling as well as both walls. Some veins form less often next to open air, so a bare cave wall can hide ore.
 4. If you keep crossing cavities, change direction or climb a few blocks. If you have plenty of solid rock but little redstone, try a lower level. Keep a floor under you and probe ahead before extending a drill.
+
+## Follow a large iron or copper vein
+
+For a steady supply of iron, keep your branches or drill near the ordinary underground peak, **Y141** on the example island. To hunt a large iron vein, go deeper. Large veins can branch through many layers and contain whole blocks of raw metal.
+
+| Vein | What to look for | Vanilla reference range | Example with B = −34 and S = 246 |
+| --- | --- | ---: | ---: |
+| Iron | Deepslate iron ore mixed with tuff and blocks of raw iron | Y−60 to −8 | Y−25 to 90 |
+| Copper | Copper ore mixed with granite and blocks of raw copper | Y0 to 50 | Y106–217 |
+
+Tuff and granite also form on their own. If you find ore mixed through the rock, check above and below it before moving on. A block of raw metal is a strong clue. If the ore thins out, follow the surrounding rock a few blocks and check for another branch.
+
+These ranges describe where large veins can form. An island may have very little rock near the bottom of the range, or no large vein at all. Both the original and current ore rules use the same ranges for large veins.
 
 ## Translate a vanilla mining guide
 
