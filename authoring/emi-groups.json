@@ -1174,6 +1174,7 @@
       "label": "Item vaults",
       "members": [
         "create:item_vault",
+        "create_connected:item_silo",
         "create_vibrant_vaults:black_item_vault",
         "create_vibrant_vaults:black_vertical_item_vault",
         "create_vibrant_vaults:blue_item_vault",

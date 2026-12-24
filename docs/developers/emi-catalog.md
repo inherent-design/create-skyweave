@@ -30,7 +30,7 @@ The [integration records](verification/integrations.md#emi-domain-lens-catalog-1
 
 ## Catalog boundaries and review inventory
 
-The source contains 158 pack families (78 material palettes and 80 functional/acquisition families), 8,631 distinct pack-owned item IDs, and 26 native replacements. Exact IDs in `authoring/emi-groups.json` are the maintained membership inventory; this table describes its boundaries rather than duplicating that source.
+The source contains 158 pack families (78 material palettes and 80 functional/acquisition families), 8,632 distinct pack-owned item IDs, and 26 native replacements. Exact IDs in `authoring/emi-groups.json` are the maintained membership inventory; this table describes its boundaries rather than duplicating that source.
 
 | Collection | Current boundary |
 | --- | --- |
