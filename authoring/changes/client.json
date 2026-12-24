@@ -168,7 +168,7 @@
         "overrides/client/config/inventoryprofilesnext/inventoryprofiles.json"
       ],
       "review": "reviewed",
-      "reason": "Keep middle-click sorting, manual transfers and equipment profiles. Auto Refill protects tools at six durability points, reserves locked storage, matches bucket components and uses quieter notices. Its temporary tool-replacement bypass uses physical Right Control to avoid opening the Left Alt building radial; inventory lock gestures keep their separate context. Show Continuous Crafting unchecked. Mouse Tweaks owns wheel and drag. Hide the inventory settings and overlay-editor buttons. Armor refill and hotbar restock start off. Disable the native IPN enable_updates_check notice preference; preserve input bindings, refill feedback, and unrelated background/session behavior.",
+      "reason": "Keep middle-click sorting, manual transfers and equipment profiles. Auto Refill protects tools at six durability points, reserves locked storage, matches bucket components and uses quieter notices. Allow unenchanted items with fewer than nine maximum durability points to break so players can use both kinds of Create sandpaper to the end. Its temporary tool-replacement bypass uses physical Right Control to avoid opening the Left Alt building radial; inventory lock gestures keep their separate context. Show Continuous Crafting unchecked. Mouse Tweaks owns wheel and drag. Hide the inventory settings and overlay-editor buttons. Armor refill and hotbar restock start off. Disable the native IPN enable_updates_check notice preference; preserve input bindings, refill feedback, and unrelated background/session behavior.",
       "reference": "docs/getting-started.md#controls",
       "family": "client-preferences"
     },

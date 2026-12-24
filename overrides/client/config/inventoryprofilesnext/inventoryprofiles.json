@@ -31,6 +31,10 @@
     },
     "ignore_locked_slots": false,
     "tool_damage_threshold": 6,
+    "allow_break_for_non_enchanted": {
+      "value": true
+    },
+    "tool_max_durability_threshold": 9,
     "auto_refill_ignore_nbt_for_buckets": false,
     "number_of_notifications": 1,
     "notification_step": 1,

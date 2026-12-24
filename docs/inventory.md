@@ -38,6 +38,8 @@ Vanilla Shift-click on a crafting result makes as many outputs as the grid and i
 
 ## Refill and reserved slots
 
+You can use both kinds of Create sandpaper until they break. IPN skips early replacement for unenchanted items with a maximum durability of eight or less.
+
 IPN watches the selected hotbar slot and offhand. It draws spares from main inventory storage. Other hotbar slots remain available for deliberate switching. A healthy spare of the same item takes priority. When only another material in the same category is eligible, IPN can swap it in and retain the worn tool in storage.
 
 Hold **Left Alt** and click an inventory slot to edit its lock with the default bindings. **Auto Refill → Use Items From Locked Slots** starts off, so locked storage slots reserve their spares. A lock on a selected hotbar slot still allows refill there. Use **Ctrl+left-click** over a hotbar slot in survival inventory or **Ctrl+R** on the selected slot to toggle refill for that slot. The temporary **Right Control** tool control bypasses pre-break replacement while held and briefly after release. Ordinary replacement after a tool runs out can still occur.
