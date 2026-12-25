@@ -11559,13 +11559,13 @@ dependencies:
     files:
     - acquisition:
         kind: local
-        path: .local-artifacts/skyweave-145543790eb8782e.jar
+        path: .local-artifacts/skyweave-8673119701c593ca.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 145543790eb8782ed9a2e525c6a406662419620cf996ca62c95fb09bed12630e
+          sha256: 8673119701c593ca4272d22b41e3033520caef3639ae7c24294f5d197181ccc7
           sha512: >-
-            2ea31e122faccadf85ed407990dff316c7d8ccacac68bef07aa8f42a35c2307d24981e1ff8e5149912bffee795f05e0ab9ab8f4bf522072498b392f342497333
+            c9c6db3b8d79510b7fdd878bc5c033372e48b0461259dd1b14f1cc9a976cfe1a854e2c3454b35ea5f508f78c6a7fa34727198dc51874f8f0b124c6f5d797d174
         size: null
       placements:
       - destination: mods/skyweave.jar
@@ -11582,10 +11582,11 @@ dependencies:
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 145543790eb8782ed9a2e525c6a406662419620cf996ca62c95fb09bed12630e
+          sha256: 8673119701c593ca4272d22b41e3033520caef3639ae7c24294f5d197181ccc7
           sha512: >-
-            2ea31e122faccadf85ed407990dff316c7d8ccacac68bef07aa8f42a35c2307d24981e1ff8e5149912bffee795f05e0ab9ab8f4bf522072498b392f342497333
+            c9c6db3b8d79510b7fdd878bc5c033372e48b0461259dd1b14f1cc9a976cfe1a854e2c3454b35ea5f508f78c6a7fa34727198dc51874f8f0b124c6f5d797d174
         location: null
         source: local-file
       slot: primary
@@ -13408,7 +13409,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 38c96d6d2f166c2392b3e96c3f669142d1f25abbbaf6cb8a18d16d0d9e9e3b4e
+intent-revision: f5ec065ad601fc5ae768c09f6bd95a43a3d3f58e96ff2eddabe0e019fb8d322e
 java-policy:
   historical-minimum: 21
   id: empack-java-1
