@@ -8,6 +8,8 @@ Choose **Skyweave Islands (Development)** in a fresh client world. The server te
 
 Skyweave excludes ruined portals from placement and discovery. Compat closes the dimension routes. Keep Prison and Firelands independent of these checks.
 
+Resource Patches also copies the loader’s dimension type and changes only its sky effects key to `skyweave:islands`. This lets Compat adjust cloud height without changing the normal Overworld renderer. The same island type identifies the pressure curve for aircraft. At Y 508 the pressure is 1. At Y 680 it is 0.5.
+
 ### Finding a place to start
 
 The generator looks for room to build, pasture, water, a suitable kelp bed, and ore-bearing rock on the nearest main islands. It checks the final floor and headroom before setting the shared spawn. A dry start is possible. A suitable biome gives animals a chance to appear.

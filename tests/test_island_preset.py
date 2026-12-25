@@ -9,7 +9,7 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
-from island_preset import ISLANDS, PRESET, configure
+from island_preset import DIMENSION_TYPE, ISLANDS, PRESET, add_to, configure, island_sky
 
 
 class IslandPresetTests(unittest.TestCase):
@@ -75,6 +75,17 @@ class IslandPresetTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             configure(self.preset, self.settings)
 
+    def test_only_island_sky_changes(self):
+        original = {'effects': 'minecraft:overworld', 'height': 896, 'min_y': -128, 'has_skylight': True}
+        self.assertEqual(json.loads(island_sky(original)), dict(original, effects=ISLANDS))
+        self.assertEqual(original['effects'], 'minecraft:overworld')
+        for other in ({}, {'effects': ISLANDS}, {'effects': 'minecraft:the_end'}):
+            with self.assertRaises(ValueError):
+                island_sky(other)
+        for path in (PRESET, DIMENSION_TYPE):
+            with self.assertRaises(ValueError):
+                add_to({path: b''}, ROOT)
+
     def test_defaults(self):
         client = (ROOT / 'overrides/client/config/defaultworldtype/client-config.toml').read_text()
         server = (ROOT / 'templates/server/game/server.properties.template').read_text()
@@ -98,6 +109,11 @@ class IslandPresetTests(unittest.TestCase):
             self.skipTest('Run empack sync --materialize to compare the installed generator')
         with ZipFile(source) as loader:
             preset = json.loads(loader.read(PRESET))
+            dimension = json.loads(loader.read(DIMENSION_TYPE))
+        entries = {}
+        add_to(entries, ROOT)
+        self.assertEqual(set(entries), {PRESET, DIMENSION_TYPE})
+        self.assertEqual(json.loads(entries[DIMENSION_TYPE]), dict(dimension, effects=ISLANDS))
         expected = copy.deepcopy(preset)
         generator = expected['dimensions']['minecraft:overworld']['generator']
         generator['river_program'] = 'catchments_14_v2'
@@ -107,3 +123,4 @@ class IslandPresetTests(unittest.TestCase):
         generator['layout']['habitat_scale'] = 1.75
         generator['temperature']['enabled'] = True
         self.assertEqual(json.loads(configure(preset, self.settings)), expected)
+        self.assertEqual(json.loads(entries[PRESET]), expected)

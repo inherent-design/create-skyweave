@@ -6,6 +6,7 @@ from zipfile import ZipFile
 
 
 PRESET = 'data/skyweave/worldgen/world_preset/islands.json'
+DIMENSION_TYPE = 'data/skyweave/dimension_type/islands.json'
 ISLANDS = 'skyweave:islands'
 
 
@@ -46,10 +47,17 @@ def configure(preset, settings):
     return (json.dumps(preset, indent=2, ensure_ascii=False, allow_nan=False) + '\n').encode()
 
 
+def island_sky(dimension):
+    """Select the pack's dedicated sky effects without touching the vanilla Overworld."""
+    if dimension.get('effects') != 'minecraft:overworld':
+        raise ValueError('Review Skyweave sky effects before choosing the pack cloud height')
+    return (json.dumps(dict(dimension, effects=ISLANDS), indent=2, ensure_ascii=False) + '\n').encode()
+
+
 def add_to(entries, root):
     import yaml
-    if PRESET in entries:
-        raise ValueError('Use authoring/island-settings.json instead of a second island preset')
+    if PRESET in entries or DIMENSION_TYPE in entries:
+        raise ValueError('The island preset and dimension type come from the Skyweave loader')
     dependencies = yaml.safe_load((root / 'empack.lock').read_bytes())['dependencies']
     if 'sky-archipelago' in dependencies:
         raise ValueError('Remove Sky Archipelago before building the regional preset')
@@ -61,7 +69,9 @@ def add_to(entries, root):
     if hashlib.sha512(artifact).hexdigest() != source['expected']['digests']['sha512']:
         raise ValueError('The Skyweave artifact differs from the lock. Run empack sync --materialize.')
     with ZipFile(BytesIO(artifact)) as loader:
-        if loader.namelist().count(PRESET) != 1:
-            raise ValueError('Expected a single Skyweave Islands preset in the loader')
+        if any(loader.namelist().count(key) != 1 for key in (PRESET, DIMENSION_TYPE)):
+            raise ValueError('Expected one Skyweave Islands preset and dimension type in the loader')
         settings = json.loads((root / 'authoring/island-settings.json').read_bytes())
-        entries[PRESET] = configure(json.loads(loader.read(PRESET)), settings)
+        preset = configure(json.loads(loader.read(PRESET)), settings)
+        dimension = island_sky(json.loads(loader.read(DIMENSION_TYPE)))
+        entries.update({PRESET: preset, DIMENSION_TYPE: dimension})
