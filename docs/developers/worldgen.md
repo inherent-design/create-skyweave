@@ -32,6 +32,12 @@ With `island_sites_v2`, the pack’s existing [structure families](worldgen-cand
 
 Strongholds retain their native ring candidates. New worlds require every room to fit inside one island member. Many candidates fall in open sky, so a stronghold can be distant or absent. Earlier `island_sites_v1` worlds keep native stronghold placement. Neither policy changes dimension access.
 
+### Deep Dark islands
+
+A special Deep Dark island has a broken deepslate body, a sculk surface, and a large chamber. Openings in the chamber can lead straight into the void. Sensors, catalysts, and shriekers are sparse. Naturally placed shriekers can summon the Warden. An Ancient City is never guaranteed.
+
+The habitat limits natural plants and passive spawns. Players can still farm and bring animals. An ordinary island can have the Deep Dark biome underground without inheriting these island rules.
+
 ### Island ore placement
 
 Resource Patches supplies the [ore policy, profiles, and 14 rules](../../resource-patches/packs/island-ores/data/create_skyweave/skyweave/). Compat verifies the resources. Skyweave binds the effective biome entries, replacement tags, and provider switches before the Overworld loads. Keep `skyweave-islands.json` with its world. Restore matching inputs if the recorded settings differ.
@@ -41,7 +47,6 @@ The main island’s nominal depth sets the local scale for its family. Reference
 ## Previous Sky Archipelago profile
 
 The remaining sections describe the earlier `skyweave_compat:islands_v1` profile. Its configuration files, geometry, ore counts, commands, and travel guidance apply to that profile only.
-
 
 The previous pack used **Skyweave Islands**, preset `skyweave_compat:islands_v1`, from [Skyweave: Compatibility Patches](https://github.com/mannie-exe/skyweave-compat). The manifest pins the installed mod version. Skyweave: Compatibility Patches extends Sky Archipelago 1.4 and is required on both client and server. Ordinary Sky Archipelago presets retain upstream generation with the village-neighbor filter.
 
