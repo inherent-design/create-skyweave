@@ -30,7 +30,7 @@ def configure(preset, settings):
     if (set(settings) != {'river_program', 'ore_program', 'structure_program', 'composed_villages',
                           'habitat_scale', 'relative_temperature'}
             or settings['composed_villages'] is not True
-            or settings['river_program'] != 'catchments_14_v2'
+            or settings['river_program'] != 'catchments_14_v3'
             or settings['ore_program'] != 'island_ores_v1'
             or settings['structure_program'] != 'island_sites_v1'
             or type(settings['relative_temperature']) is not bool):

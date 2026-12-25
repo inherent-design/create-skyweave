@@ -24,7 +24,7 @@ class IslandPresetTests(unittest.TestCase):
             source = copy.deepcopy(self.preset)
             preset = json.loads(configure(source, dict(self.settings, relative_temperature=enabled)))
             saved = preset['dimensions']['minecraft:overworld']['generator']
-            self.assertEqual(saved.pop('river_program'), 'catchments_14_v2')
+            self.assertEqual(saved.pop('river_program'), 'catchments_14_v3')
             self.assertEqual(saved.pop('ore_program'), 'island_ores_v1')
             self.assertEqual(saved.pop('structure_program'), 'island_sites_v1')
             self.assertIs(saved['ground_support'].pop('composed_villages'), True)
@@ -53,7 +53,7 @@ class IslandPresetTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 configure(self.preset, self.settings)
         self.generator['generation_revision'] = 81
-        for change in (dict(relative_temperature=1), dict(river_program='off'),
+        for change in (dict(relative_temperature=1), dict(river_program='off'), dict(river_program='catchments_14_v2'),
                        dict(ore_program='reference'), dict(ore_program=False), dict(composed_villages=1),
                        dict(structure_program='reference'), dict(structure_program=True),
                        dict(composed_villages=False), dict(unknown=0)):
@@ -116,7 +116,7 @@ class IslandPresetTests(unittest.TestCase):
         self.assertEqual(json.loads(entries[DIMENSION_TYPE]), dict(dimension, effects=ISLANDS))
         expected = copy.deepcopy(preset)
         generator = expected['dimensions']['minecraft:overworld']['generator']
-        generator['river_program'] = 'catchments_14_v2'
+        generator['river_program'] = 'catchments_14_v3'
         generator['ore_program'] = 'island_ores_v1'
         generator['structure_program'] = 'island_sites_v1'
         generator['ground_support']['composed_villages'] = True

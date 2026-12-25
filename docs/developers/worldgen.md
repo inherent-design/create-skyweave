@@ -4,7 +4,7 @@
 
 The client selects **Skyweave Islands** for new worlds. The server template uses the same preset, `skyweave:islands`. The dimension key stays `minecraft:overworld`. Skyweave supplies its dimension type, terrain, and saved generator settings. Compat supplies Prison and Firelands. Nether and End levels are absent.
 
-[Pack settings](../../authoring/island-settings.json) select the Dynamic Waters 14.1 catchment program and `island_ores_v1`. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers. The current playtest profile sets `habitat_scale` to 1.75. This gives temperature and humidity longer transitions without moving island centers or changing continentalness, erosion, or ridges. `relative_temperature` enables island-relative altitude for weather. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
+[Pack settings](../../authoring/island-settings.json) select the Dynamic Waters 14.1 program `catchments_14_v3` and `island_ores_v1`. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers. The current playtest profile sets `habitat_scale` to 1.75. This gives temperature and humidity longer transitions without moving island centers or changing continentalness, erosion, or ridges. `relative_temperature` enables island-relative altitude for weather. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
 
 Skyweave excludes ruined portals from placement and discovery. Compat closes the dimension routes. Keep Prison and Firelands independent of these checks.
 
@@ -15,6 +15,14 @@ Resource Patches also copies the loader’s dimension type and changes only its 
 Select **Customize** on the World tab to change island distribution, climate, underground biomes, foundations, or island profiles. Apply changes to the pending world. **Save defaults for new worlds** writes a separate generator file at `config/skyweave/skyweave-worldgen-defaults.json`. Keep local defaults out of baseline pack comparisons. A dedicated server can read this file on first creation with the same pack. Reopening uses the saved generator.
 
 **Mods → Skyweave → Configure** changes ice-floe temperature after restart. Use Skyweave: Compatibility Patches for cloud height, fog, and rendering settings.
+
+### Rivers and ships
+
+The generator can place a river above a deep mineshaft when the channel, banks, and waterfall have enough clearance for the tunnel and its supports. Entrances and unrecognized pieces still block the reach. Earlier saves keep their own river program.
+
+Dynamic Waters pushes ships in a current. Sable Beyond still handles ordinary flowing water and lava. Its optional sampling settings in Compat start off.
+
+Operators can use `/locate_river_terrain` to look for river water in loaded chunks within 64 blocks horizontally. Named river searches rely on mainland data. Use `/dynamicwaters reload` without a radius to reload palettes and water plants. Skyweave blocks radius-based regeneration to protect existing terrain.
 
 ### Finding a place to start
 
