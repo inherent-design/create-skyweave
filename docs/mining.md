@@ -6,9 +6,7 @@ For diamonds, platinum, and redstone, start under the broad middle of a main isl
 
 ## Pick a mining level
 
-Run `/islands` or `/skyweave islands here` on the island. It shows your height, the island’s reference levels, and suggested mining heights. You can use it in survival. If you’re over a gap, move back over solid ground.
-
-Every island cluster has two reference heights. **B** marks the bottom of the main island’s rock on the generation plan. **S** marks its plateau. A cave floor, the edge of a cliff, and the top of a mountain can all differ from those heights. Smaller companion islands share the main island’s scale and may have little rock at the depth you want.
+Each main island has its own vertical scale. **B** marks its planned rock bottom and **S** marks its plateau. The actual surface can sit higher or lower. Smaller companions share their parent’s scale, so an ore band can fall below their floor. On tilted islands, the layers slope too. If you lose the band, try a short staircase before committing to another tunnel.
 
 If you know both numbers, subtract B from S to get the span. Multiply the span by the fraction in the table, then add B. For example, with B = −34 and S = 246, the span is 280 blocks. One eighth of the way up is **Y1**. On another island, the same fraction can give a very different Y.
 
@@ -25,13 +23,13 @@ If you know both numbers, subtract B from S to get the span. Multiply the span b
 | Coal | Upper slopes and high exposed rock | Start near Y246 and look uphill. |
 | Emerald | High rock in mountain biomes | Try mountain slopes where the island rises above Y246. |
 
-These are starting points for the current island ore rules. You can find ore outside them. Your island may run out of rock before reaching a mountain ore’s preferred height. Use `/skyweave islands here` to check your own position. Only operators can [search for distant islands](operator-tools.md#find-islands-and-structures).
+These are starting points for the current island ore rules. The table assumes level rock. A sloping island can have different targets at opposite ends of a tunnel. You can find ore outside the listed ranges, and some islands run out of rock before reaching the best height for mountain ores.
 
 ## Dig a strip mine
 
 1. Cut a level main passage with a staircase back to the surface. Mark the return direction with torches on one side.
 2. Dig one-block-wide, two-block-high branches off the passage. Leave two solid columns between parallel branches so each exposes a fresh wall.
-3. Try several branches about 48 blocks long. Check the floor and ceiling as well as both walls. Some veins form less often next to open air, so a bare cave wall can hide ore.
+3. Try several branches about 48 blocks long. Check the floor and ceiling as well as both walls. Check open walls and exposed ledges too. The island ore rules allow exposed ore, including on the underside.
 4. If you keep crossing cavities, change direction or climb a few blocks. If you have plenty of solid rock but little redstone, try a lower level. Keep a floor under you and probe ahead before extending a drill.
 
 ## Follow a large iron or copper vein
@@ -67,4 +65,4 @@ For these four ores, add a small lift to the translated level. Divide the span b
 
 The table shows where a vein can start. It can spread through neighboring levels.
 
-Worlds created before these rules keep their original distribution, even in unexplored chunks. Updating the pack won’t refill old mines.
+Start a fresh world for this Skyweave build. Keep the original pack and a backup for older worlds. The generator saves its ore settings with the world and checks them when you reopen it.

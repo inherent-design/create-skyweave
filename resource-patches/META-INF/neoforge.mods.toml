@@ -13,7 +13,7 @@ description='''Gameplay data, resource repairs, and journal assets for Create: S
 [[dependencies.skyweave_resource_patches]]
 modId="skyweave_compat"
 type="required"
-versionRange="[0.59.1-worldgen-intake.1,)"
+versionRange="[0.59.1-worldgen-intake.2,)"
 ordering="AFTER"
 side="BOTH"
 [[dependencies.skyweave_resource_patches]]

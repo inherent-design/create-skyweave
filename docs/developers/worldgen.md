@@ -4,7 +4,15 @@
 
 Choose **Skyweave Islands (Development)** in a fresh client world. The server template uses the same preset, `skyweave:islands`. The dimension key stays `minecraft:overworld`. Skyweave supplies its dimension type, terrain, and saved generator settings. Compat supplies Prison and Firelands. Nether and End levels are absent.
 
-[Pack settings](../../authoring/island-settings.json) select the Dynamic Waters 14.1 catchment program. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers. The initial profile keeps island-relative temperature off. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
+[Pack settings](../../authoring/island-settings.json) select the Dynamic Waters 14.1 catchment program and `island_ores_v1`. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers. The initial profile keeps island-relative temperature off. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
+
+Skyweave excludes ruined portals from placement and discovery. Compat closes the dimension routes. Keep Prison and Firelands independent of these checks.
+
+### Island ore placement
+
+Resource Patches supplies the [ore policy, profiles, and 14 rules](../../resource-patches/packs/island-ores/data/create_skyweave/skyweave/). Compat verifies the resources. Skyweave binds the effective biome entries, replacement tags, and provider switches before the Overworld loads. Keep `skyweave-islands.json` with its world. Restore matching inputs if the recorded settings differ.
+
+The main island’s nominal depth sets the local scale for its family. Reference Y−64 maps to the bottom, Y64 to the plateau, and higher values retain block spacing. Stone grades into deepslate through reference layers 17–24. Native iron and copper noise veins use this same scale. The deep profile raises only placement origins. Negative draws can search at most three nearby positions after a geometry miss. One original slot can start at most one vein. The ordinary diamond and platinum entries get 11 attempts each, and the redstone entries get 6 and 10. Admitted ore roots retain their rock and biome checks and can generate along exposed faces.
 
 ## Previous Sky Archipelago profile
 
