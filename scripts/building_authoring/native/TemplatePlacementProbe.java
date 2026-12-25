@@ -372,6 +372,81 @@ public final class TemplatePlacementProbe {
         report.addProperty("fixtureBearing:"+origin, "native full bearing accepted; absent terrain and one missing bearing refused; authored platform, not natural terrain");
     }
 
+    private static final Set<String> TERRACE_BIOMES = Set.of(
+        "minecraft:beach", "minecraft:stony_shore", "minecraft:savanna", "minecraft:savanna_plateau");
+
+    // The flat template fixture runs without Skyweave. Resolve the island API only in an island fixture.
+    private static final class Survey {
+        final Object survey;
+        final java.lang.reflect.Method floor;
+        final java.lang.reflect.Method on;
+        final List<?> mains;
+        final Class<?> complete;
+        final java.lang.reflect.Method value;
+
+        Survey(net.minecraft.server.level.ServerLevel level, BlockPos spawn) throws Exception {
+            var generator = level.getChunkSource().getGenerator();
+            survey = generator.getClass().getMethod("islands").invoke(generator);
+            var type = survey.getClass();
+            complete = Class.forName(type.getName() + "$Complete");
+            value = complete.getMethod("value");
+            floor = type.getMethod("floor", int.class, int.class, int.class);
+            on = Class.forName(type.getName() + "$Floor").getMethod("on", Class.forName(type.getName() + "$Main"));
+            int x = spawn.getX(), z = spawn.getZ();
+            var query = type.getMethod("mains", int.class, int.class, int.class, int.class, int.class);
+            mains = (List<?>) requireComplete(query.invoke(survey, x - 4096, z - 4096, x + 4095, z + 4095, 256));
+        }
+
+        private Object requireComplete(Object result) throws Exception {
+            if (!complete.isInstance(result)) throw new IllegalStateException("Island survey unavailable: " + result);
+            return value.invoke(result);
+        }
+
+        boolean supported(Object main, int x, int feetY, int z) throws Exception {
+            var selected = (Optional<?>) requireComplete(floor.invoke(survey, x, feetY, z));
+            return selected.isPresent() && (boolean) on.invoke(selected.get(), main);
+        }
+    }
+
+    private record Site(int x, int z, Object main) {}
+
+    private static List<Site> shortlist(net.minecraft.server.level.ServerLevel level, Survey survey, BlockPos spawn,
+                                        JsonObject report) throws Exception {
+        var source = level.getChunkSource();
+        var generator = source.getGenerator();
+        var random = source.randomState();
+        var eligible = new ArrayList<Site>();
+        var descriptors = new JsonArray();
+        var biomes = new TreeMap<String, Integer>();
+        for (var main : survey.mains) {
+            var type = main.getClass();
+            int cx = (int) type.getMethod("x").invoke(main);
+            int cz = (int) type.getMethod("z").invoke(main);
+            // Sample local habitats without requesting any chunks. A main can contain many biomes.
+            for (int dx = -192; dx <= 192; dx += 96) for (int dz = -192; dz <= 192; dz += 96) {
+                int x = cx + dx, z = cz + dz;
+                int y = generator.getBaseHeight(x, z, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, level, random);
+                if (y <= level.getMinBuildHeight() || y >= level.getMaxBuildHeight()) continue;
+                if (!survey.supported(main, x, y, z)) continue;
+                String biome = generator.getBiomeSource().getNoiseBiome(QuartPos.fromBlock(x), QuartPos.fromBlock(y),
+                    QuartPos.fromBlock(z), random.sampler()).unwrapKey().orElseThrow().location().toString();
+                biomes.merge(biome, 1, Integer::sum);
+                if (!TERRACE_BIOMES.contains(biome)) continue;
+                eligible.add(new Site(x, z, main));
+                var row = new JsonObject();
+                row.addProperty("x", x); row.addProperty("y", y); row.addProperty("z", z);
+                row.addProperty("hostBiome", biome); row.addProperty("owner", type.getMethod("id").invoke(main).toString());
+                descriptors.add(row);
+            }
+        }
+        report.add("eligibleIslandDescriptors", descriptors);
+        report.addProperty("inspectedMainIslands", survey.mains.size());
+        report.add("hostBiomeCounts", new Gson().toJsonTree(biomes));
+        eligible.sort(Comparator.comparingLong(p -> (long)(p.x - spawn.getX()) * (p.x - spawn.getX())
+                + (long)(p.z - spawn.getZ()) * (p.z - spawn.getZ())));
+        return eligible;
+    }
+
     private BlockPos naturalSite(net.minecraft.server.level.ServerLevel level, StructureTemplate template) throws Exception {
         BlockPos spawn = level.getSharedSpawnPos();
         int width = template.getSize().getX(), length = template.getSize().getZ();
@@ -381,67 +456,47 @@ public final class TemplatePlacementProbe {
         Object settings = settingsType.getField("DEFAULT").get(null);
         var evaluate = supportType.getMethod("evaluate", java.util.Collection.class, java.util.function.ToIntFunction.class, settingsType, boolean.class);
         int allowedGap = (int)settingsType.getMethod("maximumGroundGap").invoke(settings);
-        var origins = new ArrayList<int[]>();
-        // Use the pack's actual island/style index to shortlist eligible land before loading chunks.
-        Object generator = level.getChunkSource().getGenerator();
-        Object islandSettings = generator.getClass().getMethod("resolvedSkyIslandSettings").invoke(generator);
-        Object field = generator.getClass().getMethod("skyweave$field", net.minecraft.world.level.levelgen.RandomState.class)
-            .invoke(generator, level.getChunkSource().randomState());
-        Object generation = field.getClass().getMethod("skyweave$profile").invoke(field);
-        Object styles = field.getClass().getMethod("skyweave$styles").invoke(field);
-        int spacing = (int)generation.getClass().getMethod("spacing").invoke(generation);
-        var members = field.getClass().getMethod("skyweave$members", int.class, int.class, islandSettings.getClass());
-        var eligible = new ArrayList<int[]>();
-        JsonArray descriptors = new JsonArray();
-        Map<String, Integer> biomeCounts = new TreeMap<>();
-        int inspected = 0;
-        for (int dx = -16; dx <= 16; dx++) for (int dz = -16; dz <= 16; dz++) {
-            var islands = (List<?>)members.invoke(field, Math.floorDiv(spawn.getX(), spacing)+dx, Math.floorDiv(spawn.getZ(), spacing)+dz, islandSettings);
-            for (Object descriptor : islands) {
-                var type = descriptor.getClass();
-                if ((int)type.getMethod("maxRadius").invoke(descriptor) < Math.max(width, length)+8) continue;
-                Object style = styles.getClass().getMethod("style", type).invoke(styles, descriptor);
-                String biome = (String)style.getClass().getMethod("hostBiome").invoke(style);
-                inspected++;
-                biomeCounts.merge(biome, 1, Integer::sum);
-                if (!Set.of("minecraft:beach", "minecraft:stony_shore", "minecraft:savanna", "minecraft:savanna_plateau").contains(biome)) continue;
-                int x = (int)type.getMethod("centerX").invoke(descriptor), z = (int)type.getMethod("centerZ").invoke(descriptor);
-                eligible.add(new int[]{x,z});
-                JsonObject item = new JsonObject(); item.addProperty("x", x); item.addProperty("z", z); item.addProperty("hostBiome", biome);
-                item.addProperty("radius", (int)type.getMethod("maxRadius").invoke(descriptor)); descriptors.add(item);
-            }
-        }
-        eligible.sort(Comparator.comparingLong(p -> (long)(p[0]-spawn.getX())*(p[0]-spawn.getX())+(long)(p[1]-spawn.getZ())*(p[1]-spawn.getZ())));
-        for (int[] center : eligible.subList(0, Math.min(3, eligible.size())))
-            for (int dx = -2; dx <= 2; dx++) for (int dz = -2; dz <= 2; dz++)
-                origins.add(new int[]{center[0] + dx*8 - width/2, center[1] + dz*8 - length/2});
-        report.add("eligibleIslandDescriptors", descriptors);
-        report.addProperty("inspectedLargeIslandDescriptors", inspected);
-        report.add("hostBiomeCounts", new Gson().toJsonTree(biomeCounts));
-        if (eligible.isEmpty()) throw new AssertionError("No White Terrace host biome in the bounded island-index search; no terrain generated for candidate sites");
+        var survey = new Survey(level, spawn);
+        var eligible = shortlist(level, survey, spawn, report);
+        var origins = new ArrayList<Site>();
         if (Files.isRegularFile(root.resolve("site-hints.json"))) {
             var hints = JsonParser.parseString(Files.readString(root.resolve("site-hints.json"))).getAsJsonObject();
             if (!hints.get("worldPreset").getAsString().equals(worldPreset) || hints.get("seed").getAsLong() != level.getSeed())
                 throw new AssertionError("Saved site hints do not match this world preset and seed");
-            var savedOrigins = new ArrayList<int[]>();
             for (JsonElement value : hints.getAsJsonArray("sites")) {
+                if (origins.size() >= 5) break;
                 JsonObject hint = value.getAsJsonObject();
-                if (hint.get("width").getAsInt() == width && hint.get("length").getAsInt() == length && savedOrigins.size() < 5)
-                    savedOrigins.add(new int[]{hint.get("x").getAsInt(), hint.get("z").getAsInt()});
+                if (hint.get("width").getAsInt() != width || hint.get("length").getAsInt() != length) continue;
+                int x = hint.get("x").getAsInt(), z = hint.get("z").getAsInt();
+                if (Math.abs((long)x - spawn.getX()) > 4096 || Math.abs((long)z - spawn.getZ()) > 4096) continue;
+                var source = level.getChunkSource();
+                int cx = x + width / 2, cz = z + length / 2;
+                int y = source.getGenerator().getBaseHeight(cx, cz, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                    level, source.randomState());
+                if (y <= level.getMinBuildHeight() || y >= level.getMaxBuildHeight()) continue;
+                for (var main : survey.mains) if (survey.supported(main, cx, y, cz)) {
+                    origins.add(new Site(x, z, main));
+                    break;
+                }
             }
-            origins.addAll(0, savedOrigins);
         }
-        for (int[] candidateOrigin : origins) {
-            int x0 = candidateOrigin[0], z0 = candidateOrigin[1];
+        for (Site center : eligible.subList(0, Math.min(3, eligible.size())))
+            for (int dx = -2; dx <= 2; dx++) for (int dz = -2; dz <= 2; dz++)
+                origins.add(new Site(center.x + dx*8 - width/2, center.z + dz*8 - length/2, center.main));
+        if (origins.isEmpty()) throw new AssertionError("No dry White Terrace candidate in the island survey");
+        for (Site site : origins) {
+            int x0 = site.x, z0 = site.z;
             boolean overlaps = occupied.stream().anyMatch(box -> x0 < box[2] + 6 && x0 + width + 6 > box[0] && z0 < box[3] + 6 && z0 + length + 6 > box[1]);
             if (overlaps) continue;
             int[][] tops = new int[width][length]; int minimum = Integer.MAX_VALUE, maximum = Integer.MIN_VALUE;
             String refused = null;
             JsonObject row = new JsonObject(); row.addProperty("x", x0); row.addProperty("z", z0);
+            row.addProperty("owner", site.main.getClass().getMethod("id").invoke(site.main).toString());
             for (int x = 0; x < width && refused == null; x++) for (int z = 0; z < length; z++) {
                 int y = surfaceY(level, x0+x, z0+z);
                 BlockPos ground = new BlockPos(x0+x, y, z0+z); BlockState state = level.getBlockState(ground);
                 if (y <= level.getMinBuildHeight()+4) refused = "missing ground";
+                else if (!survey.supported(site.main, x0+x, y+1, z0+z)) refused = "not a dry surface of this island";
                 else if (!state.getFluidState().isEmpty()) refused = "wet ground";
                 else if (!state.isSolidRender(level, ground)) refused = "partial ground";
                 else if (!(state.is(net.minecraft.tags.BlockTags.DIRT) || state.is(net.minecraft.tags.BlockTags.SAND)
@@ -458,7 +513,7 @@ public final class TemplatePlacementProbe {
             if (refused != null) { row.addProperty("refused", refused); siteAttempts.add(row); continue; }
             int base = maximum+1;
             String actualBiome = level.getBiome(new BlockPos(x0+width/2,base,z0+length/2)).unwrapKey().orElseThrow().location().toString();
-            if (!Set.of("minecraft:beach", "minecraft:stony_shore", "minecraft:savanna", "minecraft:savanna_plateau").contains(actualBiome)) {
+            if (!TERRACE_BIOMES.contains(actualBiome)) {
                 row.addProperty("refused", "actual site biome is outside the White Terrace profile"); row.addProperty("biome", actualBiome); siteAttempts.add(row); continue;
             }
             var feet = new ArrayList<Object>(); var constructor = footType.getConstructor(int.class, int.class, int.class);

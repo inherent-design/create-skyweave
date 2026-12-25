@@ -32,7 +32,7 @@ YUNG's API, Cristel Lib and Library Ferret are required by the selected content.
 
 The inspected 1.21.1 binary reads `MobEffectInstance.getEffect()` as a holder and tests that holder directly against `BlessingEffect` without unwrapping it. The Hunter/Warrior damage and Sentinel armor hooks therefore appear ineffective with ordinary registered holders; source and bytecode establish this defect candidate, not a native reproduction or qualified repair. Reach, regeneration, and crop drops use separate paths. Bountiful Harvest's extra loot hooks mature crop breaking and Nether wart, not a shared RightClickHarvest completion event; do not claim equivalent bonuses for all pack harvesting routes or livestock.
 
-Generation uses a custom `RandomSpreadStructurePlacement` subclass and native surface-projected jigsaws, with configured spacing 100 producing a 101-chunk cell. Monoliths start 20 blocks above `WORLD_SURFACE_WG`; the other monuments start 24 below it. Current Compat encounter families do not include these IDs, and Sky Archipelago has no specific Ancient Remnants placement adapter. Native fallback is not island-fit qualification: verify eligible island biomes, vertical extent, buried rooms, void exposure, Breeze spawners, and retained cores before selecting an adapter or changing spacing. Any adoption must account for the saved generation contract and existing chunks; installing the mod does not authorize a generation-identity bypass or promise retroactive structures.
+Generation uses a custom `RandomSpreadStructurePlacement` subclass and native surface-projected jigsaws, with configured spacing 100 producing a 101-chunk cell. Monoliths start 20 blocks above `WORLD_SURFACE_WG`; the other monuments start 24 below it. The native fallback needs its own placement review. Check eligible biomes, vertical extent, buried rooms, void exposure, Breeze spawners, and retained cores before changing spacing or adding an adapter.
 
 ## Village composition
 
@@ -138,7 +138,7 @@ Seven obsolete CTOV/Wares warehouse loot tables use removed `minecraft:set_nbt` 
 
 ## Runtime integration and configuration
 
-Compat admits supported foreign IDs through explicit managed-family tags, not substring classification. Lithostitched's alternate jigsaw and YUNG's jigsaw extend `Structure` directly, so vanilla-jigsaw casts are invalid. The optional bridges retain native assembly and adapt only island ownership, fitting, projection and qualified piece metadata. Ordinary pack worlds intentionally share the authored village data; island height/support hooks remain scoped to marked worlds.
+Skyweave reads `skyweave_compat:managed/` structure tags, the resolved structure sets, and provider switches. Keep native assembly and each provider’s coordinate rules. Lithostitched’s alternate jigsaw and YUNG’s jigsaw both extend `Structure` directly. A vanilla jigsaw cast can miss either provider. See [placement and discovery](structures.md#cluster-discoveries).
 
 | Owner | Maintained behavior |
 | --- | --- |
@@ -153,17 +153,17 @@ Do not ship Cristel Lib's entire automatically generated per-mod configuration t
 
 ### YUNG boundaries
 
-The shared island schedule bypasses YUNG's original spread hooks. Compat therefore carries registered vanilla-suppression flags into actual attempts and prospective lookup. Its qualified temple rules also preserve the native 48-block river/ocean exclusion at projected island surfaces and translate native exclusion sets into shared family separation. Desert temples retain six-chunk village avoidance; jungle temples retain their enhanced exclusions. Unknown exclusion targets require update review rather than silent omission.
+The island schedule honors the provider’s vanilla suppression switches for both placement and discovery. Preserve the 48-block river and ocean test at the local roof when checking temples. Verify actual village separation and other exclusions after the provider’s data loads.
 
-Desert and jungle rooms use supported buried fitting and native postprocessing. Mineshaft fitting uses actual room pieces; its vertical entrance center is an absolute coordinate, while big-tunnel metadata is local. Move only the absolute metadata with the layout. Native support loops and hut leg/fence processors stop at the owning island's underside instead of constructing hundreds of blocks into void. Foreign generators and native short bounded support helpers retain their behavior.
+Keep the mineshaft entrance center in absolute coordinates and local tunnel metadata relative to its piece. Check the floor of the actual island before extending hut legs and supports. An island far below the hut cannot provide its footing.
 
-Native Water V2 already routes YUNG monuments to local ocean elevation. The start template reserves 115×64×126 blocks with its anchor at local Y43; a vanilla eight-block anchor assumption is incorrect. A bounded deep-ocean Lagoon sample rejected all starts for rough floors, insufficient support or incomplete submersion. This establishes habitat rejection, not a verified island monument. Retain ordinary-world eligibility and existing fit gates.
+For ocean monuments, check the actual wet bed, root footprint, and assembled structure. The pack’s `betteroceanmonuments:ocean_monument` is much larger than a vanilla anchor check. In a fresh revision 81 world with seed 42, chunk (−495, 161) contained prismarine and lights from an accepted monument. Verify the installed generator and settings before reusing this example.
 
 Huts and witch circles retain their upstream structure definitions and biome eligibility, but share one island-family encounter allowance. Their source weights select eligible alternatives; separate upstream sets do not grant a second island encounter budget.
 
 ### Geophilic boundaries
 
-Geophilic 3.7 changes features in 29 active vanilla-biome overlays and grass/foliage tint in 11. It leaves temperature, downfall, precipitation, spawn lists and carvers unchanged. Keep Sky Archipelago/Compat climate, cave and ocean projection authoritative; do not create a second biome map or remap intentional tint differences.
+Geophilic 3.7 changes features in 29 active vanilla-biome overlays and grass/foliage tint in 11. It leaves temperature, downfall, precipitation, spawn lists and carvers unchanged. Skyweave determines the local climate, caves, and ocean habitat. Preserve the intentional tint changes.
 
 Its resolved placed features have 100 heightmap placements and no height-range placements. Use actual accepted surfaces rather than an ore-style reference-Y remap. Desert lava lakes use `WORLD_SURFACE_WG`; stony-shore pillars use `OCEAN_FLOOR`; shore puddles use `MOTION_BLOCKING_NO_LEAVES`. These local features are not extra Dynamic Waters routes.
 
@@ -173,9 +173,9 @@ Compat's `tools/probe.py --ecology --fixed-biome minecraft:forest --seed 2026` e
 
 ## Oceans and water
 
-Lagoon treatments retain normal 270–370 anchor radii, the shared seeded outline and their native floor. COASTAL uses a broad seeded open cove with supported shoulders; PERIMETER permits falling edges. Cached shoreline metadata keeps additive fragments outside native gaps and the cove mouth. Exact controls and defaults live in the owning ocean config, not duplicated here.
+On revision 81, inspect the actual water surface, bed, bank, and owner at each sampled height. A biome can cross a shoreline. Use the water volume to decide whether a foundation is submerged.
 
-Dynamic Waters excludes native wet archetypes and fragment fringes from its generated channel ownership. Rejected cuts are inert, inclusive roof thickness is respected, and supported shallow beds retain coherent lakes. Rivers terminate at physical void sinks instead of resuming on detached remnants. Ordinary falling fluid may still touch lower terrain; that is distinct from generating a new channel there. Natural dams remain deferred.
+[Dynamic Waters 14.1](worldgen.md#rivers-and-ships) supplies routing and currents. Skyweave checks channel support, structure clearance, and spill paths. Falling water can reach a second island without creating a new river there.
 
 ## Verification and update procedure
 
@@ -193,8 +193,8 @@ Preserve useful evidence with exact seed/config/artifact identity; remove dispos
 
 ## Deferred terrain direction
 
-The [prison dimension](prison.md) is accepted planned content with its own generation and island-linked exit model. It is separate from Overworld terrain composition and the immediate Nether access policy; no external horror mod or prison generator is installed by this decision.
+Compat supplies the [Prison dimension](prison.md) independently of Skyweave’s Overworld. Verify changes to destinations and exits against the selected Compat build.
 
-Tectonic's vanilla density-router replacements do not automatically affect Sky Archipelago's descriptor/density exterior. A future bounded experiment could sample selected Tectonic ridge/height signals within the accepted island envelope, preserving thickness, climate and the shared final field used by water, structures and previews. Replacing Sky Archipelago would also require recovering cluster placement, fragments, oceans, geology and saved identity; no simplification or performance advantage has been demonstrated.
+Tectonic changes vanilla density inputs. A future experiment should isolate a single ridge or height signal and measure how it changes island thickness, climate, water, and structure support.
 
 Dynamic Waters has Tectonic-specific integration that can disable its underground rivers. Any future experiment must select one hydrology owner and inspect that mutation. Keep Tectonic deferred; installing both is not an approved terrain composition.

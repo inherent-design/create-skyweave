@@ -374,16 +374,14 @@ dependencies:
     content: other-file
     files:
     - acquisition:
-        downloads:
-        - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.59.0/skyweave-compat-0.59.0-mc1.21.1-neoforge.jar
-        kind: url
+        kind: local
+        path: .local-artifacts/skyweave-compat-22a1090497258a47.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 99ca695e17aa60be515709df4505e89dd018a66162d6bd0ddbc79e40d04d0bc0
+          sha256: 22a1090497258a47cfae9c18f757d0e5298429e2024e126539bbf4ef0b728b85
           sha512: >-
-            d21023a16862046820b1ff4f64f58d1c5f8222eba90475fdc32b98a52c51db966545e9196ab6ae717ca0fbdf7a5ae0d6bfc1f757f62e892de25f5a4141bba13d
+            fa8e42b2deca1ce927080e741aaf53b1beb60834a720bbf6ada74a6d83dda5ebe3f9a80023d56849518cd5247e392fdb3acbd18670fedab98fe87493793576e5
         size: null
       placements:
       - destination: shader-tools/runner.jar
@@ -394,20 +392,20 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 99ca695e17aa60be515709df4505e89dd018a66162d6bd0ddbc79e40d04d0bc0
+          sha256: 22a1090497258a47cfae9c18f757d0e5298429e2024e126539bbf4ef0b728b85
           sha512: >-
-            d21023a16862046820b1ff4f64f58d1c5f8222eba90475fdc32b98a52c51db966545e9196ab6ae717ca0fbdf7a5ae0d6bfc1f757f62e892de25f5a4141bba13d
+            fa8e42b2deca1ce927080e741aaf53b1beb60834a720bbf6ada74a6d83dda5ebe3f9a80023d56849518cd5247e392fdb3acbd18670fedab98fe87493793576e5
         location: null
-        source: url-file
+        source: local-file
       slot: content
     identity:
       key: shader-runner
-      kind: url
+      kind: local
     incompatibilities: []
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: a7c63cf4825cd83146093a935f1619ebdc3beaa6d6880674cb91194d8647df5a
+intent-revision: ff589bd06009ba6a880895c9366d72b79c99f1b38fc5e5c65d662fc7fe0195c1
 java-policy:
   historical-minimum: 21
   id: empack-java-1

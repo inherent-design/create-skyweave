@@ -1,6 +1,6 @@
 # Create: Skyweave
 
-Explore sky islands, build Create machinery, and carry cargo by airship. Create: Skyweave combines Create Aeronautics, Sable, and Sky Archipelago with tools for construction, cooking, fishing, and travel.
+Explore sky islands, build Create machinery, and carry cargo by airship. Create: Skyweave combines Create Aeronautics, Sable, and Skyweave Islands with tools for construction, cooking, fishing, and travel.
 
 The pack is under playtest. Survival progression, production balance, and ship interactions still need player feedback; the separate Skyweave civilization mod and a simulated economy are not included.
 

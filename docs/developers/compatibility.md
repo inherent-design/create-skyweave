@@ -4,11 +4,11 @@ Use this reference to identify the contract affected by an integration change. [
 
 ## Current scope
 
-The source selects public re:form, Lootr: Styled, and Cooking: The Book alongside the manifest-selected Compat candidate and the DW13 island pipeline. The manifest and lock own their exact versions and whether an artifact is public or local. FTB capability authoring, construction adapters, and fractional Hoofprint zoom are implemented; a DW14 migration, fluid-force producer handoff, Loconautics adoption, and general in-world workstation UI are separate work. Provider/runtime admission permits an attempt, not every combination's acceptance.
+This branch selects Skyweave Islands revision 81, Dynamic Waters 14.1, and a matched local Compat build. The [build guide](build.md#local-island-build) explains which artifacts a clean checkout needs. Keep the public re:form, Lootr: Styled, and Cooking: The Book inputs in the lock. FTB capabilities, construction adapters, and fractional Hoofprint zoom remain available. Loconautics and the general in-world workstation UI remain separate work.
 
 | Integration | Review boundary | Primary owner |
 | --- | --- | --- |
-| Sky Archipelago / Dynamic Waters / Sable | Generation identity, frames, water queries, and force ownership | [World runtime](world-runtime.md) |
+| Skyweave / Dynamic Waters / Sable | Generation identity, frames, water queries, and force ownership | [World runtime](world-runtime.md) |
 | Iris / Colorwheel / Sodium / Veil | Exact renderer tuple, materials, passes, and shader inputs | [Dependency selection](patches.md#dependency-selection) and [Shader Lab](../../tools/shader-lab/README.md) |
 | Cookery / Tavern / Stock-Aid | Recipe policy, inventory custody, actual stations, and shared settings | [Culinary integration](culinary.md) |
 | FTB Quests / Teams / Questlog | Authored capability checks, progress, rewards, and legacy content | [Quest authoring](authoring.md) and [team policy](team-world-progress.md) |
@@ -21,19 +21,19 @@ Player controls and operating procedures stay in the [player guides](../README.m
 
 ### Island water and environment
 
-The [world-runtime adoption contract](world-runtime.md) coordinates future individual tuning, Longshot, water migration, renderer and lifecycle work. The installed DW13 behavior below remains distinct from the planned DW14 source, identity, feature, and current qualification. Existing baseline improvements need not wait for that migration.
+[World runtime authoring](world-runtime.md) separates the generator, pack data, and integration settings. The [current preset](worldgen.md#skyweave-islands-revision-81) requires a fresh world. Keep the earlier generator and configuration with any existing Sky Archipelago save.
 
-Skyweave's marked island preset disables Sky Archipelago's native rivers and lakes. Dynamic Waters 13.1.0 supplies terrain-following mountain watersheds and basin lakes through Compat's supported-column bridge. Its lowland mode remains `VANILLA`; `NONE` also rewrites density inputs. Mountain tunnels are disabled. Native Lagoon/Broken Reef habitats remain independent. Coastal Lagoon treatment is enabled; the perimeter variant is disabled in current defaults. Generation settings belong to the saved world identity; these changes require a fresh world rather than modifying old chunks in place.
+Skyweave adapts Dynamic Waters to island terrain. Lowlands use `DYNAMIC`. An eligible body needs solid support for the channel and banks. A planned route alone cannot establish that a boat will meet water. Check the realized blocks, current, and landing in the same world, including after reopening. See [rivers and ships](worldgen.md#rivers-and-ships) for the available commands.
 
-Temperature-sensitive island consumers use reference Y64 while block positions, light and collision remain real. Cloud height maps to Y469.3333. Native void height darkening is disabled only in marked worlds; the supported shader recipes use scoped exposure signals for their corresponding cave/void heuristics. Other shaders retain their own behavior. Settings and limitations belong to Compat's [configuration](https://github.com/inherent-design/skyweave-compat/blob/main/docs/configuration.md) and [verification](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/verification.md).
+Skyweave publishes island-relative climate to the client. Check which layer owns a position before interpreting temperature. Block positions, collision, and light stay in world space. Compat maps clouds to about Y469.3 and supplies island sky effects. Shader recipes can handle caves and the void differently. See Compat's [configuration](https://github.com/inherent-design/skyweave-compat/blob/main/docs/configuration.md) and [verification](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/verification.md).
 
 ### World generation
 
-Sky Archipelago requires LODs from its actual island chunks. The pack uses `CHUNKS_ONLY` and `INTERNAL_SERVER`, four workers and a runtime ratio of 1.0. The worker count was chosen for a 14-processor host, not measured as optimal for all machines.
+DH 3.4.1 uses `CHUNKS_ONLY` and `INTERNAL_SERVER` with two workers and a 50% duty cycle. Check the effective values on both sides. See [Distant Horizons defaults](../graphics.md#distant-horizons-defaults).
 
-New worlds use Skyweave: Compatibility Patches' expanded preset and geometry configuration. The **eee** preset and common Sky Archipelago TOML apply to ordinary upstream worlds; their RANDOM sizing leaves SPECIFIC bands dormant. Keep those files with ordinary saves. See [world generation](worldgen.md) for preset boundaries.
+Compare saved chunks against the actual Skyweave generator. A column may contain several islands, water, or a cave. Preserve air gaps and vertical biome changes. SeedGen’s vanilla noise reconstruction cannot supply this terrain.
 
-SeedGen is excluded because its reconstructed vanilla noise terrain does not match Sky Archipelago. Do not use it to fill missing island LODs. Preserve world and LOD identity when troubleshooting; renderer visibility and network transfer are separate problems. See [graphics](../graphics.md) for diagnosis.
+Compat compares materials using the destination palette when DH combines sections. With `distant_horizons.parent_material_updates` enabled, an unchanged numeric ID can still signal a changed block. Keep `distant_horizons.sqlite_long_paths` off unless the target Windows files, locking, and reopening have been verified.
 
 The renderer uses a 256-chunk radius with cave culling disabled so island undersides remain visible. Compat supplies per-world cache identities; retain the saved world identity when diagnosing LODs.
 

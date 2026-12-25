@@ -22,7 +22,7 @@ Preserve the owner's distant-landmark discovery requirement when tuning DH: isla
 
 Compare foreground frame/tick tails and allocation stalls alongside time to first coherent horizon, completion distance, island detection, top/underside silhouette, water boundaries, and saved-world agreement. Separate missing generation from delayed loading or rendering. A reduced maximum horizontal resolution does not necessarily reduce the real-chunk generation work performed by INTERNAL_SERVER; it primarily reduces requested display detail. Keep existing world and LOD data, and do not infer that a config edit re-encodes every saved tile immediately.
 
-Assess direct LOD generators against the actual Sky Archipelago generator and Compat modifications. Noise-based superclass membership or a sparse height probe alone cannot establish floating-island compatibility. Review volume/underside representation, native biome/surface/water/structure paths, cache identity, lifecycle, and actual renderer publication. Prefer a bounded adapter or native DH provider over duplicating an entire generator. An admission proposal does not authorize a dependency change or a private world-runtime integration.
+Compare direct LOD generation against saved Skyweave chunks at the same coordinates. Keep signed build limits, stacked layers, underside gaps, vertical biomes, fluids, and light. Check an edit, a cold reopen, and a dimension change before trusting the cache. Use an actual renderer observation to assess the visible result.
 
 ## Choose the endpoint
 
