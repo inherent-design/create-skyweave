@@ -1,6 +1,17 @@
 # World generation
 
-New worlds use **Skyweave Islands**, preset `skyweave_compat:islands_v1`, from [Skyweave: Compatibility Patches](https://github.com/mannie-exe/skyweave-compat). The manifest pins the installed mod version. Skyweave: Compatibility Patches extends Sky Archipelago 1.4 and is required on both client and server. Ordinary Sky Archipelago presets retain upstream generation with the village-neighbor filter.
+## Skyweave Islands revision 81
+
+Choose **Skyweave Islands (Development)** in a fresh client world. The server template uses the same preset, `skyweave:islands`. The dimension key stays `minecraft:overworld`. Skyweave supplies its dimension type, terrain, and saved generator settings. Compat supplies Prison and Firelands. Nether and End levels are absent.
+
+[Pack settings](../../authoring/island-settings.json) select the Dynamic Waters 14.1 catchment program. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers. The initial profile keeps island-relative temperature off. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
+
+## Previous Sky Archipelago profile
+
+The remaining sections describe the earlier `skyweave_compat:islands_v1` profile. Its configuration files, geometry, ore counts, commands, and travel guidance apply to that profile only.
+
+
+The previous pack used **Skyweave Islands**, preset `skyweave_compat:islands_v1`, from [Skyweave: Compatibility Patches](https://github.com/mannie-exe/skyweave-compat). The manifest pins the installed mod version. Skyweave: Compatibility Patches extends Sky Archipelago 1.4 and is required on both client and server. Ordinary Sky Archipelago presets retain upstream generation with the village-neighbor filter.
 
 The [island generation reference](island-generation.md) inventories biome eligibility, archetypes, descriptor combinations and shaping/placement controls. It separates supported combinations from current selection weights.
 

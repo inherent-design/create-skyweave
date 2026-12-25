@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#skyweave_compat:managed/composed_villages",
+      "required": false
+    }
+  ]
+}

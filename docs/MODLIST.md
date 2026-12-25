@@ -94,7 +94,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Distant Horizons | 3.4.1-1.21.1 | [Exact version](https://modrinth.com/mod/distanthorizons/version/BoqqUsRP) |
 | Distraction Free Recipes (EMI / REI / JEI) | 2.0.0+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/distraction-free-recipes/version/291Nvkmw) |
 | Dynamic FPS | 3.11.4 | [Exact version](https://modrinth.com/mod/dynamic-fps/version/T238FZpQ) |
-| Dynamic Waters | 13.1.0 | [Exact version](https://modrinth.com/mod/wL4lvEci/version/At4uOo4s) |
+| Dynamic Waters | 14.1.0 | [Exact version](https://modrinth.com/mod/wL4lvEci/version/17rybxlY) |
 | Easy Anvils | v21.1.0-1.21.1-NeoForge | [Exact version](https://modrinth.com/mod/easy-anvils/version/fSQSKhdF) |
 | Easy Magic | v21.1.4-1.21.1-NeoForge | [Exact version](https://modrinth.com/mod/easy-magic/version/MxbfrOEv) |
 | Effortless Building | 4.2 | [Exact version](https://modrinth.com/mod/effortless-building/version/YxnBXtLv) |
@@ -220,10 +220,10 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Simple 3D Bars | 1.0.3 | [Exact version](https://modrinth.com/resourcepack/simple-3d-iron-bars/version/harPhc3X) |
 | Simple Snowy Fix | 2.2.1 (NeoForge) | [Exact version](https://modrinth.com/mod/simple-snowy-fix-forge-fabric/version/UlwusT7e) |
 | Sinytra Connector | 2.0.0-beta.17+1.21.1 | [Exact version](https://modrinth.com/mod/connector/version/IITF0PRC) |
-| Sky Archipelago | 1.4 | [Exact version](https://modrinth.com/mod/sky-archipelago/version/XPc17YJD) |
 | Sky Villages | 1.0.6 | [Exact version](https://modrinth.com/mod/sky-villages/version/3InSHTOp) |
-| Skyweave: Compatibility Patches | 0.59.0 | [Published release](https://github.com/inherent-design/skyweave-compat/releases/tag/v0.59.0); bundled Prison 0.2.1 and Firelands 0.1.0; admits public re:form [0.9.0,0.10.0), with 0.9.1 selected by the pack |
-| Skyweave: Prison | 0.2.1 | Bundled with the matching Compat release; [spatial-only contract and saved-world boundary](developers/prison.md) |
+| Skyweave | 0.1.0-SNAPSHOT | [Local revision 81 generator](developers/worldgen.md#skyweave-islands-revision-81) |
+| Skyweave: Compatibility Patches | 0.59.1-worldgen-intake.1 | [Local build](developers/build.md#local-island-build) with Prison 0.2.1, Firelands 0.1.0, and re:form 0.9.1 selected by the pack |
+| Skyweave: Prison | 0.2.1 | Bundled with the matching Compat build. See [spatial-only contract and saved-world boundary](developers/prison.md) |
 | Skyweave: Resource Patches | 0.1.0 (local) | [Maintained sources](../resource-patches/) |
 | Skyweave: Visual Patches | Generated from pinned inputs | [Recipe and generator](developers/patches.md#visual-patch-boundaries) |
 | Snow Under Trees | 1.21.1-v1.7 | [Exact version](https://modrinth.com/mod/snow-under-trees/version/OYaUDns6) |

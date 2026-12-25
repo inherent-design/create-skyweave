@@ -146,6 +146,8 @@
 		enableBlastFurnaceUpgrade = true
 		enableJukeboxUpgrade = true
 		enableLanternUpgrade = true
+		enableAnvilUpgrade = true
+		enableStonecutterUpgrade = true
 
 		[server.backpackUpgrades.pickupUpgradeSettings]
 			enablePickupUpgrade = true

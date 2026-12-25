@@ -1,7 +1,7 @@
 schema: 6
 pack:
   name: Create - Skyweave
-  version: 0.38.0
+  version: 0.38.1-worldgen-dev.1
   id: create_skyweave
   description: Sky islands, airships and engineering. Requires Java 21. The default game heap can use 12 GiB; allow additional system memory for the operating system, graphics, and other applications.
   authors:
@@ -125,7 +125,7 @@ dependencies:
     source: modrinth:sdaSaQEz
   dynamic-waters:
     source: modrinth:wL4lvEci
-    pin: At4uOo4s
+    pin: 17rybxlY
   # The retired catalog record is absent; preserve its exact original public bytes.
   analog-audio:
     source:
@@ -398,8 +398,6 @@ dependencies:
     source: modrinth:T9PomCSv
   simulated-copycats:
     source: modrinth:NYBH9vVY
-  sky-archipelago:
-    source: modrinth:sHFNUlBU
   sodium:
     side: client
     source: modrinth:AANobbMI
@@ -671,14 +669,22 @@ dependencies:
     environment:
       client: required
       server: unsupported
+  skyweave:
+    source:
+      kind: local
+      path: .local-artifacts/skyweave-46d3170eef691ed4.jar
+    digests:
+      sha256: 46d3170eef691ed489d1bb4691aa0f870b438337e2ff842d878c295b5be81d70
+      sha512: c845c6306d272b274094a0ecde7e76429e13b4293272bf80f3be513d279eefb6507f7f50b3c1f13b1546c290e773ec93c45307e963a6da6097047b50ec12e4ea
+    type: mod
+    side: both
   skyweave-compat:
     source:
-      kind: url
-      downloads:
-        - https://github.com/inherent-design/skyweave-compat/releases/download/v0.59.0/skyweave-compat-0.59.0-mc1.21.1-neoforge.jar
+      kind: local
+      path: .local-artifacts/skyweave-compat-a09d64296981f291.jar
     digests:
-      sha256: 99ca695e17aa60be515709df4505e89dd018a66162d6bd0ddbc79e40d04d0bc0
-      sha512: d21023a16862046820b1ff4f64f58d1c5f8222eba90475fdc32b98a52c51db966545e9196ab6ae717ca0fbdf7a5ae0d6bfc1f757f62e892de25f5a4141bba13d
+      sha256: a09d64296981f291e3ad581501c27ac9f5ad5a3c29485b956e16400dee31925e
+      sha512: a0f4eedc718328e3a51b0734fa14289fadfa928a04dbe368af8fcec184deeb4162457e24ef33b1240de1fcb0e776a771ef8f5e05f852a3d5ffd7bbd8cde5e9cb
     type: mod
     side: both
   reform:

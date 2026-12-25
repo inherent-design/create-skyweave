@@ -1,10 +1,10 @@
 # Create: Skyweave
 
-Explore sky islands, build Create machinery, and carry cargo by airship. Create: Skyweave combines Create Aeronautics, Sable, and Sky Archipelago with tools for construction, cooking, fishing, and travel.
+Explore sky islands, build Create machinery, and carry cargo by airship. Create: Skyweave combines Create Aeronautics, Sable, and Skyweave with tools for construction, cooking, fishing, and travel.
 
-The pack is under playtest. Survival progression and ship interactions need player feedback; the separate Skyweave civilization mod and a simulated economy are not part of this experience.
+This branch tests [Skyweave Islands revision 81](docs/developers/worldgen.md) and Dynamic Waters 14.1 in **fresh worlds only**. It requires [local build inputs](docs/developers/build.md#local-island-build). Keep worlds made with previous releases in their original installations.
 
-## Install and start playing
+## Play the published pack
 
 | Requirement | Selection |
 | --- | --- |

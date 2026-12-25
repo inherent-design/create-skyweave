@@ -43,6 +43,12 @@ Bundled delivery can carry explicitly selected local candidates. It contains no 
 
 A selected local DEV JAR is an additional build input, even when its path is recorded in the manifest and bindings. A clean clone or hosted runner cannot obtain an ignored file from Git. Obtain the exact producer handoff and verify its digest before building that candidate; do not substitute another JAR. Publish and verify an authorized public artifact before replacing the local selection for a public pack release. Local export checks do not establish clean-clone or hosted delivery.
 
+## Local island build
+
+Obtain the two producer JARs from the same reviewed build. The `skyweave` and `skyweave-compat` entries in `empack.yml` give the exact local paths and digests. Verify the bytes, place each file at its declared path, then run `empack sync --materialize --yes` before preparing resources. A missing or changed JAR requires a new handoff. Local snapshots cannot be reproduced by cloning this branch alone.
+
+The pack builds one preset from the locked Skyweave loader and [pack settings](../../authoring/island-settings.json). When changing a producer, refresh the reviewed source and digests, sync, rebuild the pack, and [derive Replay Studio](../../tools/replay-studio/README.md) from that result. Use the exported installer in a fresh directory and check both first launch and reopening before handing off a snapshot.
+
 ## Prepare or verify without exporting
 
 The wrapper owns one preparation sequence for policy bundles, source-specific resource repairs, shared resources, visual resources, and animation profiles. CI calls that same implementation before tests and export.

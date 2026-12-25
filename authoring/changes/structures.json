@@ -106,6 +106,14 @@
     },
     {
       "paths": [
+        "resource-patches/data/skyweave/tags/worldgen/structure/drainage_reservations.json"
+      ],
+      "review": "reviewed",
+      "reason": "Include composed village starts in Skyweave drainage reservations when their structure tag is present.",
+      "reference": "docs/developers/worldgen-candidates.md"
+    },
+    {
+      "paths": [
         "resource-patches/data/skyweave_compat/tags/worldgen/structure/managed/desert_temples.json",
         "resource-patches/data/skyweave_compat/tags/worldgen/structure/managed/jungle_temples.json"
       ],
@@ -128,15 +136,6 @@
       "review": "reviewed",
       "reason": "Route native YUNG witch huts and circles through one shared encounter allowance, preserving eligible weighted alternatives.",
       "reference": "docs/developers/worldgen-candidates.md"
-    },
-    {
-      "paths": [
-        "overrides/common/config/skyweave/skyweave_compat-structures.json"
-      ],
-      "review": "reviewed",
-      "reason": "Preserve family encounter rates and caps. Require complete shallow-support reach for centers, buildings and farms; keep separate road overhang and bounded fitting controls. Startup writes only absent defaults; explicit editor changes retain managed-file conflict detection.",
-      "reference": "docs/developers/structures.md",
-      "family": "pack-rules"
     },
     {
       "paths": [

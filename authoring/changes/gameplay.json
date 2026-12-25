@@ -164,7 +164,7 @@
     {
       "paths": ["overrides/common/config/travelersbackpack-server.toml"],
       "review": "reviewed",
-      "reason": "YiGD owns equipped backpack recovery. Disable separate death placement while retaining normal storage, equipment and loose-item protections. Other imported settings remain unchanged.",
+      "reason": "YiGD owns equipped backpack recovery. Disable separate death placement while retaining normal storage, equipment and loose-item protections. Include the native anvil and stonecutter defaults so startup preserves the managed file.",
       "reference": "docs/developers/compatibility.md",
       "family": "pack-rules"
     },

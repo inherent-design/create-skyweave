@@ -12,100 +12,10 @@
     },
     {
       "paths": [
-        "overrides/common/config/sky_archipelago-common.toml"
-      ],
-      "review": "reviewed",
-      "reason": "Retain ordinary-preset tuning using native 1.4 keys; the marked Skyweave preset owns its own geometry and river settings.",
-      "reference": "docs/developers/worldgen.md",
-      "family": "pack-rules"
-    },
-    {
-      "paths": [
-        "overrides/common/config/sky_archipelago-server.toml"
-      ],
-      "review": "reviewed",
-      "reason": "Native diagnostics remain off; adaptive caches, crash shielding and serialized parallel structure placement retain their existing values.",
-      "reference": "docs/developers/worldgen.md",
-      "family": "pack-rules"
-    },
-    {
-      "paths": [
-        "overrides/common/config/sky_archipelago/default-preset.toml"
-      ],
-      "review": "reviewed",
-      "reason": "Sky-island generation, consistent cluster spacing and biome redirect compatibility. Some unrelated inherited keys remain.",
-      "reference": "docs/developers/worldgen.md",
-      "family": "pack-rules"
-    },
-    {
-      "paths": [
-        "overrides/common/config/sky_archipelago/presets/eee.json"
-      ],
-      "review": "reviewed",
-      "reason": "Retain the legacy ordinary preset with native rivers disabled; fresh Skyweave worlds use their separate Dynamic Waters adaptation.",
-      "reference": "docs/developers/worldgen.md",
-      "family": "pack-rules"
-    },
-    {
-      "paths": [
-        "overrides/common/config/skyweave/skyweave_compat-generation.json"
-      ],
-      "review": "reviewed",
-      "reason": "Displaced sparse clusters retain native 1.4 exterior bodies and independent interior/geological ownership; changes require a fresh world.",
-      "reference": "docs/developers/worldgen.md",
-      "family": "pack-rules"
-    },
-    {
-      "paths": [
-        "overrides/common/config/skyweave/skyweave_compat-shapes.json"
-      ],
-      "review": "reviewed",
-      "reason": "Use canonical outline/fringe/fractures/deepDark groups: preserve island selection, add contributor-specific deepslate and coherent sculk, and bound natural devices independently. No Ancient City is required.",
-      "reference": "docs/developers/worldgen.md",
-      "family": "pack-rules"
-    },
-    {
-      "paths": [
-        "overrides/common/config/skyweave/skyweave_compat-interiors.json"
-      ],
-      "review": "reviewed",
-      "reason": "Independent NOISE/HOLLOW interiors retain planned water beds; selected HOLLOW skylights use bounded seeded outlines while side entrances remain independent.",
-      "reference": "docs/developers/worldgen.md",
-      "family": "pack-rules"
-    },
-    {
-      "paths": [
-        "overrides/common/config/skyweave/skyweave_compat-rivers.json"
-      ],
-      "review": "reviewed",
-      "reason": "Disable both native Sky Archipelago river and lake planners; the optional Dynamic Waters watershed owns local channels and lakes.",
-      "reference": "docs/developers/worldgen.md",
-      "family": "pack-rules"
-    },
-    {
-      "paths": [
-        "overrides/common/config/skyweave/skyweave_compat-oceans.json"
-      ],
-      "review": "reviewed",
-      "reason": "Admit 20% of ocean-biome opportunities with equal Lagoon/Broken Reef weights; retain 25% open-cove lagoons, disable falling-perimeter selection, preserve normal sizing and solid spire companions.",
-      "reference": "docs/developers/worldgen.md",
-      "family": "pack-rules"
-    },
-    {
-      "paths": [
-        "overrides/common/config/skyweave/skyweave_compat-ancient-cities.json"
-      ],
-      "review": "reviewed",
-      "reason": "Interior Ancient Cities require at least 90% body burial plus independent core and floor support; HOLLOW hosts retain stricter fit.",
-      "reference": "docs/developers/worldgen.md",
-      "family": "pack-rules"
-    },
-    {
-      "paths": [
         "overrides/common/config/dynamicwaters-common.toml"
       ],
       "review": "reviewed",
-      "reason": "Use island-aware mountain watersheds with VANILLA lowland mode and no tunnels; keep the pack title UI and hide upstream welcome/menu additions.",
+      "reason": "Run Dynamic Waters 14.1 with dynamic lowland rivers, open gorges, arches, and fords. Keep both tunnel options off and preserve the pack title screen. Include the 14.1 defaults so native startup preserves the managed file.",
       "reference": "docs/developers/terrain.md",
       "family": "pack-rules"
     },
@@ -148,15 +58,6 @@
       ],
       "review": "reviewed",
       "reason": "Allow 600 wall seconds for operator structure discovery after 120-second searches exhausted their budget with 0–18 sites checked. Retain 65536 candidates, two native requests and 5ms per-tick bookkeeping. This is a temporary lifetime allowance, not a throughput or respawn repair; it does not change terrain identity.",
-      "reference": "docs/developers/worldgen.md",
-      "family": "pack-rules"
-    },
-    {
-      "paths": [
-        "overrides/common/config/skyweave/skyweave_compat-climate.json"
-      ],
-      "review": "reviewed",
-      "reason": "Own island-relative altitude, bounded air association and native underground-depth policy. Immutable startup reader writes only a missing default; explicit editor changes retain managed-file conflict detection.",
       "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     }

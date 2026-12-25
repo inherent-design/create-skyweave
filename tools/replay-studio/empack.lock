@@ -206,8 +206,8 @@ coverage:
   simple-3d-iron-bars: complete
   simple-snowy-fix-forge-fabric: complete
   simulated-copycats: complete
-  sky-archipelago: complete
   sky-villages: complete
+  skyweave: unknown
   skyweave-compat: unknown
   snow-real-magic: complete
   snow-under-trees: complete
@@ -4448,25 +4448,25 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/wL4lvEci/versions/At4uOo4s/dynamicwaters-13.1.0-neoforge%2B1.21.1.jar
+          https://cdn.modrinth.com/data/wL4lvEci/versions/17rybxlY/dynamicwaters-14.1.0-neoforge%2B1.21.1.jar
         kind: provider
         pin:
           project:
             project: wL4lvEci
             provider: modrinth
           selection:
-            id: At4uOo4s
+            id: 17rybxlY
             provider: modrinth
-        slot: dynamicwaters-13.1.0-neoforge+1.21.1.jar
+        slot: dynamicwaters-14.1.0-neoforge+1.21.1.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: 83072f64208b906117b395a0315f821f42ce2968
+          sha1: f1feca2427f6273c127c66462dc30fb0c0ba12d8
           sha512: >-
-            8a1eed3810e1e7a375e6ed50e21e7950d08d0b115903877c44fc1645c8f237e0cd3cac0ae325aa4988677b161317ce5ce0e22e8f2695109a286fee374c956e51
-        size: 10547798
+            b5fe25f07439736e8fd120c8bdff1fe57cc139e2bd98ff80c5e6122c2a60f6b0025c1b38da9b344af1b5064b03d10313e815c0997e0999645ff2153cde3023fd
+        size: 7463859
       placements:
-      - destination: mods/dynamicwaters-13.1.0-neoforge+1.21.1.jar
+      - destination: mods/dynamicwaters-14.1.0-neoforge+1.21.1.jar
         environment:
           client: required
           server: required
@@ -4474,9 +4474,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: 83072f64208b906117b395a0315f821f42ce2968
+          sha1: f1feca2427f6273c127c66462dc30fb0c0ba12d8
           sha512: >-
-            8a1eed3810e1e7a375e6ed50e21e7950d08d0b115903877c44fc1645c8f237e0cd3cac0ae325aa4988677b161317ce5ce0e22e8f2695109a286fee374c956e51
+            b5fe25f07439736e8fd120c8bdff1fe57cc139e2bd98ff80c5e6122c2a60f6b0025c1b38da9b344af1b5064b03d10313e815c0997e0999645ff2153cde3023fd
         location: wL4lvEci
         source: provider-catalog
       slot: primary
@@ -4491,7 +4491,7 @@ dependencies:
         project: wL4lvEci
         provider: modrinth
       selection:
-        id: At4uOo4s
+        id: 17rybxlY
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -10994,60 +10994,6 @@ dependencies:
       provider: modrinth
       selector: NYBH9vVY
     title: "Aeronautics: simulated copycats"
-  sky-archipelago:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - https://cdn.modrinth.com/data/sHFNUlBU/versions/XPc17YJD/sky_archipelago-1.4.jar
-        kind: provider
-        pin:
-          project:
-            project: sHFNUlBU
-            provider: modrinth
-          selection:
-            id: XPc17YJD
-            provider: modrinth
-        slot: sky_archipelago-1.4.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: ac462047df2c3887dc7b38b47af247c12293a11e
-          sha512: >-
-            f5ba17eee21cd54577b3b306ff74560d57420fc0757577b044ef9d515cfc3d26356e0aee17c4510b3ad46e9b470b7243f2011b2efc100a602089e306d4856b4f
-        size: 2035000
-      placements:
-      - destination: mods/sky_archipelago-1.4.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: ac462047df2c3887dc7b38b47af247c12293a11e
-          sha512: >-
-            f5ba17eee21cd54577b3b306ff74560d57420fc0757577b044ef9d515cfc3d26356e0aee17c4510b3ad46e9b470b7243f2011b2efc100a602089e306d4856b4f
-        location: sHFNUlBU
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: sHFNUlBU
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: sHFNUlBU
-        provider: modrinth
-      selection:
-        id: XPc17YJD
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: sHFNUlBU
-    title: Sky Archipelago
   sky-villages:
     content: mod
     files:
@@ -11103,20 +11049,53 @@ dependencies:
       provider: modrinth
       selector: sky-villages
     title: Sky Villages
+  skyweave:
+    content: mod
+    files:
+    - acquisition:
+        kind: local
+        path: .local-artifacts/skyweave-46d3170eef691ed4.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha256: 46d3170eef691ed489d1bb4691aa0f870b438337e2ff842d878c295b5be81d70
+          sha512: >-
+            c845c6306d272b274094a0ecde7e76429e13b4293272bf80f3be513d279eefb6507f7f50b3c1f13b1546c290e773ec93c45307e963a6da6097047b50ec12e4ea
+        size: null
+      placements:
+      - destination: mods/skyweave.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha256: 46d3170eef691ed489d1bb4691aa0f870b438337e2ff842d878c295b5be81d70
+          sha512: >-
+            c845c6306d272b274094a0ecde7e76429e13b4293272bf80f3be513d279eefb6507f7f50b3c1f13b1546c290e773ec93c45307e963a6da6097047b50ec12e4ea
+        location: null
+        source: local-file
+      slot: primary
+    identity:
+      key: skyweave
+      kind: local
+    incompatibilities: []
+    selection: null
+    source-selector: null
+    title: skyweave
   skyweave-compat:
     content: mod
     files:
     - acquisition:
-        downloads:
-        - >-
-          https://github.com/inherent-design/skyweave-compat/releases/download/v0.59.0/skyweave-compat-0.59.0-mc1.21.1-neoforge.jar
-        kind: url
+        kind: local
+        path: .local-artifacts/skyweave-compat-a09d64296981f291.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 99ca695e17aa60be515709df4505e89dd018a66162d6bd0ddbc79e40d04d0bc0
+          sha256: a09d64296981f291e3ad581501c27ac9f5ad5a3c29485b956e16400dee31925e
           sha512: >-
-            d21023a16862046820b1ff4f64f58d1c5f8222eba90475fdc32b98a52c51db966545e9196ab6ae717ca0fbdf7a5ae0d6bfc1f757f62e892de25f5a4141bba13d
+            a0f4eedc718328e3a51b0734fa14289fadfa928a04dbe368af8fcec184deeb4162457e24ef33b1240de1fcb0e776a771ef8f5e05f852a3d5ffd7bbd8cde5e9cb
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11127,15 +11106,15 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha256: 99ca695e17aa60be515709df4505e89dd018a66162d6bd0ddbc79e40d04d0bc0
+          sha256: a09d64296981f291e3ad581501c27ac9f5ad5a3c29485b956e16400dee31925e
           sha512: >-
-            d21023a16862046820b1ff4f64f58d1c5f8222eba90475fdc32b98a52c51db966545e9196ab6ae717ca0fbdf7a5ae0d6bfc1f757f62e892de25f5a4141bba13d
+            a0f4eedc718328e3a51b0734fa14289fadfa928a04dbe368af8fcec184deeb4162457e24ef33b1240de1fcb0e776a771ef8f5e05f852a3d5ffd7bbd8cde5e9cb
         location: null
-        source: url-file
+        source: local-file
       slot: primary
     identity:
       key: skyweave-compat
-      kind: url
+      kind: local
     incompatibilities: []
     selection: null
     source-selector: null
@@ -12855,7 +12834,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 08aaba439d981ce4b437cb5f552517781a2d97957d298455c6c293696e28702b
+intent-revision: f099439416f3c152cb50a7a301a72db10b5e4e7c2118b5a0152cc11421e083f0
 java-policy:
   historical-minimum: 21
   id: empack-java-1

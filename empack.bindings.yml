@@ -288,6 +288,13 @@ bindings:
             client: required
             server: unsupported
           layer: client
+  skyweave:
+    placement:
+    - destination: mods/skyweave.jar
+      environment:
+        client: required
+        server: required
+      layer: common
   skyweave-compat:
     placement:
     - destination: mods/skyweave-compat.jar
@@ -713,29 +720,17 @@ policies:
   config/sablejade-client.toml: seed
   config/simulated-client.toml: seed
   config/simulated-server.toml: managed
-  config/sky_archipelago-common.toml: managed
-  config/sky_archipelago-server.toml: managed
-  config/sky_archipelago/default-preset.toml: managed
-  config/sky_archipelago/presets/eee.json: managed
   config/skyweave/shaders/recipes/bsl-colorwheel.json: managed
   config/skyweave/shaders/recipes/photon-skyweave.json: managed
   config/skyweave/shaders/recipes/complementary-euphoria-skyweave.json: managed
-  config/skyweave/skyweave_compat-ancient-cities.json: managed
   config/skyweave/skyweave_compat-bluemap.json: seed
-  config/skyweave/skyweave_compat-climate.json: managed
   config/skyweave/skyweave_compat-common.toml: managed
   config/skyweave/skyweave_compat-encounters.json: managed
   config/skyweave/skyweave_compat-features.properties: managed
   config/handson_fishing-server.toml: managed
   config/starcatcher-server.toml: managed
   config/tide/tide_server.json: managed
-  config/skyweave/skyweave_compat-generation.json: managed
-  config/skyweave/skyweave_compat-interiors.json: managed
-  config/skyweave/skyweave_compat-oceans.json: managed
-  config/skyweave/skyweave_compat-rivers.json: managed
   config/skyweave/skyweave_compat-search.json: managed
-  config/skyweave/skyweave_compat-shapes.json: managed
-  config/skyweave/skyweave_compat-structures.json: managed
   config/mc2_interactivefoliage.json: seed
   config/skinlayers.json: seed
   config/subtle_effects/blocks.toml: seed

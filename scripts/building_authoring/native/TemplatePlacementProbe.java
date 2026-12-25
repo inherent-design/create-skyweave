@@ -43,7 +43,7 @@ public final class TemplatePlacementProbe {
     private final boolean reopen = Boolean.getBoolean("skyweave.authoring.reopen");
     private final boolean island = Boolean.getBoolean("skyweave.authoring.island");
     private final boolean resume = Boolean.getBoolean("skyweave.authoring.resume");
-    private final String worldPreset = System.getProperty("skyweave.authoring.worldPreset", island ? "skyweave_compat:islands_v1" : "minecraft:flat");
+    private final String worldPreset = System.getProperty("skyweave.authoring.worldPreset", island ? "skyweave:islands" : "minecraft:flat");
     private final JsonArray siteAttempts = new JsonArray();
     private final List<int[]> occupied = new ArrayList<>();
     private BlockPos cameraOrigin = new BlockPos(0, 100, 0);

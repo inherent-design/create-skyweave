@@ -54,6 +54,8 @@ The optional `profiles` array in `authoring/villages.json` creates pack-owned st
 
 Top-level `enabledProfiles` is an explicit nonempty list of schedule choices after those replacements. Only those IDs enter the new-generation ground-village schedule; their inherited weights remain intact. Unknown or duplicate IDs are refused. Omitting the field restores the complete composed lineup. Selection does not remove definitions, templates, pools, contracts or family/discovery membership used by saved starts and explicit lookups, and does not change outposts or floating Sky Villages. A biome with no eligible selected profile receives no ground-village fallback.
 
+The Skyweave drainage comparison reads [the village reservation tag](../../resource-patches/data/skyweave/tags/worldgen/structure/drainage_reservations.json). It includes the generated `#skyweave_compat:managed/composed_villages` group so saved starts remain recognizable when a profile leaves the schedule but stays registered. If the schedule grows beyond that group, check coverage before admitting it. Reservation protects existing piece footprints in a test fill. It grants no placement, foundation repair, or grading permissions. Check placement separately against Skyweave’s active structure sets.
+
 | Field | Meaning |
 | --- | --- |
 | `id` | Unique pack-owned structure ID under `skyweave_compat:villages/`. |

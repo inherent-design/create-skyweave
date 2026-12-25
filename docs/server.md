@@ -20,9 +20,9 @@ The whitelist is enabled and enforced. Files live under `game/`, with the defaul
 
 ## World generation and access
 
-New worlds use `skyweave_compat:islands_v1`. Keep the matching Compat artifact and generation configuration with the save. Changing `level-type` does not convert an existing world, and incompatible changes to a marked generation identity are rejected.
+Use a fresh directory for this build. New worlds use `skyweave:islands` for the Overworld, with separate Prison and Firelands dimensions. Keep the matching Skyweave and Compat artifacts, Resource Patches, and all generation settings with the save. Changing `level-type` cannot convert an existing world.
 
-The server template sets `allow-nether=false`. Compat's default-on policy also prevents Nether portal activation and Nether entry in marked Skyweave worlds, including singleplayer. Fire, inert ruins, saved dimension/player data, and unmarked worlds retain their own behavior. Do not delete Nether files to apply this policy. Existing server properties remain local until the operator changes them; [dimension policy](developers/team-world-progress.md#dimension-access-policy) describes the boundaries.
+The preset omits the Nether and the End. The server template sets `allow-nether=false`. Compat's default-on policy also prevents Nether portal activation and Nether entry in marked Skyweave worlds, including singleplayer. Fire, inert ruins, saved dimension/player data, and unmarked worlds retain their own behavior. Do not delete Nether files to apply this policy. Existing server properties remain local until the operator changes them; [dimension policy](developers/team-world-progress.md#dimension-access-policy) describes the boundaries.
 
 <a id="garbage-collection"></a>
 

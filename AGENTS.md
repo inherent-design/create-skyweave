@@ -1,8 +1,8 @@
 # Create: Skyweave
 
-Use **Create: Skyweave** for the modpack; **Skyweave modpack** or **the Skyweave modpack** is also acceptable in prose. **Skyweave** is the separate civilization mod. Follow the naming and artifact identity rules below; put naming guidance in AGENTS.md and use the names directly in other documentation and interfaces.
+Use **Create: Skyweave** for the modpack; **Skyweave modpack** or **the Skyweave modpack** is also acceptable in prose. **Skyweave** is the separate mod that supplies island generation on this branch. Follow the naming and artifact identity rules below; put naming guidance in AGENTS.md and use the names directly in other documentation and interfaces.
 
-Create: Skyweave is the playable Create/Aeronautics island modpack. Skyweave is the separate, unfinished civilization mod; Skyweave: Compatibility Patches supplies optional adaptations. Start with `docs/README.md`; read only the documents relevant to the task. Runtime and dependency selections live in `empack.yml` and `empack.lock`.
+Create: Skyweave is the playable Create/Aeronautics island modpack. The local intake requires Skyweave for the Overworld and Skyweave: Compatibility Patches for pack integrations, including Prison and Firelands. Use fresh worlds for this profile. Start with `docs/README.md`; read only the documents relevant to the task. Runtime and dependency selections live in `empack.yml` and `empack.lock`.
 
 ## Naming and artifact identity
 

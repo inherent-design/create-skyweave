@@ -1,4 +1,6 @@
-# Island generation reference
+# Island generation reference for Sky Archipelago
+
+For new worlds, see [Skyweave Islands revision 81](worldgen.md#skyweave-islands-revision-81). Keep the following settings with the earlier generator.
 
 This is the source-backed compatibility and tuning inventory for **Skyweave Islands**, `skyweave_compat:islands_v1`. [World generation](worldgen.md) owns operating policy, geology, climate and saved-world constraints; this page owns the descriptor axes and their combinations. It separates source-described capabilities, authored settings, and the dated native capture below. It is not a new tuning decision or a measured biome-frequency survey.
 

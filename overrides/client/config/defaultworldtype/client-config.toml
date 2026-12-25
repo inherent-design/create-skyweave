@@ -1,6 +1,6 @@
 [world-preset]
 	#Type in the name from the world type which should be selected by default.
-	world-preset = "skyweave_compat:islands_v1"
+	world-preset = "skyweave:islands"
 	#Disables the preset selection button in the world selection screen.
 	disable-button = false
 	#Type in a valid generation setting for flat world type.

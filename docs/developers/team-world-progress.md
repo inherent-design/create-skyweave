@@ -47,6 +47,10 @@ Skyweave island-combination discoveries need an authoritative adapter or server 
 
 ## Dimension access policy
 
+The revision 81 preset omits both the Nether and the End. Compat also checks entry to both destinations when `minecraft.nether_access` is enabled. Turning off that switch does not create missing dimensions. Firelands and Prison keep their own access rules.
+
+### Previous Sky Archipelago profile
+
 The optional `minecraft.nether_access` policy applies when the Overworld uses the marked Skyweave generator. Dedicated defaults also set `allow-nether=false`. The registered Nether level and existing DIM-1 data remain intact.
 
 Native frame ignition is denied without consuming a charge or damaging a tool; ordinary fire, candles and campfires remain usable. Creation and portal-destination hooks cover environmental ignition and old portals before exit search. Entity travel and direct native teleport boundaries reject Nether entry. Saved Nether logins recover through an allowed respawn location with inventory/progress intact; closed-dimension respawn anchors fall back to the Overworld. Other dimensions and unmarked worlds retain native behavior. Foreign teleport implementations that bypass these boundaries require their own verified integration.
