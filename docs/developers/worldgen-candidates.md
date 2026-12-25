@@ -36,6 +36,10 @@ Generation uses a custom `RandomSpreadStructurePlacement` subclass and native su
 
 ## Village composition
 
+For the Skyweave intake, `authoring/island-settings.json` selects `composed_villages`. The pack writes that choice into the preset's `ground_support` settings. Skyweave checks the active village set against the profile data on world creation and reopening. Changing the schedule, processors, or templates calls for a fresh review world. Registered profiles outside the schedule do not add encounters.
+
+The existing weights choose a layout to try. The island must support its court and enough connected housing. Skyweave can lower an assembly by up to two blocks to seat the court, preserving the streets and doorways relative to one another. A nearby candidate alone is no guarantee of a village. Inspect a loaded village chunk with `/skyweave worldgen support <x> <y> <z>` at operator level 2.
+
 A **template** stores blocks, entities and connectors for a piece. A **pool** is a weighted menu of pieces. A **structure** defines an encounter's starting pool, biome eligibility, reach and height rules; a **structure set** schedules opportunities and chooses among structures. **Processors** modify native placement. Sets distribute settlements; pools assemble them. Adding a template neither schedules a village nor makes its connectors compatible.
 
 `authoring/villages.json` pins source archives, selected donor references, size/style weights and shared role limits. `scripts/generate-villages.py` checks the exact archives and generates schedules, managed-family tags, Lithostitched modifiers and audit records. The Resource Patches builder invokes it; `--check` detects drift. Keep source NBT in its provider's artifact: Better Villages declares all-rights-reserved and the inspected CTOV/T&T artifacts declare BY-NC-ND. Do not infer redistribution permission from viewable source or copy templates into the pack.

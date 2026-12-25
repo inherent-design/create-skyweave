@@ -1,5 +1,6 @@
 {
   "river_program": "catchments_14_v2",
+  "composed_villages": true,
   "ore_program": "island_ores_v1",
   "relative_temperature": false
 }

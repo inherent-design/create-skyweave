@@ -19,14 +19,19 @@ def configure(preset, settings):
     if (world['type'] != ISLANDS or generator['type'] != ISLANDS
             or type(generator['generation_revision']) is not int or generator['generation_revision'] != 81):
         raise ValueError('Expected revision 81 of the Skyweave Islands generator')
-    if {'river_program', 'ore_program'}.intersection(generator) or generator['temperature']['enabled'] is not False:
+    support = generator.get('ground_support')
+    if (not isinstance(support, dict) or 'composed_villages' in support
+            or {'river_program', 'ore_program'}.intersection(generator)
+            or generator['temperature']['enabled'] is not False):
         raise ValueError('Review the new Skyweave defaults before applying pack settings')
-    if (set(settings) != {'river_program', 'ore_program', 'relative_temperature'}
+    if (set(settings) != {'river_program', 'ore_program', 'composed_villages', 'relative_temperature'}
+            or settings['composed_villages'] is not True
             or settings['river_program'] != 'catchments_14_v2'
             or settings['ore_program'] != 'island_ores_v1'
             or type(settings['relative_temperature']) is not bool):
-        raise ValueError('Expected Dynamic Waters 14.1 catchments, island ore rules, and a temperature switch')
+        raise ValueError('Expected Dynamic Waters 14.1 catchments, village profiles, island ore rules, and a temperature switch')
     generator['river_program'] = settings['river_program']
+    support['composed_villages'] = settings['composed_villages']
     generator['ore_program'] = settings['ore_program']
     generator['temperature']['enabled'] = settings['relative_temperature']
     return (json.dumps(preset, indent=2, ensure_ascii=False, allow_nan=False) + '\n').encode()
