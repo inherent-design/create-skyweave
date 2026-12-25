@@ -375,13 +375,13 @@ dependencies:
     files:
     - acquisition:
         kind: local
-        path: .local-artifacts/skyweave-compat-43a4fc7c75c2f2a7.jar
+        path: .local-artifacts/skyweave-compat-f67b7b2ef1569dc6.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 43a4fc7c75c2f2a7fbe6a046d4655b1b0b93470f0bed7fa4948d61d6fd41be16
+          sha256: f67b7b2ef1569dc69c130227ab92722fac6de372b47b9a918160d66c017824a2
           sha512: >-
-            d32da502aa16355493eb394b9877445bbe9f4b9ecb03287577ca7e69054acc139275264a8b905d2a0f3bc8904bf7cbcddf4a4a21168d92344ccf95eb419aab5b
+            07233bc8957c2f122f042fe2e47038b4c5d1cad697e0f3aa858702d73f0af786f9495c91a90015f8231bc4df70ee41101686393235232259535f31967aa18757
         size: null
       placements:
       - destination: shader-tools/runner.jar
@@ -392,10 +392,11 @@ dependencies:
       provenance:
         conversions:
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 43a4fc7c75c2f2a7fbe6a046d4655b1b0b93470f0bed7fa4948d61d6fd41be16
+          sha256: f67b7b2ef1569dc69c130227ab92722fac6de372b47b9a918160d66c017824a2
           sha512: >-
-            d32da502aa16355493eb394b9877445bbe9f4b9ecb03287577ca7e69054acc139275264a8b905d2a0f3bc8904bf7cbcddf4a4a21168d92344ccf95eb419aab5b
+            07233bc8957c2f122f042fe2e47038b4c5d1cad697e0f3aa858702d73f0af786f9495c91a90015f8231bc4df70ee41101686393235232259535f31967aa18757
         location: null
         source: local-file
       slot: content
@@ -406,7 +407,7 @@ dependencies:
     selection: null
     source-selector: null
     title: shader-runner
-intent-revision: 6ad757683516aa4fcfae45990ff7f2e84fe8d9c851916683cf29598818dc9813
+intent-revision: 1330d4fa94335de218d8772367ea977db8befab99d216f399cdb1738868c9bc6
 java-policy:
   historical-minimum: 21
   id: empack-java-1
