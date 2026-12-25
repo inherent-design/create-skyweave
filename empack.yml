@@ -1,7 +1,7 @@
 schema: 6
 pack:
   name: Create - Skyweave
-  version: 0.38.1-worldgen-dev.8
+  version: 0.38.1-worldgen-dev.9
   id: create_skyweave
   description: Sky islands, airships and engineering. Requires Java 21. The default game heap can use 12 GiB; allow additional system memory for the operating system, graphics, and other applications.
   authors:
@@ -672,10 +672,10 @@ dependencies:
   skyweave:
     source:
       kind: local
-      path: .local-artifacts/skyweave-8673119701c593ca.jar
+      path: .local-artifacts/skyweave-40f88a5bb5082132.jar
     digests:
-      sha256: 8673119701c593ca4272d22b41e3033520caef3639ae7c24294f5d197181ccc7
-      sha512: c9c6db3b8d79510b7fdd878bc5c033372e48b0461259dd1b14f1cc9a976cfe1a854e2c3454b35ea5f508f78c6a7fa34727198dc51874f8f0b124c6f5d797d174
+      sha256: 40f88a5bb50821329c07b956edf739bf27c6269eaf6d33794fdfaa95fd91dd1a
+      sha512: d8ce00b0a5aa443d9a1788a5e86564fb016e5fdab4a7774f4ca814122a8d1d1a4866cdd22584a0e1e6890ad39bd1fdef1632c71c32406416a2a2a617a9300965
     type: mod
     side: both
   skyweave-compat:
