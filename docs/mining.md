@@ -6,6 +6,8 @@ For diamonds, platinum, and redstone, start under the broad middle of a main isl
 
 ## Pick a mining level
 
+Use `/islands here` to identify the closest natural rock in your column. Operators can run `/islands ores` for local targets and `/islands details` to check the geological reference. A suggested level can fall in a cave or below a small island. These commands describe the planned rock and cannot see ore blocks.
+
 Each main island has its own vertical scale. **B** marks its planned rock bottom and **S** marks its plateau. The actual surface can sit higher or lower. Smaller companions share their parent’s scale, so an ore band can fall below their floor. On tilted islands, the layers slope too. If you lose the band, try a short staircase before committing to another tunnel.
 
 If you know both numbers, subtract B from S to get the span. Multiply the span by the fraction in the table, then add B. For example, with B = −34 and S = 246, the span is 280 blocks. One eighth of the way up is **Y1**. On another island, the same fraction can give a very different Y.
