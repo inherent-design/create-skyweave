@@ -32,7 +32,7 @@ def configure(preset, settings):
             or settings['composed_villages'] is not True
             or settings['river_program'] != 'catchments_14_v3'
             or settings['ore_program'] != 'island_ores_v1'
-            or settings['structure_program'] != 'island_sites_v1'
+            or settings['structure_program'] != 'island_sites_v2'
             or type(settings['relative_temperature']) is not bool):
         raise ValueError('Expected Dynamic Waters 14.1 catchments, island sites, village profiles, island ore rules, and a temperature switch')
     scale = settings['habitat_scale']

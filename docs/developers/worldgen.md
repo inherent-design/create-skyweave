@@ -28,7 +28,9 @@ Operators can use `/locate_river_terrain` to look for river water in loaded chun
 
 The generator looks for room to build, pasture, water, a suitable kelp bed, and ore-bearing rock on the nearest main islands. It checks the final floor and headroom before setting the shared spawn. A dry start is possible. A suitable biome gives animals a chance to appear.
 
-With `island_sites_v1`, the pack’s existing [structure families](worldgen-candidates.md) share placement opportunities across each cluster. A witch hut from one set competes with huts from the other. Mines, chambers, and cities use local depth. Sky Villages can float. Ground villages use their own support and street rules.
+With `island_sites_v2`, the pack’s existing [structure families](worldgen-candidates.md) share placement opportunities across each cluster. A witch hut from one set competes with huts from the other. Mines, chambers, and cities use local depth. Sky Villages can float. Ground villages use their own support and street rules.
+
+Strongholds retain their native ring candidates. New worlds require every room to fit inside one island member. Many candidates fall in open sky, so a stronghold can be distant or absent. Earlier `island_sites_v1` worlds keep native stronghold placement. Neither policy changes dimension access.
 
 ### Island ore placement
 

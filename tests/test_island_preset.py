@@ -26,7 +26,7 @@ class IslandPresetTests(unittest.TestCase):
             saved = preset['dimensions']['minecraft:overworld']['generator']
             self.assertEqual(saved.pop('river_program'), 'catchments_14_v3')
             self.assertEqual(saved.pop('ore_program'), 'island_ores_v1')
-            self.assertEqual(saved.pop('structure_program'), 'island_sites_v1')
+            self.assertEqual(saved.pop('structure_program'), 'island_sites_v2')
             self.assertIs(saved['ground_support'].pop('composed_villages'), True)
             self.assertIs(saved['temperature']['enabled'], enabled)
             self.assertEqual(saved['layout']['habitat_scale'], 1.75)
@@ -56,6 +56,7 @@ class IslandPresetTests(unittest.TestCase):
         for change in (dict(relative_temperature=1), dict(river_program='off'), dict(river_program='catchments_14_v2'),
                        dict(ore_program='reference'), dict(ore_program=False), dict(composed_villages=1),
                        dict(structure_program='reference'), dict(structure_program=True),
+                       dict(structure_program='island_sites_v1'),
                        dict(composed_villages=False), dict(unknown=0)):
             with self.assertRaises(ValueError):
                 configure(self.preset, self.settings | change)
@@ -118,7 +119,7 @@ class IslandPresetTests(unittest.TestCase):
         generator = expected['dimensions']['minecraft:overworld']['generator']
         generator['river_program'] = 'catchments_14_v3'
         generator['ore_program'] = 'island_ores_v1'
-        generator['structure_program'] = 'island_sites_v1'
+        generator['structure_program'] = 'island_sites_v2'
         generator['ground_support']['composed_villages'] = True
         generator['layout']['habitat_scale'] = 1.75
         generator['temperature']['enabled'] = True

@@ -1,7 +1,7 @@
 {
   "river_program": "catchments_14_v3",
   "composed_villages": true,
-  "structure_program": "island_sites_v1",
+  "structure_program": "island_sites_v2",
   "ore_program": "island_ores_v1",
   "habitat_scale": 1.75,
   "relative_temperature": true
