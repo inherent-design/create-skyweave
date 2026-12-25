@@ -1,0 +1,10 @@
+{
+  "scrap": ["-", "-", "-", "-", "-", "-", "-", "stick", "string", "paper", "flint"],
+  "personal": ["sugar_cane bread apple", "leather cooked_beef iron_ingot", "golden_apple compass create:brass_ingot"],
+  "tools": ["iron_nugget charcoal copper_ingot", "iron_ingot create:andesite_alloy create:cogwheel", "create:brass_ingot create:brass_sheet create:brass_nugget"],
+  "records": ["paper feather ink_sac", "book map compass", "clock golden_apple create:brass_ingot"],
+  "food": ["bread carrot potato", "cooked_beef pumpkin_pie honey_bottle", "golden_apple golden_carrot"],
+  "supplies": ["coal string stick", "iron_ingot glass_bottle leather", "bucket create:brass_ingot"],
+  "cloth": ["string white_wool rabbit_hide", "leather lead shears", "saddle golden_apple"],
+  "medical": ["apple carrot honey_bottle", "golden_carrot fermented_spider_eye", "golden_apple glistering_melon_slice"]
+}

@@ -1,0 +1,14 @@
+{
+  "room_count": 17,
+  "wings": 2,
+  "levels": 3,
+  "separation": 30,
+  "width": 3,
+  "height": 3,
+  "crosslinks": 2,
+  "service_routes": 1,
+  "secondary_courts": 1,
+  "void_layers": 2,
+  "link_reach": 336,
+  "court_height": 0
+}

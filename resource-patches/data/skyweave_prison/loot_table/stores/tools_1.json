@@ -1,0 +1,103 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:alternatives",
+              "conditions": [
+                {
+                  "condition": "minecraft:random_chance",
+                  "chance": 0.22
+                }
+              ],
+              "children": [
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "create:zinc_nugget"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "conditions": [
+                    {
+                      "condition": "minecraft:random_chance",
+                      "chance": 0.3333333333333333
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "create:shaft"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "conditions": [
+                    {
+                      "condition": "minecraft:random_chance",
+                      "chance": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:brick"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:group",
+              "children": [
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:iron_nugget"
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:charcoal"
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:copper_ingot"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

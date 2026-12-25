@@ -1,0 +1,99 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:alternatives",
+              "conditions": [
+                {
+                  "condition": "minecraft:random_chance",
+                  "chance": 0.18
+                }
+              ],
+              "children": [
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "create:shaft"
+                          }
+                        ]
+                      },
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "create:andesite_alloy"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "conditions": [
+                    {
+                      "condition": "minecraft:random_chance",
+                      "chance": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:chain"
+                          }
+                        ]
+                      },
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:lantern"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:group",
+              "children": [
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:iron_ingot"
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:glass_bottle"
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:leather"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

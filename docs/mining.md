@@ -6,7 +6,7 @@ For diamonds, platinum, and redstone, start under the broad middle of a main isl
 
 ## Pick a mining level
 
-Use `/islands here` to identify the closest natural rock in your column. Operators can run `/islands ores` for local targets and `/islands details` to check the geological reference. A suggested level can fall in a cave or below a small island. These commands describe the planned rock and cannot see ore blocks.
+Use `/islands here` to identify the closest natural rock in your column. In survival, use exposed rock and test tunnels to find productive layers. Operators at level 2 or higher can run `/islands ores` for local targets and `/islands details` for the geological reference. A suggested level can fall in a cave or below a small island. These commands describe the planned rock and cannot see ore blocks.
 
 Each main island has its own vertical scale. **B** marks its planned rock bottom and **S** marks its plateau. The actual surface can sit higher or lower. Smaller companions share their parent’s scale, so an ore band can fall below their floor. On tilted islands, the layers slope too. If you lose the band, try a short staircase before committing to another tunnel.
 
@@ -39,7 +39,7 @@ These are starting points for the current island ore rules. The table assumes le
 For a steady supply of iron, keep your branches or drill near the ordinary underground peak, **Y141** on the example island. To hunt a large iron vein, go deeper. Large veins can branch through many layers and contain whole blocks of raw metal.
 
 | Vein | What to look for | Vanilla reference range | Example with B = −34 and S = 246 |
-| --- | --- | ---: | ---: |
+| --- | --- | --: | --: |
 | Iron | Deepslate iron ore mixed with tuff and blocks of raw iron | Y−60 to −8 | Y−25 to 90 |
 | Copper | Copper ore mixed with granite and blocks of raw copper | Y0 to 50 | Y106–217 |
 

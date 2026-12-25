@@ -119,11 +119,25 @@ class PrisonSpatialTest(unittest.TestCase):
     def test_shared_resource_builder_includes_the_exact_live_and_saved_inputs(self):
         collector = runpy.run_path(str(ROOT / 'scripts/build-resource-patches.py'))['resource_entries']
         entries = collector(ROOT / 'resource-patches')
-        for key, data in prison_spatial.build(self.recipe()).items():
-            self.assertEqual(data, entries[Path(key).relative_to('resource-patches').as_posix()])
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            count, _ = prison_spatial.generate(ROOT, shape_output=output, provisions=True)
+            self.assertEqual(70, count)
+            self.assertEqual(17, json.loads((output / prison_spatial.PROFILE).read_bytes())['construction']['version'])
+            for file in (output / 'resource-patches').rglob('*.json'):
+                self.assertEqual(file.read_bytes(), entries[file.relative_to(output / 'resource-patches').as_posix()])
         for name in ('landings', 'visits'):
             key = f'data/skyweave_prison/prison_policy/{name}.json'
             self.assertEqual((ROOT / 'resource-patches' / key).read_bytes(), entries[key])
+
+    def test_command_block_items(self):
+        assets = ROOT / 'resource-patches/assets/skyweave_prison'
+        names = json.loads((assets / 'lang/en_us.json').read_text())
+        for key, name in [('mirror', 'Mirror'), ('night_ceiling', 'Starry Night')]:
+            self.assertEqual(name, names['block.skyweave_prison.' + key])
+            model = json.loads((assets / f'models/item/{key}.json').read_text())
+            self.assertEqual('skyweave_prison:block/' + key, model['parent'])
+            self.assertTrue((assets / f'models/block/{key}.json').is_file())
 
     def test_ceiling_underside_has_a_stitched_sprite_and_local_vertex_light(self):
         builder = runpy.run_path(str(ROOT / 'scripts/build-resource-patches.py'))
@@ -132,9 +146,12 @@ class PrisonSpatialTest(unittest.TestCase):
         state = json.loads(entries[base + 'blockstates/night_ceiling.json'])
         self.assertEqual({'': {'model': 'skyweave_prison:block/night_ceiling'}}, state['variants'])
         model = json.loads(entries[base + 'models/block/night_ceiling.json'])
-        # Minecraft's block atlas does not scan the environment directory.
-        atlas = json.loads(entries['assets/minecraft/atlases/blocks.json'])
-        self.assertEqual([{'type': 'minecraft:single', 'resource': model['textures']['all']}], atlas['sources'])
+        namespace, sprite = model['textures']['all'].split(':')
+        self.assertEqual('skyweave_prison', namespace)
+        self.assertTrue(sprite.startswith('block/'))
+        image = entries[f'assets/{namespace}/textures/{sprite}.png']
+        self.assertTrue(image.startswith(b'\x89PNG\r\n\x1a\n'))
+        self.assertEqual((64, 64), tuple(int.from_bytes(image[i:i+4], 'big') for i in (16, 20)))
         cube, = model['elements']
         self.assertEqual(([0, 0, 0], [16, 16, 16]), (cube['from'], cube['to']))
         self.assertEqual({'up', 'down', 'north', 'south', 'west', 'east'}, set(cube['faces']))
@@ -147,6 +164,82 @@ class PrisonSpatialTest(unittest.TestCase):
             else:
                 self.assertNotIn('neoforge_data', face)
 
+    def test_interior_revision_preserves_alpha_and_includes_mirror(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            prison_spatial.generate(ROOT, shape_output=out, alpha=True)
+            prior = json.loads((out / prison_spatial.PROFILE).read_text())
+            self.assertEqual(12, prior['construction']['version'])
+            prison_spatial.generate(ROOT, shape_output=out, interiors=True)
+            prison_spatial.generate(ROOT, check=True, shape_output=out, interiors=True)
+            updated = json.loads((out / prison_spatial.PROFILE).read_text())
+            prior['construction']['version'] = 13
+            self.assertEqual(prior, updated)
+            prison_spatial.generate(ROOT, shape_output=out, abyss=True)
+            prison_spatial.generate(ROOT, check=True, shape_output=out, abyss=True)
+            tall = json.loads((out / prison_spatial.PROFILE).read_text())
+            updated['construction']['version'] = 14
+            self.assertEqual(updated, tall)
+            dim = json.loads((out / 'resource-patches/data/skyweave_prison/dimension_type/labyrinth.json').read_text())
+            self.assertEqual((512, 512), (dim['height'], dim['logical_height']))
+            prison_spatial.generate(ROOT, shape_output=out, braced=True)
+            prison_spatial.generate(ROOT, check=True, shape_output=out, braced=True)
+            updated['construction']['version'] = 15
+            self.assertEqual(updated, json.loads((out / prison_spatial.PROFILE).read_text()))
+            old = {p: p.read_bytes() for p in out.rglob('stores/*.json')}
+            self.assertEqual(len(old), 22)
+            prison_spatial.generate(ROOT, shape_output=out, reserves=True)
+            prison_spatial.generate(ROOT, check=True, shape_output=out, reserves=True)
+            self.assertEqual(old, {p: p.read_bytes() for p in old})
+            self.assertEqual(16, json.loads((out / prison_spatial.PROFILE).read_text())['construction']['version'])
+            tables = list(out.rglob('reserves/*.json'))
+            self.assertEqual(22, len(tables))
+            for table in tables:
+                tier = int(table.stem[-1])
+                pools = json.loads(table.read_text())['pools']
+                self.assertEqual([1, 2, 1, 4][tier], len(pools))
+                self.assertEqual(3 if tier == 3 else 1, sum('conditions' not in p for p in pools))
+                for pool in pools:
+                    self.assertEqual(1, pool['rolls'])
+                    self.assertTrue(pool['entries'])
+                    self.assertTrue(all(e['type'] == 'minecraft:item' for e in pool['entries']))
+            legacy = {p: p.read_bytes() for p in tables}
+            prison_spatial.generate(ROOT, shape_output=out, provisions=True)
+            self.assertEqual(legacy, {p: p.read_bytes() for p in tables})
+            current = json.loads((out / prison_spatial.PROFILE).read_text())['construction']
+            self.assertEqual(17, current['version'])
+            rules = current['shape']['dressing']['program']['rooms']
+            for room, rule in rules.items():
+                self.assertEqual(1000 if room == 'maintenance' else 1825, rule['score_permille'])
+            self.assertEqual(22, len(list(out.rglob('provisions/*.json'))))
+            for path in out.rglob('provisions/*.json'):
+                pools = json.loads(path.read_text())['pools']
+                if path.stem in ('scrap_0','food_1','medical_1'):
+                    self.assertEqual(1, len(pools))
+                for roll in pools:
+                    for item in roll['entries']:
+                        if item['name'] == 'chalk:chalk':
+                            self.assertIn(path.stem, ('records_1','personal_1'))
+                            self.assertNotIn('functions',item)
+                            self.assertEqual(0.1, roll['conditions'][0]['chance'])
+                        for fn in item.get('functions', []):
+                            self.assertTrue(1 <= fn['count']['min'] < fn['count']['max'] <= 16)
+            updated['construction']['version'] = 18
+            with self.assertRaises(ValueError):
+                prison_spatial.build(updated)
+        assets = ROOT / 'resource-patches/assets/skyweave_prison'
+        self.assertEqual('minecraft:block/cube_all', json.loads((assets / 'models/block/mirror.json').read_text())['parent'])
+        dimension = json.loads((ROOT / 'resource-patches/data/skyweave_prison/dimension_type/labyrinth.json').read_text())
+        self.assertIs(dimension['bed_works'], True)
+        self.assertIs(dimension['natural'], False)
+        self.assertEqual(18000, dimension['fixed_time'])
+
+    def test_supply_counts_are_bounded(self):
+        for token in ('iron_ingot*0', 'carrot*17', 'paper*', 'stick*1*1', 'air*-2', ''):
+            with self.assertRaises(ValueError):
+                prison_spatial.supply_pool(token)
+        self.assertEqual(3, prison_spatial.supply_pool('coal*3')['entries'][0]['functions'][0]['count'])
+
     def test_night_ceiling_render_contract(self):
         root = ROOT / 'resource-patches'
         dimension = json.loads((root / 'data/skyweave_prison/dimension_type/labyrinth.json').read_text())
@@ -155,7 +248,7 @@ class PrisonSpatialTest(unittest.TestCase):
         assets = root / 'assets/skyweave_prison'
         fallback = json.loads((assets / 'models/block/night_ceiling.json').read_text())
         self.assertEqual('minecraft:block/cube_all', fallback['parent'])
-        self.assertEqual('minecraft:environment/end_sky', fallback['textures']['all'])
+        self.assertEqual('skyweave_prison:block/night_ceiling', fallback['textures']['all'])
         core = assets / 'shaders/core'
         program = json.loads((core / 'night_ceiling.json').read_text())
         for stage in ('vertex', 'fragment'):
@@ -177,6 +270,10 @@ class PrisonSpatialTest(unittest.TestCase):
         self.assertIn('out vec3 skyRay;', vertex)
         self.assertIn('in vec3 skyRay;', fragment)
         self.assertIn('normalize(skyRay)', fragment)
+        # NightCeiling supplies these directly on the bound program.
+        self.assertIn('uniform vec3 SkyMoon[64];', fragment)
+        self.assertIn('uniform float SkyPhase;', fragment)
+        self.assertIn('SkyMoon[cell.y * 8 + cell.x]', fragment)
 
     def test_ceiling_depth_bias_is_bounded_and_does_not_expand_the_opening(self):
         folder = ROOT / 'resource-patches/assets/skyweave_prison/shaders/core'
@@ -528,5 +625,127 @@ class PrisonSpatialTest(unittest.TestCase):
         self.assertNotEqual(outputs[0][prison_spatial.GENERATOR],outputs[1][prison_spatial.GENERATOR])
 
 
+class ShapePreviewTest(unittest.TestCase):
+    def setUp(self):
+        self.source = json.loads((ROOT / 'authoring/prison-spatial.json').read_text())
+        self.shape = json.loads((ROOT / 'authoring/prison-shape.json').read_text())
+
+    def test_preview_produces_a_distinct_complete_profile(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder)
+            self.assertEqual((3, 3), prison_spatial.generate(ROOT, shape_output=path))
+            self.assertEqual((3, 0), prison_spatial.generate(ROOT, True, path))
+            profile = json.loads((path / prison_spatial.PROFILE).read_text())
+            self.assertEqual(self.shape, profile['construction']['shape'])
+            self.assertEqual(9, profile['construction']['version'])
+            generator = json.loads((path / prison_spatial.GENERATOR).read_text())
+            self.assertEqual(profile, generator['profile'])
+            self.assertEqual(generator, json.loads((path / prison_spatial.DIMENSION).read_text())['generator'])
+            self.assertEqual(8, self.source['construction']['version'])
+
+    def test_dressed_preview_is_versioned_and_isolated(self):
+        dressing = json.loads((ROOT / 'authoring/prison-dressing.json').read_text())
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder)
+            self.assertEqual((3, 3), prison_spatial.generate(ROOT, shape_output=path, dressed=True))
+            self.assertEqual((3, 0), prison_spatial.generate(ROOT, True, path, True))
+            profile = json.loads((path / prison_spatial.PROFILE).read_text())
+            self.assertEqual(10, profile['construction']['version'])
+            self.assertEqual(self.shape | {'dressing': dressing}, profile['construction']['shape'])
+            generator = json.loads((path / prison_spatial.GENERATOR).read_text())
+            self.assertEqual(profile, generator['profile'])
+            self.assertEqual(generator, json.loads((path / prison_spatial.DIMENSION).read_text())['generator'])
+        with self.assertRaises(ValueError):
+            prison_spatial.generate(ROOT, dressed=True)
+        for key, maximum in prison_spatial.DRESSING_LIMITS.items():
+            for value in [0, maximum]:
+                prison_spatial.build(prison_spatial.shaped(self.source, self.shape, dressing | {key: value}))
+            for value in [-1, maximum + 1, True, '1', 1.5]:
+                with self.subTest(key=key, value=value), self.assertRaises(ValueError):
+                    prison_spatial.build(prison_spatial.shaped(self.source, self.shape, dressing | {key: value}))
+        for bad in [{}, dressing | {'unknown': 1}]:
+            with self.assertRaises(ValueError):
+                prison_spatial.build(prison_spatial.shaped(self.source, self.shape, bad))
+        for version in (8, 9):
+            recipe = prison_spatial.shaped(self.source, self.shape, dressing)
+            recipe['construction']['version'] = version
+            with self.assertRaises(ValueError):
+                prison_spatial.build(recipe)
+
+    def test_reject_relabeling_and_invalid_shape(self):
+        for change in [{'levels': 6, 'separation': 36}, {'height': 13, 'separation': 12},
+                       {'wings': True}, {'width': 10}, {'room_count': 9}, {'court_height': 90},
+                       {'link_reach': 330}, {'extra': 1}]:
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                prison_spatial.build(prison_spatial.shaped(self.source, self.shape | change))
+        self.source['construction']['shape'] = self.shape
+        with self.assertRaises(ValueError):
+            prison_spatial.build(self.source)
+
+
 if __name__ == '__main__':
     unittest.main()
+
+
+class OccupiedWingsTest(unittest.TestCase):
+    def test_reproducible_store_tables_and_opt_in_profile(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.assertEqual((25, 25), prison_spatial.generate(ROOT, False, root, occupied=True))
+            self.assertEqual((25, 0), prison_spatial.generate(ROOT, True, root, occupied=True))
+            profile = json.loads((root / prison_spatial.PROFILE).read_text())
+            self.assertEqual(11, profile['construction']['version'])
+            rules = profile['construction']['shape']['dressing']['program']['rooms']
+            tables = list(root.rglob('stores/*.json'))
+            self.assertEqual(22, len(tables))
+            names = {p.stem for p in tables}
+            for rule in rules.values():
+                for tier in range(1, rule['top'] + 1):
+                    self.assertIn(f"{rule['pool']}_{tier}", names)
+            for path in tables:
+                pool = json.loads(path.read_text())['pools'][0]
+                self.assertEqual(1, pool['rolls'])
+                for entry in pool['entries']:
+                    name = entry.get('name', '')
+                    self.assertNotIn('simulated', name)
+                    if name == 'minecraft:heart_of_the_sea':
+                        self.assertEqual('personal_3', path.stem)
+                    if 'brass' in name:
+                        self.assertTrue(path.stem.endswith('_3'))
+            with self.assertRaises(ValueError):
+                prison_spatial.generate(ROOT, False, occupied=True)
+
+    def test_program_rejects_incomplete_or_unsafe_rules(self):
+        program = json.loads((ROOT / 'authoring/prison-program.json').read_text())
+        for field, value in [('occupation', True), ('falloff', 1), ('loot_scale', 201), ('rooms', {})]:
+            with self.assertRaises(ValueError):
+                prison_spatial.validate_program({**program, field: value})
+        for field, value in [('pool', 'unknown'), ('score', -1), ('top', 4), ('weight', 101)]:
+            invalid = copy.deepcopy(program)
+            invalid['rooms']['forge'][field] = value
+            with self.assertRaises(ValueError):
+                prison_spatial.validate_program(invalid)
+
+    def test_regional_alternate_and_bundle_limits(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            prison_spatial.generate(ROOT, shape_output=out, alpha=True)
+            prison_spatial.generate(ROOT, check=True, shape_output=out, alpha=True)
+            policy = json.loads(next(out.rglob('prison_profile/spatial_review.json')).read_text())['construction']
+            self.assertEqual(12, policy['version'])
+            program = policy['shape']['dressing']['program']
+            self.assertEqual(768, program['region_pitch'])
+            self.assertEqual(3, program['rooms']['pantry']['top'])
+            for pitch in (511, 2049, True):
+                with self.assertRaises(ValueError):
+                    prison_spatial.validate_program({**program, 'region_pitch': pitch}, True)
+            for table in out.rglob('stores/*.json'):
+                raw = table.read_text()
+                self.assertNotIn('simulated:', raw)
+                if 'kaleidoscope_cookery:' in raw:
+                    self.assertIn(table.stem, ('food_2', 'food_3'))
+                if 'brass' in raw:
+                    self.assertTrue(table.stem.endswith('_3'))
+            for invalid in ([0, ['stick']], [101, ['paper']], [30, ['stick stick stick stick']]):
+                with self.assertRaises(ValueError):
+                    prison_spatial.contextual([], invalid)

@@ -1,0 +1,169 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:alternatives",
+              "conditions": [
+                {
+                  "condition": "minecraft:random_chance",
+                  "chance": 0.25
+                }
+              ],
+              "children": [
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "create:iron_sheet"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "conditions": [
+                    {
+                      "condition": "minecraft:random_chance",
+                      "chance": 0.16666666666666666
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "create:copper_sheet"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "conditions": [
+                    {
+                      "condition": "minecraft:random_chance",
+                      "chance": 0.2
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "create:large_cogwheel"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "conditions": [
+                    {
+                      "condition": "minecraft:random_chance",
+                      "chance": 0.25
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "create:zinc_ingot"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "conditions": [
+                    {
+                      "condition": "minecraft:random_chance",
+                      "chance": 0.3333333333333333
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:chain"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "conditions": [
+                    {
+                      "condition": "minecraft:random_chance",
+                      "chance": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:lantern"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:group",
+              "children": [
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:iron_ingot"
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "create:andesite_alloy"
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "create:cogwheel"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

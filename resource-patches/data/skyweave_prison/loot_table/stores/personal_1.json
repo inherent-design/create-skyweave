@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:alternatives",
+              "conditions": [
+                {
+                  "condition": "minecraft:random_chance",
+                  "chance": 0.03
+                }
+              ],
+              "children": [
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "chalk:chalk"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:group",
+              "children": [
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:sugar_cane"
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:bread"
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:apple"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

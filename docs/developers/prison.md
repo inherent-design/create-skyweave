@@ -4,19 +4,177 @@ The pack selects an alpha, shared protected spatial labyrinth through the conten
 
 Earlier foundation/authored generators, the weighted/WFC experiment, and template-yard capture, preview, guide, and assembly tooling are retired. Axiom remains an independent building tool; placing or editing blocks does not alter procedural generation.
 
+## Personal supplies
+
+The standard resource build generates all 70 construction 17 resources for a fresh Skyweave Islands world. Use the matching Prison module and Lootr 1.21.1-1.11.38.128. Keep older saves on their original profile. To inspect a separate copy, run these commands.
+
+```sh
+python3 scripts/prison_spatial.py --provisions --shape-output build/prison-provisions
+python3 scripts/prison_spatial.py --provisions --shape-output build/prison-provisions --check
+```
+
+[Supply tuning](../../authoring/prison-reserves.json) sets `provisions.score_permille` to 1825. Multiply the room score by 1.825 before applying condition and the 120% global scale. Cap useful finds at 100% and keep the original room tier ceiling. The hidden maintenance stash retains a 75% chance of tier 2 and 25% of tier 3 at default settings. Its attached plant room receives the boost.
+
+| Tier | Lootr container | Contents |
+| --- | --- | --- |
+| 0 | Chest in staff storage, pot elsewhere | One scrap roll |
+| 1 | Pot for food or medical supplies, chest for records or remaining staff storage, barrel elsewhere | One common roll. Pots have no bonus. Personal and records caches have a 10% bonus with five equal choices, including one chalk. Other caches have a 35% bonus. |
+| 2 | Chest for staff storage, records, or personal supplies, barrel elsewhere | One useful stack |
+| 3 | Upward-opening shulker box | Premium, common, and useful rolls, plus a 40% bonus chance or a 35% chance of cooking oil for food |
+
+Staff storage covers guard, administration, archives, forge, workshop, and infirmary rooms. Each stack with an authored count of two or more varies by one in either direction, bounded to 1–16. Single items stay single. Reopening never rerolls a cache. The previous shared-store exclusion applies only to the old `reserves/` tables. Keep `provisions/` eligible for Lootr conversion.
+
+## Preview the supply tiers
+
+For a fresh world with construction 16, use the matching Prison module and the pack’s Lootr 1.21.1-1.11.38.128. Keep previous saves on their original profiles. The overlay retains the earlier tables for compatibility.
+
+```sh
+python3 scripts/prison_spatial.py --reserves --shape-output build/prison-reserves
+python3 scripts/prison_spatial.py --reserves --shape-output build/prison-reserves --check
+```
+
+Overlay all 48 files under `resource-patches/`. [Supply tuning](../../authoring/prison-reserves.json) sets the useful-find multiplier to 120% and tier promotion to one in four. Room scores, condition, and tier caps still apply. A maintenance stash behind cracked stone starts at tier 2 and has a one-in-four chance of tier 3. Setting `loot_scale` to zero leaves only scrap. The placement count stays the same.
+
+| Tier | Container | Default reward |
+| --- | --- | --- |
+| 0 | Shared barrel or single chest | One small scrap stack |
+| 1 | Shared barrel or single chest | Room supply and a 35% bonus chance, or 25% for personal and records tables |
+| 2 | Lootr decorated pot | One stack per player. Use `item*count` for stackable items. |
+| 3 | Lootr barrel or single chest | One premium roll, a common room item, and a stack from the pot selection. A fourth roll adds supplies 40% of the time, or cooking oil 35% of the time in food caches. |
+
+The low tiers use the ordinary container models. The matching Prison hook excludes their `skyweave_prison:reserves/` tables from Lootr conversion. The pot drops its contents into the world, where other players can pick them up. The opening belongs to the player. The item on the ground does not.
+
+## Preview the braced galleries
+
+Construction 15 keeps the expanded Abyss and moves suspension outside the rails. Inspect the warning lights, underdeck saddles, checkpoint screen, laundry rack, and upper bunks. Use the matching Compat candidate and a fresh save. Keep construction 14 for previous saves.
+
+```sh
+python3 scripts/prison_spatial.py --braced --shape-output build/prison-braced
+python3 scripts/prison_spatial.py --braced --shape-output build/prison-braced --check
+```
+
+Package all 26 files as for construction 14. Workstation access follows the original generated block and its saved claim. See the [Prison guide](https://github.com/inherent-design/skyweave-compat/blob/main/docs/prison.md) for survival use.
+
+## Preview the expanded Abyss
+
+Use a separate empty directory for each preview. Construction 14 includes the dimension type in addition to the regional profile, generator, dimension, and loot tables. Keep all 26 generated resources together on both sides and use a fresh save.
+
+```sh
+python3 scripts/prison_spatial.py --abyss --shape-output build/prison-abyss
+python3 scripts/prison_spatial.py --abyss --shape-output build/prison-abyss --check
+```
+
+Overlay the result on the current Resource Patches inputs. Verify that the delivered archive contains `assets/skyweave_prison/textures/block/night_ceiling.png` and that the ceiling model references `skyweave_prison:block/night_ceiling`. The ordinary block atlas discovers this sprite. Loading a construction 14 profile with the old 256-block dimension type will fail.
+
+## Preview backed interiors
+
+Generate the construction 13 overlay outside the pack tree and check it before staging.
+
+```sh
+python3 scripts/prison_spatial.py --interiors --shape-output /tmp/prison-interiors
+python3 scripts/prison_spatial.py --interiors --shape-output /tmp/prison-interiors --check
+```
+
+Use the overlay on a separate copy of the matching Resource Patches with a fresh save and a Compat build that supports construction 13. The base resources provide the mirror assets and the dimension type. Keep the existing construction 12 preview on its own resources. The overlay selects backed rooms, directional Create Deco lamps, and usable beds or gray Traveler’s Backpack bags in communal housing. Check that rest preserves the previous spawn and the time of day.
+
 ## DEV walkthrough
 
-Use the matching bundled Prism and server exports from this branch with a fresh Sky Archipelago world, seed `42`. Check the Compat JAR against the branch pin on both sides. The pack version alone cannot identify a private build. Leave existing saves on their original profiles.
+Use the matching bundled Prism and server exports from this branch with a fresh Skyweave Islands world, seed `42`. Check the Compat JAR against the branch pin on both sides. The pack version alone cannot identify a private build. Leave existing saves on their original profiles.
 
-1. As an operator, run `/prison courts 0 2 housing`. Choose the exit at `213 97 726`. The listed Overworld center at `1709 478 5813` locates the island. Check the terrain before landing. Land on clear, solid ground on its listed Overworld main island outside spectator mode. Wait a moment for the server to record your visit. `/prison visits` shows personal totals.
+1. As an operator, run `/prison guide courts -1 0 housing`. Choose the exit at `-222 73 194`. The listed Overworld center at `-1773 329 1559` locates the island. Check the terrain before landing. Land on clear, solid ground on its listed Overworld main island outside spectator mode. Wait a moment for the server to record your visit. `/prison visits` shows personal totals.
 2. Send the suggested entry command for that court. Use `/prison status` beside the white block to check this destination. Stay clear of the block until you want to leave.
 3. Open the room directory and follow **Entry to hall** down to Y49. Compare the enclosed night ceiling with shaders off and on. Walk through housing, find a communal room, and follow the return directions. Check the stairs for missing steps, blind turns, and unexpected falls.
 4. In survival, mark a turn with Chalk and press **G** to ping a landmark. Check the marker from another angle. On a shared channel, have a second player confirm whether they see it.
 5. Walk into the white block and stay there while the island loads. Check that you arrive on safe ground. Have a second operator who has never visited that island enter the same court from safe ground elsewhere. They should discover the exit and stay in Prison. Compare both players’ records after reconnecting.
 
+## Preview shape changes
+
+Use the construction 8 base recipe for historical comparisons. Edit `authoring/prison-shape.json` to try construction 9 against the same island anchors. Run these commands from the pack root to write and check a separate resource tree.
+
+```sh
+python3 scripts/prison_spatial.py --shape-output build/prison-preview
+python3 scripts/prison_spatial.py --shape-output build/prison-preview --check
+```
+
+Start with seed 42 and district 0 2. Compare the same court at Y55 before changing the number of floors. Change one setting at a time. Check the realized counts before comparing screenshots. Rooms include housing, but exclude scenery and circulation. The court height setting accepts 0 for weighted selection or 27, 65, 97, 129, and 153 blocks. A crowded site can force a smaller court.
+
+Use 10–32 rooms, 1–5 wings, and 2–6 floors spaced 12–36 blocks apart. The last floor must fit within 150 blocks of the base. Main corridors provide 3–9 blocks of clear width and 3–13 of height. Leave two blocks between that height and the floor spacing. Try 0–4 extra crossings, 0–3 service passages, 0–2 annex courts, and 0–4 layers of distant scenery. Link reach is 336–448 blocks. None of these preview settings changes an installed world.
+
+### Trace a preview control to pack data
+
+For a control such as `shape.wings`, edit `wings` in `authoring/prison-shape.json`. For `rooms.communal_percent`, edit `construction.rooms.communal_percent` in `authoring/prison-spatial.json`. Rebuild and check the separate output above. The producer combines both inputs for construction 9. Review the profile, generator, and dimension together before using them in a fresh world. Preview edits do not write those files.
+
+A room envelope shows the result of a choice. For example, changing the wing count can move a stacked gallery to another floor. The setting applies across complexes. Room family dimensions, openings, and interior patterns still come from Prison code. Adding arbitrary rooms or replacing a functional block requires implementation and placement checks. Keep the saved world's generation identity intact.
+
+### Furnished preview
+
+For construction 10, use the separate compatible module on both sides. The normal pack build selects construction 17. Run both commands from the pack root.
+
+```sh
+python3 scripts/prison_spatial.py --shape-output build/prison-dressed --dressed
+python3 scripts/prison_spatial.py --shape-output build/prison-dressed --dressed --check
+```
+
+The producer reads `authoring/prison-dressing.json` into `construction.shape.dressing` and combines it with the existing shape and spatial inputs. Keep the resulting three resource files together. This command only writes the requested preview tree.
+
+| Key | Range | Effect |
+| --- | --- | --- |
+| `detail_percent` | 0–100 | Chance per optional wall course or ceiling light |
+| `furniture_percent` | 0–100 | Chance per table opportunity, dining bay, or bunk accent |
+| `variant` | 0–65535 | Change optional rolls without moving rooms or rerolling loot |
+| `detail_blocks` | 0–2048 | Cap optional trim and lighting blocks per complex |
+| `extra_fittings` | 0–8 | Limit extra tables to the remaining fitting allowance |
+| `lamps` | 0–16 | Cap additional lights within the detail allowance |
+
+Try setting both percentages to zero, then raise one at a time. Compare the same island, floor, room, and entrance. Structural and work surfaces remain in place even at zero. In particular, check the sightline from a serving hatch to the mess, the tank side of a toilet, and the access lane to a workshop. Keep the archive's tier 2 supplies in a barrel. Chest variants await the storage pass.
+
+### Occupied wings
+
+Use construction 11 on a fresh test world with the matching Compat build. From the pack checkout, generate and verify a separate resource tree.
+
+```sh
+python3 scripts/prison_spatial.py --occupied --shape-output build/prison-occupied
+python3 scripts/prison_spatial.py --occupied --shape-output build/prison-occupied --check
+```
+
+Overlay the contents of `build/prison-occupied/resource-patches/` on the current Resource Patches inputs in an isolated export. Keep the profile, generator, dimension, and 22 store tables together. The normal pack selects construction 17. Never swap construction settings on an existing save. Store items belong to loot data. Editing a pool can affect unopened caches even if geography stays fixed.
+
+The [room program](../../authoring/prison-program.json) extends the shape and dressing files. Test one change at a time in the same district. Start with seed 42 at district 0,2 and the neighboring 0,3. At Y85 inspect the kitchen hatch and pantry. Compare the lower textile loading bay at Y55 and the administrative area at Y115.
+
+| Program field | Range | Meaning |
+| --- | --- | --- |
+| `institution` | 0–100 | Chance of a marked doorway |
+| `occupation` | 0–100 | Chance of a maintained room. Attached spaces inherit the host condition. |
+| `decay` | 0–100 | Chance that a remaining room is abandoned instead of worn |
+| `annex` | 0–100 | Chance of a support room on a compatible host |
+| `rupture` | 0–100 | Chance of compressed sections along a circulation band |
+| `exposure` | 0–100 | Chance of overlooks and upper glazed spans |
+| `repeat_limit` | 1–6 | Maximum copies of a family during infill |
+| `loot_scale` | 0–200 | Percentage multiplier on useful finds. Zero leaves only debris. |
+| `falloff` | 2–16 | Each further tier has a one-in-this-many chance, up to the room ceiling. |
+
+Each entry under `rooms` has an infill `weight` from 0 to 100, a baseline `score` from 0 to 100, a `top` tier from 0 to 3, and a `pool` in [the store list](../../authoring/prison-stores.json). Give zero-score rooms a zero ceiling. Weight applies to eligible infill, not reserved housing, the paired kitchen and mess, or attachments. Execution remains gated by the execution roll. A score never creates a storage position. Cell caches keep the existing eligibility interval and four-cache limit.
+
+For example, a score of 40 with default scale gives an eligible cache an 18% chance of useful contents when abandoned, 40% when worn, and 66% when maintained. Chance saturates at 100%. With falloff 5 and a ceiling of 3, one fifth of successful finds advance to at least tier 2 and one in 25 reach tier 3. A miss uses the debris table, which often returns nothing. Tier 1 gives useful basics, tier 2 workshop materials, and tier 3 early brass or uncommon vanilla items. Only the top personal pool has a chance of a heart of the sea. Each table rolls once. Check progression and actual item IDs before adding entries.
+
+## Spectator alpha
+
+Use a new save with construction 12. From the pack checkout run the following commands.
+
+```sh
+python3 scripts/prison_spatial.py --alpha --shape-output build/prison-alpha
+python3 scripts/prison_spatial.py --alpha --shape-output build/prison-alpha --check
+```
+
+Overlay the output as for construction 11. Verify both exports use the same embedded Prison module and Resource Patches archive. Check the staged mod list against the approved pack, including the removal of Ultramarine. Keep the established generator on earlier saves.
+
+The [alpha settings](../../authoring/prison-alpha.json) add `region_pitch` in Prison blocks (512–2048, default 768). The nearest displaced site selects one shared treatment per court. Set `court_height` to zero to see regional heights. A manual height overrides that request. A tight reservation can still reduce the fitted court. On seed 42 start in district 0,2 for the abyss. Compare districts -3,1 for housing, -1,1 for the institution, and -3,3 for machinery.
+
+Each find names a store table and pairs a percentage with equally likely bundles of one to three items. A miss uses the existing pool. The pantry can now reach tier 3. Keep Cookery ingredients in food tiers 2 and 3. Generated racks and cookware are scenery. Use the adjacent furnace for processing.
+
 ## Operator return
 
-Use `/skyweave prison enter` from a stable floor. Inside, `/skyweave prison exit` returns to your own saved position and facing after a safety check. A blocked landing preserves the return across retries and restarts. A successful return clears it. The entry record is separate from node bindings and visits. `/prison status`, `/prison visits`, and `/prison cancel` concern only the caller. Use `/prison` as a short alias for `/skyweave prison`.
+Use `/skyweave prison enter` from a stable floor. Inside, `/skyweave prison exit entry` returns to your own saved position and facing after a safety check. A blocked landing preserves the return across retries and restarts. A successful return clears it. The entry record is separate from visits and discoveries. `/prison status`, `/prison visits`, and `/prison cancel` concern only the caller. Use `/prison` as a short alias for `/skyweave prison`.
 
 ## Source ownership
 
@@ -42,23 +200,23 @@ At a second intact table check the saved ingredient and peer withdrawal. In this
 
 Run `python3 scripts/prison_spatial.py` to regenerate, or add `--check` to inspect freshness without writes. Normal resource preparation invokes the same producer. Describe configuration rationale at the authored input; generated resources have no duplicate rationale ledger. Preserve the ordinary dimension ID/type `skyweave_prison:labyrinth` and the distinct generator type `skyweave_prison:spatial_labyrinth`.
 
-New review worlds use the `skyweave_prison:spatial_labyrinth` generator with the `skyweave_prison:court_network` profile at layout revision 3 and construction version 8. Use a matching experimental Compat build on both sides. This branch selects a frozen local Compat candidate for that profile. Obtain the exact producer handoff, copy its verified JAR to the ignored project-relative path declared in `empack.yml`, and compare its SHA-256 with the declared digest before running `empack sync --materialize --yes`. The local file is an additional build input; Git alone does not supply it. Keep occupied worlds with their recorded profiles and matching content. Never replace a generation marker to make a different layout load.
+New review worlds use the `skyweave_prison:spatial_labyrinth` generator with the `skyweave_prison:court_network` profile at layout revision 3 and construction version 17. Use a matching experimental Compat build on both sides. This branch selects a frozen local Compat candidate for that profile. Obtain the exact producer handoff, copy its verified JAR to the ignored project-relative path declared in `empack.yml`, and compare its SHA-256 with the declared digest before running `empack sync --materialize --yes`. The local file is an additional build input; Git alone does not supply it. Keep occupied worlds with their recorded profiles and matching content. Never replace a generation marker to make a different layout load.
 
-The construction settings weight reference and monumental courts, leaving the remaining percentage for tall courts. Adjust the floor light interval from 6 to 12 blocks. DnD sheet metal trims the guard walls, and the crossing uses native Deco platforms. Construction versions 2 through 8 place Cookery oak tables and stoves, white Refurbished sanitation, and oak desks in the room bands. Version 1 retains the unfurnished court. Use a new disposable world to compare these versions.
+The construction settings weight reference and monumental courts, leaving the remaining percentage for tall courts. Adjust the floor light interval from 6 to 12 blocks. DnD sheet metal trims the guard walls, and the crossing uses native Deco platforms. Construction versions 2 through 11 place Cookery oak tables and stoves, white Refurbished sanitation, and oak desks in the room bands. Version 1 retains the unfurnished court. Use a new disposable world to compare these versions.
 
-The current source selects construction version 8. It keeps the room locations, supply rolls and crossing weights of version 7. In a new world the white toilet tanks sit against the rear walls of restroom stalls and isolation cells. The provider's direction points toward the tank. Do not rotate fixtures in a saved world or replace its profile marker.
+The earlier construction 8 profile introduced a restroom change. It keeps the room locations, supply rolls and crossing weights of version 7. In a new world the white toilet tanks sit against the rear walls of restroom stalls and isolation cells. The provider's direction points toward the tank. Do not rotate fixtures in a saved world or replace its profile marker.
 
 Use a fresh construction 8 island writer and cold reader before a new restroom walk. Check that the reported `construction7Profile` matches the earlier cohort and differs from the new `profile`. Use the new value as the client's `sourceWorldProfile`. Keep archived version 7 checks with their original content, including any journey fixtures pinned to that profile.
 
 In `construction.node_levels`, `middle_percent` selects a candidate floor at Y72 and `upper_percent` selects Y96. The remaining share uses Y48. The selected weights are 45, 35 and 20 percent respectively. Use positive whole percentages that leave a positive ground share. Short links to neighboring destinations can lower a chamber to keep walking distances within budget. The exit stands one block above its floor. Keep older worlds on their original policy.
 
-In a new review world, list a district with `/prison courts 0 0 housing` and try nearby districts for other heights. Before entry, land on clear, solid ground on the selected main island outside spectator mode. Wait a moment for visit sampling. Check personal totals with `/prison visits` and the selected exit with `/prison status` after entry. Each exit has its own operator entry command. Click the command under the chosen exit, confirm the middle coordinate is 49, 73 or 97 and send it. Check the white block at that location, descend to the ground hall and follow the housing directions. Region-only entry selects the first chamber. Neither listing nor arrival grants discovery or an Overworld visit.
+In a new review world, list a district with `/prison guide courts 0 0 housing` and try nearby districts for other heights. Before entry, land on clear, solid ground on the selected main island outside spectator mode. Wait a moment for visit sampling. Check personal totals with `/prison visits` and the selected exit with `/prison status` after entry. Each exit has its own operator entry command. Click the command under the chosen exit, confirm the middle coordinate is 49, 73 or 97 and send it. Check the white block at that location, descend to the ground hall and follow the housing directions. Region-only entry selects the first chamber. Neither listing nor arrival grants discovery or an Overworld visit.
 
-Versions 5 through 8 require `construction.cell_masonry` for the Create small andesite bricks framing cell fronts, dormitory shelves and radial observation booths. Gallery housing has three tiers of cells. Only the middle tier rolls the existing cell cache chance. The other tiers count against the bay limit and add no storage.
+Versions 5 through 11 require `construction.cell_masonry` for the Create small andesite bricks framing cell fronts, dormitory shelves and radial observation booths. Gallery housing has three tiers of cells. Only the middle tier rolls the existing cell cache chance. The other tiers count against the bay limit and add no storage.
 
-Versions 4 through 8 include `construction.galleries`. Create cut andesite brick piers and industrial iron beams frame the upper galleries. Oak slabs form passive benches. All three IDs are part of the saved profile. Keep earlier profiles with their matching generators.
+Versions 4 through 11 include `construction.galleries`. Create cut andesite brick piers and industrial iron beams frame the upper galleries. Oak slabs form passive benches. All three IDs are part of the saved profile. Keep earlier profiles with their matching generators.
 
-Versions 3 through 8 require `construction.routes`. `edge_spread` sets the maximum lateral offset of a shared regional crossing in blocks (8 to 40, selected 32). `raised_percent` selects a possible parallel stair crossing where both flights fit (selected 70). `upper_crossing_percent` selects a second link between the accommodation wings at Y114 (selected 50). Both percentages accept 0 through 100. The lower Y84 link and ground routes remain present. Use `scripts/prison_spatial.py` to regenerate the profile, generator and dimension after editing. The saved geometry identity includes these settings.
+Versions 3 through 11 require `construction.routes`. `edge_spread` sets the maximum lateral offset of a shared regional crossing in blocks (8 to 40, selected 32). `raised_percent` selects a possible parallel stair crossing where both flights fit (selected 70). `upper_crossing_percent` selects a second link between the accommodation wings at Y114 (selected 50). Both percentages accept 0 through 100. The lower Y84 link and ground routes remain present. Use `scripts/prison_spatial.py` to regenerate the profile, generator and dimension after editing. The saved geometry identity includes these settings.
 
 Construction 7 and 8 require `paired_percent` in `construction.routes`. Use a whole percentage from 0 to 100. The selected 65 gives eligible raised routes a chance to gain a second gallery and a connecting stair over a glass light well. Both sides must fit. Zero keeps single crossings on this profile. Omit this field on earlier versions. Change geometry only for a fresh world.
 
@@ -92,7 +250,9 @@ Compare visits, discovery and mappings before and after each navigation action a
 
 ### Night ceiling assets
 
-Keep the shader program, vertex stage and fragment stage together under `resource-patches/assets/skyweave_prison/shaders/core/night_ceiling.*`. The bundled Prison client supplies a camera-relative position, the view and projection matrices and the inverse viewport dimensions in `SkyPixel`. The vertex stage moves only clip depth. It allows up to half a pixel of backing jitter per axis with a maximum extra bias of 0.000002 in normalized device coordinates. The fragment stage draws a fixed night sky across the received ceiling area.
+Keep the shader program, vertex stage and fragment stage together under `resource-patches/assets/skyweave_prison/shaders/core/night_ceiling.*`. The bundled Prison client supplies a camera-relative position, the view and projection matrices and the inverse viewport dimensions in `SkyPixel`. The vertex stage moves only clip depth. It allows up to half a pixel of backing jitter per axis with a maximum extra bias of 0.000002 in normalized device coordinates. The fragment stage keeps the horizon and moon fixed while a subset of the fine stars briefly brightens with a small color split.
+
+Check that the moon picks up the selected full moon texture after reload. Look through a catwalk and check both the holes and the edges for a missing sprite. Verify the final Resource Patches JAR contains `assets/minecraft/atlases/blocks.json` even when assembling a Prison-only overlay. The Visual Patches catwalk aliases alone cannot supply the End sky sprite.
 
 Use the shader recipe in `overrides/client/config/skyweave/shaders/recipes/complementary-euphoria-skyweave.json` for the enabled control. Keep the distributed setting unchanged. Compare the winning program and both stage hashes to the raw Resource Patches entries on every sky view. The static block model remains available if the program cannot load. The environment stays at time 18000 without skylight. Changing these assets requires a matched client check with the pack's shader selection on and off, including a resource reload.
 
@@ -144,7 +304,7 @@ Set `reach` in steps of 16 from 0 through 96. A positive value allows the rest o
 
 Use Compat's [operator guide](https://github.com/inherent-design/skyweave-compat/blob/main/docs/prison.md) and [runtime contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/prison.md) for actual commands and authority.
 
-Layout and collision are shared. Generated exits require a personal Overworld visit and discovery by walking into the exit. The older operator-authored nodes retain their separate test flags and landing-based visit checks.
+Layout and collision are shared. Generated exits require a personal Overworld visit and discovery by walking into the exit. Old authored nodes are inert. Operators can use `/prison exit` at a nearby generated exit with the same personal requirements.
 
 Only players and their carried/equipped gear cross. Set down carried entities and dismount first. No airships, vehicles, companions, or other entities are transported. Normal inventory/grave owners remain authoritative. Current travel may show ordinary loading; there is no seamless-transport acceptance.
 
@@ -164,15 +324,15 @@ For a [connected gallery walk](https://github.com/inherent-design/skyweave-compa
 
 For the [three-lane review](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/testing/packaged-client.md#walk-all-three-gallery-lanes), keep both dedicated spatial reports with the same profile. The client walks the center lane and both edge lanes separately. Inspect the stair and deck edges from each approach, then check the two personal replies and the saved corridor on reopen. Use the separate court tour for sky, shader and room coverage.
 
-Use `/prison courts <region_x> <region_z> housing` as an operator for local door coordinates. The observer searches accepted island plans for both housing forms and records each exit and its rotation in `housingSurvey`. Walk from each listed exit to the door and follow the rear corridor back to the entrance. Keep the authored room weights unchanged when a small sample lacks a family.
+Use `/prison guide courts <region_x> <region_z> housing` as an operator for local door coordinates. The observer searches accepted island plans for both housing forms and records each exit and its rotation in `housingSurvey`. Walk from each listed exit to the door and follow the rear corridor back to the entrance. Keep the authored room weights unchanged when a small sample lacks a family.
 
-To check the selected room mix, follow the `/prison rooms` suggestion for one exit. Use its original X, Y and Z on all three pages. After exact court entry, follow **Entry to hall** to the start of the room routes at Y49. Check six lower doors at Y55, six middle doors at Y85 and five upper doors at Y115.
+To check the selected room mix, follow the `/prison guide rooms` suggestion for one exit. Use its original X, Y and Z on all three pages. After exact court entry, follow **Entry to hall** to the start of the room routes at Y49. Check six lower doors at Y55, six middle doors at Y85 and five upper doors at Y115.
 
 From the ground hall, take the left stair to maintenance or the right stair to the kitchen. Both routes need the long climb from Y55 to Y85. Select an underlined room and send the suggested command to see every turn. At the doorway, use **Show return route** to retrace the stairs to the ground hall. Use **Hall to entry** on the room page to get back to the arrival spot two blocks from the white exit.
 
 Check both directions and reopen the same save before comparing the directory again. The Compat spatial fixture checks all 17 room paths and one arrival at each exit height with `--prison-spatial-doors` on both processes. Use `--require-hints` with the Compat room evidence checker for the hall walks and each move's hover text. The command reads the saved room policy. Keep occupied worlds on their matching profile and use a new world for changes to room weights.
 
-For the [upper entrance walk](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/testing/packaged-client.md#walk-from-the-upper-exit-to-the-ground-hall), compare the seed 42 Survival route with `/prison rooms 213 97 726 lower hall` and `/prison rooms 213 97 726 lower hall back`. Look for a clear first step down, a visible crossing at Y73 and a recognizable return path from Y49. The walk ends at the original approach, two blocks east of the white exit.
+For the [upper entrance walk](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/testing/packaged-client.md#walk-from-the-upper-exit-to-the-ground-hall), compare the seed 42 Survival route with `/prison guide rooms 213 97 726 lower hall` and `/prison guide rooms 213 97 726 lower hall back`. Look for a clear first step down, a visible crossing at Y73 and a recognizable return path from Y49. The walk ends at the original approach, two blocks east of the white exit.
 
 Check the lower room page in the same run. With the player facing south into this court, the left stair starts at 233 49 758 and the right stair at 193 49 758. Look for **Entry to hall**, **Hall to entry**, **Middle** and **Upper** above all six doors in closed chat. Read paired moves from left to right across the vertical bar. Both starting positions and all four stair flights must remain visible in their respective guides. Compare the page and both guides with the dedicated writer and reader for this entrance. Room names in another court can differ.
 
@@ -182,7 +342,7 @@ Check that the left stair leads onto the gallery, the doorway at 249 55 742 open
 
 Open chat on the Y85 landing. Hover over each half of the row that ends the descent at 209 85 710 and turns east. The second hint should start where the first stops. Check that a route link fills the input box and that Escape leaves the command unsent. Compat supplies the chat components. Keep the pack's chat settings unchanged during review.
 
-For a separate [two-player return check](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/testing/world-generation.md#two-player-prison-return), use a fresh seed 42 fixture and the same construction 7 artifacts. Preserve both 64-block visit margins, the 64-block return search and three additional chunks. The Y97 chamber at `213, 97, 726` must appear in `/prison courts 0 2 housing`. The two actors start above its main island at Y918 and Y998. Check that the lower actor earns the visit and the upper actor gains only discovery on contact. On cold reopen, require independent records before either player moves. The second actor must earn a personal visit and land clear of the occupied column. Preserve failures with the original profile and native watchdog settings.
+For a separate [two-player return check](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/testing/world-generation.md#two-player-prison-return), use a fresh seed 42 fixture and the same construction 7 artifacts. Preserve both 64-block visit margins, the 64-block return search and three additional chunks. The Y97 chamber at `213, 97, 726` must appear in `/prison guide courts 0 2 housing`. The two actors start above its main island at Y918 and Y998. Check that the lower actor earns the visit and the upper actor gains only discovery on contact. On cold reopen, require independent records before either player moves. The second actor must earn a personal visit and land clear of the occupied column. Preserve failures with the original profile and native watchdog settings.
 
 For a separate [discovery check](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/testing/world-generation.md#discovery-before-a-visit), leave both actors at normal spawn before entry. Use the same visit and landing policies. Check personal discovery across restart and operator recovery to spawn without a visit to the remote island. Keep this result separate from the visit and return test.
 
@@ -198,4 +358,8 @@ Earlier dedicated spatial writer/reader checks compared 36 complete chunks, coll
 
 For a construction 7 or 8 generation cost comparison, use the Compat spatial fixture with `--prison-spatial-costs` on both the initial survey and its cold reader. Keep the same preset, resource archive, provider cohort, memory settings and seed. Check the actual selected chunks, lighting and block entity counts on both runs. Retain slow request coordinates and compare them with the route and room samples. The dedicated server measurements leave client meshing and frame times open.
 
-Root currently selects the local candidate declared in its manifest and lock. Replay Studio and Shader Lab retain their own public Compat selections; this Prison branch does not update those side tools implicitly. For a Root client/server review, verify the actual exported Compat and Resource Patches hashes against the candidate handoff. Keep the client’s shader recipes and their compiler identity with that same reviewed export. Use the candidate pair only in an authorized review setup. Public pack delivery follows the normal [release procedure](releasing.md). A source cleanup, build, or successful export does not authorize publication, installation, world changes, or owner acceptance.
+Root currently selects the local candidate declared in its manifest and lock. Replay Studio and Shader Lab retain the separate intake selections. Check their own manifests before use. For a Root client/server review, verify the actual exported Compat and Resource Patches hashes against the candidate handoff. Keep the client’s shader recipes and their compiler identity with that same reviewed export. Use the candidate pair only in an authorized review setup. Public pack delivery follows the normal [release procedure](releasing.md). A source cleanup, build, or successful export does not authorize publication, installation, world changes, or owner acceptance.
+
+## Reflective surfaces
+
+Pair construction 14 with the matching Compat build containing re:flection with its bundled shaders at `assets/reflection/shaders/core/mirror.*`. Keep the mirror block in the Prison namespace. Veil 4.6.0 supplies the alternate camera. Use the server configuration `config/reflection-server.toml` to choose `mirrorVisibility` (REFLECTED, SCREEN, or SOLID). Each player can restrict visibility further and adjust depth, refresh rate, resolution, and frame-dependent backoff in **re:flection → Mirrors**. Save to apply immediately. The client setting `reflectionDepth` counts the first reflection (1–16, default 8). Deeper images update in stages. Red and blue fade to zero at the configured final reflection. With Iris, the main view retains the shader pack while the reflected camera uses Minecraft lighting. SCREEN uses visible pixels only. SOLID leaves the opaque block in place. No chunk or entity tracking ranges change.

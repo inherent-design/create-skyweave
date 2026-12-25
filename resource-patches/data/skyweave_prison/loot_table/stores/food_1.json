@@ -1,0 +1,130 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:alternatives",
+              "conditions": [
+                {
+                  "condition": "minecraft:random_chance",
+                  "chance": 0.12
+                }
+              ],
+              "children": [
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:bread"
+                          }
+                        ]
+                      },
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:apple"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "conditions": [
+                    {
+                      "condition": "minecraft:random_chance",
+                      "chance": 0.3333333333333333
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:bowl"
+                          }
+                        ]
+                      },
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:dried_kelp"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "conditions": [
+                    {
+                      "condition": "minecraft:random_chance",
+                      "chance": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:loot_table",
+                  "value": {
+                    "pools": [
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:wheat"
+                          }
+                        ]
+                      },
+                      {
+                        "rolls": 1,
+                        "entries": [
+                          {
+                            "type": "minecraft:item",
+                            "name": "minecraft:carrot"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:group",
+              "children": [
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:bread"
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:carrot"
+                },
+                {
+                  "type": "minecraft:item",
+                  "name": "minecraft:potato"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

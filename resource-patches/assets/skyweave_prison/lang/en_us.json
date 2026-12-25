@@ -1,5 +1,6 @@
 {
-  "block.skyweave_prison.night_ceiling": "Night ceiling",
+  "block.skyweave_prison.mirror": "Mirror",
+  "block.skyweave_prison.night_ceiling": "Starry Night",
   "block.skyweave_prison.island_exit": "Island exit",
   "block.skyweave_prison.return_node": "Return node"
 }

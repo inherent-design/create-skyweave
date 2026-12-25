@@ -1,0 +1,18 @@
+{
+  "region_pitch": 768,
+  "finds": {
+    "scrap_0": [8, ["bone_meal", "rotten_flesh", "glass_bottle"]],
+    "personal_1": [3, ["chalk:chalk"]],
+    "records_1": [7, ["paper feather", "paper ink_sac", "chalk:chalk"]],
+    "tools_1": [22, ["create:zinc_nugget", "create:shaft", "brick"]],
+    "tools_2": [25, ["create:iron_sheet", "create:copper_sheet", "create:large_cogwheel", "create:zinc_ingot", "chain", "lantern"]],
+    "tools_3": [15, ["create:brass_sheet create:shaft", "create:brass_ingot create:cogwheel"]],
+    "supplies_1": [14, ["string stick", "charcoal stick", "glass_bottle"]],
+    "supplies_2": [18, ["create:shaft create:andesite_alloy", "chain lantern"]],
+    "cloth_1": [12, ["string white_wool", "string string"]],
+    "food_1": [12, ["bread apple", "bowl dried_kelp", "wheat carrot"]],
+    "food_2": [12, ["kaleidoscope_cookery:flour", "kaleidoscope_cookery:tomato", "kaleidoscope_cookery:flour bowl"]],
+    "food_3": [35, ["kaleidoscope_cookery:oil"]],
+    "records_2": [15, ["map paper", "compass paper"]]
+  }
+}

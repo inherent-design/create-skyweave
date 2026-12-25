@@ -18,7 +18,7 @@
       "light": "minecraft:sea_lantern",
       "stairs": "minecraft:stone_brick_stairs",
       "construction": {
-        "version": 8,
+        "version": 17,
         "node_levels": {
           "middle_percent": 45,
           "upper_percent": 35
@@ -52,6 +52,301 @@
           "masonry": "create:cut_andesite_bricks",
           "iron": "create:industrial_iron_block",
           "bench": "minecraft:oak_slab"
+        },
+        "shape": {
+          "room_count": 17,
+          "wings": 2,
+          "levels": 3,
+          "separation": 30,
+          "width": 3,
+          "height": 3,
+          "crosslinks": 2,
+          "service_routes": 1,
+          "secondary_courts": 1,
+          "void_layers": 2,
+          "link_reach": 336,
+          "court_height": 0,
+          "dressing": {
+            "detail_percent": 75,
+            "furniture_percent": 85,
+            "variant": 0,
+            "detail_blocks": 1024,
+            "extra_fittings": 4,
+            "lamps": 8,
+            "program": {
+              "institution": 65,
+              "occupation": 14,
+              "decay": 60,
+              "annex": 54,
+              "rupture": 35,
+              "exposure": 55,
+              "repeat_limit": 3,
+              "loot_scale": 120,
+              "falloff": 4,
+              "rooms": {
+                "double": {
+                  "weight": 8,
+                  "score": 12,
+                  "top": 3,
+                  "pool": "personal",
+                  "score_permille": 1825
+                },
+                "gallery": {
+                  "weight": 8,
+                  "score": 12,
+                  "top": 3,
+                  "pool": "personal",
+                  "score_permille": 1825
+                },
+                "split": {
+                  "weight": 6,
+                  "score": 12,
+                  "top": 3,
+                  "pool": "personal",
+                  "score_permille": 1825
+                },
+                "radial": {
+                  "weight": 4,
+                  "score": 12,
+                  "top": 3,
+                  "pool": "personal",
+                  "score_permille": 1825
+                },
+                "dorm": {
+                  "weight": 8,
+                  "score": 12,
+                  "top": 3,
+                  "pool": "personal",
+                  "score_permille": 1825
+                },
+                "isolation": {
+                  "weight": 4,
+                  "score": 8,
+                  "top": 2,
+                  "pool": "personal",
+                  "score_permille": 1825
+                },
+                "checkpoint": {
+                  "weight": 7,
+                  "score": 0,
+                  "top": 0,
+                  "pool": "scrap",
+                  "score_permille": 1825
+                },
+                "guard": {
+                  "weight": 6,
+                  "score": 50,
+                  "top": 3,
+                  "pool": "tools",
+                  "score_permille": 1825
+                },
+                "admin": {
+                  "weight": 4,
+                  "score": 46,
+                  "top": 3,
+                  "pool": "records",
+                  "score_permille": 1825
+                },
+                "kitchen": {
+                  "weight": 7,
+                  "score": 50,
+                  "top": 2,
+                  "pool": "food",
+                  "score_permille": 1825
+                },
+                "mess": {
+                  "weight": 7,
+                  "score": 28,
+                  "top": 2,
+                  "pool": "food",
+                  "score_permille": 1825
+                },
+                "restroom": {
+                  "weight": 7,
+                  "score": 0,
+                  "top": 0,
+                  "pool": "scrap",
+                  "score_permille": 1825
+                },
+                "showers": {
+                  "weight": 7,
+                  "score": 0,
+                  "top": 0,
+                  "pool": "scrap",
+                  "score_permille": 1825
+                },
+                "janitor": {
+                  "weight": 6,
+                  "score": 26,
+                  "top": 2,
+                  "pool": "supplies",
+                  "score_permille": 1825
+                },
+                "maintenance": {
+                  "weight": 6,
+                  "score": 45,
+                  "top": 3,
+                  "pool": "tools",
+                  "score_permille": 1000
+                },
+                "laundry": {
+                  "weight": 5,
+                  "score": 32,
+                  "top": 2,
+                  "pool": "cloth",
+                  "score_permille": 1825
+                },
+                "intake": {
+                  "weight": 4,
+                  "score": 0,
+                  "top": 0,
+                  "pool": "records",
+                  "score_permille": 1825
+                },
+                "infirmary": {
+                  "weight": 4,
+                  "score": 45,
+                  "top": 3,
+                  "pool": "medical",
+                  "score_permille": 1825
+                },
+                "visitation": {
+                  "weight": 4,
+                  "score": 0,
+                  "top": 0,
+                  "pool": "records",
+                  "score_permille": 1825
+                },
+                "forge": {
+                  "weight": 4,
+                  "score": 55,
+                  "top": 3,
+                  "pool": "tools",
+                  "score_permille": 1825
+                },
+                "cloth": {
+                  "weight": 5,
+                  "score": 44,
+                  "top": 3,
+                  "pool": "cloth",
+                  "score_permille": 1825
+                },
+                "workshop": {
+                  "weight": 6,
+                  "score": 52,
+                  "top": 3,
+                  "pool": "tools",
+                  "score_permille": 1825
+                },
+                "archive": {
+                  "weight": 3,
+                  "score": 40,
+                  "top": 3,
+                  "pool": "records",
+                  "score_permille": 1825
+                },
+                "library": {
+                  "weight": 4,
+                  "score": 0,
+                  "top": 0,
+                  "pool": "records",
+                  "score_permille": 1825
+                },
+                "chapel": {
+                  "weight": 3,
+                  "score": 0,
+                  "top": 0,
+                  "pool": "scrap",
+                  "score_permille": 1825
+                },
+                "execution": {
+                  "weight": 1,
+                  "score": 0,
+                  "top": 0,
+                  "pool": "scrap",
+                  "score_permille": 1825
+                },
+                "pantry": {
+                  "weight": 0,
+                  "score": 46,
+                  "top": 3,
+                  "pool": "food",
+                  "score_permille": 1825
+                },
+                "changing": {
+                  "weight": 0,
+                  "score": 16,
+                  "top": 1,
+                  "pool": "cloth",
+                  "score_permille": 1825
+                },
+                "holding": {
+                  "weight": 0,
+                  "score": 8,
+                  "top": 1,
+                  "pool": "personal",
+                  "score_permille": 1825
+                },
+                "interview": {
+                  "weight": 0,
+                  "score": 20,
+                  "top": 2,
+                  "pool": "records",
+                  "score_permille": 1825
+                },
+                "loading": {
+                  "weight": 0,
+                  "score": 42,
+                  "top": 3,
+                  "pool": "tools",
+                  "score_permille": 1825
+                },
+                "plant": {
+                  "weight": 0,
+                  "score": 34,
+                  "top": 2,
+                  "pool": "supplies",
+                  "score_permille": 1825
+                },
+                "exercise": {
+                  "weight": 0,
+                  "score": 0,
+                  "top": 0,
+                  "pool": "scrap",
+                  "score_permille": 1825
+                },
+                "recreation": {
+                  "weight": 0,
+                  "score": 12,
+                  "top": 1,
+                  "pool": "personal",
+                  "score_permille": 1825
+                },
+                "morgue": {
+                  "weight": 0,
+                  "score": 15,
+                  "top": 2,
+                  "pool": "medical",
+                  "score_permille": 1825
+                },
+                "evidence": {
+                  "weight": 0,
+                  "score": 48,
+                  "top": 3,
+                  "pool": "records",
+                  "score_permille": 1825
+                },
+                "lift": {
+                  "weight": 0,
+                  "score": 0,
+                  "top": 0,
+                  "pool": "scrap",
+                  "score_permille": 1825
+                }
+              },
+              "region_pitch": 768
+            }
+          }
         }
       }
     }

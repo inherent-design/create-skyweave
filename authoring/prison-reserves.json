@@ -1,0 +1,28 @@
+{
+  "loot_scale": 120,
+  "provisions": {
+    "score_permille": 1825,
+    "chalk_bonus_percent": 10
+  },
+  "falloff": 4,
+  "scrap": "stick*2 string paper flint bone_meal glass_bottle",
+  "common": {
+    "personal": "sugar_cane*2 bread*2 apple*2",
+    "tools": "iron_nugget*5 charcoal*3 copper_ingot*2",
+    "records": "paper*4 feather*2 ink_sac*2",
+    "food": "bread*2 carrot*3 potato*3",
+    "supplies": "coal*3 string*3 stick*4",
+    "cloth": "string*4 white_wool*2 rabbit_hide*3",
+    "medical": "apple*2 carrot*3 honey_bottle"
+  },
+  "pots": {
+    "personal": "leather*3 cooked_beef*4 iron_ingot*2",
+    "tools": "iron_ingot*3 create:andesite_alloy*4 create:cogwheel*4 create:iron_sheet*2 create:copper_sheet*3 create:zinc_ingot*3",
+    "records": "book*3 map*2 compass",
+    "food": "cooked_beef*4 pumpkin_pie*3 honey_bottle*2 baked_potato*6 cooked_chicken*4 bread*5 kaleidoscope_cookery:flour*3 kaleidoscope_cookery:tomato*4",
+    "supplies": "iron_ingot*2 leather*3 chain*4 lantern*2",
+    "cloth": "leather*4 lead*2 shears",
+    "medical": "golden_carrot*3 honey_bottle*2 glistering_melon_slice*2"
+  },
+  "bonus": "torch*4 bread*2 string*3 coal*3"
+}

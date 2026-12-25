@@ -16,7 +16,7 @@ Run `/skyweave` to see the server commands available to you. Use `/islands ores`
 
 ## Prison travel
 
-Stand on a safe floor and run `/prison enter`. Run `/prison exit` to return to your entry point. Both require operator level 2. Use `/prison status` or `/prison cancel` to check or stop a pending trip. These commands also work under `/skyweave prison`.
+Stand on a safe floor and run `/prison enter`. Use `/prison exit` for a nearby discovered exit to an island you visited. Run `/prison exit entry` to return to your entry point. Entry and return require operator level 2. Use `/prison status` or `/prison cancel` to check or stop a pending trip. These commands also work under `/skyweave prison`.
 
 ## Wayfinder
 
@@ -34,7 +34,7 @@ The server parser rejects retired display fields `debugMessages` and `hideHotkey
 
 ## Find islands and structures
 
-Players can run `/islands` or `/skyweave islands here` to check [local mining levels](mining.md). The remote searches below require operator level 2.
+Players can use `/islands` to check their location. [Mining levels](mining.md), cluster details, and remote searches require operator level 2.
 
 Island search reads planning metadata without generating chunks. Structure search verifies actual starts and can save early chunk metadata. They avoid a broad synchronous `/locate`, but the structure search is not a read-only world operation.
 
@@ -56,7 +56,7 @@ The structure candidate count measures placement work, not discovered settlement
 
 A cancelled, failed, or partial zero-result search is inconclusive. Manual searches have no whole-job wall-time deadline; use Cancel when a finite search is no longer useful. Unsupported placements and omitted IDs are reported. Historical starts outside the current placement grids are not covered by the structure command.
 
-Search settings live in `game/config/skyweave/skyweave_compat-search.json` on a dedicated server. After editing, an operator can run `/skyweave settings search reload-live`; only a valid complete policy is published. Installation settings are defaults, separate from a running server. During singleplayer play, **This world → Edit world policies** edits the integrated server’s policy with operator permission. Use native operator commands for a remote server. [Generation policy](developers/worldgen.md#structure-discoveries) explains the accepted legacy fields and operational limits; these do not change terrain identity. [Compat command details](https://github.com/inherent-design/skyweave-compat/blob/main/docs/configuration/operator-tools.md#structure-search) own the implementation reference.
+Search settings live in `game/config/skyweave/skyweave_compat-search.json` on a dedicated server. After editing, an operator at level 3 or higher can run `/skyweave settings search reload-live`; only a valid complete policy is published. Installation settings are defaults, separate from a running server. During singleplayer play, **This world → Edit world policies** edits the integrated server’s policy with operator permission. Use native operator commands for a remote server. [Generation policy](developers/worldgen.md#structure-discoveries) explains the accepted legacy fields and operational limits; these do not change terrain identity. [Compat command details](https://github.com/inherent-design/skyweave-compat/blob/main/docs/configuration/operator-tools.md#structure-search) own the implementation reference.
 
 ### Respawn, disconnect, and cancellation
 
