@@ -34,7 +34,9 @@ Use Java 21's default G1 collector as the server baseline. Client ZGC settings d
 
 ## Terrain and distant generation
 
-DH uses `CHUNKS_ONLY` and `INTERNAL_SERVER` to build LODs from real generated chunks. Authored workers are two threads at runtime ratio 0.5. To recalculate the LOW_IMPACT count for the host, run:
+DH uses `CHUNKS_ONLY` and `INTERNAL_SERVER` to build LODs from real generated chunks. Keep `create-sky-lod-world-id` with its world when backing up or restoring. Different saves with the same seed use separate client caches. Skyweave excludes Sable’s ship storage from distant terrain.
+
+Authored workers are two threads at runtime ratio 0.5. To recalculate the LOW_IMPACT count for the host, run:
 
 ```text
 /dh config common.threadPreset LOW_IMPACT
