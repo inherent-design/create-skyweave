@@ -1007,19 +1007,19 @@ dependencies:
   skyweave:
     source:
       kind: local
-      path: .local-artifacts/skyweave-42fbd9bcdf249b45.jar
+      path: .local-artifacts/skyweave-ed873a236a6af8ba.jar
     digests:
-      sha256: 42fbd9bcdf249b45eb58ba1e0b50ea68746cea3eb1eb93e20a428a18f2d37101
-      sha512: 2e8b2f1db1dc757377ca86d2379097df4e2270c6e93c7342bbad330c7a58a09321a5918138bb068b78350d2329229f2b7debbc4a1093436f72ee6f1af9389bb0
+      sha256: ed873a236a6af8ba62c98bcbd6820ecb82507b642c5f05981dfb43fe443f6a4d
+      sha512: 2ab77f372efbd1e0b8fa05adbd05698cb77f8bfcb2abb243d84bae40f3882af1922f3dc4fffab1ae971fe06f6f9a66cf7fc774ee113de26850cc2998dbcb1240
     type: mod
     side: both
   skyweave-compat:
     source:
       kind: local
-      path: .local-artifacts/skyweave-compat-22a1090497258a47.jar
+      path: .local-artifacts/skyweave-compat-43a4fc7c75c2f2a7.jar
     digests:
-      sha256: 22a1090497258a47cfae9c18f757d0e5298429e2024e126539bbf4ef0b728b85
-      sha512: fa8e42b2deca1ce927080e741aaf53b1beb60834a720bbf6ada74a6d83dda5ebe3f9a80023d56849518cd5247e392fdb3acbd18670fedab98fe87493793576e5
+      sha256: 43a4fc7c75c2f2a7fbe6a046d4655b1b0b93470f0bed7fa4948d61d6fd41be16
+      sha512: d32da502aa16355493eb394b9877445bbe9f4b9ecb03287577ca7e69054acc139275264a8b905d2a0f3bc8904bf7cbcddf4a4a21168d92344ccf95eb419aab5b
     type: mod
     side: both
   snow-real-magic:

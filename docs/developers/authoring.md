@@ -91,7 +91,14 @@ The [world-runtime owner matrix](world-runtime.md#configuration-and-resource-own
 
 The checker rejects duplicate JSON keys or file records in the register, repeated client-option keys, and common/side override files that target the same installation path. Put a shared file in `overrides/common`, or put distinct client/server versions in their respective layers; do not rely on a common file being shadowed. Client and server counterparts may share a destination because they are installed separately.
 
-`python3 scripts/audit-changes.py` checks rationale coverage, missing source files and explicit installation policies. Policies are read from `empack.bindings.yml`, including files not yet given rationale. Coverage includes distributed client/common/server config, shader settings, client options, maintained resource recipes/tags/drops, host templates and the village recipe. Generated village ownership comes from `scripts/village_outputs.py`, shared with its generator; describe those decisions once at `authoring/villages.json`. Run `python3 scripts/generate-villages.py --check` for generated-byte equality, missing outputs and retired files. Quest files retain their separate semantic/generation check. The audit classifies these boundaries without running generators or claiming that generated content is current.
+`python3 scripts/audit-changes.py` checks rationale coverage, missing sources, and the installation policies in `empack.bindings.yml`. It covers client, common, and server settings, shader settings, client options, maintained recipes, tags, drops, host templates, and the inputs for villages and Prison. Quest files have their own content and generation checks.
+
+Record village decisions against `authoring/villages.json` and [Prison decisions](prison.md#personal-supplies) against the corresponding `authoring/prison-*.json` inputs. The dimension type is also an input because the generator sets the height and keeps the other settings from that file. The audit identifies generated files by their exact paths. Check the generated contents separately.
+
+```sh
+python3 scripts/generate-villages.py --check
+python3 scripts/prison_spatial.py --check
+```
 
 The checker is read-only. Ordinary config edits need no digest updates; review their Git diff and maintain the rationale when the decision changes. `--validate` checks only the rationale source structure for staged editor saves. Exact archive digests, patch preconditions, native-edit protection, artwork approvals and runtime provenance still belong to their owning tools: Git cannot establish downloaded bytes, a playing installation's state or an editor's unchanged inputs. Dependency selection, live-instance settings, worlds, LOD caches and private seeds remain outside this register.
 

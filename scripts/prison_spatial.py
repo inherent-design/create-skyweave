@@ -10,8 +10,22 @@ GENERATOR = 'resource-patches/data/skyweave_prison/prison_generator/spatial_revi
 DIMENSION = 'resource-patches/data/skyweave_prison/dimension/labyrinth.json'
 
 
+def store_path(folder, pool, tier):
+    return f'resource-patches/data/skyweave_prison/loot_table/{folder}/{pool}_{tier}.json'
+
+
+def tiers_for(pool):
+    return (0,) if pool == 'scrap' else (1, 2, 3)
+
+
 def owned_paths(root):
-    return {PROFILE, GENERATOR, DIMENSION}
+    """Exact construction 17 outputs. The dimension type remains a reviewed input."""
+    tables = {store_path(folder, pool, tier)
+              for folder in ('stores', 'reserves', 'provisions')
+              for pool in POOLS for tier in tiers_for(pool)}
+    return {PROFILE, GENERATOR, DIMENSION} | tables
+
+
 FIELDS = {'identity', 'schema', 'layout_revision', 'salt', 'vertical_offset', 'wall', 'floor', 'detail', 'light', 'stairs'}
 
 
@@ -245,7 +259,7 @@ def stores(data, finds=None):
             table = {'type': 'minecraft:chest', 'pools': [{'rolls': 1, 'entries': entries}]}
             if finds and (find := finds.pop(f'{pool}_{level}', None)):
                 table['pools'] = contextual(entries, find)
-            path = f'resource-patches/data/skyweave_prison/loot_table/stores/{pool}_{level}.json'
+            path = store_path('stores', pool, level)
             output[path] = (json.dumps(table, indent=2) + '\n').encode()
     if finds:
         raise ValueError('Unknown find table')
@@ -279,7 +293,7 @@ def reserve_tables(stock, tuning, finds, provisions=False):
         raise ValueError('Expected common and pot selections for each room pool')
     output = {}
     for pool in sorted(POOLS):
-        for tier in ([0] if pool == 'scrap' else [1, 2, 3]):
+        for tier in tiers_for(pool):
             if tier == 0:
                 pools = [supply_pool(tuning['scrap'])]
             elif tier == 1:
@@ -312,7 +326,7 @@ def reserve_tables(stock, tuning, finds, provisions=False):
                             if n >= 2:
                                 function['count'] = {'type': 'minecraft:uniform', 'min': n - 1, 'max': min(16, n + 1)}
             folder = 'provisions' if provisions else 'reserves'
-            path = f'resource-patches/data/skyweave_prison/loot_table/{folder}/{pool}_{tier}.json'
+            path = store_path(folder, pool, tier)
             output[path] = (json.dumps({'type': 'minecraft:chest', 'pools': pools}, indent=2) + '\n').encode()
     return output
 

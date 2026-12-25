@@ -10,6 +10,9 @@ ROOT = Path(__file__).resolve().parent.parent
 HOST_TEMPLATES = {'templates/server/game/server.properties.template',
                   'templates/server/game/user_jvm_args.txt.template'}
 AUTHORING_INPUTS = {'authoring/villages.json', 'authoring/prison-spatial.json',
+                    'authoring/prison-shape.json', 'authoring/prison-dressing.json',
+                    'authoring/prison-program.json', 'authoring/prison-stores.json',
+                    'authoring/prison-alpha.json', 'authoring/prison-reserves.json',
                     'authoring/conditional-block-loot.json', 'authoring/refurbished-furniture.json',
                     'authoring/content-retirements.json', 'authoring/resource-bundles.json',
                     'authoring/visual-patches.json'}
@@ -157,7 +160,7 @@ if __name__ == '__main__':
     if args.json:
         print(json.dumps(report))
     else:
-        print(f"Config audit: {len(report['records'])} source files, {len(failures)} missing, {len(report['unregistered'])} unregistered; {len(report['generated'])} generated village files (run generate-villages.py --check)")
+        print(f"Config audit: {len(report['records'])} source files, {len(failures)} missing, {len(report['unregistered'])} unregistered; {len(report['generated'])} generated village and Prison files (run generate-villages.py --check and prison_spatial.py --check)")
         for record in failures:
             print(record['status'], record['path'])
         for path in report['unregistered']:

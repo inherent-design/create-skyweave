@@ -3,10 +3,16 @@
   "records": [
     {
       "paths": [
-        "authoring/prison-spatial.json"
+        "authoring/prison-spatial.json",
+        "authoring/prison-shape.json",
+        "authoring/prison-dressing.json",
+        "authoring/prison-program.json",
+        "authoring/prison-stores.json",
+        "authoring/prison-alpha.json",
+        "authoring/prison-reserves.json"
       ],
       "review": "reviewed",
-      "reason": "Select revision 3 with construction version 8 for new review worlds. Turn the white toilet tanks toward the rear walls in restrooms and isolation cells. Pair 65 percent of eligible raised regional crossings with another gallery, a connecting stair and a glazed light well above the ground passage. Try the middle landing for 45 percent of anchors and the upper landing for 35 percent. Keep a ground-level share and shorten stairs for close destinations. Retain stacked cell galleries and radial observation walks. Frame the housing with Create small andesite bricks. Keep upper galleries, iron supports and passive oak slab benches. Keep the saved structural palette separate from fitting roles. Occupied layouts require their matching recorded generator and profile.",
+      "reason": "Build layout revision 3, construction 17 for fresh Skyweave Islands worlds. Apply the regional shape, room, and furnishing settings to the construction 8 base. Generate the store, reserve, and provision tables together so Lootr supplies follow the room and its condition. Keep existing worlds with their original profile and generator.",
       "reference": "docs/developers/prison.md",
       "family": "pack-rules"
     },

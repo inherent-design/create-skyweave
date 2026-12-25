@@ -162,6 +162,24 @@ class ConfigurationAuditTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'unsupported rationale fields'):
                     audit(self.root)
 
+    def test_prison_inventory_follows_the_current_generator_only(self):
+        import prison_spatial
+
+        prison_spatial.generate(ROOT, shape_output=self.root, provisions=True)
+        base = 'resource-patches/data/skyweave_prison/'
+        unknown = base + 'loot_table/provisions/food_4.json'
+        (self.root / unknown).write_text('{}')
+        result = audit(self.root)
+        # The dimension type is also an authored input. Only its height is derived.
+        authored = base + 'dimension_type/labyrinth.json'
+        emitted = {p.relative_to(self.root).as_posix() for p in (self.root / base).rglob('*.json')}
+        self.assertEqual(emitted - {authored, unknown}, set(result['generated']))
+        self.assertEqual([unknown], result['unregistered'])
+        registered = {r['path'] for r in result['records']}
+        self.assertIn(authored, registered)
+        for source in (ROOT / 'authoring').glob('prison-*.json'):
+            self.assertIn(source.relative_to(ROOT).as_posix(), registered)
+
     def test_generated_files_have_an_owner_instead_of_review_rows(self):
         relative = 'resource-patches/data/skyweave_compat/lithostitched/worldgen_modifier/villages/test.json'
         generated = self.root / relative
