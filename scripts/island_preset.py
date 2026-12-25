@@ -20,19 +20,28 @@ def configure(preset, settings):
             or type(generator['generation_revision']) is not int or generator['generation_revision'] != 81):
         raise ValueError('Expected revision 81 of the Skyweave Islands generator')
     support = generator.get('ground_support')
+    layout = generator.get('layout')
     if (not isinstance(support, dict) or 'composed_villages' in support
-            or {'river_program', 'ore_program'}.intersection(generator)
-            or generator['temperature']['enabled'] is not False):
+            or {'river_program', 'ore_program', 'structure_program'}.intersection(generator)
+            or not isinstance(layout, dict) or type(layout.get('habitat_scale')) not in (int, float)
+            or layout['habitat_scale'] != 1 or generator['temperature']['enabled'] is not False):
         raise ValueError('Review the new Skyweave defaults before applying pack settings')
-    if (set(settings) != {'river_program', 'ore_program', 'composed_villages', 'relative_temperature'}
+    if (set(settings) != {'river_program', 'ore_program', 'structure_program', 'composed_villages',
+                          'habitat_scale', 'relative_temperature'}
             or settings['composed_villages'] is not True
             or settings['river_program'] != 'catchments_14_v2'
             or settings['ore_program'] != 'island_ores_v1'
+            or settings['structure_program'] != 'island_sites_v1'
             or type(settings['relative_temperature']) is not bool):
-        raise ValueError('Expected Dynamic Waters 14.1 catchments, village profiles, island ore rules, and a temperature switch')
+        raise ValueError('Expected Dynamic Waters 14.1 catchments, island sites, village profiles, island ore rules, and a temperature switch')
+    scale = settings['habitat_scale']
+    if type(scale) not in (int, float) or not 0.25 <= scale <= 8:
+        raise ValueError('Set habitat_scale between 0.25 and 8 in authoring/island-settings.json')
+    layout['habitat_scale'] = scale
     generator['river_program'] = settings['river_program']
     support['composed_villages'] = settings['composed_villages']
     generator['ore_program'] = settings['ore_program']
+    generator['structure_program'] = settings['structure_program']
     generator['temperature']['enabled'] = settings['relative_temperature']
     return (json.dumps(preset, indent=2, ensure_ascii=False, allow_nan=False) + '\n').encode()
 

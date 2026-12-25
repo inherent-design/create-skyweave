@@ -4,9 +4,15 @@
 
 Choose **Skyweave Islands (Development)** in a fresh client world. The server template uses the same preset, `skyweave:islands`. The dimension key stays `minecraft:overworld`. Skyweave supplies its dimension type, terrain, and saved generator settings. Compat supplies Prison and Firelands. Nether and End levels are absent.
 
-[Pack settings](../../authoring/island-settings.json) select the Dynamic Waters 14.1 catchment program and `island_ores_v1`. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers. The initial profile keeps island-relative temperature off. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
+[Pack settings](../../authoring/island-settings.json) select the Dynamic Waters 14.1 catchment program and `island_ores_v1`. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers. The current playtest profile sets `habitat_scale` to 1.75. This gives temperature and humidity longer transitions without moving island centers or changing continentalness, erosion, or ridges. `relative_temperature` enables island-relative altitude for weather. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
 
 Skyweave excludes ruined portals from placement and discovery. Compat closes the dimension routes. Keep Prison and Firelands independent of these checks.
+
+### Finding a place to start
+
+The generator looks for room to build, pasture, water, a suitable kelp bed, and ore-bearing rock on the nearest main islands. It checks the final floor and headroom before setting the shared spawn. A dry start is possible. A suitable biome gives animals a chance to appear.
+
+With `island_sites_v1`, the pack’s existing [structure families](worldgen-candidates.md) share placement opportunities across each cluster. A witch hut from one set competes with huts from the other. Mines, chambers, and cities use local depth. Sky Villages can float. Ground villages use their own support and street rules.
 
 ### Island ore placement
 

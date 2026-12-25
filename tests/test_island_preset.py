@@ -16,7 +16,7 @@ class IslandPresetTests(unittest.TestCase):
     def setUp(self):
         self.settings = json.loads((ROOT / 'authoring/island-settings.json').read_bytes())
         self.generator = {'type': ISLANDS, 'generation_revision': 81,
-                          'ground_support': {'max_gap': 3}, 'temperature': {'enabled': False}, 'layout': {'pitch': 2200}}
+                          'ground_support': {'max_gap': 3}, 'temperature': {'enabled': False}, 'layout': {'pitch': 2200, 'habitat_scale': 1}}
         self.preset = {'dimensions': {'minecraft:overworld': {'type': ISLANDS, 'generator': self.generator}}}
 
     def test_only_selected_values_change(self):
@@ -26,10 +26,26 @@ class IslandPresetTests(unittest.TestCase):
             saved = preset['dimensions']['minecraft:overworld']['generator']
             self.assertEqual(saved.pop('river_program'), 'catchments_14_v2')
             self.assertEqual(saved.pop('ore_program'), 'island_ores_v1')
+            self.assertEqual(saved.pop('structure_program'), 'island_sites_v1')
             self.assertIs(saved['ground_support'].pop('composed_villages'), True)
             self.assertIs(saved['temperature']['enabled'], enabled)
+            self.assertEqual(saved['layout']['habitat_scale'], 1.75)
+            saved['layout']['habitat_scale'] = 1
             saved['temperature']['enabled'] = False
             self.assertEqual(preset, self.preset)
+
+    def test_habitat_scale_tracks_loader_limits(self):
+        for scale in (0.25, 1, 8):
+            preset = json.loads(configure(copy.deepcopy(self.preset), dict(self.settings, habitat_scale=scale)))
+            world = preset['dimensions']['minecraft:overworld']['generator']
+            self.assertEqual(world['layout']['habitat_scale'], scale)
+            self.assertIs(world['temperature']['enabled'], True)
+        for scale in (False, True, '2', None, 0.24, 8.1, float('nan'), float('inf')):
+            with self.assertRaisesRegex(ValueError, 'habitat_scale'):
+                configure(copy.deepcopy(self.preset), dict(self.settings, habitat_scale=scale))
+        self.generator['layout']['habitat_scale'] = 2
+        with self.assertRaisesRegex(ValueError, 'defaults'):
+            configure(self.preset, self.settings)
 
     def test_drift_and_coercions_refused(self):
         for bad in (21, 80, 81.0, '81', 81.5, 4294967377, True):
@@ -39,6 +55,7 @@ class IslandPresetTests(unittest.TestCase):
         self.generator['generation_revision'] = 81
         for change in (dict(relative_temperature=1), dict(river_program='off'),
                        dict(ore_program='reference'), dict(ore_program=False), dict(composed_villages=1),
+                       dict(structure_program='reference'), dict(structure_program=True),
                        dict(composed_villages=False), dict(unknown=0)):
             with self.assertRaises(ValueError):
                 configure(self.preset, self.settings | change)
@@ -85,6 +102,8 @@ class IslandPresetTests(unittest.TestCase):
         generator = expected['dimensions']['minecraft:overworld']['generator']
         generator['river_program'] = 'catchments_14_v2'
         generator['ore_program'] = 'island_ores_v1'
+        generator['structure_program'] = 'island_sites_v1'
         generator['ground_support']['composed_villages'] = True
-        generator['temperature']['enabled'] = self.settings['relative_temperature']
+        generator['layout']['habitat_scale'] = 1.75
+        generator['temperature']['enabled'] = True
         self.assertEqual(json.loads(configure(preset, self.settings)), expected)
