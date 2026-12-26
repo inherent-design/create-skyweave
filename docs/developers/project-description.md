@@ -40,7 +40,7 @@ Running a client and server on the same computer needs room beyond both game hea
 1. Download a [published release](https://github.com/inherent-design/create-skyweave/releases), read its notes, and verify the download against its checksums.
 2. Import the archive ending in `-prism-references.zip` into Prism Launcher, or import the `.mrpack` into a compatible launcher.
 3. Select Java 21 and launch. First preparation downloads and verifies the required files; keep the imported launcher layout and preparation commands intact.
-4. Create a **Skyweave Islands** world, or join a server using the same pack release.
+4. Create a **Skylands** world, or join a server using the same pack release.
 
 The reference distribution includes its preparation tools, so no global empack installation is needed. If preparation fails, keep the complete instance and read the first failed action; [troubleshooting](https://github.com/inherent-design/create-skyweave/blob/main/docs/troubleshooting.md) distinguishes download failures, managed-file conflicts, and game crashes.
 

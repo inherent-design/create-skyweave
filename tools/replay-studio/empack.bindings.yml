@@ -455,6 +455,7 @@ policies:
   server.properties: seed
   user_jvm_args.txt: seed
   config/DistantHorizons.toml: seed
+  config/dhturbo-common.toml: seed
   config/MouseTweaks.cfg: seed
   config/accessories.json5: seed
   config/accessories_compat.json5: managed

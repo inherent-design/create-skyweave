@@ -33,6 +33,8 @@ DH 3.4.1 uses `CHUNKS_ONLY` and `INTERNAL_SERVER` with two workers and a 50% dut
 
 Compare saved chunks against the actual Skyweave generator. A column may contain several islands, water, or a cave. Preserve air gaps and vertical biome changes. SeedGen’s vanilla noise reconstruction cannot supply this terrain.
 
+The [Turbo experiment](../graphics.md#distant-horizons-defaults) pairs DH 3.4.1 with Turbo 1.7.1. Turbo normally delegates Skylands to DH because Skyweave overrides `fillFromNoise`. Skyweave handles only the distant samples of that fallback when both switches select it. Verify that the deployed generator advertises detail 4, that a cancelled tile has no output, and that a saved edit wins at detail zero. Check Prison separately. Leave the native defaults in place during qualification.
+
 Compat compares materials using the destination palette when DH combines sections. With `distant_horizons.parent_material_updates` enabled, an unchanged numeric ID can still signal a changed block. Keep `distant_horizons.sqlite_long_paths` off unless the target Windows files, locking, and reopening have been verified.
 
 The renderer uses a 256-chunk radius with cave culling disabled so island undersides remain visible. Compat supplies per-world cache identities; retain the saved world identity when diagnosing LODs.

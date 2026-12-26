@@ -12,6 +12,8 @@ The pack's LOD radius is **256 chunks**. Maximum horizontal detail is **TWO_BLOC
 
 For distant generation in a Skyweave Overworld, use `CHUNKS_ONLY` with `INTERNAL_SERVER`. Skyweave needs native chunk data to represent stacked islands, caves, and undersides. `SURFACE_ONLY` stops the generation queue. `SURFACE_THEN_CHUNKS` also needs a chunk mode other than `PRE_EXISTING_ONLY`. A larger display radius cannot fill missing chunks.
 
+**Skylands experiment**. Keep the defaults for ordinary play. To try distant island silhouettes in a fresh local test world, close the client, set `generator = "TURBO"` and `real_chunks_nearby = true` in `config/dhturbo-common.toml`, and select `SURFACE_THEN_CHUNKS` with `INTERNAL_SERVER` in DH. The distant view samples terrain and water, with approximate surface colors and lighting. Small features can disappear between samples. Nearby chunks still need native generation. To return to the default, select `DISTANT_HORIZONS` in Turbo and restore `CHUNKS_ONLY`. Existing cached terrain can remain visible.
+
 To see distant terrain without DH fog, turn shaders off and disable fog in DH’s graphics settings. Leave Compat’s **Respect the DH fog setting** on so Iris releases its override. Shader packs can still apply their own fog.
 
 Cave culling is disabled (`enableCaveCulling = false`) so its height-based cutoff does not hide low islands and undersides. Existing clients should check this setting if those surfaces disappear. Keep frustum culling enabled.

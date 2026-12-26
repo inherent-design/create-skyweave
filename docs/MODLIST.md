@@ -245,6 +245,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Touch’n Motion | 1.0.5 | [Exact version](https://www.curseforge.com/minecraft/mc-mods/touch-and-motion/files/9524859) |
 | Towns and Towers | 1.13.11 | [Exact version](https://modrinth.com/mod/towns-and-towers/version/DZxwgj6V) |
 | Traveler's Backpack | 1.21.1-10.1.43 | [Exact version](https://modrinth.com/mod/travelersbackpack/version/AhoYalvq) |
+| Turbo for Distant Horizons | 1.7.1-neoforge | [Exact version](https://modrinth.com/mod/turbo-for-distant-horizons/version/xFbPyDo8) |
 | Variants & Ventures | neoforge-1.0.31+mc1.21.1 | [Exact version](https://modrinth.com/mod/variants-and-ventures/version/5RByYYYw) |
 | Veil (client only) | 4.6.0 | [Exact version](https://modrinth.com/mod/veil/version/MI5M3dWo) |
 | Visual Workbench | 21.1.2 | [Exact version](https://modrinth.com/mod/visual-workbench/version/3646RfLS) |

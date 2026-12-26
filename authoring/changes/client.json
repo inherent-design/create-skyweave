@@ -30,6 +30,15 @@
     },
     {
       "paths": [
+        "overrides/common/config/dhturbo-common.toml"
+      ],
+      "review": "reviewed",
+      "reason": "Start on native Distant Horizons and keep nearby chunks available for refinement when a player opts into Turbo. Preserve later local choices.",
+      "reference": "docs/graphics.md#distant-horizons-defaults",
+      "family": "host-settings"
+    },
+    {
+      "paths": [
         "overrides/common/config/DistantHorizons.toml"
       ],
       "review": "reviewed",

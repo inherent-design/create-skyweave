@@ -79,7 +79,7 @@ Use the overlay on a separate copy of the matching Resource Patches with a fresh
 
 ## DEV walkthrough
 
-Use the matching [Prism and server exports](build.md#local-island-build) in separate, fresh instances. Create a Skyweave Islands world with seed `42`. Compare the installed Skyweave and Compat JARs on each side with the digests in `empack.yml`. Keep existing saves with their original builds and profiles.
+Use the matching [Prism and server exports](build.md#local-island-build) in separate, fresh instances. Create a **Skylands** world with seed `42`. Compare the installed Skyweave and Compat JARs on each side with the digests in `empack.yml`. Keep existing saves with their original builds and profiles.
 
 1. As an operator, run `/prison guide courts -1 0 housing`. Choose the exit at `-222 73 194`. The listed Overworld center at `-1773 329 1559` locates the island. Check the terrain before landing. Land on clear, solid ground on its listed Overworld main island outside spectator mode. Wait a moment for the server to record your visit. `/prison visits` shows personal totals.
 2. Send the suggested entry command for that court. Use `/prison status` beside the white block to check this destination. Stay clear of the block until you want to leave.

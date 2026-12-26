@@ -79,6 +79,7 @@ coverage:
   cubic-sun-moon: complete
   curios: complete
   defaultworldtype: complete
+  dhturbo: complete
   diegesis-api: complete
   distanthorizons: complete
   distraction-free-recipes: complete
@@ -4399,6 +4400,61 @@ dependencies:
       provider: modrinth
       selector: kZvO1mDq
     title: Default World Type
+  dhturbo:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/hPK04GEA/versions/xFbPyDo8/dhturbo-neoforge-1.21.1-1.7.1.jar
+        kind: provider
+        pin:
+          project:
+            project: hPK04GEA
+            provider: modrinth
+          selection:
+            id: xFbPyDo8
+            provider: modrinth
+        slot: dhturbo-neoforge-1.21.1-1.7.1.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: f1e61955101ec8e3cb1eceddb35ae779105a9ba3
+          sha512: >-
+            47c8e1f2ff22ac30d12c56e4f57e0cc89210830a6229fd5ea15ee5f159e55647628b8ef8de0321d875d1de77b20bb2171ad6763b16bc43d33665e67a138f1db7
+        size: 788658
+      placements:
+      - destination: mods/dhturbo-neoforge-1.21.1-1.7.1.jar
+        environment:
+          client: required
+          server: required
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: f1e61955101ec8e3cb1eceddb35ae779105a9ba3
+          sha512: >-
+            47c8e1f2ff22ac30d12c56e4f57e0cc89210830a6229fd5ea15ee5f159e55647628b8ef8de0321d875d1de77b20bb2171ad6763b16bc43d33665e67a138f1db7
+        location: hPK04GEA
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: hPK04GEA
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: hPK04GEA
+        provider: modrinth
+      selection:
+        id: xFbPyDo8
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: hPK04GEA
+    title: Turbo for Distant Horizons
   diegesis-api:
     content: mod
     files:
@@ -11559,13 +11615,13 @@ dependencies:
     files:
     - acquisition:
         kind: local
-        path: .local-artifacts/skyweave-489a403b622cd5bb.jar
+        path: .local-artifacts/skyweave-b4ad3f01d033a1a7.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 489a403b622cd5bb0dc176a4d09abb9dd8d3399565c788177341658654339857
+          sha256: b4ad3f01d033a1a78094fe114c1ca2e210accf450ae1ba21961e3c74c4f16cce
           sha512: >-
-            078070b86508b61a0ca9b7d256393506d3cf4ee3de701e573b604772bf60d18c5e4b3c1c8085e0f43facc2c7eabb62e5d76bd6ecdb02f13779fe97b3a1e8a5fa
+            d549a6e1b526a98fa735e6390ad62537c548806c9cfa0f5825e995abf13679d21166acde3b982ad23c77e3fafe4a5a877d1907b33a939c392c4d5ff7fdf010db
         size: null
       placements:
       - destination: mods/skyweave.jar
@@ -11594,10 +11650,11 @@ dependencies:
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 489a403b622cd5bb0dc176a4d09abb9dd8d3399565c788177341658654339857
+          sha256: b4ad3f01d033a1a78094fe114c1ca2e210accf450ae1ba21961e3c74c4f16cce
           sha512: >-
-            078070b86508b61a0ca9b7d256393506d3cf4ee3de701e573b604772bf60d18c5e4b3c1c8085e0f43facc2c7eabb62e5d76bd6ecdb02f13779fe97b3a1e8a5fa
+            d549a6e1b526a98fa735e6390ad62537c548806c9cfa0f5825e995abf13679d21166acde3b982ad23c77e3fafe4a5a877d1907b33a939c392c4d5ff7fdf010db
         location: null
         source: local-file
       slot: primary
@@ -13427,7 +13484,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: cf60bbb2b878f5d3135480df499f9b3db3ad1e3eb280020532c60b97d096303f
+intent-revision: 7210dedc60aedb8b44b739af353db7777309336734d5dfaa584042364745e2ff
 java-policy:
   historical-minimum: 21
   id: empack-java-1
@@ -13527,6 +13584,8 @@ required-edges:
   - cloth-config
   ct-overhaul-village:
   - lithostitched
+  dhturbo:
+  - distanthorizons
   easy-anvils:
   - puzzles-lib
   easy-magic:
