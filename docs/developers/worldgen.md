@@ -2,9 +2,9 @@
 
 ## Skyweave Islands revision 82
 
-The client selects **Skyweave Islands** for new worlds. The server template uses the same preset, `skyweave:islands`. The dimension key stays `minecraft:overworld`. Skyweave supplies its dimension type, terrain, and saved generator settings. Compat supplies Prison and Firelands. Nether and End levels are absent.
+The client selects **Skylands** for new worlds. The server template uses the same preset, `skyweave:islands`. The dimension key stays `minecraft:overworld`. Skyweave supplies its dimension type, terrain, and saved generator settings. Compat supplies Prison and Firelands. Nether and End levels are absent.
 
-[Pack settings](../../authoring/island-settings.json) select `catchments_14_v3` for Dynamic Waters 14.1, `island_ores_v1`, and `island_sites_v2`. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers. The current playtest profile sets `habitat_scale` to 1.75. This gives temperature and humidity longer transitions without moving island centers or changing continentalness, erosion, or ridges. `relative_temperature` enables island-relative altitude for weather. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
+[Pack settings](../../authoring/island-settings.json) select `catchments_14_v3` for Dynamic Waters 14.1, `island_ores_v1`, and `island_sites_v2`. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers. The current playtest profile uses a 2,000-block Voronoi pitch and a `habitat_scale` of 1.25. Pitch changes the layout. The shorter horizontal wavelength affects temperature and humidity independently of continentalness, erosion, and ridges. `relative_temperature` enables island-relative altitude for weather. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
 
 Revision 82 needs a new save. Keep older worlds with the pack that created them. Compare the same seed across fresh worlds to review changes in outlines, skirts, crescent openings, and undersides. The starter name alone no longer predicts a particular erosion pattern. The pack retains Lagoon and Broken Reef in the marine fallback pool. Open Cove has no selection weight.
 
@@ -34,7 +34,7 @@ Operators can use `/locate_river_terrain` to look for river water in loaded chun
 
 ### Finding a place to start
 
-The generator looks for room to build, pasture, water, a suitable kelp bed, and ore-bearing rock on the nearest main islands. It checks the final floor and headroom before setting the shared spawn. A dry start is possible. A suitable biome gives animals a chance to appear.
+The generator looks for room to build, pasture, water, a suitable kelp bed, and ore-bearing rock on the nearest eligible satellites. Reaching the main island is part of progression. It checks the final floor and headroom before setting the shared spawn. A dry start is possible. A suitable biome gives animals a chance to appear.
 
 With `island_sites_v2`, the pack’s existing [structure families](worldgen-candidates.md) share placement opportunities across each cluster. A witch hut from one set competes with huts from the other. Mines, chambers, and cities use local depth. Sky Villages can float. Ground villages use their own support and street rules.
 

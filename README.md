@@ -16,7 +16,7 @@ This branch tests [Skyweave Islands revision 82](docs/developers/worldgen.md) an
 1. Download a [published release](https://github.com/inherent-design/create-skyweave/releases). Use its notes to check changes and its checksums to verify the download.
 2. Import the archive ending in `-prism-references.zip` into Prism Launcher, or import the `.mrpack` into a compatible launcher.
 3. Select Java 21 and launch. First preparation downloads and verifies the required files. Keep the imported launcher layout intact and allow network access; no global empack installation is needed.
-4. Create a **Skyweave Islands** world, or join a server using the same pack release.
+4. Create a **Skylands** world, or join a server using the same pack release.
 
 Islands leave space for flight and building, and resources follow their terrain rather than a universal mining level. Plan a return journey and cargo capacity as well as your first machine. Choosing a preset does not convert an existing world.
 

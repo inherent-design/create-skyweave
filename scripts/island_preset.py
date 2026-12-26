@@ -19,25 +19,29 @@ def configure(preset, settings):
     generator = world['generator']
     if (world['type'] != ISLANDS or generator['type'] != ISLANDS
             or type(generator['generation_revision']) is not int or generator['generation_revision'] != 82):
-        raise ValueError('Expected revision 82 of the Skyweave Islands generator')
+        raise ValueError('Expected revision 82 of the Skylands generator')
     support = generator.get('ground_support')
     layout = generator.get('layout')
     if (not isinstance(support, dict) or 'composed_villages' in support
             or {'river_program', 'ore_program', 'structure_program'}.intersection(generator)
             or not isinstance(layout, dict) or type(layout.get('habitat_scale')) not in (int, float)
-            or layout['habitat_scale'] != 1 or generator['temperature']['enabled'] is not False):
+            or layout.get('pitch') != 2200 or layout['habitat_scale'] != 1 or generator['temperature']['enabled'] is not False):
         raise ValueError('Review the new Skyweave defaults before applying pack settings')
     if (set(settings) != {'river_program', 'ore_program', 'structure_program', 'composed_villages',
-                          'habitat_scale', 'relative_temperature'}
+                          'pitch', 'habitat_scale', 'relative_temperature'}
             or settings['composed_villages'] is not True
             or settings['river_program'] != 'catchments_14_v3'
             or settings['ore_program'] != 'island_ores_v1'
             or settings['structure_program'] != 'island_sites_v2'
             or type(settings['relative_temperature']) is not bool):
         raise ValueError('Expected Dynamic Waters 14.1 catchments, island sites, village profiles, island ore rules, and a temperature switch')
+    pitch = settings['pitch']
+    if type(pitch) is not int or not 1700 <= pitch <= 2900:
+        raise ValueError('Set pitch to an integer between 1700 and 2900')
     scale = settings['habitat_scale']
     if type(scale) not in (int, float) or not 0.25 <= scale <= 8:
         raise ValueError('Set habitat_scale between 0.25 and 8 in authoring/island-settings.json')
+    layout['pitch'] = pitch
     layout['habitat_scale'] = scale
     generator['river_program'] = settings['river_program']
     support['composed_villages'] = settings['composed_villages']
@@ -70,7 +74,7 @@ def add_to(entries, root):
         raise ValueError('The Skyweave artifact differs from the lock. Run empack sync --materialize.')
     with ZipFile(BytesIO(artifact)) as loader:
         if any(loader.namelist().count(key) != 1 for key in (PRESET, DIMENSION_TYPE)):
-            raise ValueError('Expected one Skyweave Islands preset and dimension type in the loader')
+            raise ValueError('Expected one Skylands preset and dimension type in the loader')
         settings = json.loads((root / 'authoring/island-settings.json').read_bytes())
         preset = configure(json.loads(loader.read(PRESET)), settings)
         dimension = island_sky(json.loads(loader.read(DIMENSION_TYPE)))

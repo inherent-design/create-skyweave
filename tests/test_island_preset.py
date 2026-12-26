@@ -29,10 +29,17 @@ class IslandPresetTests(unittest.TestCase):
             self.assertEqual(saved.pop('structure_program'), 'island_sites_v2')
             self.assertIs(saved['ground_support'].pop('composed_villages'), True)
             self.assertIs(saved['temperature']['enabled'], enabled)
-            self.assertEqual(saved['layout']['habitat_scale'], 1.75)
+            self.assertEqual(saved['layout']['habitat_scale'], 1.25)
+            self.assertEqual(saved['layout']['pitch'], 2000)
+            saved['layout']['pitch'] = 2200
             saved['layout']['habitat_scale'] = 1
             saved['temperature']['enabled'] = False
             self.assertEqual(preset, self.preset)
+
+    def test_pitch_rejects_narrowing_and_out_of_range_values(self):
+        for pitch in (True, '2000', 2000.5, 1699, 2901):
+            with self.assertRaisesRegex(ValueError, 'pitch'):
+                configure(copy.deepcopy(self.preset), dict(self.settings, pitch=pitch))
 
     def test_habitat_scale_tracks_loader_limits(self):
         for scale in (0.25, 1, 8):
@@ -121,7 +128,8 @@ class IslandPresetTests(unittest.TestCase):
         generator['ore_program'] = 'island_ores_v1'
         generator['structure_program'] = 'island_sites_v2'
         generator['ground_support']['composed_villages'] = True
-        generator['layout']['habitat_scale'] = 1.75
+        generator['layout']['pitch'] = 2000
+        generator['layout']['habitat_scale'] = 1.25
         generator['temperature']['enabled'] = True
         self.assertEqual(json.loads(configure(preset, self.settings)), expected)
         self.assertEqual(json.loads(entries[PRESET]), expected)

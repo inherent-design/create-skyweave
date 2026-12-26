@@ -22,7 +22,7 @@ Keep the complete launcher layout and read the first failed action in the log. A
 
 ## New worlds
 
-New singleplayer and dedicated worlds use **Skyweave Islands**. Large islands have smaller companions and wide gaps between clusters. Build bounds run from Y -128 through 767, leaving space for building and flight. Ore and selected underground features follow the large island's geological height rather than one absolute mining level. Companions share that frame; a small island need not contain every resource.
+New singleplayer and dedicated worlds use **Skylands**. Large islands have smaller companions and wide gaps between clusters. Build bounds run from Y -128 through 767, leaving space for building and flight. Ore and selected underground features follow the large island's geological height rather than one absolute mining level. Companions share that frame; a small island need not contain every resource.
 
 Floating villages appear beside some clusters, with up to three per cluster and no village most common. Lootr gives personal loot in supported containers; it does not generate structures. Carry On excludes Lootr containers and Aeronautics/Sable objects. Survival resource access, ship storage, and complete journeys remain playtest subjects.
 
