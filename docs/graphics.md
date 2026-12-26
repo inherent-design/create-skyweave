@@ -10,6 +10,10 @@ DH rendering is enabled by default. To restore it in an existing client, use DH'
 
 The pack's LOD radius is **256 chunks**. Maximum horizontal detail is **TWO_BLOCKS**, with **two background workers at 50% duty time**. The horizon can fill and refine more slowly; its range is retained so distant islands remain discoverable. A server pregenerated to 1024 chunks does not automatically make the client draw that full radius. Raising the display radius increases the amount of terrain the client needs to load and render.
 
+For distant generation in a Skyweave Overworld, use `CHUNKS_ONLY` with `INTERNAL_SERVER`. Skyweave needs native chunk data to represent stacked islands, caves, and undersides. `SURFACE_ONLY` stops the generation queue. `SURFACE_THEN_CHUNKS` also needs a chunk mode other than `PRE_EXISTING_ONLY`. A larger display radius cannot fill missing chunks.
+
+To see distant terrain without DH fog, turn shaders off and disable fog in DH’s graphics settings. Leave Compat’s **Respect the DH fog setting** on so Iris releases its override. Shader packs can still apply their own fog.
+
 Cave culling is disabled (`enableCaveCulling = false`) so its height-based cutoff does not hide low islands and undersides. Existing clients should check this setting if those surfaces disappear. Keep frustum culling enabled.
 
 DH 3.4 includes the polygon-query correction; do not install the older DH Polygon Fix addon. Compat supplies the remaining supported lifecycle repairs, SSRD projection adaptation, and a macOS guard that keeps unsupported generic effects from disabling terrain rendering. These adaptations are separate from shader support.

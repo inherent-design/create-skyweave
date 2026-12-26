@@ -222,8 +222,8 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Sinytra Connector | 2.0.0-beta.17+1.21.1 | [Exact version](https://modrinth.com/mod/connector/version/IITF0PRC) |
 | Sky Villages | 1.0.6 | [Exact version](https://modrinth.com/mod/sky-villages/version/3InSHTOp) |
 | Skyweave | 0.1.0-SNAPSHOT | [Local revision 82 generator](developers/worldgen.md#skyweave-islands-revision-82) |
-| Skyweave: Compatibility Patches | 0.59.1-worldgen-intake.12 | [Local build](developers/build.md#local-island-build) with Prison 0.2.2-prison-dev.26, Firelands 0.1.0, and re:form 0.9.1 selected by the pack |
-| Skyweave: Prison | 0.2.1 | Bundled with the matching Compat build. See [spatial-only contract and saved-world boundary](developers/prison.md) |
+| Skyweave: Compatibility Patches | 0.59.1-worldgen-intake.13 | [Local build](developers/build.md#local-island-build) with Prison 0.2.2-prison-dev.26, Firelands 0.1.0, and re:form 0.9.1 selected by the pack |
+| Skyweave: Prison | 0.2.2-prison-dev.26 | Bundled with the matching Compat build. See [spatial-only contract and saved-world boundary](developers/prison.md) |
 | Skyweave: Resource Patches | 0.1.0 (local) | [Maintained sources](../resource-patches/) |
 | Skyweave: Visual Patches | Generated from pinned inputs | [Recipe and generator](developers/patches.md#visual-patch-boundaries) |
 | Snow Under Trees | 1.21.1-v1.7 | [Exact version](https://modrinth.com/mod/snow-under-trees/version/OYaUDns6) |

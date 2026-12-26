@@ -10,6 +10,8 @@ Revision 82 needs a new save. Keep older worlds with the pack that created them.
 
 Prison keeps the courts for merged islands and retained group sites, including dry banks. Their center markers are trim. Only independent mains can provide working exits. Verify the exact member and safe feet in the current world before treating a marker as a destination.
 
+Ocean ruins and buried treasure need continuous support under each piece on one island member before Minecraft projects them onto the ocean floor. This affects new starts only. Existing structures at the world floor stay in place. Sky Villages can still float over the void by design.
+
 Skyweave excludes ruined portals from placement and discovery. Compat closes the dimension routes. Keep Prison and Firelands independent of these checks.
 
 A retired generator can fail with `Expected regional generation revision 82` followed by `Overworld settings missing`. Restore the original pack and world together. Check the server log even if the process exited successfully.
