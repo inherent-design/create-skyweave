@@ -4,15 +4,21 @@ Distant Horizons (DH) draws simplified terrain beyond Minecraft's normal render 
 
 New client instances default to a 12-chunk view distance and 10-chunk simulation distance. Existing instance options are preserved.
 
+## macOS graphics
+
+The client includes [GLA 1.3.0](https://modrinth.com/mod/gla/version/tCtad8jZ) and [Slipstream 0.3.1](https://modrinth.com/mod/slipstream/version/ZZlu7eIm). GLA requires Apple silicon, an ARM64 JVM, and macOS 15.4 or later. On an older Apple silicon Mac, remove GLA before starting the client. Its driver loads before Compat can check the OS version. Slipstream presents frames through the macOS compositor. On Windows and Linux, the regular window system presents frames.
+
+Keep Compat’s **Keep terrain rendering on unsupported platforms** enabled. On GLA 1.3.0 it lets DH use standard derivatives for ambient occlusion. If a window stays blank, close the game, remove both graphics mods from the client, and restart. Replay Studio omits both.
+
 ## Distant Horizons defaults
 
 DH rendering is enabled by default. To restore it in an existing client, use DH's settings or, with the client stopped, set `rendererMode = "DEFAULT"` under `[client.advanced.debugging]` in `config/DistantHorizons.toml`.
 
 The pack's LOD radius is **256 chunks**. Maximum horizontal detail is **TWO_BLOCKS**, with **two background workers at 50% duty time**. The horizon can fill and refine more slowly; its range is retained so distant islands remain discoverable. A server pregenerated to 1024 chunks does not automatically make the client draw that full radius. Raising the display radius increases the amount of terrain the client needs to load and render.
 
-For distant generation in a Skyweave Overworld, use `CHUNKS_ONLY` with `INTERNAL_SERVER`. Skyweave needs native chunk data to represent stacked islands, caves, and undersides. `SURFACE_ONLY` stops the generation queue. `SURFACE_THEN_CHUNKS` also needs a chunk mode other than `PRE_EXISTING_ONLY`. A larger display radius cannot fill missing chunks.
+For distant generation in a Skyweave Overworld, use `CHUNKS_ONLY` with `INTERNAL_SERVER`. Native chunks supply saved edits, structures, vegetation, and lighting. `SURFACE_ONLY` stops the generation queue. `SURFACE_THEN_CHUNKS` also needs a chunk mode other than `PRE_EXISTING_ONLY`. A larger display radius cannot fill missing chunks.
 
-**Skylands experiment**. Keep the defaults for ordinary play. To try distant island silhouettes in a fresh local test world, close the client, set `generator = "TURBO"` and `real_chunks_nearby = true` in `config/dhturbo-common.toml`, and select `SURFACE_THEN_CHUNKS` with `INTERNAL_SERVER` in DH. The distant view samples terrain and water, with approximate surface colors and lighting. Small features can disappear between samples. Nearby chunks still need native generation. To return to the default, select `DISTANT_HORIZONS` in Turbo and restore `CHUNKS_ONLY`. Existing cached terrain can remain visible.
+**Skylands experiment**. Keep the defaults for ordinary play. To try distant island silhouettes in a fresh local test world, close the client, set `generator = "TURBO"` and `real_chunks_nearby = true` in `config/dhturbo-common.toml`, and select `SURFACE_THEN_CHUNKS` with `INTERNAL_SERVER` in DH. The distant view samples each vertical column at 2, 4, 8, or 16-block spacing. It includes natural openings, the stone-to-deepslate transition, and planned water. Surface colors and lighting are estimates. A narrow gap or a tip can fall between samples. Nearby chunks still need native generation. To return to the default, select `DISTANT_HORIZONS` in Turbo and restore `CHUNKS_ONLY`. Existing cached terrain can remain visible.
 
 To see distant terrain without DH fog, turn shaders off and disable fog in DH’s graphics settings. Leave Compat’s **Respect the DH fog setting** on so Iris releases its override. Shader packs can still apply their own fog.
 

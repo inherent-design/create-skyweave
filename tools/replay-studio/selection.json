@@ -5,10 +5,12 @@
     "dynamic-fps": "Background render suppression can leave Flashback capture frames black.",
     "entityculling": "Entity/block-entity visibility and tick suppression can affect recorded subjects.",
     "ferrite-core": "Optional memory optimization; retain native content implementations.",
+    "gla": "Optional macOS driver replacement is outside the recording baseline.",
     "immediatelyfast": "Optional rendering/batching hooks are excluded from the editing baseline.",
     "lithium": "Optional simulation optimization; retain native gameplay implementations.",
     "modernfix": "Optional loading, resource, and runtime optimizations are excluded.",
     "moreculling": "Additional model, leaf, and item-frame culling is excluded.",
+    "slipstream": "Editor capture keeps the native swap path.",
     "sodium-extra": "Optional renderer settings and effects suppression are excluded."
   },
   "omittedConfigs": [

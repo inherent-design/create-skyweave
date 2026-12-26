@@ -38,7 +38,7 @@ Studio inherits Pixelshot and Isometric Renders from the parent selection, inclu
 
 ## Rendering choices
 
-`selection.json` owns the excluded dependencies and configuration paths. Studio excludes Dynamic FPS, C2ME, EntityCulling, MoreCulling, ImmediatelyFast, ModernFix, Lithium, FerriteCore, and Sodium Extra. BlueMap is omitted because it is a dedicated-server service.
+`selection.json` owns the excluded dependencies and configuration paths. Studio excludes GLA, Slipstream, Dynamic FPS, C2ME, EntityCulling, MoreCulling, ImmediatelyFast, ModernFix, Lithium, FerriteCore, and Sodium Extra. BlueMap is omitted because it is a dedicated-server service.
 
 Sodium and Iris remain because the selected shader/Colorwheel stack requires them. Flywheel remains part of Create. EMF, ETF, Modefite, the animation stack, dynamic lighting, DH, and the visual correctness adapters retain their content roles. Studio disables Sodium's optional entity, fog, and block-face culling shortcuts and visible-only texture animation, Flywheel's distance-limited updates, and EMF's distance and shadow-pass animation skipping. Ordinary engine frustum/depth tests and mandatory renderer internals remain; this is not a replacement renderer with every optimization removed.
 
