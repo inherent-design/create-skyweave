@@ -4,7 +4,7 @@ Use this reference to identify the contract affected by an integration change. [
 
 ## Current scope
 
-This branch selects Skyweave Islands revision 81, Dynamic Waters 14.1, and a matched local Compat build. The [build guide](build.md#local-island-build) explains which artifacts a clean checkout needs. Keep the public re:form, Lootr: Styled, and Cooking: The Book inputs in the lock. FTB capabilities, construction adapters, and fractional Hoofprint zoom remain available. Loconautics and the general in-world workstation UI remain separate work.
+This branch selects Skyweave Islands revision 82, Dynamic Waters 14.1, and a matched local Compat build. The [build guide](build.md#local-island-build) explains which artifacts a clean checkout needs. Keep the public re:form, Lootr: Styled, and Cooking: The Book inputs in the lock. FTB capabilities, construction adapters, and fractional Hoofprint zoom remain available. Loconautics and the general in-world workstation UI remain separate work.
 
 | Integration | Review boundary | Primary owner |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ Player controls and operating procedures stay in the [player guides](../README.m
 
 ### Island water and environment
 
-[World runtime authoring](world-runtime.md) separates the generator, pack data, and integration settings. The [current preset](worldgen.md#skyweave-islands-revision-81) requires a fresh world. Keep the earlier generator and configuration with any existing Sky Archipelago save.
+[World runtime authoring](world-runtime.md) separates the generator, pack data, and integration settings. The [current preset](worldgen.md#skyweave-islands-revision-82) requires a fresh world. Keep the earlier generator and configuration with any existing Sky Archipelago save.
 
 Skyweave adapts Dynamic Waters to island terrain. Lowlands use `DYNAMIC`. An eligible body needs solid support for the channel and banks. A planned route alone cannot establish that a boat will meet water. Check the realized blocks, current, and landing in the same world, including after reopening. See [rivers and ships](worldgen.md#rivers-and-ships) for the available commands.
 

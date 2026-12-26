@@ -157,7 +157,7 @@ The island schedule honors the provider’s vanilla suppression switches for bot
 
 Keep the mineshaft entrance center in absolute coordinates and local tunnel metadata relative to its piece. Check the floor of the actual island before extending hut legs and supports. An island far below the hut cannot provide its footing.
 
-For ocean monuments, check the actual wet bed, root footprint, and assembled structure. The pack’s `betteroceanmonuments:ocean_monument` is much larger than a vanilla anchor check. In a fresh revision 81 world with seed 42, chunk (−495, 161) contained prismarine and lights from an accepted monument. Verify the installed generator and settings before reusing this example.
+For ocean monuments, check the actual wet bed, root footprint, and assembled structure. The pack’s `betteroceanmonuments:ocean_monument` is much larger than a vanilla anchor check. In a fresh revision 82 world with seed 42, chunk (−495, 161) contained prismarine and lights from an accepted monument. Verify the installed generator and settings before reusing this example.
 
 Huts and witch circles retain their upstream structure definitions and biome eligibility, but share one island-family encounter allowance. Their source weights select eligible alternatives; separate upstream sets do not grant a second island encounter budget.
 
@@ -173,7 +173,7 @@ Compat's `tools/probe.py --ecology --fixed-biome minecraft:forest --seed 2026` e
 
 ## Oceans and water
 
-On revision 81, inspect the actual water surface, bed, bank, and owner at each sampled height. A biome can cross a shoreline. Use the water volume to decide whether a foundation is submerged.
+On revision 82, inspect the actual water surface, bed, bank, and owner at each sampled height. A biome can cross a shoreline. Use the water volume to decide whether a foundation is submerged.
 
 [Dynamic Waters 14.1](worldgen.md#rivers-and-ships) supplies routing and currents. Skyweave checks channel support, structure clearance, and spill paths. Falling water can reach a second island without creating a new river there.
 

@@ -1,14 +1,18 @@
 # World generation
 
-## Skyweave Islands revision 81
+## Skyweave Islands revision 82
 
 The client selects **Skyweave Islands** for new worlds. The server template uses the same preset, `skyweave:islands`. The dimension key stays `minecraft:overworld`. Skyweave supplies its dimension type, terrain, and saved generator settings. Compat supplies Prison and Firelands. Nether and End levels are absent.
 
 [Pack settings](../../authoring/island-settings.json) select `catchments_14_v3` for Dynamic Waters 14.1, `island_ores_v1`, and `island_sites_v2`. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers. The current playtest profile sets `habitat_scale` to 1.75. This gives temperature and humidity longer transitions without moving island centers or changing continentalness, erosion, or ridges. `relative_temperature` enables island-relative altitude for weather. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
 
+Revision 82 needs a new save. Keep older worlds with the pack that created them. Compare the same seed across fresh worlds to review changes in outlines, skirts, crescent openings, and undersides. The starter name alone no longer predicts a particular erosion pattern. The pack retains Lagoon and Broken Reef in the marine fallback pool. Open Cove has no selection weight.
+
+Prison keeps the courts for merged islands and retained group sites, including dry banks. Their center markers are trim. Only independent mains can provide working exits. Verify the exact member and safe feet in the current world before treating a marker as a destination.
+
 Skyweave excludes ruined portals from placement and discovery. Compat closes the dimension routes. Keep Prison and Firelands independent of these checks.
 
-A retired generator can fail with `Expected regional generation revision 81` followed by `Overworld settings missing`. Restore the original pack and world together. Check the server log even if the process exited successfully.
+A retired generator can fail with `Expected regional generation revision 82` followed by `Overworld settings missing`. Restore the original pack and world together. Check the server log even if the process exited successfully.
 
 Resource Patches also copies the loader’s dimension type and changes only its sky effects key to `skyweave:islands`. This lets Compat adjust cloud height without changing the normal Overworld renderer. The same island type identifies the pressure curve for aircraft. At Y 508 the pressure is 1. At Y 680 it is 0.5.
 
@@ -157,7 +161,7 @@ Native random spacing selects one value for the whole world from its layout seed
 
 ## Biome compatibility and updates
 
-For the current [Skyweave Islands preset](#skyweave-islands-revision-81), use the [candidate checks](world-runtime.md#candidate-and-release-gates). The following compatibility notes apply to the earlier Archipelago profile.
+For the current [Skyweave Islands preset](#skyweave-islands-revision-82), use the [candidate checks](world-runtime.md#candidate-and-release-gates). The following compatibility notes apply to the earlier Archipelago profile.
 
 Zfastnoise is excluded because its biome redirect conflicts with Sky Archipelago's biome projection during dedicated-server startup. Reconsider it only after qualifying the exact artifact against the pack's client and dedicated-server paths; the former biome-mixin override is retired.
 

@@ -1,6 +1,6 @@
 # World runtime authoring and adoption
 
-This branch builds a fresh-world candidate with Skyweave Islands revision 81 and Dynamic Waters 14.1. Use the [local build instructions](build.md#local-island-build) and the [current generation guide](worldgen.md#skyweave-islands-revision-81). Keep the original software, settings, and saved world together when returning to the previous release.
+This branch builds a fresh-world candidate with Skyweave Islands revision 82 and Dynamic Waters 14.1. Use the [local build instructions](build.md#local-island-build) and the [current generation guide](worldgen.md#skyweave-islands-revision-82). Keep the original software, settings, and saved world together when returning to the previous release.
 
 ## Workstream ownership
 
