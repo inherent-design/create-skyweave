@@ -682,10 +682,10 @@ dependencies:
   skyweave:
     source:
       kind: local
-      path: .local-artifacts/skyweave-1e33b353680b49e0.jar
+      path: .local-artifacts/skyweave-129edbb47198c884.jar
     digests:
-      sha256: 1e33b353680b49e0163f16d9b6b5fb8fa2419469090182f24cb0a36f845d9ef0
-      sha512: ba35c4e946cbefba3397e5df9d738eecc7ad3d68b519423801be4e42cc647d658c3a29cfe37e66e48b7c127d38a6cbd038acad6aa9a69fbd367526879b3be6e8
+      sha256: 129edbb47198c8844fbb0c6a33c801fb016b752e2c16329f733607a0884e4127
+      sha512: f598ab1ed23b0c84bc838df80228717b9a49d659c56e0460b9b6b352086a1e01240eaa23808292d3bde8f6892e98fc5f0777a380841e07981d369b7f316e8bfd
     type: mod
     side: both
   skyweave-compat:
