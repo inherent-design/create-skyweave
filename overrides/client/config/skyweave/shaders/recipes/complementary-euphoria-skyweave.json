@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "complementary-euphoria-skyweave",
-  "version": "0.4.4",
-  "output": "Complementary Unbound r5.10.1 + Euphoria 1.11.7 + Skyweave 0.4.4.zip",
+  "version": "0.4.5",
+  "output": "Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.5.zip",
   "base": "complementary",
   "inputs": {
     "complementary": {
@@ -10,8 +10,8 @@
       "sha256": "1e0f191d15966f70f5369217a61230b2d6b13975921503ff6dd1cd9f7d2759c4"
     },
     "euphoria": {
-      "path": "mods/EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar",
-      "sha256": "0d0fba81e2f00b1c00ba32ee9043f79310e2a8af4e6e761dfca7cee882c2024a"
+      "path": "mods/EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar",
+      "sha256": "5edf83eba1c33ce1615e926e57c0b989b75e559b1298f7a4a9b790c80f2f653f"
     },
     "create": {
       "path": "mods/create-1.21.1-6.0.10.jar",
@@ -20,7 +20,7 @@
   },
   "steps": [
     {
-      "type": "euphoria-1.11.7",
+      "type": "euphoria-1.11.8",
       "input": "euphoria",
       "before": "42920f0e80638f670c5c20dd768fdb4b492cb81995501224f6c920e086283619"
     },
@@ -29,7 +29,7 @@
       "path": "SKYWEAVE.txt",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "find": "",
-      "replace": "Skyweave 0.4.4: local recipient-generated shader adaptations.\nInputs: Complementary Unbound r5.10.1 and Euphoria Patches 1.11.7.\nMaterial correction: Skyweave Glass 0.1.0, texture-derived Create layers and opaque-frame handling.\nEnvironment correction: scoped Skyweave-world cave/void fades through Compat environment uniforms.\nNative shader shadow behavior is retained; no Skyweave DH shadow program is supplied.\nUpstream notices and licenses remain authoritative. Report adaptation issues to Skyweave.\n",
+      "replace": "Skyweave 0.4.5: local recipient-generated shader adaptations.\nInputs: Complementary Unbound r5.10.1 and Euphoria Patches 1.11.8.\nMaterial correction: Skyweave Glass 0.1.0, texture-derived Create layers and opaque-frame handling.\nEnvironment correction: scoped Skyweave-world cave/void fades through Compat environment uniforms.\nNative shader shadow behavior is retained; no Skyweave DH shadow program is supplied.\nUpstream notices and licenses remain authoritative. Report adaptation issues to Skyweave.\n",
       "count": 0
     },
     {
@@ -195,17 +195,19 @@
   ],
   "requires": {
     "iris": "1.8.14-beta.1+mc1.21.1",
-    "euphoria_patcher": "1.11.7-r5.10.1-neoforge",
+    "euphoria_patcher": "1.11.8-r5.10.1-neoforge",
     "create": "6.0.10"
   },
   "settings": {
     "compatible": true,
-    "seedSha256": "87e1db386eacee9e80ba002575d967c6449166ce4159d07faa492fd20795db7f",
+    "seedSha256": "e15e86f93fad1ee38edffde95ab476d800abeb13c49ff91172d6c20d21b078f2",
     "renames": {
-      "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_10_5": "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_6",
-      "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_1": "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_6",
-      "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_2": "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_6"
+      "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_10_5": "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_8",
+      "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_1": "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_8",
+      "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_2": "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_8",
+      "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_6": "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_8",
+      "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_7": "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_8"
     }
   },
-  "expected": "8324bef01375d96510faf0e0dbe5b18c9f390efcf2affbf99d41f8af5bd47793"
+  "expected": "614ed9f2b49d67e0bb0241b6a917d39628013052f42340f1eedfd3d629595890"
 }

@@ -2,7 +2,7 @@
 
 Explore sky islands, build Create machinery, and carry cargo by airship. Create: Skyweave combines Create Aeronautics, Sable, and Skyweave with tools for construction, cooking, fishing, and travel.
 
-This branch tests [Skyweave Islands revision 82](docs/developers/worldgen.md) and Dynamic Waters 14.1 in **fresh worlds only**. It requires [local build inputs](docs/developers/build.md#local-island-build). Keep worlds made with previous releases in their original installations.
+This branch tests [Skyweave Islands revision 83](docs/developers/worldgen.md) and Dynamic Waters 14.1 in **fresh worlds only**. It requires [local build inputs](docs/developers/build.md#local-island-build). Keep worlds made with previous releases in their original installations.
 
 ## Play the published pack
 

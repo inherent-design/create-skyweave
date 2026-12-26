@@ -15,7 +15,7 @@ from island_preset import DIMENSION_TYPE, ISLANDS, PRESET, add_to, configure, is
 class IslandPresetTests(unittest.TestCase):
     def setUp(self):
         self.settings = json.loads((ROOT / 'authoring/island-settings.json').read_bytes())
-        self.generator = {'type': ISLANDS, 'generation_revision': 82,
+        self.generator = {'type': ISLANDS, 'generation_revision': 83,
                           'ground_support': {'max_gap': 3}, 'temperature': {'enabled': False}, 'layout': {'pitch': 2200, 'habitat_scale': 1}}
         self.preset = {'dimensions': {'minecraft:overworld': {'type': ISLANDS, 'generator': self.generator}}}
 
@@ -55,11 +55,11 @@ class IslandPresetTests(unittest.TestCase):
             configure(self.preset, self.settings)
 
     def test_drift_and_coercions_refused(self):
-        for bad in (21, 80, 81, 82.0, '82', 82.5, 4294967378, True):
+        for bad in (21, 80, 81, 82, 83.0, '83', 83.5, 4294967379, True):
             self.generator['generation_revision'] = bad
             with self.assertRaises(ValueError):
                 configure(self.preset, self.settings)
-        self.generator['generation_revision'] = 82
+        self.generator['generation_revision'] = 83
         for change in (dict(relative_temperature=1), dict(river_program='off'), dict(river_program='catchments_14_v2'),
                        dict(ore_program='reference'), dict(ore_program=False), dict(composed_villages=1),
                        dict(structure_program='reference'), dict(structure_program=True),

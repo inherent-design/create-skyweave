@@ -18,8 +18,8 @@ def configure(preset, settings):
     world = stems['minecraft:overworld']
     generator = world['generator']
     if (world['type'] != ISLANDS or generator['type'] != ISLANDS
-            or type(generator['generation_revision']) is not int or generator['generation_revision'] != 82):
-        raise ValueError('Expected revision 82 of the Skylands generator')
+            or type(generator['generation_revision']) is not int or generator['generation_revision'] != 83):
+        raise ValueError('Expected revision 83 of the Skylands generator')
     support = generator.get('ground_support')
     layout = generator.get('layout')
     if (not isinstance(support, dict) or 'composed_villages' in support

@@ -1,5 +1,6 @@
 """Texture classification and upstream drift boundaries for maintained shaders."""
 import importlib.util
+import hashlib
 import io
 import json
 from pathlib import Path
@@ -14,6 +15,19 @@ from model_authoring import encode_rgba
 spec = importlib.util.spec_from_file_location("shader_glass", ROOT / "tools/shader-lab/materials.py")
 shader = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(shader)
+
+
+class ShaderPresetTest(unittest.TestCase):
+    def test_euphoria_seed_and_migrations_match_the_selected_patcher(self):
+        client = ROOT / "overrides/client"
+        recipe = json.loads((client / "config/skyweave/shaders/recipes/complementary-euphoria-skyweave.json").read_text())
+        preset = (client / "shaderpacks" / (recipe["output"] + ".txt")).read_bytes()
+        version = recipe["requires"]["euphoria_patcher"].split("-")[0]
+        marker = "AAB_FOR_EUPHORIA_PATCHES_VERSION_" + version.replace(".", "_")
+        markers = [line for line in preset.decode().splitlines() if line.startswith("AAB_FOR_EUPHORIA_PATCHES_VERSION_")]
+        self.assertEqual(markers, [marker + "=true"])
+        self.assertEqual(hashlib.sha256(preset).hexdigest(), recipe["settings"]["seedSha256"])
+        self.assertEqual(set(recipe["settings"]["renames"].values()), {marker})
 
 
 class ShaderGlassTest(unittest.TestCase):

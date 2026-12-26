@@ -47,7 +47,7 @@ Skyweave island-combination discoveries need an authoritative adapter or server 
 
 ## Dimension access policy
 
-The revision 82 preset omits both the Nether and the End. Compat also checks entry to both destinations when `minecraft.nether_access` is enabled. Turning off that switch does not create missing dimensions. Firelands and Prison keep their own access rules.
+The revision 83 preset omits both the Nether and the End. Compat also checks entry to both destinations when `minecraft.nether_access` is enabled. Turning off that switch does not create missing dimensions. Firelands and Prison keep their own access rules.
 
 ### Previous Sky Archipelago profile
 

@@ -128,7 +128,7 @@ dependencies:
     source: modrinth:Q1vvjJYV
     type: shader-pack
     side: client
-    pin: UOovZBcu
+    pin: 7va59jcf
   cable-facades:
     source: modrinth:twipgzWx
     pin: XWCAtdzJ
@@ -372,7 +372,7 @@ dependencies:
     pin: '10422014'
   distanthorizons:
     source: modrinth:uCdwusMi
-    pin: BoqqUsRP
+    pin: tEprc6zx
   distraction-free-recipes:
     source: modrinth:gbJLUhZP
     environment:
@@ -431,7 +431,7 @@ dependencies:
   euphoria-patches:
     side: client
     source: modrinth:4H6sumDB
-    pin: f3XBhmT4
+    pin: F4NUkycu
   exposure:
     source: modrinth:hB899VmG
     pin: tjX0GpFW
@@ -963,7 +963,7 @@ dependencies:
     pin: hZ6B2Z0x
   sable:
     source: modrinth:T9PomCSv
-    pin: fg9dTRz9
+    pin: vmXpTRHT
   sable-cool-rain:
     source: modrinth:sable-cool-rain
     environment:
@@ -1010,19 +1010,19 @@ dependencies:
   skyweave:
     source:
       kind: local
-      path: .local-artifacts/skyweave-129edbb47198c884.jar
+      path: .local-artifacts/skyweave-7c3231fb13aa08b8.jar
     digests:
-      sha256: 129edbb47198c8844fbb0c6a33c801fb016b752e2c16329f733607a0884e4127
-      sha512: f598ab1ed23b0c84bc838df80228717b9a49d659c56e0460b9b6b352086a1e01240eaa23808292d3bde8f6892e98fc5f0777a380841e07981d369b7f316e8bfd
+      sha256: 7c3231fb13aa08b8f19fbecb1ce3d5b693cc07362060084c4fb85cf639c7b713
+      sha512: 187a95611d5b7b220e18a005c7d9a07ba993bf3a358f39176319feb012faea3bdcb44150aaa62be976cd3a72bd1e980857fe451325af05b11063d980ccd5d104
     type: mod
     side: both
   skyweave-compat:
     source:
       kind: local
-      path: .local-artifacts/skyweave-compat-d15944d259b67455.jar
+      path: .local-artifacts/skyweave-compat-b90146b52d2b58ec.jar
     digests:
-      sha256: d15944d259b67455b3ff8c52816b3f4d73da588494180f793b071fcc7149675c
-      sha512: be17839c81820d16349204a36f91d534ffe2559566f37201a99edfe7d28e4ee5d01f54ecc553948d8f2039907e5f4fb484ac3dd4d653aa5c477e18bd652f58c4
+      sha256: b90146b52d2b58ec97c18defc4d68ae3670900bcb11261b6f7e891de8c04cf27
+      sha512: f4d03cefc4d30563c56389deaeb9a957130c4c21ea38dd5aee3f2b955cc491bf70dca8641c6318b36769aa9ec2c4817b98356c0e4cfa34150e3a68e7e7e4dea0
     type: mod
     side: both
   snow-real-magic:
@@ -1118,7 +1118,7 @@ dependencies:
   veil:
     source: modrinth:veil
     side: client
-    pin: MI5M3dWo
+    pin: 3EpovVRv
   visual-workbench:
     source: modrinth:visual-workbench
     pin: 3646RfLS

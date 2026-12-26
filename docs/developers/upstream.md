@@ -54,6 +54,8 @@ Analog Audio's Sable integration is separate from Create movement registration. 
 
 A playtest found disappearing scene/UI content in Aeronautics' propeller Ponder; other tested tutorials worked. Installed Aeronautics 1.3.2's `propeller_bearing/thrust.nbt` contains an adjustable burner at `(6,4,9)`. `PropellerScenes.propellerBearingThrust` powers it at signal 8 through `RedstoneSignalInstruction`, invoking the burner's Veil flame shader.
 
+The intake now pairs Sable 2.0.7 (bundled Veil 4.6.0) with standalone client Veil 4.6.1. Keep the framebuffer wrapper until repeated apply and nested offscreen use pass without it. Veil owns fluid normals. Preserve the earlier combination below for regression checks.
+
 Bytecode inspection with Java 21 `javap -c -p` confirms that Veil 4.3.2, bundled inside Sable 2.0.6, has the faulty Iris `ShaderWrapperMixin`: `apply` binds Iris's framebuffer, while `clear` attempts restoration using `@Share("drawn")` from a different target method. That reference does not persist across the two calls. The redirect also lacks a GUI/world-render guard. This explains a credible path for subsequent scene/UI draws to go offscreen while animation continues.
 
 [Aeronautics #1270](https://github.com/Creators-of-Aeronautics/Simulated-Project/issues/1270) reports the same propeller section and shader-dependent behavior. [Veil PR #213](https://github.com/FoundryMC/Veil/pull/213), open and unmerged when checked, proposes restoring framebuffer bindings, restricting redirection to the appropriate world pass, and choosing Iris's active color target. The installed Veil JAR SHA-256 is `774b83887d882dc47cd4d29d140cef0c8677747a6fe7799649f490926a4e0265`.

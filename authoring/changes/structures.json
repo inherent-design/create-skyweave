@@ -17,7 +17,7 @@
         "resource-patches/data/skyvillages/worldgen/structure/skyvillage.json"
       ],
       "review": "reviewed",
-      "reason": "Retain native absolute 150 plus WORLD_SURFACE_WG for foreign generators. The native mod metadata declares the owned band and requires Compat 0.42.0 for marked-generator 160..224 sampling and host anchoring; preserve jigsaw depth, radius, biome eligibility and spawn policy.",
+      "reason": "Keep the native projection for foreign generators. Skylands supplies host elevation and checks the assembled footprint independently of ground villages.",
       "reference": "docs/developers/structures.md"
     },
     {

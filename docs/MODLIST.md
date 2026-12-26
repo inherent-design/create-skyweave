@@ -31,7 +31,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Better Villages | 3.3.1 | [Exact version](https://modrinth.com/mod/better-village/version/1IEc4yoG) |
 | BlueMap (server only) | 5.7-neoforge | [Exact version](https://modrinth.com/mod/bluemap/version/8iJcPOHJ) |
 | Bray’s Zombie Overhaul — Fresh Animations | 1.4 | [Exact version](https://modrinth.com/resourcepack/brays-zombie-overhaul-fresh-animations/version/2YAVbBRq) |
-| BSL Shaders (input) | 10.1.9 | [Exact version](https://modrinth.com/version/UOovZBcu) |
+| BSL Shaders (input) | 10.1.10 | [Exact version](https://modrinth.com/version/7va59jcf) |
 | Cable Facades | 2.1.4 | [Exact version](https://modrinth.com/mod/cable-facades/version/XWCAtdzJ) |
 | Carry On | 2.2.6.13 | [Exact version](https://modrinth.com/version/PV8oLZ1q) |
 | Carry On Animation Fix | 1.0.0 | [Exact release](https://github.com/Pelly-the-Crafter/carryon-animation-fix/releases/tag/v1.0.0) |
@@ -91,7 +91,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Curios API | 9.6.1+1.21.1 | [Selected source](https://modrinth.com/mod/curios/version/8lywiRts) |
 | Default World Type | 1.21-5.0.4 | [Exact version](https://modrinth.com/version/CCrwlupr) |
 | Diegesis | 1.0.0-beta.28 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/diegesis/files/10422014) |
-| Distant Horizons | 3.4.1-1.21.1 | [Exact version](https://modrinth.com/mod/distanthorizons/version/BoqqUsRP) |
+| Distant Horizons | 3.5.0-1.21.1 | [Exact version](https://modrinth.com/mod/distanthorizons/version/tEprc6zx) |
 | Distraction Free Recipes (EMI / REI / JEI) | 2.0.0+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/distraction-free-recipes/version/291Nvkmw) |
 | Dynamic FPS | 3.11.4 | [Exact version](https://modrinth.com/mod/dynamic-fps/version/T238FZpQ) |
 | Dynamic Waters | 14.1.0 | [Exact version](https://modrinth.com/mod/wL4lvEci/version/17rybxlY) |
@@ -103,7 +103,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | EMI Loot | 0.7.10+1.21+neoforge | [Exact version](https://modrinth.com/mod/emi-loot/version/kOwbrV11) |
 | Enchanted Fishing Line | 1.1.1 | [Exact version](https://modrinth.com/mod/enchanted-fishing-line/version/HNRIgUFH) |
 | Entity Culling | 1.12.3 | [Exact version](https://modrinth.com/mod/entityculling/version/pp9lpd91) |
-| Euphoria Patches | 1.11.7-r5.10.1-neoforge | [Exact version](https://modrinth.com/mod/euphoria-patches/version/f3XBhmT4) |
+| Euphoria Patches | 1.11.8-r5.10.1-neoforge | [Exact version](https://modrinth.com/mod/euphoria-patches/version/F4NUkycu) |
 | Exposure | 1.9.21 | [Exact version](https://modrinth.com/version/tjX0GpFW) |
 | Fancy Tab Sections | 6.2.1-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/version/Nfh3zmbE) |
 | Fancy World Animations (client only) | 1.3.17 | [Exact version](https://modrinth.com/mod/fwa/version/zqqhGJgc) |
@@ -182,7 +182,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | MezzConfig GUI (client only) | 0.7.1 | [Exact version](https://modrinth.com/mod/mezzconfiggui/version/w3KJAJXs) |
 | Midnighttigger's Default Connected Textures | Fusion_1.3.0 | [Exact version](https://modrinth.com/version/UPBKvt5T) |
 | Modefite - Item Definition Backport | 1.0.1+1.21.1 | [Exact version](https://modrinth.com/mod/modefite-item-definition-backport/version/cy8BkRZc) |
-| ModernFix | 5.28.0+mc1.21.1 | [Exact version](https://modrinth.com/mod/modernfix/version/bxqTIGhS) |
+| ModernFix | 5.29.1+mc1.21.1 | [Exact version](https://modrinth.com/mod/modernfix/version/ujMe59ec) |
 | Moonlight Lib | 1.21.1-3.9.6 | [Exact version](https://modrinth.com/mod/moonlight/version/RPo9xKin) |
 | More Culling | 1.0.11 | [Exact version](https://modrinth.com/mod/moreculling/version/ucyxnpWe) |
 | Motschen’s Better Leaves (client only) | 9.6 | [Exact version](https://modrinth.com/resourcepack/better-leaves/version/w4ReEpuG) |
@@ -210,7 +210,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Respackopts | 4.14.0+1.21.1.forge.4 | [Exact version](https://modrinth.com/mod/respackopts/version/zVaOQTh5) |
 | RightClickHarvest | 4.7.2-1.21.1 | [Exact version](https://modrinth.com/mod/rightclickharvest/version/HyE2GtVg) |
 | Ritchie's Projectile Library | 2.1.2 | [Exact version](https://modrinth.com/mod/rpl/version/hZ6B2Z0x) |
-| Sable | 2.0.6+mc1.21.1 | [Exact version](https://modrinth.com/mod/sable/version/fg9dTRz9) |
+| Sable | 2.0.7+mc1.21.1 | [Exact version](https://modrinth.com/mod/sable/version/vmXpTRHT) |
 | Sable Beyond | 0.5.0 (alpha) | [Exact version](https://modrinth.com/mod/sable_beyond/version/BWQxgVOj) |
 | Sable Cool Rain | 1.0.1+1.21.1+neoforge | [Exact version](https://modrinth.com/mod/sable-cool-rain/version/3KLMffqk) |
 | Sable Dynamic Lights | 2.0.1 | [Exact version](https://modrinth.com/mod/sable-dynamic-lights/version/vjb0hAWB) |
@@ -221,8 +221,8 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Simple Snowy Fix | 2.2.1 (NeoForge) | [Exact version](https://modrinth.com/mod/simple-snowy-fix-forge-fabric/version/UlwusT7e) |
 | Sinytra Connector | 2.0.0-beta.17+1.21.1 | [Exact version](https://modrinth.com/mod/connector/version/IITF0PRC) |
 | Sky Villages | 1.0.6 | [Exact version](https://modrinth.com/mod/sky-villages/version/3InSHTOp) |
-| Skyweave | 0.1.0-SNAPSHOT | [Local revision 82 generator](developers/worldgen.md#skyweave-islands-revision-82) |
-| Skyweave: Compatibility Patches | 0.59.1-worldgen-intake.13 | [Local build](developers/build.md#local-island-build) with Prison 0.2.2-prison-dev.26, Firelands 0.1.0, and re:form 0.9.1 selected by the pack |
+| Skyweave | 0.1.0-SNAPSHOT | [Local revision 83 generator](developers/worldgen.md#skyweave-islands-revision-83) |
+| Skyweave: Compatibility Patches | 0.59.1-worldgen-intake.15 | [Local build](developers/build.md#local-island-build) with Prison 0.2.2-prison-dev.26, Firelands 0.1.0, and re:form 0.9.1 selected by the pack |
 | Skyweave: Prison | 0.2.2-prison-dev.26 | Bundled with the matching Compat build. See [spatial-only contract and saved-world boundary](developers/prison.md) |
 | Skyweave: Resource Patches | 0.1.0 (local) | [Maintained sources](../resource-patches/) |
 | Skyweave: Visual Patches | Generated from pinned inputs | [Recipe and generator](developers/patches.md#visual-patch-boundaries) |
@@ -247,7 +247,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Traveler's Backpack | 1.21.1-10.1.43 | [Exact version](https://modrinth.com/mod/travelersbackpack/version/AhoYalvq) |
 | Turbo for Distant Horizons | 1.7.1-neoforge | [Exact version](https://modrinth.com/mod/turbo-for-distant-horizons/version/xFbPyDo8) |
 | Variants & Ventures | neoforge-1.0.31+mc1.21.1 | [Exact version](https://modrinth.com/mod/variants-and-ventures/version/5RByYYYw) |
-| Veil (client only) | 4.6.0 | [Exact version](https://modrinth.com/mod/veil/version/MI5M3dWo) |
+| Veil (client only) | 4.6.1 | [Exact version](https://modrinth.com/mod/veil/version/3EpovVRv) |
 | Visual Workbench | 21.1.2 | [Exact version](https://modrinth.com/mod/visual-workbench/version/3646RfLS) |
 | wd’s Selling Bin | 2.0-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/mod/wds-selling-bin/version/lJNLVw8K) |
 | wd’s Tooltips Library | 4.0-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/mod/libtooltips/version/I0DS6GN6) |

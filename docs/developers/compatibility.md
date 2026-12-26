@@ -4,7 +4,7 @@ Use this reference to identify the contract affected by an integration change. [
 
 ## Current scope
 
-This branch selects Skyweave Islands revision 82, Dynamic Waters 14.1, and a matched local Compat build. The [build guide](build.md#local-island-build) explains which artifacts a clean checkout needs. Keep the public re:form, Lootr: Styled, and Cooking: The Book inputs in the lock. FTB capabilities, construction adapters, and fractional Hoofprint zoom remain available. Loconautics and the general in-world workstation UI remain separate work.
+This branch selects Skyweave Islands revision 83, Dynamic Waters 14.1, and a matched local Compat build. The [build guide](build.md#local-island-build) explains which artifacts a clean checkout needs. Keep the public re:form, Lootr: Styled, and Cooking: The Book inputs in the lock. FTB capabilities, construction adapters, and fractional Hoofprint zoom remain available. Loconautics and the general in-world workstation UI remain separate work.
 
 | Integration | Review boundary | Primary owner |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ Player controls and operating procedures stay in the [player guides](../README.m
 
 ### Island water and environment
 
-[World runtime authoring](world-runtime.md) separates the generator, pack data, and integration settings. The [current preset](worldgen.md#skyweave-islands-revision-82) requires a fresh world. Keep the earlier generator and configuration with any existing Sky Archipelago save.
+[World runtime authoring](world-runtime.md) separates the generator, pack data, and integration settings. The [current preset](worldgen.md#skyweave-islands-revision-83) requires a fresh world. Keep the earlier generator and configuration with any existing Sky Archipelago save.
 
 Skyweave adapts Dynamic Waters to island terrain. Lowlands use `DYNAMIC`. An eligible body needs solid support for the channel and banks. A planned route alone cannot establish that a boat will meet water. Check the realized blocks, current, and landing in the same world, including after reopening. See [rivers and ships](worldgen.md#rivers-and-ships) for the available commands.
 
@@ -29,11 +29,11 @@ Skyweave publishes island-relative climate to the client. Check which layer owns
 
 ### World generation
 
-DH 3.4.1 uses `CHUNKS_ONLY` and `INTERNAL_SERVER` with two workers and a 50% duty cycle. Check the effective values on both sides. See [Distant Horizons defaults](../graphics.md#distant-horizons-defaults).
+DH 3.5.0 uses `CHUNKS_ONLY` and `INTERNAL_SERVER` with two workers and a 50% duty cycle. Check the effective values on both sides. See [Distant Horizons defaults](../graphics.md#distant-horizons-defaults).
 
 Compare saved chunks against the actual Skyweave generator. A column may contain several islands, water, or a cave. Preserve air gaps and vertical biome changes. SeedGen’s vanilla noise reconstruction cannot supply this terrain.
 
-The [Turbo experiment](../graphics.md#distant-horizons-defaults) pairs DH 3.4.1 with Turbo 1.7.1. Turbo normally delegates Skylands to DH because Skyweave overrides `fillFromNoise`. Skyweave handles only the distant samples of that fallback when both switches select it. Verify that the deployed generator advertises detail 4, that a cancelled tile has no output, and that a saved edit wins at detail zero. Check Prison separately. Leave the native defaults in place during qualification.
+The [Turbo experiment](../graphics.md#distant-horizons-defaults) pairs DH 3.5.0 with Turbo 1.7.1. Turbo normally delegates Skylands to DH because Skyweave overrides `fillFromNoise`. Skyweave handles only the distant samples of that fallback when both switches select it. Verify that the deployed generator advertises detail 4, that a cancelled tile has no output, and that a saved edit wins at detail zero. Check Prison separately. Leave the native defaults in place during qualification.
 
 Compat compares materials using the destination palette when DH combines sections. With `distant_horizons.parent_material_updates` enabled, an unchanged numeric ID can still signal a changed block. Keep `distant_horizons.sqlite_long_paths` off unless the target Windows files, locking, and reopening have been verified.
 
@@ -379,7 +379,7 @@ The [patch maintenance guide](patches.md) owns recipe, loot, tag and generation 
 
 ## Tracked vehicles and physics elevators
 
-Bits ’n’ Tracks Community Edition 3.1.0 is selected on both client and server, with Create 6.0.10, Sable 2.0.6, Aeronautics Bundle 1.3.3, and Bits n’ Bobs 2.3.5. SubElevators 1.0.0 is selected on both sides with public Compat 0.59.0, carrying its loaded-control guard from the scoped full-pack trial. Its CurseForge relationship list omits native Create/Sable requirements, so provider resolution alone is insufficient. [Executed addon checks](verification/integrations.md#tracked-vehicles-and-physics-elevators) separate those results from wider gameplay and multiplayer coverage.
+Bits ’n’ Tracks Community Edition 3.1.0 is selected on both client and server, with Create 6.0.10, Sable 2.0.7, Aeronautics Bundle 1.3.3, and Bits n’ Bobs 2.3.5. SubElevators 1.0.0 is selected on both sides with public Compat 0.59.0, carrying its loaded-control guard from the scoped full-pack trial. Its CurseForge relationship list omits native Create/Sable requirements, so provider resolution alone is insufficient. [Executed addon checks](verification/integrations.md#tracked-vehicles-and-physics-elevators) separate those results from wider gameplay and multiplayer coverage.
 
 Bits ’n’ Tracks extends Bits n’ Bobs' flanged-cogwheel chain system with ground-contact tracks, suspension, grip, braking, and load-related stress. Keep Bits n’ Bobs and native force/stress defaults. Its native common configuration disables optional team heads, joke recipes, and their advancements; existing head blocks remain registered. The explicit provider file-role binding installs only the primary runtime JAR, not the published sources JAR. The newer 3.2 alpha's Apple Silicon rendering and physics changes are not part of this stable selection.
 
