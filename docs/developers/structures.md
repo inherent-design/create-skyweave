@@ -49,7 +49,7 @@ Do not apply automatic slab merging to donor templates: decorative rails, mixed 
 
 The generated CTOV swamp and fortified-swamp road/center lists append Compat's `natural_soil` processor after the native sequence. It adapts ambient base soil to retained island materials without repainting intentional paths, planters, farms or wet walkways. Maintain these lists through `scripts/generate-villages.py` and the Resource Patches builder. The processor was introduced in Compat 0.36.0; the selected Resource Patches metadata may require a later floor for other contracts. The processor remains decodable when the optional ground-support adaptation is disabled; it then performs no soil adaptation. Runtime material inputs, local decorative-cut refusals and dwelling classification belong to the [Compat placement contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/terrain.md#supported-village-layouts); these changes do not alter the family encounter rates.
 
-Skyweave owns the `island_sites_v2` schedule for [revision 83](worldgen.md#skyweave-islands-revision-83). The same family shares its allowance across eligible structure sets and island companions. An opportunity can fail at the biome test, final assembly, or support check.
+Skyweave owns the `island_sites_v2` schedule for [revision 84](worldgen.md#skyweave-islands-revision-84). The same family shares its allowance across eligible structure sets and island companions. An opportunity can fail at the biome test, final assembly, or support check.
 
 Use the resolved structure sets and `skyweave_compat:managed/` tags to check replacement coverage. Preserve the effective family and village settings in `skyweave-islands.json` with the save. Older `skyweave_compat-structures.json` rates belong to the previous generator.
 
@@ -98,7 +98,7 @@ Reproduce a site with the same seed, generator, settings, and data order. Change
 
 ## Earlier Sky Villages checks
 
-These measurements describe the previous Sky Archipelago preset. Revision 83 uses the placement policy above. Repeat the site checks on a fresh world before comparing yields or access.
+These measurements describe the previous Sky Archipelago preset. Revision 84 uses the placement policy above. Repeat the site checks on a fresh world before comparing yields or access.
 
 The Sky Villages 1.0.6 JAR SHA-256 is `5ef7b63c6f1999a632085975afa14f00146369c142fd72980d760cbb617dd52f`. The 2026-10-22 isolated checks loaded 20 templates, resolved all 21 remaining pool references, registered 12 loot tables and confirmed village-tag membership. The archived Atlas survey records per-village resources, starts, and provenance.
 

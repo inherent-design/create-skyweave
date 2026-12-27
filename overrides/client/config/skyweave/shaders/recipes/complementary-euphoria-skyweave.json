@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "complementary-euphoria-skyweave",
-  "version": "0.4.5",
-  "output": "Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.5.zip",
+  "version": "0.4.6",
+  "output": "Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.6.zip",
   "base": "complementary",
   "inputs": {
     "complementary": {
@@ -29,7 +29,7 @@
       "path": "SKYWEAVE.txt",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "find": "",
-      "replace": "Skyweave 0.4.5: local recipient-generated shader adaptations.\nInputs: Complementary Unbound r5.10.1 and Euphoria Patches 1.11.8.\nMaterial correction: Skyweave Glass 0.1.0, texture-derived Create layers and opaque-frame handling.\nEnvironment correction: scoped Skyweave-world cave/void fades through Compat environment uniforms.\nNative shader shadow behavior is retained; no Skyweave DH shadow program is supplied.\nUpstream notices and licenses remain authoritative. Report adaptation issues to Skyweave.\n",
+      "replace": "Skyweave 0.4.6: local recipient-generated shader adaptations.\nInputs: Complementary Unbound r5.10.1 and Euphoria Patches 1.11.8.\nMaterial correction: Skyweave Glass 0.1.0, texture-derived Create layers and opaque-frame handling.\nEnvironment correction: scoped Skyweave-world cave/void fades through Compat environment uniforms.\nNative shader shadow behavior is retained; no Skyweave DH shadow program is supplied.\nUpstream notices and licenses remain authoritative. Report adaptation issues to Skyweave.\n",
       "count": 0
     },
     {
@@ -157,7 +157,7 @@
       "path": "shaders/lib/skyweaveEnvironment.glsl",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "find": "",
-      "replace": "#ifndef SKYWEAVE_ENVIRONMENT\n#define SKYWEAVE_ENVIRONMENT\nuniform bool skyweaveWorld;\nuniform bool skyweaveVoidVisuals;\nuniform bool skyweaveOpenSky;\n#endif\n",
+      "replace": "#ifndef SKYWEAVE_ENVIRONMENT\n#define SKYWEAVE_ENVIRONMENT\nuniform bool skyweaveWorld;\nuniform bool skyweaveVoidVisuals;\nuniform bool skyweaveOpenSky;\nuniform float skyweaveDeepDark;\n#endif\n",
       "count": 0
     },
     {
@@ -191,6 +191,14 @@
       "find": "if ((cameraPosition.y < bedrockLevel) && (eyeBrightnessM < 0.4))",
       "replace": "if (!skyweaveVoidVisuals && (cameraPosition.y < bedrockLevel) && (eyeBrightnessM < 0.4))",
       "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/lib/atmospherics/sky.glsl",
+      "sha256": "7d3d54244821034f4c7c40410a39d125017483d7b38496099a58e25a917fab2e",
+      "find": "return finalSky;",
+      "replace": "if (skyweaveWorld && skyweaveDeepDark > 0.0) {\n            float rim = 1.0 - abs(clamp(VdotU, -1.0, 1.0));\n            vec3 dusk = vec3(0.016, 0.012, 0.032) + vec3(0.006, 0.049, 0.069) * rim * rim;\n            finalSky = mix(finalSky, dusk + finalSky * 0.10, skyweaveDeepDark);\n        }\n        return finalSky;",
+      "count": 2
     }
   ],
   "requires": {
@@ -209,5 +217,5 @@
       "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_7": "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_8"
     }
   },
-  "expected": "614ed9f2b49d67e0bb0241b6a917d39628013052f42340f1eedfd3d629595890"
+  "expected": "eae9519ece21ba4e09bc1d2e7ffd978ee1afbc9f08aafc9986aff7a80811ece1"
 }

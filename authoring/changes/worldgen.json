@@ -6,7 +6,7 @@
         "overrides/client/config/defaultworldtype/client-config.toml"
       ],
       "review": "reviewed",
-      "reason": "Default new worlds to Skyweave Islands; keep the world-type selector available.",
+      "reason": "Default new worlds to Skylands and keep the world type selector available.",
       "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
@@ -15,8 +15,8 @@
         "overrides/common/config/dynamicwaters-common.toml"
       ],
       "review": "reviewed",
-      "reason": "Run Dynamic Waters 14.1 with dynamic lowland rivers, open gorges, arches, and fords. Keep both tunnel options off and preserve the pack title screen. Include the 14.1 defaults so native startup preserves the managed file.",
-      "reference": "docs/developers/terrain.md",
+      "reason": "Use Dynamic Waters 15.0.1 with Realistic lowlands and terraced channels. Allow terrain-selected lowland passages and mountain tunnels. Keep long rivers and braids off. Preserve the pack title screen.",
+      "reference": "docs/developers/worldgen.md",
       "family": "pack-rules"
     },
     {

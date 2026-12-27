@@ -1,20 +1,20 @@
 # World generation
 
-## Skyweave Islands revision 83
+## Skyweave Islands revision 84
 
 The client selects **Skylands** for new worlds. The server template uses the same preset, `skyweave:islands`. The dimension key stays `minecraft:overworld`. Skyweave supplies its dimension type, terrain, and saved generator settings. Compat supplies Prison and Firelands. Nether and End levels are absent.
 
-[Pack settings](../../authoring/island-settings.json) select `catchments_14_v3` for Dynamic Waters 14.1, `island_ores_v1`, and `island_sites_v2`. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers. The current playtest profile uses a 2,000-block Voronoi pitch and a `habitat_scale` of 1.25. Pitch changes the layout. The shorter horizontal wavelength affects temperature and humidity independently of continentalness, erosion, and ridges. `relative_temperature` enables island-relative altitude for weather. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
+[Pack settings](../../authoring/island-settings.json) select `catchments_15_v2` for Dynamic Waters 15.0.1, `island_ores_v1`, and `island_sites_v2`. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers and permits mountain tunnels. Terrain determines valley, gorge, or tunnel for a lowland. Check the [generator rules](worldgen-candidates.md) before changing a saved program. The current playtest profile uses a 2,000-block Voronoi pitch and a `habitat_scale` of 1.25. Pitch changes the layout. The shorter horizontal wavelength affects temperature and humidity independently of continentalness, erosion, and ridges. `relative_temperature` enables island-relative altitude for weather. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
 
-Revision 83 needs a new save. The preset adds editable underside profiles and mixed fringe on satellites. The pack keeps its existing pitch and climate scale. Keep older worlds with the pack that created them. Compare the same seed across fresh worlds to review changes in outlines, skirts, crescent openings, and undersides. The starter name alone no longer predicts a particular erosion pattern. The pack retains Lagoon and Broken Reef in the marine fallback pool. Open Cove has no selection weight.
+Revision 84 needs a new save. It changes catchment levels and the shape and height of closed pools. It retains editable underside profiles and mixed fringe on satellites. The pack keeps its existing pitch and climate scale. Keep older worlds with the pack that created them. Compare the same seed across fresh worlds to review changes in outlines, skirts, crescent openings, and undersides. The starter name alone no longer predicts a particular erosion pattern. The pack retains Lagoon and Broken Reef in the marine fallback pool. Open Cove has no selection weight.
 
 Prison keeps the courts for merged islands and retained group sites, including dry banks. Their center markers are trim. Only independent mains can provide working exits. Verify the exact member and safe feet in the current world before treating a marker as a destination.
 
-Ocean ruins and buried treasure need continuous support under each piece on one island member before Minecraft projects them onto the ocean floor. This affects new starts only. Existing structures at the world floor stay in place. Sky Villages can still float over the void by design.
+Ocean ruins and buried treasure need continuous support under each piece on one island member before Minecraft projects them onto the ocean floor. This affects new starts only. Existing structures at the world floor stay in place. Sky Villages can float beside a main island. Their site check needs an eligible main and a supported elevation.
 
 Skyweave excludes ruined portals from placement and discovery. Compat closes the dimension routes. Keep Prison and Firelands independent of these checks.
 
-A retired generator can fail with `Expected regional generation revision 83` followed by `Overworld settings missing`. Restore the original pack and world together. Check the server log even if the process exited successfully.
+A retired generator can fail with `Expected regional generation revision 84` followed by `Overworld settings missing`. Restore the original pack and world together. Check the server log even if the process exited successfully.
 
 Resource Patches also copies the loader’s dimension type and changes only its sky effects key to `skyweave:islands`. This lets Compat adjust cloud height without changing the normal Overworld renderer. The same island type identifies the pressure curve for aircraft. At Y 508 the pressure is 1. At Y 680 it is 0.5.
 
@@ -26,7 +26,7 @@ Select **Customize** on the World tab to change island distribution, climate, un
 
 ### Rivers and ships
 
-The generator can place a river above a deep mineshaft when the channel, banks, and waterfall have enough clearance for the tunnel and its supports. Entrances and unrecognized pieces still block the reach. Earlier saves keep their own river program.
+The generator can place a river above a deep mineshaft when the channel, banks, and waterfall have enough clearance for the tunnel and its supports. Entrances and unrecognized pieces still block the reach. A river needs a verified outlet into water or a genuine fall. An inland pool must retain its bed and banks. Keep previous saves on their original generator and provider versions.
 
 Dynamic Waters pushes ships in a current. Sable Beyond still handles ordinary flowing water and lava. Its optional sampling settings in Compat start off.
 
@@ -34,7 +34,7 @@ Operators can use `/locate_river_terrain` to look for river water in loaded chun
 
 ### Finding a place to start
 
-The generator looks for room to build, pasture, water, a suitable kelp bed, and ore-bearing rock on the nearest eligible satellites. Reaching the main island is part of progression. It checks the final floor and headroom before setting the shared spawn. A dry start is possible. A suitable biome gives animals a chance to appear.
+The generator looks for room to build, pasture, water, a suitable kelp bed, and ore-bearing rock on the nearest eligible satellites. The planner prefers an existing downhill crossing to the main island. If none of the shortlisted routes fits, it can move one satellite closer before the world is generated. Test the actual jump, landing, and return separately. It checks the final floor and headroom before setting the shared spawn. A dry start is possible. A suitable biome gives animals a chance to appear.
 
 With `island_sites_v2`, the pack’s existing [structure families](worldgen-candidates.md) share placement opportunities across each cluster. A witch hut from one set competes with huts from the other. Mines, chambers, and cities use local depth. Sky Villages can float. Ground villages use their own support and street rules.
 
@@ -45,6 +45,8 @@ Strongholds retain their native ring candidates. New worlds require every room t
 A special Deep Dark island has a broken deepslate body, a sculk surface, and a large chamber. Openings in the chamber can lead straight into the void. Sensors, catalysts, and shriekers are sparse. Naturally placed shriekers can summon the Warden. An Ancient City is never guaranteed.
 
 The habitat limits natural plants and passive spawns. Players can still farm and bring animals. An ordinary island can have the Deep Dark biome underground without inheriting these island rules.
+
+With shaders off, Nuit renders the Deep Dark sky. With shaders on, the patched BSL and Complementary recipes use the same transition weight. The server selects the island environment. A biome name alone cannot select the sky. Check a return to ordinary terrain on each render path.
 
 ### Island ore placement
 
@@ -163,7 +165,7 @@ Native random spacing selects one value for the whole world from its layout seed
 
 ## Biome compatibility and updates
 
-For the current [Skyweave Islands preset](#skyweave-islands-revision-83), use the [candidate checks](world-runtime.md#candidate-and-release-gates). The following compatibility notes apply to the earlier Archipelago profile.
+For the current [Skyweave Islands preset](#skyweave-islands-revision-84), use the [candidate checks](world-runtime.md#candidate-and-release-gates). The following compatibility notes apply to the earlier Archipelago profile.
 
 Zfastnoise is excluded because its biome redirect conflicts with Sky Archipelago's biome projection during dedicated-server startup. Reconsider it only after qualifying the exact artifact against the pack's client and dedicated-server paths; the former biome-mixin override is retired.
 

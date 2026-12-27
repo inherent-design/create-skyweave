@@ -94,7 +94,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Distant Horizons | 3.5.0-1.21.1 | [Exact version](https://modrinth.com/mod/distanthorizons/version/tEprc6zx) |
 | Distraction Free Recipes (EMI / REI / JEI) | 2.0.0+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/distraction-free-recipes/version/291Nvkmw) |
 | Dynamic FPS | 3.11.4 | [Exact version](https://modrinth.com/mod/dynamic-fps/version/T238FZpQ) |
-| Dynamic Waters | 14.1.0 | [Exact version](https://modrinth.com/mod/wL4lvEci/version/17rybxlY) |
+| Dynamic Waters | 15.0.1 | [Exact version](https://modrinth.com/mod/wL4lvEci/version/jJUtvBYq) |
 | Easy Anvils | v21.1.0-1.21.1-NeoForge | [Exact version](https://modrinth.com/mod/easy-anvils/version/fSQSKhdF) |
 | Easy Magic | v21.1.4-1.21.1-NeoForge | [Exact version](https://modrinth.com/mod/easy-magic/version/MxbfrOEv) |
 | Effortless Building | 4.2 | [Exact version](https://modrinth.com/mod/effortless-building/version/YxnBXtLv) |
@@ -187,6 +187,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | More Culling | 1.0.11 | [Exact version](https://modrinth.com/mod/moreculling/version/ucyxnpWe) |
 | Motschen’s Better Leaves (client only) | 9.6 | [Exact version](https://modrinth.com/resourcepack/better-leaves/version/w4ReEpuG) |
 | Mouse Tweaks | 2.26.1 | [Exact version](https://modrinth.com/mod/mouse-tweaks/version/9I21YYxf) |
+| Nuit (client only) | 1.0.0 | [Exact version](https://modrinth.com/mod/YBz7DOs8/version/Mc8zifRJ) |
 | Offgrid | 1.0.7+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/offgrid/version/LwHREOwC) |
 | Omnidirectional Movement | 1.2.1-OVERHAUL+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/omnidirectional-movement/version/AHxWqR9e) |
 | Outline Effects | 2.3.3+mc1.21.1 | [Exact artifact](https://cdn.modrinth.com/data/tzMIGXhD/versions/mxqcrbW3/outline-effects-neoforge-2.3.3%2Bmc1.21.1.jar) |
@@ -221,8 +222,8 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Simple Snowy Fix | 2.2.1 (NeoForge) | [Exact version](https://modrinth.com/mod/simple-snowy-fix-forge-fabric/version/UlwusT7e) |
 | Sinytra Connector | 2.0.0-beta.17+1.21.1 | [Exact version](https://modrinth.com/mod/connector/version/IITF0PRC) |
 | Sky Villages | 1.0.6 | [Exact version](https://modrinth.com/mod/sky-villages/version/3InSHTOp) |
-| Skyweave | 0.1.0-SNAPSHOT | [Local revision 83 generator](developers/worldgen.md#skyweave-islands-revision-83) |
-| Skyweave: Compatibility Patches | 0.59.1-worldgen-intake.15 | [Local build](developers/build.md#local-island-build) with Prison 0.2.2-prison-dev.26, Firelands 0.1.0, and re:form 0.9.1 selected by the pack |
+| Skyweave | 0.1.0-SNAPSHOT | [Local revision 84 generator](developers/worldgen.md#skyweave-islands-revision-84) |
+| Skyweave: Compatibility Patches | 0.59.1-worldgen-intake.17 | [Local build](developers/build.md#local-island-build) with Prison 0.2.2-prison-dev.26, Firelands 0.1.0, and re:form 0.9.1 selected by the pack |
 | Skyweave: Prison | 0.2.2-prison-dev.26 | Bundled with the matching Compat build. See [spatial-only contract and saved-world boundary](developers/prison.md) |
 | Skyweave: Resource Patches | 0.1.0 (local) | [Maintained sources](../resource-patches/) |
 | Skyweave: Visual Patches | Generated from pinned inputs | [Recipe and generator](developers/patches.md#visual-patch-boundaries) |
@@ -249,6 +250,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Variants & Ventures | neoforge-1.0.31+mc1.21.1 | [Exact version](https://modrinth.com/mod/variants-and-ventures/version/5RByYYYw) |
 | Veil (client only) | 4.6.1 | [Exact version](https://modrinth.com/mod/veil/version/3EpovVRv) |
 | Visual Workbench | 21.1.2 | [Exact version](https://modrinth.com/mod/visual-workbench/version/3646RfLS) |
+| Wayfinder | 0.1.0-dev.2 | Bundled with [Compat](developers/world-runtime.md) |
 | wd’s Selling Bin | 2.0-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/mod/wds-selling-bin/version/lJNLVw8K) |
 | wd’s Tooltips Library | 4.0-NEOFORGE-1.21.1 | [Exact version](https://modrinth.com/mod/libtooltips/version/I0DS6GN6) |
 | YetAnotherConfigLib (YACL) | 3.8.2+1.21.1-neoforge | [Exact version](https://modrinth.com/mod/yacl/version/7TVdVtxF) |

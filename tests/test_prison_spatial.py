@@ -298,7 +298,7 @@ class PrisonSpatialTest(unittest.TestCase):
                         (ROOT / 'overrides/common/config/iris.properties').read_text().splitlines()
                         if line and not line.startswith('#'))
         self.assertEqual(recipe['output'], settings['shaderPack'])
-        self.assertEqual('Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.5.zip',
+        self.assertEqual('Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.6.zip',
                          recipe['output'])
         self.assertEqual('false', settings['enableShaders'])
         self.assertEqual('false', settings['allowUnknownShaders'])

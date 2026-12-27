@@ -28,20 +28,24 @@
 	#Off by default. New chunks only.
 	normalRiverTunnels = false
 	#Let mountain rivers go underground. A river coming down a slope may go into the hillside,
-	#run through the rock and come out further down; see the mountainTunnel options. Where one
+	#run through the rock and come out further down; see the mountainTunnel options. Under the
+	#ground it runs as a cave river: still pools and tall waterfalls between them, a winding passage
+	#opening into halls, glow lichen and dripstone on the rock, and where the rock over it is thin,
+	#a hole in the roof to the sky. Where one
 	#meets a lowland river (or the sea) far below the surface it descends gradually and joins it
 	#through a tunnel, instead of dropping in down a vertical shaft from the surface; and any
 	#stretch running deep under the ground gets a roof rather than an open canyon. A lowland river
 	#running as a tunnel under a mountain drains the mountain streams into itself; they reach it
 	#underground. Off = the old sheer drop, and mountain rivers ignore lowland tunnels.
 	#New chunks only.
-	mountainRiverTunnels = false
+	mountainRiverTunnels = true
 	#Now and then a natural rock arch over a river running between high rock walls, of the
 	#walls' own rock, the river running free under it. New chunks only.
 	riverArches = true
 	#Fords in the lowland rivers: now and then the river runs shallow across, a block deep,
 	#with round boulders across it and room for a boat between them, and often a log sunk on
-	#the bed beside them. Off unless turned on. New chunks only.
+	#the bed beside them. Only in rivers up to about 18 blocks wide. Off unless turned on. New
+	#chunks only.
 	riverFords = true
 	#How many lowland rivers a world gets, against the default (HIGH): VERY_LOW about 1/9,
 	#LOW about 4/9, MEDIUM about 2/3, ULTRA about 1.8x, EXTREME about 2.8x, INSANE about 7x.
@@ -103,6 +107,61 @@
 	#it was created with.
 	#Allowed Values: NORMAL, LONG, VERY_LONG, HUGE
 	lowlandRiverLength = "NORMAL"
+	#How the lowland rivers are laid out. REALISTIC = they find their way over low ground and
+	#end at the foot of the mountains, where the mountain rivers take over (default).
+	#CLASSIC = as before: straight on inland, cutting through hills and mountains alike.
+	#WARNING: NEW WORLDS ONLY, as lowlandRiverWidth: a world keeps the style it was created with.
+	#Allowed Values: CLASSIC, REALISTIC
+	lowlandRiverStyle = "REALISTIC"
+	#With lowlandRiverStyle REALISTIC: how high over the sea the lowland rivers run up into the
+	#hills before they end and the mountain rivers take over. Higher = longer lowland rivers, up
+	#the valleys into the hills in deeper valleys, and shorter mountain rivers; lower = shorter
+	#lowland rivers and longer, wider mountain rivers coming down to them. VERY_LOW = 25 blocks over
+	#the sea, LOW = 45, NORMAL = 67 (default), HIGH = 100, VERY_HIGH = 140. (lowlandRiverLength
+	#HUGE lets a river run as far as this lets it.)
+	#WARNING: NEW WORLDS ONLY, as lowlandRiverWidth: a world keeps the height it was created with.
+	#Allowed Values: VERY_LOW, LOW, NORMAL, HIGH, VERY_HIGH
+	lowlandRiverClimb = "NORMAL"
+	#At what height the lowland rivers' water lies.
+	#TERRACED = at the height of the ground the river runs over: on a plateau at the plateau's
+	#level, coming down to lower ground in a waterfall (or rapids, where the drop is small) at
+	#its edge. Now and then a fall has worn its way back into the plateau, a short gorge: see
+	#lowlandRiverGorges (default).
+	#SEA = at the sea's level everywhere: higher ground is cut down to it, in a valley or a gorge.
+	#WARNING: NEW WORLDS ONLY, as lowlandRiverWidth: a world keeps the levels it was created with.
+	#Allowed Values: SEA, TERRACED
+	lowlandRiverLevels = "TERRACED"
+	#With lowlandRiverLevels TERRACED: how often a lowland river runs in a gorge, in percent. The
+	#chance that a waterfall has worn its way back into the plateau above it, a canyon 60 to 220
+	#blocks long with the fall at its head; and the share of the places where a river lies deep in
+	#the land that are a gorge, not a wide valley. Never a tall one: only where the ground over the
+	#water is no more than 36 blocks high. 0 = never.
+	#WARNING: NEW WORLDS ONLY, as lowlandRiverWidth.
+	# Default: 50
+	# Range: 0 ~ 100
+	lowlandRiverGorges = 50
+	#With lowlandRiverLevels TERRACED: the chance, in percent, that a river comes down from one
+	#level to the next in rapids - a block at a time, a step every few blocks, cut into the
+	#plateau's edge - instead of one waterfall. Only drops up to 12 blocks. 0 = always falls.
+	#WARNING: NEW WORLDS ONLY, as lowlandRiverWidth.
+	# Default: 45
+	# Range: 0 ~ 100
+	lowlandRiverRapids = 45
+	#Braided rivers: now and then, where the ground is flat and open, a lowland river spreads out
+	#over 150 to 300 blocks into a broad gravel bed and runs through it in several shallow channels
+	#that part and meet again. With lowlandRiverStyle REALISTIC only.
+	#OFF = none, RARE (default), SOMETIMES.
+	#WARNING: NEW WORLDS ONLY, as lowlandRiverWidth: a world keeps what it was created with.
+	#Allowed Values: OFF, RARE, SOMETIMES
+	riverBraids = "OFF"
+	#Long rivers: now and then a lowland river thousands of blocks long, from deep inland along the
+	#valleys and round the mountains to a sea far off, with the other rivers running into it.
+	#With lowlandRiverStyle REALISTIC only.
+	#OFF = none, RARE = at most one to a square of 8000 blocks, in some of them (default),
+	#SOMETIMES = in every such square where the land has room for one.
+	#WARNING: NEW WORLDS ONLY, as lowlandRiverWidth: a world keeps what it was created with.
+	#Allowed Values: OFF, RARE, SOMETIMES
+	longRivers = "OFF"
 	#For VALLEY_GORGE, GORGE_TUNNEL and VALLEY_GORGE_TUNNEL: what chooses the cut along a river.
 	#HEIGHT = how high the ground stands over the river: a valley where it is under
 	#lowlandValleyBelow, a tunnel where it is over lowlandTunnelAbove, a gorge between (default).
@@ -129,9 +188,10 @@
 	#How often a lowland river divides for a stretch: its water runs in two or three arms round
 	#low islands, then comes together again. Mountain rivers never do. On open grassland it does
 	#more often, round gravel bars (with riverBeaches on).
-	#OFF = never. RARE = here and there. ENOUGH = on one stretch in five (default).
-	#NORMAL = on many a stretch. OFTEN = on more stretches than not. New chunks only.
-	#Allowed Values: OFF, RARE, ENOUGH, NORMAL, OFTEN
+	#OFF = never. VERY_RARE = on one stretch in twenty. RARE = here and there, one in ten.
+	#ENOUGH = on one stretch in five (default). NORMAL = on many a stretch. OFTEN = on more
+	#stretches than not. New chunks only.
+	#Allowed Values: OFF, VERY_RARE, RARE, ENOUGH, NORMAL, OFTEN
 	riverSplits = "ENOUGH"
 	#How often a fallen trunk lies over the water, of the wood of the trees around it: between a
 	#lowland river's islands (only with riverSplits on and normalRiverTunnels off), and across a
@@ -153,8 +213,8 @@
 	#How often there is a mountain river at all: a river with every stream running into it, down to
 	#the sea, a lowland river or a lake. Rarer = fewer rivers, the small ones on their own going
 	#first; a river that is laid keeps all its branches (mountainRiverDensity sets those).
-	#VERY_OFTEN = every one, as before. OFTEN = about four in five (default). SOMETIMES = about
-	#three in four. RARE = about two in three. VERY_RARE = only the rivers that always stay: one
+	#VERY_OFTEN = every one. OFTEN = about three in five (default). SOMETIMES = about one in
+	#three. RARE = about one in seven. VERY_RARE = only the rivers that always stay: one
 	#crossing into the next 1024-block planning area, one out of or into a lake, and one over
 	#ground well under the sea's level, which its water fills. New chunks only.
 	#Allowed Values: VERY_OFTEN, OFTEN, SOMETIMES, RARE, VERY_RARE
@@ -200,22 +260,25 @@
 	#Allowed Values: OFF, HALF_TILE, ONE_TILE, TWO_TILES, THREE_TILES
 	mountainRiverReach = "OFF"
 	#How often a mountain river goes into a hillside, on slopes with room for a tunnel.
-	#OFTEN = wherever the ground has room for one. Only with mountainRiverTunnels on. New chunks only.
-	#Allowed Values: RARE, NORMAL, OFTEN
+	#RARE, NORMAL (default), COMMON = about twice as many as NORMAL, OFTEN = wherever the ground has
+	#room for one. Only with mountainRiverTunnels on. New chunks only.
+	#Allowed Values: RARE, NORMAL, COMMON, OFTEN
 	mountainTunnelFrequency = "NORMAL"
 	#Longest a mountain river runs level through the rock, in blocks, before its way in.
-	#The tunnel ends sooner where the ground lets it. Only with mountainRiverTunnels on. New chunks only.
+	#The tunnel ends sooner where the ground lets it, and is never longer than the river itself nor
+	#than its 1024-block planning area. Only with mountainRiverTunnels on. New chunks only.
 	# Default: 256
-	# Range: 64 ~ 640
+	# Range: 64 ~ 1024
 	mountainTunnelLength = 256
 	#How far under its old level a mountain river goes in a tunnel, in blocks. Deeper = more rock
 	#over it and longer tunnels, on steeper ground. Only with mountainRiverTunnels on. New chunks only.
 	# Default: 32
-	# Range: 16 ~ 64
+	# Range: 16 ~ 96
 	mountainTunnelDepth = 32
 	#Height of a mountain river tunnel's roof over the water, in blocks. A wide river's tunnel
-	#is taller than this. Only with mountainRiverTunnels on. New chunks only.
-	# Default: 8
+	#is taller than this, and now and then, away from its waterfalls, it opens into a hall a dozen
+	#blocks higher still. Only with mountainRiverTunnels on. New chunks only.
+	# Default: 12
 	# Range: 5 ~ 24
 	mountainTunnelHeight = 8
 	#Width of the dry ledge along each side of the water in a mountain river tunnel, in blocks.
@@ -238,9 +301,9 @@
 	waterfallCaves = true
 	#How often a wide mountain river runs round a low island for a stretch, where it runs level
 	#and no waterfall is near. Only rivers about ten blocks wide and wider.
-	#OFF = never. RARE = here and there. ENOUGH = now and then (default). NORMAL = often.
-	#OFTEN = wherever there is room. New chunks only.
-	#Allowed Values: OFF, RARE, ENOUGH, NORMAL, OFTEN
+	#OFF = never. VERY_RARE = seldom. RARE = here and there. ENOUGH = now and then (default).
+	#NORMAL = often. OFTEN = wherever there is room. New chunks only.
+	#Allowed Values: OFF, VERY_RARE, RARE, ENOUGH, NORMAL, OFTEN
 	mountainRiverIslands = "ENOUGH"
 	#How mountain rivers freeze in cold land. Lakes, the sea and the lowland rivers in their
 	#frozen river biome freeze either way.
@@ -281,7 +344,7 @@
 	riverBeaches = true
 	#On the bank's top behind a river's shore: grass, tall grass, ferns and flowers by the biome,
 	#in wooded land bushes of its trees' leaves; sugar cane at the water, small dripleaf in the
-	#shallows. Only with riverBeaches on. New chunks only.
+	#shallows (riverbankWaterEdgePlants). Only with riverBeaches on. New chunks only.
 	riverbankPlants = true
 	#How thickly the riverbank plants grow: 1.0 = default, 0.5 = half as many, 2.0 = twice as
 	#many (as far as there is room). New chunks only.
@@ -331,6 +394,82 @@
 	#for the lakes. The sets are JSON files in config/dynamicwaters/water_plants/; edit them in game
 	#(Water plants) or see the README there. Off = none of them. New chunks only.
 	waterPlants = true
+	#What a long river's course is like (longRivers). Meanders that wander over the valley, calm
+	#reaches between them, and where the land stands high over the water canyons with sudden
+	#turns, double loops and horseshoe bends round a headland of rock.
+	#OFF = only its valley's own bends, RARE = mostly calm, a loop now and then,
+	#SOMETIMES = meanders along much of it and a loop or two where the land allows (default).
+	#WARNING: NEW WORLDS ONLY, as lowlandRiverWidth: a world keeps what it was created with.
+	#Allowed Values: OFF, RARE, SOMETIMES
+	longRiverShapes = "SOMETIMES"
+	#A big lake where a lowland river begins with no mountain river running into it: the river
+	#flows out of it through a narrowing bay, instead of starting out of nothing. Its shore and
+	#banks are dressed like a river's (riverBeaches), with no trees on the beach. Now and then
+	#one where a mountain river does run in too, the stream feeding the lake. Only on low ground,
+	#and kept clear of mountain rivers above its level, lakes and other rivers (smaller there, or none).
+	#WARNING: NEW WORLDS ONLY, as lowlandRiverWidth: a world keeps what it was created with.
+	lowlandRiverHeadLakes = true
+	#Tall waterfalls on mountain rivers. Where a river comes down twenty blocks or more down
+	#steep ground, it falls once, from the top, into a gorge it has cut back into the mountain -
+	#as deep as the fall where it comes down, and shallower and shallower down the river.
+	#Only a river more than about 8 blocks wide; a narrower stream falls in tiers.
+	#NEVER  = none: a cliff falls in tiers of at most a dozen blocks.
+	#RARE   = now and then.
+	#COMMON = wherever a river comes down far enough down steep ground (default).
+	#New chunks only.
+	#Allowed Values: NEVER, RARE, COMMON
+	mountainTallFalls = "COMMON"
+	#The highest a tall waterfall may be, in blocks - and so the deepest its gorge gets.
+	#Only with mountainTallFalls RARE or COMMON. New chunks only.
+	# Default: 50
+	# Range: 20 ~ 96
+	mountainTallFallMax = 50
+	#Give mountain rivers banks like the lowland rivers' where they run level: a strip of shore
+	#flush with the water (with riverBeaches on), then a shelf a block over the water one to
+	#three blocks wide, and the slope or the wall only behind it. Not down cascades, by
+	#waterfalls, in ravines or by a tunnel's mouth. New chunks only.
+	mountainRiverShelf = true
+	#Shallows and pools in the lowland rivers: now and then a river runs a block or two deep over
+	#gravel and cobbles for a stretch, breaking into foam, and at a bend below it lies a deeper
+	#pool, deepest by the outside of the bend. Shallows only in rivers up to about 18 blocks
+	#wide; pools lie at sharp bends of any river by themselves too. OFF, RARE (default: about one shallow every 2000 blocks of
+	#river), SOMETIMES (about every 700). New chunks only.
+	#Allowed Values: OFF, RARE, SOMETIMES
+	riverShallows = "RARE"
+	#What grows at the water's edge: in the shallows a block deep along a river's shore, in a
+	#ragged shore's puddles and on its wet tufts. By the land, as riverbankPlantMixes: each entry
+	#"<lands> -> <plant> <weight>, ...", the first whose lands match the biome used; "keep" for
+	#nothing, for its share. In the water only a plant that lives in it or holds it, one block high,
+	#grows (small dripleaf stands with its leaf over the water); on a tuft any plant its ground
+	#takes. An empty list: nothing grows there. Only with riverbankPlants on. New chunks only.
+	riverbankWaterEdgePlants = ["* -> minecraft:small_dripleaf 1"]
+	#The ground a waterfall's spray keeps wet, round the foot of every waterfall of the rivers,
+	#lowland and mountain: moss and mossy stone on the rock and the earth, ferns on them, vines
+	#down the rock faces - thick at the fall, thinning out, further out the taller the fall.
+	#Edit what grows there in game (Waterfall spray) or below. New chunks only.
+	waterfallSprayZone = true
+	#How far out a waterfall's spray zone reaches: 1.0 = default (4 to 16 blocks, by the fall's
+	#height), 2.0 = twice as far. New chunks only.
+	# Default: 1.0
+	# Range: 0.25 ~ 3.0
+	waterfallSprayReach = 1.0
+	#How thickly a waterfall's spray zone is grown over: 1.0 = default, 0.5 = half as much,
+	#2.0 = twice as much (as far as there is room). New chunks only.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	waterfallSprayDensity = 1.0
+	#What a waterfall's spray lays on the natural earth and stone round it, in spots, by the land:
+	#each entry "<lands> -> <block> <weight>, <block> <weight>, ...", lands as
+	#riverbankPlantMixes, the first that matches used. Any block, another mod's too; "keep" = the
+	#ground as it is, for its share. New chunks only.
+	waterfallSprayGround = ["@desert @badlands @beach -> keep 1", "@cold -> keep 6, minecraft:mossy_cobblestone 3, minecraft:moss_block 1", "@lush -> minecraft:moss_block 6, minecraft:mossy_cobblestone 2, keep 2", "@dry -> keep 6, minecraft:mossy_cobblestone 2, minecraft:moss_block 2", "* -> minecraft:moss_block 4, minecraft:mossy_cobblestone 3, keep 3"]
+	#What grows on the ground in a waterfall's spray, by the land: entries as
+	#waterfallSprayGround, of plants; "keep" = none, for its share. New chunks only.
+	waterfallSprayPlants = ["@desert @badlands @beach -> keep 1", "@cold -> minecraft:fern 5, minecraft:large_fern 2, minecraft:moss_carpet 1, minecraft:short_grass 2", "@lush -> minecraft:fern 5, minecraft:moss_carpet 4, minecraft:large_fern 3, minecraft:short_grass 2, minecraft:azalea 0.6, minecraft:flowering_azalea 0.3", "@dry -> minecraft:fern 4, minecraft:short_grass 4, minecraft:moss_carpet 2", "* -> minecraft:fern 6, minecraft:moss_carpet 4, minecraft:large_fern 3, minecraft:short_grass 2, minecraft:azalea 0.3"]
+	#What hangs on the rock faces in a waterfall's spray, by the land: entries as
+	#waterfallSprayGround, of what grows on a block's side (vines in strands, glow lichen) or
+	#hangs under one (hanging roots); "keep" = nothing, for its share. New chunks only.
+	waterfallSprayWalls = ["@desert @badlands @beach @cold -> keep 1", "@lush -> minecraft:vine 8, minecraft:glow_lichen 1", "* -> minecraft:vine 6, minecraft:glow_lichen 1, keep 2"]
 
 #How rivers look, and the mod's touches on the main menu.
 [Visuals]
@@ -402,6 +541,11 @@
 	#Show the flowing-water texture on rivers. Off = the water looks still but still pushes entities
 	#(for compatibility with Physics Mod). Press F3+T after changing it.
 	enableRiverVisualFlow = true
+	#Size of this mod's own settings screens, as a GUI scale (1, 2, 3...), whatever the game's is.
+	#0 = chosen to fit the window. The - and + in the settings screen's corner change it.
+	# Default: 0
+	# Range: 0 ~ 16
+	configScreenScale = 0
 
 #The welcome message, and compatibility with other mods.
 [General]
@@ -419,6 +563,10 @@
 	#into it, a river a line however far off. Distant Horizons takes a little longer over the
 	#far land, the rivers' plan being worked out there as well.
 	distantHorizonsRivers = true
+	#On the main menu, the first time the game starts with the mod: ask, with pictures, which lowland
+	#rivers (lowlandRiverStyle) and whether mountain rivers may go underground (mountainRiverTunnels).
+	#Answered or skipped, it turns itself off; set it back to true to be asked again.
+	riverQuestions = false
 
 #How strongly river water pushes players, animals, items and boats.
 ["River Flow Speeds"]

@@ -1,17 +1,19 @@
 # World runtime authoring and adoption
 
-This branch builds a fresh-world candidate with Skyweave Islands revision 83 and Dynamic Waters 14.1. Use the [local build instructions](build.md#local-island-build) and the [current generation guide](worldgen.md#skyweave-islands-revision-83). Keep the original software, settings, and saved world together when returning to the previous release.
+This branch builds a fresh-world candidate with Skyweave Islands revision 84 and Dynamic Waters 15.0.1. Use the [local build instructions](build.md#local-island-build) and the [current generation guide](worldgen.md#skyweave-islands-revision-84). Keep the original software, settings, and saved world together when returning to the previous release.
 
 ## Workstream ownership
 
 | Change | Owner | Check |
 | --- | --- | --- |
 | Terrain, structures, and arrival | Skyweave | Compare the planned member, actual support, and saved blocks. Include an exposed edge and stacked islands. |
-| Water | Dynamic Waters and Skyweave | Check a real channel, its bed and banks, a dry control, a ship in the current, and reopening. |
+| Water | Dynamic Waters and Skyweave | Check a channel, its outlet and banks, a dry control, a ship in the current, and reopening. Compare inland water and an open fall separately. |
 | Distant terrain | Skyweave and Distant Horizons | Compare actual columns and edits, including underside gaps, fluids, and light. Keep the cache tied to the level and save. |
 | Integrations and dimensions | Skyweave: Compatibility Patches | Check the selected feature switches on both sides. Keep Prison and Firelands separate from Overworld placement. |
 | Resources, defaults, and installation | Create: Skyweave | Compare both exported profiles, effective resources, and installed configuration. |
 | Renderer and shaders | Iris, Colorwheel, and the pack’s [Shader Lab](../../tools/shader-lab/README.md) | Rebuild affected recipes. Check the active renderer, material changes, and per-world cache behavior. |
+
+Wayfinder ships inside Compat. Keep the existing shortcut and permission checks. The server verifies distant targets against the actual landing and loaded constructs. Seeing a distant block grants no extra interaction range.
 
 Full Longshot interactions and distant shadows remain separate work. Keep ordinary interaction ranges, chunk loading, and native simulation independent of what the renderer can show.
 

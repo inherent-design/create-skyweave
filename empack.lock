@@ -182,6 +182,7 @@ coverage:
   moreculling: complete
   mouse-tweaks: complete
   mt-ct-d: complete
+  nuit: complete
   offgrid: complete
   omnidirectional-movement: complete
   outline-effects: unknown
@@ -4681,25 +4682,25 @@ dependencies:
     - acquisition:
         downloads:
         - >-
-          https://cdn.modrinth.com/data/wL4lvEci/versions/17rybxlY/dynamicwaters-14.1.0-neoforge%2B1.21.1.jar
+          https://cdn.modrinth.com/data/wL4lvEci/versions/jJUtvBYq/dynamicwaters-15.0.1-neoforge%2B1.21.1.jar
         kind: provider
         pin:
           project:
             project: wL4lvEci
             provider: modrinth
           selection:
-            id: 17rybxlY
+            id: jJUtvBYq
             provider: modrinth
-        slot: dynamicwaters-14.1.0-neoforge+1.21.1.jar
+        slot: dynamicwaters-15.0.1-neoforge+1.21.1.jar
       expected:
         accepted-observation: null
         digests:
-          sha1: f1feca2427f6273c127c66462dc30fb0c0ba12d8
+          sha1: fdeea2eb6c382055c3361a1ccfcfd33d1f1f6052
           sha512: >-
-            b5fe25f07439736e8fd120c8bdff1fe57cc139e2bd98ff80c5e6122c2a60f6b0025c1b38da9b344af1b5064b03d10313e815c0997e0999645ff2153cde3023fd
-        size: 7463859
+            ed84f05fa32ca3bca130d54d87b7f7add5c55bcde5ca1d87639747758ec186c7482665b5eee1045c717b224b7f4df4873e1505536862e47292feb4dfd2f8079f
+        size: 9799861
       placements:
-      - destination: mods/dynamicwaters-14.1.0-neoforge+1.21.1.jar
+      - destination: mods/dynamicwaters-15.0.1-neoforge+1.21.1.jar
         environment:
           client: required
           server: required
@@ -4707,9 +4708,9 @@ dependencies:
       provenance:
         conversions: []
         declared-digests:
-          sha1: f1feca2427f6273c127c66462dc30fb0c0ba12d8
+          sha1: fdeea2eb6c382055c3361a1ccfcfd33d1f1f6052
           sha512: >-
-            b5fe25f07439736e8fd120c8bdff1fe57cc139e2bd98ff80c5e6122c2a60f6b0025c1b38da9b344af1b5064b03d10313e815c0997e0999645ff2153cde3023fd
+            ed84f05fa32ca3bca130d54d87b7f7add5c55bcde5ca1d87639747758ec186c7482665b5eee1045c717b224b7f4df4873e1505536862e47292feb4dfd2f8079f
         location: wL4lvEci
         source: provider-catalog
       slot: primary
@@ -4724,7 +4725,7 @@ dependencies:
         project: wL4lvEci
         provider: modrinth
       selection:
-        id: 17rybxlY
+        id: jJUtvBYq
         provider: modrinth
     source-selector:
       provider: modrinth
@@ -9788,6 +9789,61 @@ dependencies:
       provider: modrinth
       selector: mt-ct-d
     title: Midnighttigger's Default Connected Textures
+  nuit:
+    content: mod
+    files:
+    - acquisition:
+        downloads:
+        - >-
+          https://cdn.modrinth.com/data/YBz7DOs8/versions/Mc8zifRJ/nuit-neoforge-1.0.0%2Bmc1.21.1.jar
+        kind: provider
+        pin:
+          project:
+            project: YBz7DOs8
+            provider: modrinth
+          selection:
+            id: Mc8zifRJ
+            provider: modrinth
+        slot: nuit-neoforge-1.0.0+mc1.21.1.jar
+      expected:
+        accepted-observation: null
+        digests:
+          sha1: c0ddaac92b78bc7f664cd2e0d605d5d42269e3ca
+          sha512: >-
+            8ac1cbe65b2239f1da4bb6363fd3cfcf4a3bcc8933221f122585752a6189f2f546f1dfdc2b4a11931ebe9a1af9a6d31974571fb294e93900ae5403db2303d01f
+        size: 758168
+      placements:
+      - destination: mods/nuit-neoforge-1.0.0+mc1.21.1.jar
+        environment:
+          client: required
+          server: unsupported
+        layer: common
+      provenance:
+        conversions: []
+        declared-digests:
+          sha1: c0ddaac92b78bc7f664cd2e0d605d5d42269e3ca
+          sha512: >-
+            8ac1cbe65b2239f1da4bb6363fd3cfcf4a3bcc8933221f122585752a6189f2f546f1dfdc2b4a11931ebe9a1af9a6d31974571fb294e93900ae5403db2303d01f
+        location: YBz7DOs8
+        source: provider-catalog
+      slot: primary
+    identity:
+      kind: provider
+      project:
+        project: YBz7DOs8
+        provider: modrinth
+    incompatibilities: []
+    selection:
+      project:
+        project: YBz7DOs8
+        provider: modrinth
+      selection:
+        id: Mc8zifRJ
+        provider: modrinth
+    source-selector:
+      provider: modrinth
+      selector: YBz7DOs8
+    title: Nuit
   offgrid:
     content: mod
     files:
@@ -11671,13 +11727,13 @@ dependencies:
     files:
     - acquisition:
         kind: local
-        path: .local-artifacts/skyweave-7c3231fb13aa08b8.jar
+        path: .local-artifacts/skyweave-e1a498cae62f6508.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 7c3231fb13aa08b8f19fbecb1ce3d5b693cc07362060084c4fb85cf639c7b713
+          sha256: e1a498cae62f65087c93f1f095c72cd2c0142023b3e2bef7a40c99351834ed86
           sha512: >-
-            187a95611d5b7b220e18a005c7d9a07ba993bf3a358f39176319feb012faea3bdcb44150aaa62be976cd3a72bd1e980857fe451325af05b11063d980ccd5d104
+            d69344483f369cadd81bac2589c9b7d5695216b445c984e5ca0dbf9bbc7e164435427ec2586cbb3ec4b1e9dcf14f8a046cf8a95739b635873848b329f0385c89
         size: null
       placements:
       - destination: mods/skyweave.jar
@@ -11713,10 +11769,12 @@ dependencies:
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 7c3231fb13aa08b8f19fbecb1ce3d5b693cc07362060084c4fb85cf639c7b713
+          sha256: e1a498cae62f65087c93f1f095c72cd2c0142023b3e2bef7a40c99351834ed86
           sha512: >-
-            187a95611d5b7b220e18a005c7d9a07ba993bf3a358f39176319feb012faea3bdcb44150aaa62be976cd3a72bd1e980857fe451325af05b11063d980ccd5d104
+            d69344483f369cadd81bac2589c9b7d5695216b445c984e5ca0dbf9bbc7e164435427ec2586cbb3ec4b1e9dcf14f8a046cf8a95739b635873848b329f0385c89
         location: null
         source: local-file
       slot: primary
@@ -11732,13 +11790,13 @@ dependencies:
     files:
     - acquisition:
         kind: local
-        path: .local-artifacts/skyweave-compat-b90146b52d2b58ec.jar
+        path: .local-artifacts/skyweave-compat-9adf168e6eba965f.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: b90146b52d2b58ec97c18defc4d68ae3670900bcb11261b6f7e891de8c04cf27
+          sha256: 9adf168e6eba965fe5830f61369d569996f3543e42f942e29415f4367bbc7f70
           sha512: >-
-            f4d03cefc4d30563c56389deaeb9a957130c4c21ea38dd5aee3f2b955cc491bf70dca8641c6318b36769aa9ec2c4817b98356c0e4cfa34150e3a68e7e7e4dea0
+            d072f8eafa3e3539191ddcc14ea8404ba933dbef02606909a818e2de28be1cb5e8d0b20274f4acd0ec6462e5ca71625590ac712f87f515fae517b2517b505586
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11765,10 +11823,11 @@ dependencies:
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: b90146b52d2b58ec97c18defc4d68ae3670900bcb11261b6f7e891de8c04cf27
+          sha256: 9adf168e6eba965fe5830f61369d569996f3543e42f942e29415f4367bbc7f70
           sha512: >-
-            f4d03cefc4d30563c56389deaeb9a957130c4c21ea38dd5aee3f2b955cc491bf70dca8641c6318b36769aa9ec2c4817b98356c0e4cfa34150e3a68e7e7e4dea0
+            d072f8eafa3e3539191ddcc14ea8404ba933dbef02606909a818e2de28be1cb5e8d0b20274f4acd0ec6462e5ca71625590ac712f87f515fae517b2517b505586
         location: null
         source: local-file
       slot: primary
@@ -13604,7 +13663,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: b825c68181d3b76c6b64567a5609faa0f1f4d13acf18765d32b7d8b60e676474
+intent-revision: 9a22b360b98b35ca556474bc6bd73fc0779095961828c691133f4d5a7472a674
 java-policy:
   historical-minimum: 21
   id: empack-java-1

@@ -18,8 +18,8 @@ def configure(preset, settings):
     world = stems['minecraft:overworld']
     generator = world['generator']
     if (world['type'] != ISLANDS or generator['type'] != ISLANDS
-            or type(generator['generation_revision']) is not int or generator['generation_revision'] != 83):
-        raise ValueError('Expected revision 83 of the Skylands generator')
+            or type(generator['generation_revision']) is not int or generator['generation_revision'] != 84):
+        raise ValueError('Expected revision 84 of the Skylands generator')
     support = generator.get('ground_support')
     layout = generator.get('layout')
     if (not isinstance(support, dict) or 'composed_villages' in support
@@ -30,11 +30,11 @@ def configure(preset, settings):
     if (set(settings) != {'river_program', 'ore_program', 'structure_program', 'composed_villages',
                           'pitch', 'habitat_scale', 'relative_temperature'}
             or settings['composed_villages'] is not True
-            or settings['river_program'] != 'catchments_14_v3'
+            or settings['river_program'] != 'catchments_15_v2'
             or settings['ore_program'] != 'island_ores_v1'
             or settings['structure_program'] != 'island_sites_v2'
             or type(settings['relative_temperature']) is not bool):
-        raise ValueError('Expected Dynamic Waters 14.1 catchments, island sites, village profiles, island ore rules, and a temperature switch')
+        raise ValueError('Expected Dynamic Waters 15.0.1 catchments, island sites, village profiles, island ore rules, and a temperature switch')
     pitch = settings['pitch']
     if type(pitch) is not int or not 1700 <= pitch <= 2900:
         raise ValueError('Set pitch to an integer between 1700 and 2900')

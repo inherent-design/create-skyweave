@@ -381,7 +381,7 @@ dependencies:
     pin: 291Nvkmw
   dynamic-waters:
     source: modrinth:wL4lvEci
-    pin: 17rybxlY
+    pin: jJUtvBYq
   easy-anvils:
     source: modrinth:easy-anvils
     environment:
@@ -830,6 +830,10 @@ dependencies:
       client: required
       server: unsupported
     pin: UPBKvt5T
+  nuit:
+    side: client
+    source: modrinth:YBz7DOs8
+    pin: Mc8zifRJ
   offgrid:
     source: modrinth:offgrid
     pin: LwHREOwC
@@ -1010,19 +1014,19 @@ dependencies:
   skyweave:
     source:
       kind: local
-      path: .local-artifacts/skyweave-7c3231fb13aa08b8.jar
+      path: .local-artifacts/skyweave-e1a498cae62f6508.jar
     digests:
-      sha256: 7c3231fb13aa08b8f19fbecb1ce3d5b693cc07362060084c4fb85cf639c7b713
-      sha512: 187a95611d5b7b220e18a005c7d9a07ba993bf3a358f39176319feb012faea3bdcb44150aaa62be976cd3a72bd1e980857fe451325af05b11063d980ccd5d104
+      sha256: e1a498cae62f65087c93f1f095c72cd2c0142023b3e2bef7a40c99351834ed86
+      sha512: d69344483f369cadd81bac2589c9b7d5695216b445c984e5ca0dbf9bbc7e164435427ec2586cbb3ec4b1e9dcf14f8a046cf8a95739b635873848b329f0385c89
     type: mod
     side: both
   skyweave-compat:
     source:
       kind: local
-      path: .local-artifacts/skyweave-compat-b90146b52d2b58ec.jar
+      path: .local-artifacts/skyweave-compat-9adf168e6eba965f.jar
     digests:
-      sha256: b90146b52d2b58ec97c18defc4d68ae3670900bcb11261b6f7e891de8c04cf27
-      sha512: f4d03cefc4d30563c56389deaeb9a957130c4c21ea38dd5aee3f2b955cc491bf70dca8641c6318b36769aa9ec2c4817b98356c0e4cfa34150e3a68e7e7e4dea0
+      sha256: 9adf168e6eba965fe5830f61369d569996f3543e42f942e29415f4367bbc7f70
+      sha512: d072f8eafa3e3539191ddcc14ea8404ba933dbef02606909a818e2de28be1cb5e8d0b20274f4acd0ec6462e5ca71625590ac712f87f515fae517b2517b505586
     type: mod
     side: both
   snow-real-magic:

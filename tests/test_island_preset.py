@@ -15,7 +15,7 @@ from island_preset import DIMENSION_TYPE, ISLANDS, PRESET, add_to, configure, is
 class IslandPresetTests(unittest.TestCase):
     def setUp(self):
         self.settings = json.loads((ROOT / 'authoring/island-settings.json').read_bytes())
-        self.generator = {'type': ISLANDS, 'generation_revision': 83,
+        self.generator = {'type': ISLANDS, 'generation_revision': 84,
                           'ground_support': {'max_gap': 3}, 'temperature': {'enabled': False}, 'layout': {'pitch': 2200, 'habitat_scale': 1}}
         self.preset = {'dimensions': {'minecraft:overworld': {'type': ISLANDS, 'generator': self.generator}}}
 
@@ -24,7 +24,7 @@ class IslandPresetTests(unittest.TestCase):
             source = copy.deepcopy(self.preset)
             preset = json.loads(configure(source, dict(self.settings, relative_temperature=enabled)))
             saved = preset['dimensions']['minecraft:overworld']['generator']
-            self.assertEqual(saved.pop('river_program'), 'catchments_14_v3')
+            self.assertEqual(saved.pop('river_program'), 'catchments_15_v2')
             self.assertEqual(saved.pop('ore_program'), 'island_ores_v1')
             self.assertEqual(saved.pop('structure_program'), 'island_sites_v2')
             self.assertIs(saved['ground_support'].pop('composed_villages'), True)
@@ -55,12 +55,13 @@ class IslandPresetTests(unittest.TestCase):
             configure(self.preset, self.settings)
 
     def test_drift_and_coercions_refused(self):
-        for bad in (21, 80, 81, 82, 83.0, '83', 83.5, 4294967379, True):
+        for bad in (21, 80, 81, 82, 83, 84.0, '84', 84.5, 4294967380, True):
             self.generator['generation_revision'] = bad
             with self.assertRaises(ValueError):
                 configure(self.preset, self.settings)
-        self.generator['generation_revision'] = 83
+        self.generator['generation_revision'] = 84
         for change in (dict(relative_temperature=1), dict(river_program='off'), dict(river_program='catchments_14_v2'),
+                       dict(river_program='catchments_14_v3'), dict(river_program='catchments_15_v1'),
                        dict(ore_program='reference'), dict(ore_program=False), dict(composed_villages=1),
                        dict(structure_program='reference'), dict(structure_program=True),
                        dict(structure_program='island_sites_v1'),
@@ -101,7 +102,9 @@ class IslandPresetTests(unittest.TestCase):
         self.assertIn('level-type=' + ISLANDS, server.splitlines())
         config = tomllib.loads((ROOT / 'overrides/common/config/dynamicwaters-common.toml').read_text())
         expected = dict(normalRiverMode='DYNAMIC', lowlandRiverValley='VALLEY_GORGE_TUNNEL',
-                        normalRiverTunnels=False, mountainRiverTunnels=False, riverArches=True, riverFords=True,
+                        normalRiverTunnels=False, mountainRiverTunnels=True,
+                        mountainTunnelFrequency="NORMAL", mountainTunnelLength=256, mountainTunnelDepth=32,
+                        mountainTunnelHeight=8, mountainTunnelLedge=3, riverArches=True, riverFords=True,
                         enableWatersheds=True)
         self.assertEqual({k: config['Generation'][k] for k in expected}, expected)
         speeds = config['River Flow Speeds']
@@ -124,7 +127,7 @@ class IslandPresetTests(unittest.TestCase):
         self.assertEqual(json.loads(entries[DIMENSION_TYPE]), dict(dimension, effects=ISLANDS))
         expected = copy.deepcopy(preset)
         generator = expected['dimensions']['minecraft:overworld']['generator']
-        generator['river_program'] = 'catchments_14_v3'
+        generator['river_program'] = 'catchments_15_v2'
         generator['ore_program'] = 'island_ores_v1'
         generator['structure_program'] = 'island_sites_v2'
         generator['ground_support']['composed_villages'] = True
