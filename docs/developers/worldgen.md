@@ -26,7 +26,7 @@ Select **Customize** on the World tab to change island distribution, climate, un
 
 ### Rivers and ships
 
-The generator can place a river above a deep mineshaft when the channel, banks, and waterfall have enough clearance for the tunnel and its supports. Entrances and unrecognized pieces still block the reach. A river needs a verified outlet into water or a genuine fall. An inland pool must retain its bed and banks. Keep previous saves on their original generator and provider versions.
+The generator can place a river above a deep mineshaft when the channel, banks, and waterfall have enough clearance for the tunnel and its supports. Active entrances and unrecognized pieces still block the reach. A buried mine with no planned exit keeps its underground pieces, but its unused entrance search area can overlap water. A river needs a verified outlet into water or a genuine fall. An inland pool must retain its bed and banks. Keep previous saves on their original generator and provider versions.
 
 Dynamic Waters pushes ships in a current. Sable Beyond still handles ordinary flowing water and lava. Its optional sampling settings in Compat start off.
 
