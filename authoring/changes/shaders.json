@@ -3,7 +3,7 @@
   "records": [
     {
       "paths": [
-        "overrides/client/shaderpacks/BSL_v10.1.10 + Clrwl_1.0.5 + Skyweave_0.3.4.zip.txt"
+        "overrides/client/shaderpacks/BSL_v10.1.10 + Clrwl_1.0.5 + Skyweave_0.3.6.zip.txt"
       ],
       "review": "reviewed",
       "reason": "Reduce sampler pressure and shadow distance while retaining the tested shader effects.",
@@ -11,7 +11,7 @@
     },
     {
       "paths": [
-        "overrides/client/shaderpacks/Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.6.zip.txt"
+        "overrides/client/shaderpacks/Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.7.zip.txt"
       ],
       "review": "reviewed",
       "reason": "Retain the existing preset for the lab-generated shader with texture-aware window layers and opaque frame materials.",
@@ -33,7 +33,7 @@
     },
     {
       "paths": [
-        "overrides/client/shaderpacks/Photon v1.4 + Skyweave 0.3.1.zip.txt"
+        "overrides/client/shaderpacks/Photon v1.4 + Skyweave 0.3.3.zip.txt"
       ],
       "review": "reviewed",
       "reason": "Retain native High lighting, add block-entity shadows for machinery, and use 128-block shadows without depth of field or motion blur. No macOS workaround or non-Apple GPU validation.",
@@ -54,7 +54,7 @@
         "overrides/client/config/skyweave/shaders/recipes/photon-skyweave.json"
       ],
       "review": "reviewed",
-      "reason": "Retain official Photon 1.4 and native Colorwheel through the shared engine, without custom DH shadow programs; preserve Apple GPU exclusion and exact-input-only first adoption.",
+      "reason": "Bind the Deep Dark sky to Photon 1.4 before cave darkening. Preserve Colorwheel, upstream shadow behavior, and exact-input checks. Apple GPU support remains unverified.",
       "reference": "tools/shader-lab/README.md",
       "family": "shader-recipes"
     }

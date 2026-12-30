@@ -310,12 +310,12 @@ _version = 6
 		# 
 		# DISABLED 
 		# No distant terrain will be generated.
-		generatorPlan = "CHUNKS_ONLY"
+		generatorPlan = "SURFACE_THEN_CHUNKS"
 		#
 		# If true and the player/camera is moving quickly 
 		# Distant Horizons will pause world gen to improve loading speed 
 		# and reduce CPU load.
-		pauseIfMovingQuickly = true
+		pauseIfMovingQuickly = false
 		#
 		# For how many seconds should instructions for disabling the distant generator progress be displayed? 
 		# Setting this to 0 hides the instructional message so the world gen progress is shown immediately when it starts.
@@ -519,7 +519,7 @@ _version = 6
 				# Holes are most likely to appear when flying through unloaded terrain. 
 				# 
 				# Increasing the vanilla render distance increases the effectiveness of this setting.
-				overdrawPrevention = "-1.0"
+				overdrawPrevention = "0.2"
 				#
 				# Identical to the other frustum culling option
 				# only used when a shader mod is present using the DH API

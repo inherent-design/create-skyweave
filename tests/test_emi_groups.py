@@ -71,17 +71,18 @@ class EmiGroupsTest(unittest.TestCase):
                 self.assertIn(resource['name'], output['assets/create_skyweave/lang/en_us.json'])
                 for item in group['members']:
                     self.assertTrue(re.fullmatch(resource['regex'], item))
-        self.assertFalse(any('mcwbridges:' in i for g in config['groups'] for i in g['members']))
+        providers = {item.split(':')[0] for group in config['groups'] for item in group['members']}
+        self.assertEqual({name for name in providers if name.startswith('mcw')}, {'mcwfences', 'mcwstairs'})
+        self.assertTrue(providers.isdisjoint({'refurbished_furniture', 'additionalplacements'}))
 
     def test_materials_cross_providers_and_forms_without_mixing_materials(self):
         groups = json.loads((ROOT / 'authoring/emi-groups.json').read_text())['groups']
         owner = {item: group['id'] for group in groups for item in group['members']}
         for item in ['minecraft:oak_planks', 'minecraft:oak_slab', 'minecraft:oak_stairs', 'minecraft:oak_fence',
-                     'mcwwindows:oak_plank_window', 'mcwdoors:oak_barn_door', 'mcwtrpdoors:oak_barn_trapdoor',
+                     'mcwfences:oak_horse_fence', 'mcwstairs:oak_bulk_stairs',
                      'rechiseled:oak_planks_bricks_stairs']:
             with self.subTest(item=item):
                 self.assertEqual('material/oak', owner[item])
-        self.assertEqual('material/crimson', owner['mcwwindows:crimson_planks_window'])
         self.assertEqual('function/chairs', owner['kaleidoscope_cookery:chair_warped'])
         self.assertNotEqual(owner['createdeco:industrial_iron_bars'], owner['minecraft:iron_bars'])
         self.assertNotEqual(owner['createdeco:brass_bars'], owner['createdeco:copper_bars'])
@@ -102,15 +103,12 @@ class EmiGroupsTest(unittest.TestCase):
             'minecraft:carrot': 'function/crop_starters',
             'minecraft:bamboo': 'function/vegetative_starters',
             'minecraft:brown_mushroom': 'function/fungi',
-            'refurbished_furniture:white_stool': 'function/stools',
-            'refurbished_furniture:white_kitchen_cabinetry': 'function/kitchen_cabinetry',
             'kaleidoscope_cookery:chair_oak': 'function/chairs',
             'kaleidoscope_tavern:white_bar_stool': 'function/stools',
             'dndecor:white_flywheel': 'function/flywheels',
             'dndecor:white_large_fan': 'function/fans',
             'create:flywheel': 'function/flywheels',
             'create:cut_andesite': 'material/andesite',
-            'mcwpaths:andesite_diamond_paving': 'material/andesite',
             'kaleidoscope_cookery:sweet_and_sour_pork': 'function/cookery_dishes',
             'kaleidoscope_cookery:suspicious_stir_fry': 'function/cookery_dishes',
             'kaleidoscope_cookery:barley_tea': 'function/cookery_drinks',
@@ -134,9 +132,6 @@ class EmiGroupsTest(unittest.TestCase):
         groups = {g['id']: g['members'] for g in json.loads((ROOT / 'authoring/emi-groups.json').read_text())['groups']}
         colors = 'white orange magenta light_blue yellow lime pink gray light_gray cyan purple blue brown green red black'.split()
         for color in colors:
-            for suffix, family in [('stool', 'stools'),
-                                   ('kitchen_cabinetry', 'kitchen_cabinetry')]:
-                self.assertIn(f'refurbished_furniture:{color}_{suffix}', groups['function/' + family])
             self.assertIn(f'dndecor:{color}_flywheel', groups['function/flywheels'])
             self.assertIn(f'dndecor:{color}_large_fan', groups['function/fans'])
         copycat = groups['material/copycat']

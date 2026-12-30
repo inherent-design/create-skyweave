@@ -298,7 +298,7 @@ class PrisonSpatialTest(unittest.TestCase):
                         (ROOT / 'overrides/common/config/iris.properties').read_text().splitlines()
                         if line and not line.startswith('#'))
         self.assertEqual(recipe['output'], settings['shaderPack'])
-        self.assertEqual('Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.6.zip',
+        self.assertEqual('Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.7.zip',
                          recipe['output'])
         self.assertEqual('false', settings['enableShaders'])
         self.assertEqual('false', settings['allowUnknownShaders'])
@@ -474,7 +474,7 @@ class PrisonSpatialTest(unittest.TestCase):
         for path, data in current.items():
             self.assertEqual(1, data.count(b'"version": 8'))
             self.assertEqual(previous[path], data.replace(b'"version": 8', b'"version": 7'))
-            self.assertIn(b'"toilet": "refurbished_furniture:white_toilet"', data)
+            self.assertIn(b'"toilet": "minecraft:quartz_stairs"', data)
 
     def test_paired_routes_have_a_distinct_saved_policy(self):
         recipe = self.recipe()
@@ -519,15 +519,13 @@ class PrisonSpatialTest(unittest.TestCase):
         generator = json.loads(result[prison_spatial.DIMENSION])['generator']
         self.assertEqual(edited['construction'], generator['profile']['construction'])
 
-    def test_room_supplies_and_scenery_survive_both_resource_patches_retirement_owners(self):
+    def test_room_supplies_and_scenery_survive_content_retirements(self):
         builder = runpy.run_path(str(ROOT / 'scripts/build-resource-patches.py'))
         entries = builder['resource_entries'](ROOT / 'resource-patches')
-        for function, source in [('add_refurbished_furniture', 'refurbished-furniture'),
-                                 ('add_content_retirements', 'content-retirements')]:
-            builder[function](entries, json.loads((ROOT / 'authoring' / (source + '.json')).read_text()))
+        builder['add_content_retirements'](entries, json.loads((ROOT / 'authoring/content-retirements.json').read_text()))
 
         def disabled(kind):
-            tag = f'data/skyweave_compat/tags/{kind}/disabled_furniture_{kind}s.json'
+            tag = f'data/skyweave_compat/tags/{kind}/retired_construction_{kind}s.json'
             return {entry['id'] for entry in json.loads(entries[tag])['values']}
 
         profile = json.loads(entries[Path(prison_spatial.PROFILE).relative_to('resource-patches').as_posix()])
@@ -536,7 +534,7 @@ class PrisonSpatialTest(unittest.TestCase):
                   for value in group.values() if isinstance(value, str)}
         self.assertIn('dndecor:iron_catwalk', disabled('block'))
         self.assertIn('kaleidoscope_cookery:table_oak', blocks)
-        self.assertIn('refurbished_furniture:white_toilet', blocks)
+        self.assertIn('minecraft:quartz_stairs', blocks)
         self.assertIn('create:small_andesite_bricks', blocks)
         self.assertTrue({'create:cut_andesite_bricks', 'create:industrial_iron_block', 'minecraft:oak_slab'} <= blocks)
         self.assertFalse(blocks & disabled('block'))

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "photon-skyweave",
-  "version": "0.3.1",
-  "output": "Photon v1.4 + Skyweave 0.3.1.zip",
+  "version": "0.3.3",
+  "output": "Photon v1.4 + Skyweave 0.3.3.zip",
   "base": "photon",
   "inputs": {
     "photon": {
@@ -16,8 +16,64 @@
       "path": "SKYWEAVE.txt",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "find": "",
-      "replace": "Skyweave 0.3.1: recipient-generated wrapper for official Photon 1.4.\nNative Colorwheel support and native shader shadow behavior are retained.\nNo obsolete 1.3a patcher or Skyweave DH shadow program is applied.\nPhoton remains unsupported on Apple GPUs; this wrapper does not change that limitation.\nUpstream notices and licenses remain authoritative.\n",
+      "replace": "Skyweave 0.3.3 adds island skies and camera-relative air to Photon 1.4.\nThe pack preserves native Colorwheel, clouds, and shadows. It leaves DH shadow programs disabled.\nUpstream support limits for Apple GPUs still apply.\nKeep the original licenses and notices with this generated archive.\n",
       "count": 0
+    },
+    {
+      "type": "text",
+      "path": "shaders/lib/skyweaveEnvironment.glsl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "find": "",
+      "replace": "#ifndef SKYWEAVE_ENVIRONMENT\n#define SKYWEAVE_ENVIRONMENT\nuniform bool skyweaveWorld;\nuniform bool skyweaveVoidVisuals;\nuniform bool skyweaveOpenSky;\nuniform float skyweaveDeepDark;\nuniform vec3 skyweaveAir;\nfloat skyweaveAirScale(float rise, float rangeBlocks) {\n    if (!skyweaveWorld) return 1.0;\n    float lower = smoothstep(8.0, 128.0, -rise);\n    float higher = smoothstep(8.0, 128.0, rise);\n    float localMist = 1.0 - smoothstep(36.0, 192.0, rangeBlocks);\n    return 1.0 + skyweaveAir.x + skyweaveAir.y * (lower - 0.4 * higher) + skyweaveAir.z * localMist;\n}\n#endif\n",
+      "count": 0
+    },
+    {
+      "type": "text",
+      "path": "shaders/include/sky/sky.glsl",
+      "sha256": "8cced04e72d94ccae11d11d1c15690583d14ecc4bd42e1c1d1e38ef76dd3038c",
+      "find": "#if defined WORLD_OVERWORLD\n",
+      "replace": "#if defined WORLD_OVERWORLD\n#include \"/lib/skyweaveEnvironment.glsl\"\n",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/include/sky/sky.glsl",
+      "sha256": "ec4c653b3957f84bd0dcb8be83d9b3e195b719297f14be25abc3ce0881f8b186",
+      "find": "    // Cave sky fix\n",
+      "replace": "    if (skyweaveWorld && skyweaveDeepDark > 0.0) {\n        float rim = 1.0 - abs(clamp(ray_dir.y, -1.0, 1.0));\n        vec3 dusk = vec3(0.016, 0.012, 0.032) + vec3(0.006, 0.049, 0.069) * rim * rim;\n        sky = mix(sky, dusk + sky * 0.10, skyweaveDeepDark);\n    }\n\n    // Cave sky fix\n",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/include/fog/overworld/constants.glsl",
+      "sha256": "f63c1288d80ffaab0be755195d540175603d03ed54bdcdce1b1bf8a2c9d83872",
+      "find": "#define INCLUDE_FOG_OVERWORLD_CONSTANTS",
+      "replace": "#define INCLUDE_FOG_OVERWORLD_CONSTANTS\n#include \"/lib/skyweaveEnvironment.glsl\"",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/include/fog/overworld/analytic.glsl",
+      "sha256": "df923f26db5d7cc9a01460fba98d8011f93e72c75ae41372488e1117c39389c3",
+      "find": "vec3 optical_depth = fog_params.rayleigh_scattering_coeff * airmass.x",
+      "replace": "airmass *= skyweaveAirScale(ray_direction_world.y * ray_length, ray_length);\n    vec3 optical_depth = fog_params.rayleigh_scattering_coeff * airmass.x",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/include/fog/overworld/raymarched.glsl",
+      "sha256": "40fc8c7c604dce236affc3a334a6c4ae49e745f280e46596f942deebd75eb085",
+      "find": "float step_length = ray_length * rcp(float(step_count));",
+      "replace": "float step_length = ray_length * rcp(float(step_count));\n    float swAir = skyweaveAirScale(world_dir.y * ray_length, ray_length);",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/include/fog/overworld/raymarched.glsl",
+      "sha256": "380c7dc8d008c3a01058313d8f2a5499b116e6e5217de7b0b889e338260822f8",
+      "find": "air_fog_density(world_pos) * step_length;",
+      "replace": "air_fog_density(world_pos) * (step_length * swAir);",
+      "count": 1
     }
   ],
   "requires": {
@@ -28,5 +84,5 @@
     "fromInput": "photon",
     "seedSha256": "33fba6d833fc9cbba34398d3f8b4b25a605a8674e00ad6b00d6b5ea1cbd61a21"
   },
-  "expected": "c582385a20b84b7018cee33bad18ce56331053fdf32b0ac8372581f5d128bef6"
+  "expected": "541c0e2cc95b7da96f771cd0bee213559b00c5127f888cd53f737e895cd0fb98"
 }

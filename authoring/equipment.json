@@ -68,9 +68,6 @@
         },
         {
           "types": [
-            "com.mcwdoors.kikoz.util.Hammer",
-            "com.mcwwindows.kikoz.util.Hammer",
-            "com.mcwwindows.kikoz.util.Key",
             "com.supermartijn642.rechiseled.ChiselItem",
             "com.simibubi.create.content.equipment.sandPaper.SandPaperItem",
             "neoforge.nl.requios.effortlessbuilding.item.RandomizerToolItem"

@@ -30,9 +30,9 @@
         "trim": "dndecor:andesite_sheet_metal",
         "deck": "createdeco:industrial_iron_catwalk",
         "table": "kaleidoscope_cookery:table_oak",
-        "basin": "refurbished_furniture:white_basin",
-        "sink": "refurbished_furniture:white_kitchen_sink",
-        "toilet": "refurbished_furniture:white_toilet",
+        "basin": "minecraft:cauldron",
+        "sink": "minecraft:cauldron",
+        "toilet": "minecraft:quartz_stairs",
         "rooms": {
           "communal_percent": 40,
           "controlled_percent": 40,
@@ -40,7 +40,7 @@
           "execution_percent": 5,
           "cell_cache_interval": 12,
           "stove": "kaleidoscope_cookery:stove",
-          "desk": "refurbished_furniture:oak_desk"
+          "desk": "minecraft:cartography_table"
         },
         "routes": {
           "edge_spread": 32,

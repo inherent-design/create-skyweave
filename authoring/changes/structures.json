@@ -4,6 +4,14 @@
   "records": [
     {
       "paths": [
+        "resource-patches/data/skyweave_compat/tags/worldgen/structure/unsupported_sites.json"
+      ],
+      "review": "reviewed",
+      "reason": "Exclude the two fixed-height Towns and Towers starts on Skylands. Keep the supported desert temple and Sky Villages eligible.",
+      "reference": "docs/developers/structures.md"
+    },
+    {
+      "paths": [
         "resource-patches/data/skyvillages/worldgen/template_pool/skyvillage_bridges.json",
         "resource-patches/data/skyvillages/worldgen/template_pool/skyvillage_deco.json",
         "resource-patches/data/skyvillages/worldgen/template_pool/skyvillage_houses.json"

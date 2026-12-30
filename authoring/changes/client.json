@@ -33,7 +33,7 @@
         "overrides/common/config/dhturbo-common.toml"
       ],
       "review": "reviewed",
-      "reason": "Start on native Distant Horizons and keep nearby chunks available for refinement when a player opts into Turbo. Preserve later local choices.",
+      "reason": "Enable the Skylands preview with DH Turbo 1.7.1. Keep real chunks near the player. Seed the setting once and preserve later local choices.",
       "reference": "docs/graphics.md#distant-horizons-defaults",
       "family": "host-settings"
     },
@@ -42,7 +42,7 @@
         "overrides/common/config/DistantHorizons.toml"
       ],
       "review": "reviewed",
-      "reason": "Use the native DH 3.4 schema-6 configuration with the existing pack choices: multiplayer LOD transfers at 2048 KB/s, 64 fresh requests and 100 sync requests; 256-chunk rendering with TWO_BLOCKS maximum horizontal detail, two workers at 50% duty time, CHUNKS_ONLY/INTERNAL_SERVER generation and hidden progress. Disable height-based cave culling for island undersides and the native updater so the pack owns dependency updates. Retain the glow-lichen rendering exclusion from the DH 3.3.3 investigation pending a separate 3.4 visual check; native lichen stays visible. Include the new native block-model defaults, omit installation-specific serverId, and retain existing health warnings and presentation choices. LOD regeneration and native settings regeneration are accepted for this migration; no external converter or mandatory pregen is introduced. The reduced-throughput playtest profile preserves distant island discovery, existing LODs, and native render/simulation distances; it is an explicit quality/throughput trade-off, not a measured equivalent-performance improvement.",
+      "reason": "Use DH 3.5.0 surface previews at distance with native refinement nearby. Keep generation running during fast travel. Preserve the 256-chunk horizon, two-block horizontal detail, two workers at 50% duty time and existing transfer limits. Keep height-based cave culling and automatic updates off. The native chunks-only fallback remains available.",
       "reference": "docs/developers/compatibility.md#dh-multiplayer-cache-filling",
       "family": "host-settings"
     },
@@ -303,15 +303,6 @@
       "reason": "Disable the selected Analoglib dependency and Analog Audio Lavaplayer welcome screens through their existing native client switches. Keep these mixed native preference files seed-owned; reconcile only the selected values in existing installations and retain playback, identity, and unrelated settings. This does not suppress errors or install dependencies.",
       "reference": "docs/developers/client-messages.md",
       "family": "host-settings"
-    },
-    {
-      "paths": [
-        "overrides/client/config/additionalplacements-client.toml"
-      ],
-      "review": "reviewed",
-      "reason": "Seed Additional Placements native client feedback preferences with the world/server login placement-state notice and placement grid/preview disabled. Keep native placement logic, block variants, key-toggle feedback, model/texture rules, server settings, tag mismatch checks and world-state repairs unchanged. The native client configuration writer expands and saves personal choices, so existing installations retain their other preferences; an authorized DEV leaf migration updates only these two booleans.",
-      "reference": "docs/developers/construction.md",
-      "family": "client-preferences"
     }
   ]
 }

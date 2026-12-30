@@ -18,6 +18,15 @@ spec.loader.exec_module(shader)
 
 
 class ShaderPresetTest(unittest.TestCase):
+    def test_fresh_install_options_match_each_generated_archive(self):
+        client = ROOT / "overrides/client"
+        for file in sorted((client / "config/skyweave/shaders/recipes").glob("*.json")):
+            recipe = json.loads(file.read_text())
+            with self.subTest(recipe=recipe["id"]):
+                preset = client / "shaderpacks" / (recipe["output"] + ".txt")
+                self.assertTrue(preset.is_file(), preset)
+                self.assertEqual(hashlib.sha256(preset.read_bytes()).hexdigest(), recipe["settings"]["seedSha256"])
+
     def test_euphoria_seed_and_migrations_match_the_selected_patcher(self):
         client = ROOT / "overrides/client"
         recipe = json.loads((client / "config/skyweave/shaders/recipes/complementary-euphoria-skyweave.json").read_text())
@@ -26,7 +35,6 @@ class ShaderPresetTest(unittest.TestCase):
         marker = "AAB_FOR_EUPHORIA_PATCHES_VERSION_" + version.replace(".", "_")
         markers = [line for line in preset.decode().splitlines() if line.startswith("AAB_FOR_EUPHORIA_PATCHES_VERSION_")]
         self.assertEqual(markers, [marker + "=true"])
-        self.assertEqual(hashlib.sha256(preset).hexdigest(), recipe["settings"]["seedSha256"])
         self.assertEqual(set(recipe["settings"]["renames"].values()), {marker})
 
 

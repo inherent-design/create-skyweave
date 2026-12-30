@@ -35,9 +35,9 @@ FITTINGS = {
     'trim': 'dndecor:andesite_sheet_metal',
     'deck': 'createdeco:industrial_iron_catwalk',
     'table': 'kaleidoscope_cookery:table_oak',
-    'basin': 'refurbished_furniture:white_basin',
-    'sink': 'refurbished_furniture:white_kitchen_sink',
-    'toilet': 'refurbished_furniture:white_toilet',
+    'basin': 'minecraft:cauldron',
+    'sink': 'minecraft:cauldron',
+    'toilet': 'minecraft:quartz_stairs',
 }
 
 
@@ -47,7 +47,7 @@ def validate_rooms(rooms):
               'cell_cache_interval': (12, 96)}
     if (not isinstance(rooms, dict) or set(rooms) != limits.keys() | {'stove', 'desk'}
             or rooms['stove'] != 'kaleidoscope_cookery:stove'
-            or rooms['desk'] != 'refurbished_furniture:oak_desk'):
+            or rooms['desk'] != 'minecraft:cartography_table'):
         raise ValueError('Unsupported Prison room fittings')
     for field, (low, high) in limits.items():
         if type(rooms[field]) is not int or not low <= rooms[field] <= high:

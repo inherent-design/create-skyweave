@@ -12,7 +12,7 @@ Edit `authoring/emi-groups.json`. Schema 2 records stable `material/<name>` or `
 
 Use the complete current native index when reviewing coverage, including hidden flags, component-bearing stacks, provider item names, and existing group ownership. Registry or model names alone are discovery leads. Preserve useful native groups for vanilla palettes, ingredients, tools, Create casings, and similar roles rather than replacing them indiscriminately.
 
-The catalog replaces earlier provider/style/form families with the domain-specific owners below. Generated Additional Placements/Rechiseled forms belong to the same material as their base block. Retired Bridges IDs are absent. Material names describe finished native palettes; distinct named materials such as industrial iron and ordinary iron remain separate. Ambiguous materials and distinctive machinery remain individual.
+The catalog replaces earlier provider/style/form families with the domain-specific owners below. Generated Rechiseled forms belong to the same material as their base block. Retired Bridges IDs are absent. Material names describe finished native palettes; distinct named materials such as industrial iron and ordinary iron remain separate. Ambiguous materials and distinctive machinery remain individual.
 
 Native REMI assigns each stack to one effective family. Review native and personal groups alongside pack definitions. An expanded family keeps its representative header alongside the individual children, so the header icon can repeat a child icon; that is not membership in two families. Separate partial families with similar representatives remain a classification problem even when their member IDs are disjoint.
 
@@ -34,7 +34,7 @@ The source contains 158 pack families (78 material palettes and 80 functional/ac
 
 | Collection | Current boundary |
 | --- | --- |
-| Architecture | Cross-provider finished-material palettes, including vanilla/Macaw's/Rechiseled/AP/Create/DnD forms. Include base, cut, and layered blocks as well as slabs/stairs. A diamond paving pattern does not make an andesite path Diamond. |
+| Architecture | Cross-provider finished-material palettes, including vanilla, Macaw’s fences and stairs, Rechiseled, Create, and DnD forms. Include base, cut, and layered blocks as well as slabs/stairs. A diamond paving pattern does not make an andesite path Diamond. |
 | Copycat | 89 effective building items across Create, Copycats+, Linear Bearing, Aeroworks, Simulated Copycats, and Propulsion. Grouping does not qualify their rendering or placement. |
 | Furniture | Complete chairs, stools, floor chairs, tables, desks, sofas, cabinets, kitchen cabinetry/drawers, sinks/basins, baths, toilets, coolers, crates, jars, and related object families across suitable providers. Type precedes wood/color; no second material owner. |
 | Mechanisms and logistics | Flywheels, fans, cogwheels, millstones, crushing wheels, boilers, display boards, containers/vaults, package handlers, and other repeated objects. Native abilities remain distinct children. Unique production machinery stays individual. |
@@ -70,11 +70,10 @@ EMI is the selected browsing interface. JEI remains installed because EMI's JEMI
 | EMI Loot | Loot-table information for supported chest, block, and entity paths; custom conditions and late mutations need their own verification. |
 | Reliable EMI | Stack groups, creative-tab browsing, and related viewer presentation. |
 | Distraction Free Recipes | Visibility of the item sidebar, independent of family membership. |
-| Just Enough Structures | Structure browsing, previews, and structure/loot integration; previews do not prove actual world placement. |
 
 Content mods also bundle viewer plugins. Source inspection found native EMI entrypoints for Starcatcher, Cookery/Tavern, Travelers' Backpack, Copycats+, Accessories, and other selected content. Annotation presence establishes an integration entrypoint, rather than full gameplay/transfer qualification. Existing client logs separately show multiple selected plugins loading through EMI and JEMI.
 
-Compat's own EMI plugins preserve canopy recipe presentation/component remainders and hide Refurbished items disabled by the synced content policy. The canopy recipe intentionally declines automatic recipe-tree planning where a representative output cannot safely describe arbitrary component-bearing results. Keep that distinction when reviewing an addon that claims better tree support.
+Compat's own EMI plugins preserve canopy recipe presentation/component remainders and hide construction items disabled by the synced content policy. The canopy recipe intentionally declines automatic recipe-tree planning where a representative output cannot safely describe arbitrary component-bearing results. Keep that distinction when reviewing an addon that claims better tree support.
 
 For new add-ons, identify the missing information or broken interaction first. Compare current native/JEMI categories, exact Minecraft/loader compatibility, component semantics, server-data fidelity, and optional dependencies. Native EMI support can improve an existing JEI bridge path, but must justify replacement or coexistence without duplicate recipes, hidden categories, or unsafe transfer assumptions. Do not add both versions of the same effect, trade, or loot information feature by default.
 

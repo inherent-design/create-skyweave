@@ -42,7 +42,7 @@ Keep one canonical owner per catch and preserve native components. Reconcile any
 
 ## Material-led architecture
 
-Use finished-material palettes across vanilla, Macaw's, Rechiseled, Design n' Decor, Create/addons, and other providers. Include applicable blocks, stairs, slabs, walls, fences, doors, windows, and related architectural forms without splitting them by producer, carving style, stonecutter, or crafting station. Woods need the same cross-provider treatment. No parallel generic architectural-shape view or material-by-shape cross-product is selected.
+Use finished-material palettes across vanilla, Rechiseled, Design n' Decor, Create/addons, and other providers. Include applicable blocks, stairs, slabs, walls, fences, doors, windows, and related architectural forms without splitting them by producer, carving style, stonecutter, or crafting station. Woods need the same cross-provider treatment. No parallel generic architectural-shape view or material-by-shape cross-product is selected.
 
 Inspect the actual finished material and representative models/roles. An oak-framed window can join Oak, while frameless glass joins Glass. Brass, industrial iron, ordinary iron, sheet-metal finishes, and other genuinely distinct materials remain distinguishable; recipe ingredients alone cannot determine material. Keep unresolved mixed-material cases open with a specific reason, not a blanket claim that all such cases were reviewed.
 

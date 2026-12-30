@@ -34,31 +34,11 @@
       "required": false
     },
     {
-      "id": "#mcwpaths:path_stairs",
-      "required": false
-    },
-    {
-      "id": "#mcwpaths:slab_paths",
-      "required": false
-    },
-    {
-      "id": "#mcwpaths:stone_paths",
-      "required": false
-    },
-    {
-      "id": "#mcwpaths:stone_pavings",
-      "required": false
-    },
-    {
       "id": "#mcwstairs:balconies",
       "required": false
     },
     {
       "id": "#mcwstairs:platforms",
-      "required": false
-    },
-    {
-      "id": "#mcwwindows:parapets",
       "required": false
     },
     {

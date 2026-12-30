@@ -42,9 +42,6 @@ dependencies:
       client: required
       server: required
     pin: UB8bxpVn
-  additional-placements:
-    source: modrinth:additional-placements
-    pin: ykbYfnDs
   aeronautics-delivery-quests:
     source: modrinth:aeronautics-delivery-quests
     pin: GBzcF6Il
@@ -576,13 +573,6 @@ dependencies:
   hands-on-fishing:
     source: curseforge:hands-on-fishing
     pin: '10237359'
-  hands-on-furniture:
-    source:
-      identity:
-        project: '1809763'
-        provider: curseforge
-      kind: provider
-    pin: '10270289'
   hoofprint:
     side: client
     source:
@@ -672,9 +662,6 @@ dependencies:
   jrftl:
     source: modrinth:jrftl
     pin: ZgbUilZH
-  just-enough-structures:
-    source: modrinth:just-enough-structures
-    pin: 8Vu713UG
   kaleidoscope-cookery:
     source: modrinth:kaleidoscope-cookery
     pin: COtTVhOl
@@ -770,24 +757,12 @@ dependencies:
       client: required
       server: unsupported
     pin: nMwRUjoE
-  macaws-doors:
-    source: modrinth:kNxa8z3e
-    pin: u7BRX44F
   macaws-fences-and-walls:
     source: modrinth:GmwLse2I
     pin: jVdb0r4W
-  macaws-paths-and-pavings:
-    source: modrinth:VRLhWB91
-    pin: tlymsxUG
   macaws-stairs:
     source: modrinth:iP3wH1ha
     pin: 4t8L0dGP
-  macaws-trapdoors:
-    source: modrinth:n2fvCDlM
-    pin: StnP0RNi
-  macaws-windows:
-    source: modrinth:C7I0BCni
-    pin: rQUE4LCz
   mc2-interactive-foliage:
     source: modrinth:mc2-interactive-foliage
     side: client
@@ -938,13 +913,6 @@ dependencies:
       sha512: 24e13b650cd1e6268a3dce6ac3fd1d802e5ef95f985fc716c6b2c37c6485354e1f7cac88285e53dc3852fb9537cbfcbec74196456956268e4d1a797b00eb8a85
     type: mod
     side: both
-  refurbished-furniture:
-    source:
-      identity:
-        project: '897116'
-        provider: curseforge
-      kind: provider
-    pin: '7473565'
   reliable-emi:
     side: client
     source: modrinth:N9WucjHL
@@ -1014,19 +982,19 @@ dependencies:
   skyweave:
     source:
       kind: local
-      path: .local-artifacts/skyweave-4680b6fd682a3e98.jar
+      path: .local-artifacts/skyweave-753669eb87a286d8.jar
     digests:
-      sha256: 4680b6fd682a3e98e7ceb935fe7e3f8a9a4f74cdbf5cdde1cc5b1fb040665268
-      sha512: 8557110916a78afdef764ab862cb36072f08be5214233ae36e5be857c255bf724e0bdf2e5b45ee057771a738fb3c79dceeb5498e7a2a97bb59b30d7be324623e
+      sha256: 753669eb87a286d802d645c0cf8b297135831af2b0f8a8a8b3be2fba7a204bef
+      sha512: a30e091045d1a9548688210b302ab62199fe3525e1c041da1edba887f8380f8f970cc11b95e18c21ea50a02720df3d0ca285c2a92a3ec1d3692eaa1334f7bf14
     type: mod
     side: both
   skyweave-compat:
     source:
       kind: local
-      path: .local-artifacts/skyweave-compat-62c4baa5f20a98ac.jar
+      path: .local-artifacts/skyweave-compat-f07e4b3b10fda89b.jar
     digests:
-      sha256: 62c4baa5f20a98aca4b1c4a498329af4ff47064732c00ff43ee9e96e578d460d
-      sha512: 2cc2557e731dc5d54b9319e7232711a913b7ba7dee8b6c5f253346c481ebc13953c6a619919416ed3a40dba94fa41acc5475c4792ecf5179083f978e0d85fada
+      sha256: f07e4b3b10fda89b7e3965d1d5164db62fd7284dd2102754d292d64f40880cea
+      sha512: d77da9e531644ef2bd9ba7cc7022a4af9e4f71bce6d5688e717c526c04b33db2131635f9049fa6cddeb94b30829143b7737e6aee79aa3ecac39b5a53d421abb9
     type: mod
     side: both
   snow-real-magic:

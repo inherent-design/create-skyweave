@@ -7,7 +7,6 @@ import sys
 from archive_output import archive_bytes, publish
 from pack_identity import METADATA, explanation, identity, render_metadata
 from conditional_block_loot import add_to as add_conditional_block_loot
-from refurbished_furniture import add_to as add_refurbished_furniture, verify_selected as verify_refurbished
 from island_preset import add_to as add_island_preset
 from resource_bundles import build as build_resource_bundles
 from content_retirements import add_to as add_content_retirements, verify_selected as verify_retirements
@@ -41,9 +40,6 @@ def main():
     output = root / 'overrides/common/mods/skyweave-resource-patches-0.1.0.jar'
     entries = resource_entries(root / 'resource-patches')
     add_island_preset(entries, root)
-    furniture = json.loads((root / 'authoring/refurbished-furniture.json').read_text())
-    verify_refurbished(root, furniture)
-    add_refurbished_furniture(entries, furniture)
     retirements = json.loads((root / 'authoring/content-retirements.json').read_text())
     verify_retirements(root, retirements)
     add_content_retirements(entries, retirements)

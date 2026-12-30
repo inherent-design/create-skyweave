@@ -335,4 +335,3 @@ key_key.pixelshot.switch_preset:key.keyboard.unknown
 key_key.pixelshot.zoom_in:key.keyboard.page.up
 key_key.pixelshot.zoom_out:key.keyboard.page.down
 key_key.veil.editor:key.keyboard.f12:SHIFT
-key_key.justenoughstructures.open:key.keyboard.f12

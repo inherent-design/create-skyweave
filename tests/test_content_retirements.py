@@ -9,7 +9,6 @@ from zipfile import ZipFile
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from content_retirements import entries, add_to, verify_selected
-from refurbished_furniture import add_to as furniture_entries
 
 
 class ContentRetirementTests(unittest.TestCase):
@@ -49,13 +48,12 @@ class ContentRetirementTests(unittest.TestCase):
                         expected.add(name.split('/')[1] + ':' + name.split('/recipe/')[1][:-5])
             self.assertEqual(expected, set(group['disabled_recipes']))
 
-    def test_existing_callback_transport_is_extended_without_replacing_furniture_or_contents(self):
+    def test_existing_callback_transport_is_independent_of_furniture(self):
         output = {}
-        furniture_entries(output, json.loads((ROOT / 'authoring/refurbished-furniture.json').read_text()))
         add_to(output, self.document)
-        members = json.loads(output['data/skyweave_compat/tags/item/disabled_furniture_items.json'])['values']
+        members = json.loads(output['data/skyweave_compat/tags/item/retired_construction_items.json'])['values']
         ids = {member['id'] for member in members}
-        self.assertIn('refurbished_furniture:white_cooler', ids)
+        self.assertFalse(any(i.startswith('refurbished_furniture:') for i in ids))
         self.assertTrue(entries(self.document)[1]['item'].issubset(ids))
         self.assertTrue(all(not member['required'] for member in members))
         self.assertFalse(any('/loot_table/' in key for key in output))

@@ -5,7 +5,6 @@
       "loader": "neoforge",
       "districts": [
         "glass",
-        "windows",
         "panes",
         "mesh",
         "construction",
@@ -30,7 +29,6 @@
       "loader": "vanilla",
       "districts": [
         "glass",
-        "windows",
         "panes",
         "mesh",
         "construction",

@@ -32,7 +32,7 @@ Expand the “+” entry to browse its children. Larger palettes may span the av
 
 ## Crafting and automation
 
-KleeSlabs lets you break the targeted half of an ordinary double slab. Additional Placements still owns rotated placement, and Offgrid still owns its mixed-material assemblies. KleeSlabs must be installed on the server for its breaking behavior; a client-only update cannot add it to a remote server.
+KleeSlabs lets you break the targeted half of an ordinary double slab. Offgrid owns its mixed-material assemblies. KleeSlabs must be installed on the server for its breaking behavior; a client-only update cannot add it to a remote server.
 
 Vanilla Shift-click on a crafting result makes as many outputs as the grid and inventory permit. Check **Continuous Crafting** to let IPN refill the grid and use its repeat controls on the current screen. Opening a new crafting screen resets the checkbox to off.
 

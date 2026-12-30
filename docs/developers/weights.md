@@ -8,11 +8,9 @@ The shared resource JAR extends Sable's existing mass tiers through optional, ad
 
 | Family | Mass convention |
 | --- | --- |
-| Macaw stone paving, platforms and finished slabs/stairs; Rechiseled Create connecting slabs/stairs; Power Grid copper-plating slabs/stairs | 0.5; double slabs use Sable's existing 1.0 override |
-| Macaw wooden paths, platforms and ledges | 0.25, matching wooden partial blocks |
-| Macaw windows, panes, rods, shutters, garage doors and portcullises | Thin panels/bars/doors use 0.25 per colliding position; full glass and thick masonry windows retain 1.0 |
+| Macaw’s balconies | Wooden rails use 0.25 and stone rails 0.5. Empty collision states remain zero. |
+| Macaw’s stone platforms and stairs, Rechiseled Create connecting slabs/stairs; Power Grid copper-plating slabs/stairs | 0.5; double slabs use Sable's existing 1.0 override |
 | Copycats ordinary and iron doors | 0.25, matching that mod's already classified sliding/folding doors and trapdoors; copied-material behavior is unchanged |
-| Macaw balconies | Connected wooden rails use 0.25 and stone rails 0.5; empty collision states remain zero |
 | DnD lamps/frontlights, Factory jars, Interiors tables, thin Bells & Whistles fittings, Escalated handrails, DnD catwalks/bolts, Create Deco bars | 0.25, extending existing lantern, jar, furniture and thin-fixture conventions |
 | Interiors seating, DnD cogwheels/belt, Bits 'n' Bobs encased shafts/cogs/poles, Connected crank wheels, Vibrant Vaults stock links, Lootr barrels/trapped chests | 0.5, matching their Create/vanilla counterparts |
 | Connected sequenced pulse generator | 0.25, matching Create's diode-family blocks |

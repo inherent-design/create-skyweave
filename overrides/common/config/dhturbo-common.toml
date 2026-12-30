@@ -1,4 +1,4 @@
-# Preserve DH's native generation by default. For the Skylands experiment, select
-# TURBO together with SURFACE_THEN_CHUNKS and keep real chunks nearby.
-generator = "DISTANT_HORIZONS"
+# Skylands uses the surface preview at a distance and real chunks nearby.
+# Pair this with SURFACE_THEN_CHUNKS and INTERNAL_SERVER in DH.
+generator = "TURBO"
 real_chunks_nearby = true

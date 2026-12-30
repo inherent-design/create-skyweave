@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Creative building authoring from locked production content, without an independent set of content versions",
-  "prefixes": ["create", "macaws-", "rechiseled"],
+  "prefixes": ["create", "rechiseled"],
   "exclude": [
     "create-hostile-skies",
     "create-power-loader",

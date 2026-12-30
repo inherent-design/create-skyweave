@@ -13,7 +13,7 @@ AUTHORING_INPUTS = {'authoring/villages.json', 'authoring/prison-spatial.json',
                     'authoring/prison-shape.json', 'authoring/prison-dressing.json',
                     'authoring/prison-program.json', 'authoring/prison-stores.json',
                     'authoring/prison-alpha.json', 'authoring/prison-reserves.json',
-                    'authoring/conditional-block-loot.json', 'authoring/refurbished-furniture.json',
+                    'authoring/conditional-block-loot.json',
                     'authoring/content-retirements.json', 'authoring/resource-bundles.json',
                     'authoring/visual-patches.json'}
 

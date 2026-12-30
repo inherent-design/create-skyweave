@@ -1,6 +1,8 @@
 # World runtime authoring and adoption
 
-This branch builds a fresh-world candidate with Skyweave Islands revision 84 and Dynamic Waters 15.0.1. Use the [local build instructions](build.md#local-island-build) and the [current generation guide](worldgen.md#skyweave-islands-revision-84). Keep the original software, settings, and saved world together when returning to the previous release.
+This branch builds a fresh-world candidate with Skyweave Islands revision 90 and Dynamic Waters 15.0.1. Use the [local build instructions](build.md#local-island-build) and the [current generation guide](worldgen.md#skylands-preset). Keep the original software, settings, and saved world together when returning to the previous release.
+
+Use [Skylands intake](skylands-intake.md) to isolate the changed player action and choose a control. The table below assigns responsibility for delivery.
 
 ## Workstream ownership
 
@@ -11,7 +13,7 @@ This branch builds a fresh-world candidate with Skyweave Islands revision 84 and
 | Distant terrain | Skyweave and Distant Horizons | Compare actual columns and edits, including underside gaps, fluids, and light. Keep the cache tied to the level and save. |
 | Integrations and dimensions | Skyweave: Compatibility Patches | Check the selected feature switches on both sides. Keep Prison and Firelands separate from Overworld placement. |
 | Resources, defaults, and installation | Create: Skyweave | Compare both exported profiles, effective resources, and installed configuration. |
-| Renderer and shaders | Iris, Colorwheel, and the pack’s [Shader Lab](../../tools/shader-lab/README.md) | Rebuild affected recipes. Check the active renderer, material changes, and per-world cache behavior. |
+| Renderer and shaders | Skyweave supplies the world signal. Compat connects supported renderers. [Shader Lab](../../tools/shader-lab/README.md#island-environment) owns the exact recipes | Compare archive bytes, active uniforms and final frames separately. Include shaders off, a supported pack, an unknown pack, reload and moving geometry. |
 
 Wayfinder ships inside Compat. Keep the existing shortcut and permission checks. The server verifies distant targets against the actual landing and loaded constructs. Seeing a distant block grants no extra interaction range.
 
@@ -22,7 +24,7 @@ Full Longshot interactions and distant shadows remain separate work. Keep ordina
 - `empack.yml` selects providers. The lock records artifacts and `empack.bindings.yml` controls installation. Preserve the [managed and seed policies](authoring.md#installation-file-policies) and visible conflicts for edited files.
 - [Pack settings](../../authoring/island-settings.json) and the locked Skyweave preset produce the world definition. A saved world retains its generator. Preserve `skyweave-islands.json`, `level.dat`, the dimension data, and `create-sky-lod-world-id` together. Never clear a marker to bypass an incompatible definition.
 - [Dynamic Waters settings](../../overrides/common/config/dynamicwaters-common.toml) select `DYNAMIC` lowlands, `VALLEY_GORGE_TUNNEL`, arches, and fords. Normal and mountain tunnels are off. Skyweave supplies the island geometry and reserves structure support before cutting channels. Dynamic Waters applies river currents. Sable Beyond still handles ordinary water and lava.
-- [DH settings](../../overrides/common/config/DistantHorizons.toml) select `CHUNKS_ONLY` and `INTERNAL_SERVER`. Compare the effective worker count, duty time, and view distance with [graphics defaults](../graphics.md#distant-horizons-defaults). A visible LOD gives no authority to move a player or interact with an unloaded position.
+- [DH settings](../../overrides/common/config/DistantHorizons.toml) select `SURFACE_THEN_CHUNKS` with `INTERNAL_SERVER` and [Turbo](../../overrides/common/config/dhturbo-common.toml). Compare the effective worker count, duty time, and view distance with [graphics defaults](../graphics.md#distant-horizons-defaults). A visible LOD gives no authority to move a player or interact with an unloaded position.
 - The pack retains connector ranges 16/64/128, a Simulated rope ceiling of 255, Skybound rope and plunger separation of 64, pulley range 512, and ejector range 64. Use each tool’s native endpoint rules. Both CBC loading switches remain enabled. See [Longshot interactions](longshot-interactions.md).
 
 ## Candidate and release gates

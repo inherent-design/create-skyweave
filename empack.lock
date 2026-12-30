@@ -4,7 +4,6 @@ coverage:
   absolute_kinematics-1.0.1: unknown
   accessories: complete
   accessories-compat-layer: complete
-  additional-placements: complete
   aeronautics-delivery-quests: complete
   almostunified: complete
   amendments: complete
@@ -105,7 +104,6 @@ coverage:
   flightspeed: unknown
   forgified-fabric-api: complete
   fragmentum: complete
-  framework: complete
   fresh-animations: complete
   fresh-animations-details: complete
   fresh-animations-objects: complete
@@ -124,7 +122,6 @@ coverage:
   grassrise-mod: complete
   guard-villagers: complete
   hands-on-fishing: complete
-  hands-on-furniture: complete
   hoofprint: unknown
   illager-invasion: complete
   imguimc: complete
@@ -143,7 +140,6 @@ coverage:
   jamlib: complete
   jei: complete
   jrftl: complete
-  just-enough-structures: complete
   kaleidoscope-cookery: complete
   kaleidoscopetavern: complete
   keybind-atlas: complete
@@ -166,12 +162,8 @@ coverage:
   low-on-fire: complete
   low-shield-pack: complete
   luminous-lanterns: complete
-  macaws-doors: complete
   macaws-fences-and-walls: complete
-  macaws-paths-and-pavings: complete
   macaws-stairs: complete
-  macaws-trapdoors: complete
-  macaws-windows: complete
   mc2-interactive-foliage: complete
   mcqoy: unknown
   mezzconfig: complete
@@ -202,7 +194,6 @@ coverage:
   rechiseled-create: unknown
   reddens-stone-lanterns: complete
   reform: unknown
-  refurbished-furniture: complete
   reliable-emi: complete
   resource-pack-overrides: complete
   resourceful-lib: complete
@@ -461,61 +452,6 @@ dependencies:
       provider: modrinth
       selector: ySnjMzLg
     title: Accessories Compatibility Layer
-  additional-placements:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/f5TwOKkb/versions/ykbYfnDs/%5B1.21-1.21.1%20NeoForge%5D%20Additional%20Placements%203.0.1.jar
-        kind: provider
-        pin:
-          project:
-            project: f5TwOKkb
-            provider: modrinth
-          selection:
-            id: ykbYfnDs
-            provider: modrinth
-        slot: "[1.21-1.21.1 NeoForge] Additional Placements 3.0.1.jar"
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: bd3232abb1b968bdfce3630cabf5441bdbd1362f
-          sha512: >-
-            82f8f7f9ba1881df73cf9d83f9116846bd55694a26a6887b6b411d3d1c74b2a666f3a26ab989691604949d6c60a5dc380529a9a9fa53e025ea893a7f523139e6
-        size: 491946
-      placements:
-      - destination: mods/[1.21-1.21.1 NeoForge] Additional Placements 3.0.1.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: bd3232abb1b968bdfce3630cabf5441bdbd1362f
-          sha512: >-
-            82f8f7f9ba1881df73cf9d83f9116846bd55694a26a6887b6b411d3d1c74b2a666f3a26ab989691604949d6c60a5dc380529a9a9fa53e025ea893a7f523139e6
-        location: f5TwOKkb
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: f5TwOKkb
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: f5TwOKkb
-        provider: modrinth
-      selection:
-        id: ykbYfnDs
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: additional-placements
-    title: Additional Placements
   aeronautics-delivery-quests:
     content: mod
     files:
@@ -5777,56 +5713,6 @@ dependencies:
       provider: modrinth
       selector: fragmentum
     title: Fragmentum
-  framework:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - https://edge.forgecdn.net/files/7530/361/framework-neoforge-1.21.1-0.13.11.jar
-        kind: provider
-        pin:
-          project:
-            project: "549225"
-            provider: curseforge
-          selection:
-            id: "7530361"
-            provider: curseforge
-        slot: framework-neoforge-1.21.1-0.13.11.jar
-      expected:
-        accepted-observation: null
-        digests:
-          md5: 06f94f31d9e0b59c8b42a5b0df7013d6
-          sha1: e46eb138fbb13a12f37154fb4ec407d64b326475
-        size: 387334
-      placements:
-      - destination: mods/framework-neoforge-1.21.1-0.13.11.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          md5: 06f94f31d9e0b59c8b42a5b0df7013d6
-          sha1: e46eb138fbb13a12f37154fb4ec407d64b326475
-        location: "549225"
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: "549225"
-        provider: curseforge
-    incompatibilities: []
-    selection:
-      project:
-        project: "549225"
-        provider: curseforge
-      selection:
-        id: "7530361"
-        provider: curseforge
-    source-selector: null
-    title: Framework
   fresh-animations:
     content: resource-pack
     files:
@@ -6737,57 +6623,6 @@ dependencies:
       provider: curseforge
       selector: hands-on-fishing
     title: Hands-On Fishing
-  hands-on-furniture:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://edge.forgecdn.net/files/10270/289/handson_furniture-neoforge-1.21.1-1.4.0.jar
-        kind: provider
-        pin:
-          project:
-            project: "1809763"
-            provider: curseforge
-          selection:
-            id: "10270289"
-            provider: curseforge
-        slot: handson_furniture-neoforge-1.21.1-1.4.0.jar
-      expected:
-        accepted-observation: null
-        digests:
-          md5: d56da1d022586a1c027d58273169d1ef
-          sha1: 000d09958f14679fe54a71467418875873808610
-        size: 448444
-      placements:
-      - destination: mods/handson_furniture-neoforge-1.21.1-1.4.0.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          md5: d56da1d022586a1c027d58273169d1ef
-          sha1: 000d09958f14679fe54a71467418875873808610
-        location: "1809763"
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: "1809763"
-        provider: curseforge
-    incompatibilities: []
-    selection:
-      project:
-        project: "1809763"
-        provider: curseforge
-      selection:
-        id: "10270289"
-        provider: curseforge
-    source-selector: null
-    title: Hands-On Furniture
   hoofprint:
     content: mod
     files:
@@ -7703,61 +7538,6 @@ dependencies:
       provider: modrinth
       selector: jrftl
     title: Just Another Rotten Flesh to Leather Mod
-  just-enough-structures:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/FLDP7V2S/versions/8Vu713UG/JustEnoughStructures-neoforge-1.21.1-1.3.1.jar
-        kind: provider
-        pin:
-          project:
-            project: FLDP7V2S
-            provider: modrinth
-          selection:
-            id: 8Vu713UG
-            provider: modrinth
-        slot: JustEnoughStructures-neoforge-1.21.1-1.3.1.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 75ecce0686c6b71ce7d780fce2e8fa8ff782a71a
-          sha512: >-
-            4a3f684d215398f3e853a70527a05d82f860a3e285f77e432e33776a7c9c75cabdc399f5ac0476cc4c838c95c4f0904a889ec9045799ceef9479161224ce65be
-        size: 1288916
-      placements:
-      - destination: mods/JustEnoughStructures-neoforge-1.21.1-1.3.1.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 75ecce0686c6b71ce7d780fce2e8fa8ff782a71a
-          sha512: >-
-            4a3f684d215398f3e853a70527a05d82f860a3e285f77e432e33776a7c9c75cabdc399f5ac0476cc4c838c95c4f0904a889ec9045799ceef9479161224ce65be
-        location: FLDP7V2S
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: FLDP7V2S
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: FLDP7V2S
-        provider: modrinth
-      selection:
-        id: 8Vu713UG
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: just-enough-structures
-    title: Just Enough Structures
   kaleidoscope-cookery:
     content: mod
     files:
@@ -8927,61 +8707,6 @@ dependencies:
       provider: modrinth
       selector: 9k8RMjsM
     title: Luminous Lanterns x Punchy!
-  macaws-doors:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/kNxa8z3e/versions/u7BRX44F/mcw-doors-1.1.5-mc1.21.1neoforge.jar
-        kind: provider
-        pin:
-          project:
-            project: kNxa8z3e
-            provider: modrinth
-          selection:
-            id: u7BRX44F
-            provider: modrinth
-        slot: mcw-doors-1.1.5-mc1.21.1neoforge.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: c127904f23db1a641dd9e065ec51c5c177cb4cd7
-          sha512: >-
-            43ddf00be46af91c009a95392a094f05017155214c46c7980042cbcf871864dc792416497019e688eb558897c87848bd70c282ec4a6d7b268e1ba30389ba987a
-        size: 1190404
-      placements:
-      - destination: mods/mcw-doors-1.1.5-mc1.21.1neoforge.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: c127904f23db1a641dd9e065ec51c5c177cb4cd7
-          sha512: >-
-            43ddf00be46af91c009a95392a094f05017155214c46c7980042cbcf871864dc792416497019e688eb558897c87848bd70c282ec4a6d7b268e1ba30389ba987a
-        location: kNxa8z3e
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: kNxa8z3e
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: kNxa8z3e
-        provider: modrinth
-      selection:
-        id: u7BRX44F
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: kNxa8z3e
-    title: Macaw's Doors
   macaws-fences-and-walls:
     content: mod
     files:
@@ -9037,61 +8762,6 @@ dependencies:
       provider: modrinth
       selector: GmwLse2I
     title: Macaw's Fences and Walls
-  macaws-paths-and-pavings:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/VRLhWB91/versions/tlymsxUG/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar
-        kind: provider
-        pin:
-          project:
-            project: VRLhWB91
-            provider: modrinth
-          selection:
-            id: tlymsxUG
-            provider: modrinth
-        slot: mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 4bb7e1d28eef19f87438881b0f582a15297b95ae
-          sha512: >-
-            8a7bc0100e57369fdcfbb65164fdf97cd7f6a931882d0f63aae15fd3db8975a78cc8734f34f640a5790dddaca5883d8e97117e7966dab50de479b1a8f3662678
-        size: 777742
-      placements:
-      - destination: mods/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 4bb7e1d28eef19f87438881b0f582a15297b95ae
-          sha512: >-
-            8a7bc0100e57369fdcfbb65164fdf97cd7f6a931882d0f63aae15fd3db8975a78cc8734f34f640a5790dddaca5883d8e97117e7966dab50de479b1a8f3662678
-        location: VRLhWB91
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: VRLhWB91
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: VRLhWB91
-        provider: modrinth
-      selection:
-        id: tlymsxUG
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: VRLhWB91
-    title: Macaw's Paths and Pavings
   macaws-stairs:
     content: mod
     files:
@@ -9147,116 +8817,6 @@ dependencies:
       provider: modrinth
       selector: iP3wH1ha
     title: Macaw's Stairs
-  macaws-trapdoors:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/n2fvCDlM/versions/StnP0RNi/mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar
-        kind: provider
-        pin:
-          project:
-            project: n2fvCDlM
-            provider: modrinth
-          selection:
-            id: StnP0RNi
-            provider: modrinth
-        slot: mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: 1f8b59e31f889f53b6296b42ee09d447e7e56620
-          sha512: >-
-            70721b55802192d678b6fb66619c6e210a49d5e829fc1951c70c27d8ed940c446979e36dd06221c6a35e358e97fb57c22c41ed0b24cd6d03519926b81d58d4b4
-        size: 572870
-      placements:
-      - destination: mods/mcw-trapdoors-1.1.5-mc1.21.1neoforge.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: 1f8b59e31f889f53b6296b42ee09d447e7e56620
-          sha512: >-
-            70721b55802192d678b6fb66619c6e210a49d5e829fc1951c70c27d8ed940c446979e36dd06221c6a35e358e97fb57c22c41ed0b24cd6d03519926b81d58d4b4
-        location: n2fvCDlM
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: n2fvCDlM
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: n2fvCDlM
-        provider: modrinth
-      selection:
-        id: StnP0RNi
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: n2fvCDlM
-    title: Macaw's Trapdoors
-  macaws-windows:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://cdn.modrinth.com/data/C7I0BCni/versions/rQUE4LCz/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar
-        kind: provider
-        pin:
-          project:
-            project: C7I0BCni
-            provider: modrinth
-          selection:
-            id: rQUE4LCz
-            provider: modrinth
-        slot: mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar
-      expected:
-        accepted-observation: null
-        digests:
-          sha1: eb1d3c118acb450cc2fe14c2ce7ce247a1bca60c
-          sha512: >-
-            7628aa390a689a211013e5856cca1c695729b1faa7e20da16fa1f8a3822d5b569631829e91222caa8f1b27c4a7d28ab49110502551551216de2fb471b6f2549f
-        size: 1261268
-      placements:
-      - destination: mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          sha1: eb1d3c118acb450cc2fe14c2ce7ce247a1bca60c
-          sha512: >-
-            7628aa390a689a211013e5856cca1c695729b1faa7e20da16fa1f8a3822d5b569631829e91222caa8f1b27c4a7d28ab49110502551551216de2fb471b6f2549f
-        location: C7I0BCni
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: C7I0BCni
-        provider: modrinth
-    incompatibilities: []
-    selection:
-      project:
-        project: C7I0BCni
-        provider: modrinth
-      selection:
-        id: rQUE4LCz
-        provider: modrinth
-    source-selector:
-      provider: modrinth
-      selector: C7I0BCni
-    title: Macaw's Windows
   mc2-interactive-foliage:
     content: mod
     files:
@@ -10795,57 +10355,6 @@ dependencies:
     selection: null
     source-selector: null
     title: reform
-  refurbished-furniture:
-    content: mod
-    files:
-    - acquisition:
-        downloads:
-        - >-
-          https://edge.forgecdn.net/files/7473/565/refurbished_furniture-neoforge-1.21.1-1.0.22.jar
-        kind: provider
-        pin:
-          project:
-            project: "897116"
-            provider: curseforge
-          selection:
-            id: "7473565"
-            provider: curseforge
-        slot: refurbished_furniture-neoforge-1.21.1-1.0.22.jar
-      expected:
-        accepted-observation: null
-        digests:
-          md5: 7379bc72b92f838949c073961dc72351
-          sha1: 6c209e6b755ff26218efd55aedf2dea49183d29b
-        size: 7133477
-      placements:
-      - destination: mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar
-        environment:
-          client: required
-          server: required
-        layer: common
-      provenance:
-        conversions: []
-        declared-digests:
-          md5: 7379bc72b92f838949c073961dc72351
-          sha1: 6c209e6b755ff26218efd55aedf2dea49183d29b
-        location: "897116"
-        source: provider-catalog
-      slot: primary
-    identity:
-      kind: provider
-      project:
-        project: "897116"
-        provider: curseforge
-    incompatibilities: []
-    selection:
-      project:
-        project: "897116"
-        provider: curseforge
-      selection:
-        id: "7473565"
-        provider: curseforge
-    source-selector: null
-    title: "MrCrayfish's Furniture Mod: Refurbished"
   reliable-emi:
     content: mod
     files:
@@ -11727,13 +11236,13 @@ dependencies:
     files:
     - acquisition:
         kind: local
-        path: .local-artifacts/skyweave-4680b6fd682a3e98.jar
+        path: .local-artifacts/skyweave-753669eb87a286d8.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 4680b6fd682a3e98e7ceb935fe7e3f8a9a4f74cdbf5cdde1cc5b1fb040665268
+          sha256: 753669eb87a286d802d645c0cf8b297135831af2b0f8a8a8b3be2fba7a204bef
           sha512: >-
-            8557110916a78afdef764ab862cb36072f08be5214233ae36e5be857c255bf724e0bdf2e5b45ee057771a738fb3c79dceeb5498e7a2a97bb59b30d7be324623e
+            a30e091045d1a9548688210b302ab62199fe3525e1c041da1edba887f8380f8f970cc11b95e18c21ea50a02720df3d0ca285c2a92a3ec1d3692eaa1334f7bf14
         size: null
       placements:
       - destination: mods/skyweave.jar
@@ -11773,10 +11282,54 @@ dependencies:
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 4680b6fd682a3e98e7ceb935fe7e3f8a9a4f74cdbf5cdde1cc5b1fb040665268
+          sha256: 753669eb87a286d802d645c0cf8b297135831af2b0f8a8a8b3be2fba7a204bef
           sha512: >-
-            8557110916a78afdef764ab862cb36072f08be5214233ae36e5be857c255bf724e0bdf2e5b45ee057771a738fb3c79dceeb5498e7a2a97bb59b30d7be324623e
+            a30e091045d1a9548688210b302ab62199fe3525e1c041da1edba887f8380f8f970cc11b95e18c21ea50a02720df3d0ca285c2a92a3ec1d3692eaa1334f7bf14
         location: null
         source: local-file
       slot: primary
@@ -11792,13 +11345,13 @@ dependencies:
     files:
     - acquisition:
         kind: local
-        path: .local-artifacts/skyweave-compat-62c4baa5f20a98ac.jar
+        path: .local-artifacts/skyweave-compat-f07e4b3b10fda89b.jar
       expected:
         accepted-observation: null
         digests:
-          sha256: 62c4baa5f20a98aca4b1c4a498329af4ff47064732c00ff43ee9e96e578d460d
+          sha256: f07e4b3b10fda89b7e3965d1d5164db62fd7284dd2102754d292d64f40880cea
           sha512: >-
-            2cc2557e731dc5d54b9319e7232711a913b7ba7dee8b6c5f253346c481ebc13953c6a619919416ed3a40dba94fa41acc5475c4792ecf5179083f978e0d85fada
+            d77da9e531644ef2bd9ba7cc7022a4af9e4f71bce6d5688e717c526c04b33db2131635f9049fa6cddeb94b30829143b7737e6aee79aa3ecac39b5a53d421abb9
         size: null
       placements:
       - destination: mods/skyweave-compat.jar
@@ -11827,10 +11380,23 @@ dependencies:
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
         - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
+        - Explicit acceptance of changed tracked bytes
         declared-digests:
-          sha256: 62c4baa5f20a98aca4b1c4a498329af4ff47064732c00ff43ee9e96e578d460d
+          sha256: f07e4b3b10fda89b7e3965d1d5164db62fd7284dd2102754d292d64f40880cea
           sha512: >-
-            2cc2557e731dc5d54b9319e7232711a913b7ba7dee8b6c5f253346c481ebc13953c6a619919416ed3a40dba94fa41acc5475c4792ecf5179083f978e0d85fada
+            d77da9e531644ef2bd9ba7cc7022a4af9e4f71bce6d5688e717c526c04b33db2131635f9049fa6cddeb94b30829143b7737e6aee79aa3ecac39b5a53d421abb9
         location: null
         source: local-file
       slot: primary
@@ -13666,7 +13232,7 @@ dependencies:
       provider: modrinth
       selector: yungs-better-witch-huts
     title: YUNG's Better Witch Huts
-intent-revision: 910a65bdf80f1af1be6fcfbf37f389a7c0946f23b7cf1e7f143aaafc838d82d4
+intent-revision: d6c9f4fff385916ea4df462d176ead23701cf19fbbc0d221866f3c0bb4c4c662
 java-policy:
   historical-minimum: 21
   id: empack-java-1
@@ -13785,9 +13351,6 @@ required-edges:
   - kotlin-for-forge
   hands-on-fishing:
   - diegesis-api
-  hands-on-furniture:
-  - diegesis-api
-  - refurbished-furniture
   illager-invasion:
   - puzzles-lib
   inventory-profiles-next:
@@ -13832,8 +13395,6 @@ required-edges:
   - create
   questlog:
   - cloth-config
-  refurbished-furniture:
-  - framework
   reliable-emi:
   - emi
   - yacl

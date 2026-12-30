@@ -34,7 +34,7 @@ Start with [contributing](contributing.md) for the source layout, tools, and che
 ## Worlds, structures, and building
 
 - [Debug World](debug-world.md): Generated districts, native placement checks and safe fixture installation.
-- [World generation](worldgen.md): Spacing policy and biome compatibility.
+- [Skylands intake](skylands-intake.md) and [world generation](worldgen.md) cover the effect of a change, the selected preset and the previous generator.
 - [Island generation reference](island-generation.md): Biome eligibility, archetypes, descriptor combinations and shaping/placement controls.
 - [Terrain and structure candidates](worldgen-candidates.md): Selected projects, exclusions and integration review.
 - [Building authoring](building-authoring.md): Isolated Mighty workshop, deterministic templates, owner review, and inactive village admission.
@@ -43,7 +43,7 @@ Start with [contributing](contributing.md) for the source layout, tools, and che
 - [Building weights](weights.md): Classification policy, multipart decisions and native verification.
 - [Construction and markings](construction.md): Selected Offgrid placement, Chalk defaults, and integration ownership.
 - [EMI catalog](emi-catalog.md) and [grouping policy](emi-grouping-policy.md): Current resource ownership, acquisition/furniture/material priorities, and qualification limits.
-- [Furniture policy](construction.md#furniture-policy) and [original review](refurbished-furniture-review.md): Shipped restrictions and retained comparison; replacement acquisition recipes remain deferred.
+- [Construction and furniture](construction.md#furniture-policy) and [earlier furniture audit](refurbished-furniture-review.md)
 - [Construction candidates](construction-candidates.md): Amendments, Supplementaries, and FWA feature overlap and proposed trials.
 
 ## Rendering, filming, and runtime

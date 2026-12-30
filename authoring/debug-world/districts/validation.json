@@ -18,10 +18,6 @@
           "block": "minecraft:glass"
         },
         {
-          "recipe": "window",
-          "block": "mcwwindows:birch_window"
-        },
-        {
           "recipe": "pane",
           "block": "minecraft:glass_pane"
         },

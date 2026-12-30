@@ -124,6 +124,10 @@ This does not establish owner acceptance, general performance gains, OS pointer/
 
 The fresh disposable packaged-mod title check reached public Compat 0.42.1 and all three new mods with 224 native, 61 IPN and 25 EMI bindings and exited normally. An earlier full selection on Compat 0.42.0 failed with duplicate Create client extensions for `create:cardboard_helmet`; the Beyond-absent control, a read-only registration-observer run and subsequent uninstrumented full retries passed. The observer recorded one helmet builder and one dispatch through Create Deco's early `AllItems` initialization. This does not identify the failed run's duplicate producer, establish that Beyond or Compat caused it, or show that a later release repaired it. Retain the intermittent startup report; the named-bootstrap title checks do not qualify production Prism, world or physics interactions.
 
+### Listener registration under parallel startup
+
+With Registrate 1.3.0+67 and Azimuth 1.4.10, a queued listener can be flushed twice when two workers attach new listeners to the same owner. Compat serializes the shared table and flush through `create.listener_registration`. An isolated recording bus with a waiting NORMAL listener, two concurrent LOW additions, and a subsequent HIGH addition received NORMAL twice before this change and once after. Both LOW registrations remained. The original client crash lacks this trace. Preserve its report and check a clean client entry separately.
+
 ## Snow and ground cover
 
 The selected pair passed a disposable minimum NeoForge 21.1.265 dedicated startup, placement of the native pine feature, and normal shutdown. This is source/loader/native-feature qualification, not a rendered full-pack snow scene or proof of every modded tree, moving Sable body, stacked island, or C2ME generation order. Generation changes primarily affect new trees/chunks; Snow Under Trees also has its independent snowfall tick path for loaded terrain.

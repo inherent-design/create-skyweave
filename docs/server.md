@@ -34,7 +34,7 @@ Use Java 21's default G1 collector as the server baseline. Client ZGC settings d
 
 ## Terrain and distant generation
 
-DH uses `CHUNKS_ONLY` and `INTERNAL_SERVER` to build LODs from real generated chunks. Keep `create-sky-lod-world-id` with its world when backing up or restoring. Different saves with the same seed use separate client caches. Skyweave excludes Sable’s ship storage from distant terrain.
+The Skylands playtest starts with distant previews and nearby real chunks. Check [both generation settings](graphics.md#distant-horizons-defaults) on a new installation. Existing hosts keep their own settings. Keep `create-sky-lod-world-id` with its world when backing up or restoring. Different saves with the same seed use separate client caches. Skyweave excludes Sable’s ship storage from distant terrain.
 
 Authored workers are two threads at runtime ratio 0.5. To recalculate the LOW_IMPACT count for the host, run:
 
@@ -79,13 +79,13 @@ The Overworld DH database is `game/world/data/DistantHorizons.sqlite`; other dim
 
 Pregeneration writes real chunks and LODs to the selected world and can use substantial disk space. It does not require deleting an existing world. Preserve its generation identity and verify the intended dimension and center before starting.
 
-With the selected DH `CHUNKS_ONLY` / `INTERNAL_SERVER` configuration, use the server console without a leading slash:
+For native pregeneration, use the [real-chunk settings](graphics.md#distant-horizons-defaults) before startup. Run these commands in the server console without a leading slash.
 
 ```text
 dh pregen start minecraft:overworld 0 0 1024
 dh pregen status
 ```
 
-The radius is **1024 chunks**, or **16,384 blocks**; X/Z are block coordinates. This example centers on the world origin, not spawn. Replace the center/radius deliberately; the selected command accepts a minimum radius of 32 chunks. `dh pregen stop` requests cancellation.
+This example covers **1,024 chunks** or **16,384 blocks** from the world origin. Choose the X/Z center in blocks and a radius of at least 32 chunks. `dh pregen stop` requests cancellation.
 
 Only when intentionally replacing a world: stop the server, verify a complete world/configuration backup, and retire the old world at the configured `level-name` path. Leave `level-seed=` blank for a random seed. Do not carry over `level.dat`, regions, or DH databases into that new world. Retain installation identity and access lists. An ordinary release update is not authorization for this reset.

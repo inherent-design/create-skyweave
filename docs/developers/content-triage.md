@@ -8,6 +8,8 @@ Record the intended player-visible behavior, an unchanged comparison, and what m
 
 Identify the effective owners, including resource priority and conditional definitions: who selects the item/model or recipe, consumes input, permits the action, renders it, and persists its result? Search existing Compat features, standalone patches, pack overrides, and native integrations before adding another fix. Similar appearance is insufficient to remove unique content or assume equivalent physics. Keep standalone defaults distinct from deliberate pack tuning.
 
+For a world or renderer change, use [Skylands intake](skylands-intake.md) to trace the effective writer, including code that bypasses the expected data path.
+
 ## Put the change with its owner
 
 | Change | Owner and review route |

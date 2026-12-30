@@ -65,7 +65,7 @@
   "directory": [
     {
       "title": "Transparency and connected surfaces",
-      "districts": ["glass", "windows", "panes", "mesh"]
+      "districts": ["glass", "panes", "mesh"]
     },
     {
       "title": "Materials and placement",

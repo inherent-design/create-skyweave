@@ -8,9 +8,7 @@ The [shader lab](../../tools/shader-lab/README.md) owns BSL/Colorwheel, Compleme
 
 ## Furniture restriction sources
 
-`authoring/refurbished-furniture.json` records the reviewed provider artifact and exact item, block, and recipe identities. `scripts/build-resource-patches.py` validates the selected artifact and compiles the optional restriction tags and retired recipes; edit the authoring source rather than generated JAR entries. The [construction policy](construction.md#furniture-policy) owns the selected behavior, and `authoring/emi-groups.json` keeps the retained furniture families together.
-
-`authoring/content-retirements.json` records the separate, exact cross-provider construction cuts. Its compiler validates the locked artifacts, retires selected recipes and recipe-book advancements, and extends the existing content-policy item/block tags without changing loot or saved identities. The legacy `disabled_furniture_items` and `disabled_furniture_blocks` wire IDs are namespace-independent inputs to the current Compat callbacks; retain them while that public consumer is selected. Keep the Refurbished content-policy adaptation enabled in this pack. Its explicit Off state restores runtime use but does not recreate pack-retired recipes or catalogue entries.
+`authoring/content-retirements.json` controls the construction cuts. The compiler checks provider artifacts and emits recipe and advancement overrides plus `retired_construction_items` and `retired_construction_blocks` tags. The Compat Deco and DnD adapter enforces those tags independently of furniture providers.
 
 ## Conditional resource packs
 
@@ -18,23 +16,29 @@ The [shader lab](../../tools/shader-lab/README.md) owns BSL/Colorwheel, Compleme
 
 Adding a registry entry packages its files; it does not invent a native feature or register another pack automatically. Reuse the corresponding Compat admission/registration owner, preserve its supported providers and Off path, and qualify the effective repository side and resource priority. The digest describes all relative filenames and their content, so additions, omissions, and changed bytes require deliberate readmission.
 
-The Parachutist equipment, Red Bull, and assembly-icon packs use this owner. Compat 0.56.0 consumes their qualified directories inside Resource Patches, preserving the existing pack IDs and priority. Equipment and Red Bull enter server data only with their respective switches; icons enter client resources only with the equipment switch. A present but mismatched bundled pack is refused rather than silently replaced by an older external file. Changes to the qualified data require matching Compat admission.
+The Parachutist equipment, Red Bull, and assembly-icon packs use this owner. Compat consumes their qualified directories inside Resource Patches, preserving the existing pack IDs and priority. Equipment and Red Bull enter server data only with their respective switches; icons enter client resources only with the equipment switch. A present but mismatched bundled pack is refused rather than silently replaced by an older external file. Changes to the qualified data require matching Compat admission.
 
-The pack requires Compat 0.59.0 or later and no longer exports the three external ZIP transports or their managed bindings. Keep one canonical bundled source; a second always-active copy of those recipes or icons must not be added to the root resource tree. The builder retains explicit compatibility-export support for consumers that actually need it, with exact-byte and side checks, but the current registry selects none.
+Use the [Resource Patches manifest](../../resource-patches/META-INF/neoforge.mods.toml) for the required Compat range and [the lock](../../empack.lock) for the selected artifact. This branch requires at least `0.59.1-worldgen-intake.2`. If a bundle changes, update the admitted digest and review the dependency floor together. The pack no longer exports the three external ZIPs or their managed bindings. Keep one canonical bundled source. The registry currently selects no compatibility exports.
 
 ### Island ore rules
 
-Use the server bundle in `resource-patches/packs/island-ores`. The Compat ore adapter checks its content digest when enabled. Keep the bundle and `authoring/resource-bundles.json` in sync with the consumer. No separate ZIP is needed. The [mining guide](../mining.md) describes the effect for players.
+Start with [Skylands intake](skylands-intake.md) and [the current preset](worldgen.md#island-ore-placement). Edit the [server bundle](../../resource-patches/packs/island-ores/data/create_skyweave/skyweave/) and update its [registry entry](../../authoring/resource-bundles.json). Compat verifies the bundled tree before exposing it. Skyweave then reads the effective data, including higher-priority replacements. No extra ZIP is needed.
 
-The 14-rule bundle requires Compat 0.59.0. Update the Resource Patches dependency floor and the pack selection whenever an earlier loader would reject a new digest. Restore the matching pack and world backup together if the check fails.
+The bundled policy lives under `data/create_skyweave/skyweave/ore_policy` and uses schema 1. `REVIEWED` applies explicit rules alongside known roots. `AUTOMATIC` also considers ordinary unlisted underground ores with recognized placement chains, stone predicates and ore outputs. An absent optional provider can leave a rule inactive. Inspect provider switches before diagnosing a missing attachment.
 
-Under `data/create_skyweave/skyweave`, choose a single schema 1 policy in `ore_policy`. LEGACY keeps the original tags. REVIEWED applies explicit rules. AUTOMATIC also accepts ordinary unlisted underground ores with known stone predicates, recognized ore outputs and a supported placement chain. Leave an absent optional provider out of the running roster. A required rule must match its placed feature.
+Each file in `ore_rules` names one placed feature and family. A higher pack can replace the same path as a unit. Two paths targeting the same feature conflict. Keep mod-specific rules optional where the provider is optional.
 
-To review another ore, inspect the effective biome attachment, configured targets and modifier order. Add one file to `ore_rules` using a neighboring example. Set the full placed feature and family IDs. Keep optional mod rules optional. Use ADAPT with a named `ore_profiles` entry for an ordinary ore, LEGACY for prior behavior or NATIVE to leave both remaps off. The latter two need an empty profile. A feature can have only one rule. Schema 2 profiles set upward expansion, cover, minimum thickness and bounded search. The deep profile keeps the lowest origin, extends the range by 10% of its original depth up to 16 blocks, and requires no extra cover on either face. Reference profiles keep the geological band. Rarity, filters, size variants and discard chance remain upstream.
+Check the effective ore folders across all selected namespaces. The current reader expects one policy in total. Adding another under a new namespace still conflicts. Isolate a separate set in a development profile, or override an existing file at its original key.
 
-Rule schema 1 keeps the provider count. Rule schema 2 adds two required integers for a reviewed ADAPT root. Set `expectedCount` to the original fixed count and `attempts` to the higher repeat count (maximum 256). A changed provider count, uniform range or rarity filter fails admission. The four tuned rules raise ordinary diamond and platinum from 7 to 11, ordinary redstone from 4 to 6 and lower redstone from 8 to 10. These values enter saved generation identity. Restore matching rules for previously admitted saves.
+| Action | Profile | Result in the regional program |
+| --- | --- | --- |
+| `ADAPT` | Named entry in `ore_profiles` | Apply its geological band, cover and bounded search. Admitted veins use zero air-exposure discard. |
+| `LEGACY` | Empty string | Use the reference band for a recognized root. Preserve native enablement and the same zero-discard policy for the admitted vein. |
+| `NATIVE` | Empty string | Leave the root on its native placement path and keep its own exposure behavior. |
 
-Run the bundle tests and build Resource Patches. Compare actual attached roots, distribution and exact reopened positions on disposable worlds. Keep Create zinc behind its native config filter. Keep extra badlands gold separate. Never migrate a populated world by editing its marker.
+Profile schema 2 controls expansion, cover, thickness and alternatives. The deep profile keeps the lower anchor, permits expansion up to 16 blocks, requires 64 blocks of thickness and adds no cover on either face. Its three alternatives stay inside the source chunk. A rejected alternative does not earn another draw.
+
+Rule schema 1 keeps the upstream count. Schema 2 requires an `ADAPT` root with a positive fixed `expectedCount` and higher `attempts` up to 256. Count drift or a changed placement chain needs review. The [bundle test](../../tests/test_island_ores.py) records the four tuned counts. Check the actual attached roots, zinc filter, extra badlands gold, exposed hosts and positions on reopen. Restore matching rules for previously admitted saves. Never edit a save marker to bypass a mismatch.
 
 ## Compat-owned registered content
 
@@ -80,8 +84,6 @@ Generated SNBT and the manifest remain in Git for review. The compiler follows t
 Run `empack sync --materialize` after changing file policies. Build and instance installation are separate operations. Generated FTB locale files are native SNBT; they do not require the resource JAR. The resource JAR still packages maintained resources and frozen Questlog translations. A successful build does not prove native task triggers, team claims, language switching or playable progression.
 
 ## Glass support resources
-
-The Macaw mosaic profile in `resource-patches/assets/skyweave_compat/transparency/` replaces Compat's same-ID default through normal resource priority. Maintain actual registered blocks/panes, not every translucent or similarly named window. Other topology or provider changes require native geometry/CT/reload qualification. Rebuild Resource Patches, verify the winning profile and check the affected shader combinations; the builder's file equality alone does not qualify rendering. Runtime adapters, schema limits and fallback behavior belong to [Compat's glass contract](https://github.com/inherent-design/skyweave-compat/blob/main/docs/developers/rendering.md#glass-backfaces).
 
 ## Configuration register
 

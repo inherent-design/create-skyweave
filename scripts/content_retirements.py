@@ -2,7 +2,8 @@
 import hashlib
 import json
 import re
-from refurbished_furniture import DISABLED
+
+DISABLED = {'neoforge:conditions': [{'type': 'neoforge:false'}]}
 
 ID = re.compile(r'[a-z0-9_.-]+:[a-z0-9_./-]+\Z')
 
@@ -55,13 +56,9 @@ def add_to(output, document):
         raise ValueError('Retired resources overlap another authored owner')
     for key, value in generated.items():
         output[key] = (json.dumps(value, indent=2) + '\n').encode()
-    # Public Compat's existing callback contract is namespace-independent. Retain
-    # these stable wire IDs instead of shipping a second set of global hooks.
     for kind, values in retired.items():
-        key = f'data/skyweave_compat/tags/{kind}/disabled_furniture_{kind}s.json'
-        native = json.loads(output[key])
-        existing = {v['id'] for v in native['values']}
-        if existing & values:
-            raise ValueError('Construction retirement overlaps the furniture policy')
-        native['values'].extend({'id': value, 'required': False} for value in sorted(values))
+        key = f'data/skyweave_compat/tags/{kind}/retired_construction_{kind}s.json'
+        if key in output:
+            raise ValueError('Construction retirement tags overlap another authored owner')
+        native = {'replace': False, 'values': [{'id': value, 'required': False} for value in sorted(values)]}
         output[key] = (json.dumps(native, indent=2) + '\n').encode()

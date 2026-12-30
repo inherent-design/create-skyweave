@@ -34,6 +34,8 @@ Bindings place original inputs outside Iris's list from installation onward. Col
 
 A cache key covers canonical recipe data, actual input digests and engine revision. Receipts also verify output bytes. A missing/corrupt result can be restored; unchanged launches perform no shader writes and need no downloads. An instance lock and atomic publication protect rebuilds. The Compat configuration screen shows per-recipe state and provides **Rebuild shaders**, closing Iris's archive before publication. Errors retain previous verified bytes, but an incompatible or failed selected recipe is not silently loaded as an old or baseline shader.
 
+On a fresh installation Iris reads the file named `<output>.txt` under `shaderpacks/`. Change its name with the recipe output and update both Empack bindings and the authoring record. Keep `settings.seedSha256` aligned with the shipped bytes.
+
 Name changes migrate only that recipe's recorded selection. First input adoption additionally needs the exact original playable archive; `settings.fromInput` names the hash-qualified input and cannot grant authority from a filename alone. If that archive was already removed, choose the generated shader once in Iris. Compatible presets are copied only to an absent destination or a recipe-qualified unchanged seed; explicit option renames belong in the recipe. Enablement and other shader selections are preserved. Unrelated shaders and presets are never retired by directory cleanup.
 
 ## Window materials
@@ -44,9 +46,21 @@ Partial-alpha windows retain their original lighting IDs. Opaque frame texels lo
 
 ## Island environment
 
-Complementary and BSL also consume narrow Compat uniforms: `skyweaveWorld`, `skyweaveVoidVisuals` and `skyweaveOpenSky`. In marked worlds they replace selected vanilla-altitude cave/bedrock fades with available exposure and light. Foreign worlds, underwater rendering, genuine enclosed rooms and status effects retain their own paths. This is separate from the glass material classification.
+The pack selects the inputs and recipes. Shader Lab and the client run the same Compat engine. Keep the lab runner aligned with the pack's Compat artifact. Skyweave supplies the island effect. Compat registers the corresponding Iris uniforms. Shader-specific paths, anchors, occurrence counts and edits belong in the [recipes](../../overrides/client/config/skyweave/shaders/recipes).
 
-Native cloud height comes from Compat's dimension-effects provider; independent shader cloud layers need not share that height. Iris precipitation uses the same reference-temperature policy as native island weather. Do not globally rescale camera altitude, sea level or every atmospheric option. Unknown shaders do not automatically gain these corrections. Photon remains source/config reviewed on unsupported Apple hardware.
+| Recipe and inputs | What to verify in the assembled archive |
+| --- | --- |
+| [BSL 10.1.10 and Colorwheel 1.0.5](../../overrides/client/config/skyweave/shaders/recipes/bsl-colorwheel.json) · 0.3.6 | Confirm `RGBA8` for `oit.gbuffers.colortex8.format` in `shaders/colorwheel.properties`. One `skyweaveDeepDark` declaration in `shaders/lib/skyweaveEnvironment.glsl` and two references in `shaders/lib/atmospherics/sky.glsl` |
+| [Complementary Unbound r5.10.1 and Euphoria 1.11.8](../../overrides/client/config/skyweave/shaders/recipes/complementary-euphoria-skyweave.json) · 0.4.7 | Same declaration and four references in the sky file |
+| [Photon 1.4](../../overrides/client/config/skyweave/shaders/recipes/photon-skyweave.json) · 0.3.3 | One declaration in `shaders/lib/skyweaveEnvironment.glsl` and two uses in the Overworld branch of `shaders/include/sky/sky.glsl`. Apply the island color after clouds and before underground darkening. |
+
+The same include supplies `skyweaveAir`. Its three values describe the change in density at the camera, the separation of vertical layers, and local mist. Zero preserves the pack's fog. BSL modifies air before its weather limit, Complementary before its altitude response, and Photon in analytic air mass and once per ray before volumetric integration. Check both terrain depths with the same camera. Preserve each pack's sky, cloud, weather, water, and status-effect paths. The render owner controls its own fog. Avoid adding a second full-screen pass.
+
+On an update, verify the source hashes, operation counts and output first. Then check the selected archive, live uniform and visible result independently. Use [Skylands intake](../../docs/developers/skylands-intake.md) for the pack check. A valid shader without a hook keeps its own sky. If assembly fails for the selected output, Compat cancels that load. Preserve the diagnostic and selection.
+
+Complementary and BSL use `skyweaveWorld`, `skyweaveVoidVisuals` and `skyweaveOpenSky` to correct selected altitude-based cave and bedrock fades. Keep those signals separate from the island effect. Check foreign worlds, underwater rendering, enclosed rooms and status effects.
+
+Photon 1.4 requests vanilla clouds off. Compare its cumulus and altocumulus settings individually before attributing a second layer to the game. Compat supplies the native cloud height. Shader clouds may have a separate height. Iris precipitation uses the reference-temperature policy for native island weather. Keep those mechanics independent of sky and air-fog appearance.
 
 ## DH shadows
 

@@ -1,8 +1,8 @@
 # Input ownership and controls
 
-The native inventory records the post-removal local upkeep candidate at the title screen, before the follow-up F12 structure-browser and Mod+X Wayfinder defaults. Its scope names the exact release and artifacts and excludes unpublished Prison work; it does not qualify that separate Main assembly or actual gameplay input dispatch.
+The [inventory](keybind-inventory.md) is an earlier native capture. Removed providers and earlier shortcuts remain there for reproducibility. Intake leaves bare F12 unassigned by the pack.
 
-The construction selection uses Offgrid and Additional Placements for native placement and seeds Effortless's radial menu on plain Left Alt. CNM and its Left Alt shape chooser are removed. Preserve existing player preferences and attributable earlier captures; old CNM modifier/focus checks remain historical evidence, not an active pack input owner.
+The construction selection uses Offgrid for native placement and seeds Effortless's radial menu on plain Left Alt. CNM and its Left Alt shape chooser are removed. Preserve existing player preferences and attributable earlier captures; old CNM modifier/focus checks remain historical evidence, not an active pack input owner.
 
 Use this index when adding a mod, changing an interaction, or updating controls. It separates actual configured bindings from the conditions under which a consumer may use them. Player instructions remain in [getting started](../getting-started.md#controls), [inventory](../inventory.md), [movement and combat](../movement-combat.md), [journal](../journal.md), and [filming](../filming.md).
 
@@ -30,7 +30,7 @@ The selected Axiom authoring defaults are **Right Shift** for its editor and hel
 
 The current capture includes the selected Parachutist provider. Original Reliable Gliders findings remain in the dated input-review record; they are not current provider inventory. Existing player seeds still require their own conflict check.
 
-Offgrid adds no keybinding; placement follows native Use and hit geometry. Chalk also adds no registered global mapping: ordinary Use draws, Sneak+Use opens symbol selection, and its box has an item-local selection screen. Additional Placements registers `key.additionalplacements.placement_toggle` unbound by default; no new shortcut is seeded. A quick press toggles placement logic, while holding longer than its configured quick-press interval temporarily inverts it until release. This is an exact-artifact input review, not physical-input qualification; no CNM chooser is selected. Native drawing and save/reopen checks do not qualify every competing Use owner or focused screen.
+Offgrid adds no keybinding; placement follows native Use and hit geometry. Chalk also adds no registered global mapping: ordinary Use draws, Sneak+Use opens symbol selection, and its box has an item-local selection screen.
 
 The fishing additions have a separate source review; they are not yet part of the stored full-pack registration snapshot. Starcatcher registers Space for its minigame, Tab for tournament expansion, and an unassigned guide binding. The selected native configs disable its minigame but retain guide-key admission. Tab can still change the tournament overlay's expansion state alongside the player list; no replacement key is authored. Hands-On and Tide expose no `RegisterKeyMappingsEvent` reference in the selected JARs. Hands-On's interaction uses ordinary Use, and its held interface retains Diegesis ownership. This is bytecode and configuration evidence, not a physical dispatch or focused-text qualification.
 
@@ -48,7 +48,7 @@ The table records cross-mod context and known constraints. Exact IDs, alternativ
 | Skybound base hook | Use to fire/retract, Jump to detach, Crouch plus Forward/Back to climb/lower | Main/offhand hook and active controller required. Unassigned hook mappings fall back to the player's current actions. Airborne input is redirected while grappling. |
 | Skybound upgrades | Attack fallback for ender launch and rocket; Crouch fallback for motor/swing controls | Upgrade-specific. Offhand upgraded hook plus main-hand weapon can have competing Attack consumers; the base-hook check does not qualify these combinations. Separate native bindings are available, but setting them unassigned restores fallback rather than disabling an ability. |
 | Parachutist / Better Climbing | H deploys the eligible rig/backpack canopy; native wingsuit movement, jump, and crouch | Accessories uses authored Y. Sneak+Use canopy deployment is disabled; roll controls remain native. Existing seeded bindings and custom chords need their actual context checked. These are not interchangeable with the grappling controller. |
-| Veil developer editor | Shift+F12 | Moved from native F6 to free the Pixelshot bank; bare F12 opens the structure browser. Compat’s default-on `veil.keybinding_modifiers` adapter enforces the assigned modifier and native binding priority for keyboard/mouse. The editor remains Veil-owned, and its mapping ID/category/context are unchanged. |
+| Veil developer editor | Shift+F12 | Moved from native F6 to free the Pixelshot bank. Compat’s default-on `veil.keybinding_modifiers` adapter enforces the assigned modifier and native binding priority for keyboard/mouse. The editor remains Veil-owned, and its mapping ID/category/context are unchanged. |
 | Pixelshot capture | F6 camera, Shift+F6 settings, Mod+F6 high-resolution capture | Native IN_GAME mappings; arrow rotation and Page Up/Page Down zoom additionally require its active orthographic mode. Panoramas/preset cycling remain unassigned. Only new IDs are seeded; existing bindings/modifier metadata remain intact. |
 | Isometric Renders | Apostrophe area selection; `/isorender` client commands | The bridged Fabric mapping registers as UNIVERSAL; that label alone does not qualify text focus or every event path. Selection uses the native player/crouch and area state. No server mod is added. |
 | Accessories and backpack | Y and B | Open their respective inventory screens. `Open Backpack` in authored options is an absent legacy ID, not a second registered B action. |
@@ -95,7 +95,7 @@ The source map omits the preserved-branch Punchy/Moves mappings, separates Left 
 
 Compat retains the Effortless radial/undo and Power Grid dispatch fixes. Main no longer supplies the former player-rig input adapters. Startup flags and exact runtime artifacts belong to the source-bound audit basis. Saved DEV CMDCam G/H/J controls are a separate seeded-preference concern; updates must preserve unrelated choices.
 
-Just Enough Structures opens with **F12** in the capture/operator bank. Wayfinder uses **Mod+X** for convenient operator testing; plain G remains Ping Wheel. The retained title-screen capture predates these two follow-up remaps and must not be treated as their native dispatch qualification.
+Wayfinder uses **Mod+X** for operator testing. Plain G remains Ping Wheel.
 
 ## Keyboard layouts and platforms
 

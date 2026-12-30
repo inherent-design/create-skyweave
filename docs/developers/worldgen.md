@@ -1,20 +1,32 @@
 # World generation
 
-## Skyweave Islands revision 84
+Use [Skylands intake](skylands-intake.md) to compare a new provider with ordinary Minecraft and the standalone generator. This page records the pack choices.
+
+## Skylands preset
 
 The client selects **Skylands** for new worlds. The server template uses the same preset, `skyweave:islands`. The dimension key stays `minecraft:overworld`. Skyweave supplies its dimension type, terrain, and saved generator settings. Compat supplies Prison and Firelands. Nether and End levels are absent.
 
 [Pack settings](../../authoring/island-settings.json) select `catchments_15_v2` for Dynamic Waters 15.0.1, `island_ores_v1`, and `island_sites_v2`. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers and permits mountain tunnels. Terrain determines valley, gorge, or tunnel for a lowland. Check the [generator rules](worldgen-candidates.md) before changing a saved program. The current playtest profile uses a 2,000-block Voronoi pitch and a `habitat_scale` of 1.25. Pitch changes the layout. The shorter horizontal wavelength affects temperature and humidity independently of continentalness, erosion, and ridges. `relative_temperature` enables island-relative altitude for weather. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
 
-Revision 84 needs a new save. It changes catchment levels and the shape and height of closed pools. It retains editable underside profiles and mixed fringe on satellites. The pack keeps its existing pitch and climate scale. Keep older worlds with the pack that created them. Compare the same seed across fresh worlds to review changes in outlines, skirts, crescent openings, and undersides. The starter name alone no longer predicts a particular erosion pattern. The pack retains Lagoon and Broken Reef in the marine fallback pool. Open Cove has no selection weight.
+Revision 90 needs a fresh save. Keep older worlds with the pack that created them. The 2,000-block pitch still controls regional cells. `layout.main_spacing` reserves 2,500 blocks horizontally between eligible main centers after the existing clearance check. Larger gaps can remain. Joined seas follow a separate rule. Compare accepted members before attributing a change at one address to climate or shape.
+
+Use matching settings for the generator and Resource Patches. Revision 88 changes the interpolation of upper terrain, the ordinary main profiles, Crescent walls, and the grouping of cut pieces. For a surface comparison, hold the member and sampling stride fixed. Measure the exposed intervals before checking caves or placed blocks.
+
+The pack sets `shore.edge_depth` to one block on Lagoon. The bed can descend to twelve blocks. Its depth varies across the interior. The waterline and dry bank keep their own shapes. For a fixed-depth comparison set `lagoon_edge_depth` to zero in the authoring settings. On mixed fringes, `inner_table_share` moves the first band 78% of the way from its original reference toward the local parent surface. It keeps the piece depth and clearance rules. Set it to zero to compare the standalone height. Rebuild Resource Patches and compare fresh worlds on the same seed.
+
+Compare the uncut body, rim loss, and detached fringe separately. The dry edge control can remove rock even with the fringe off. `fringe.depth_fraction` sizes separate pieces against their parent. The cellular cutter keeps its own taper. The preset keeps tilt at zero, Lagoon and Broken Reef as marine fallbacks, and Open Cove out of selection. Check two solid bodies and the actual air between them before relying on a Stack. An open dry surface can influence climate up to 48 blocks above it.
 
 Prison keeps the courts for merged islands and retained group sites, including dry banks. Their center markers are trim. Only independent mains can provide working exits. Verify the exact member and safe feet in the current world before treating a marker as a destination.
+
+Joined marine sites share one water level. One body can include both shelf and deep water, plus sealed openings. Use the full vertical runs to check water, rock, and air at a structure. Record the same column before and after placement. YUNG’s Better Ocean Monuments can excavate the bed. Check the fluid level at the structure separately from its exposed rock.
+
+Operators can use `/skyweave islands search 24000 origin=joined_water` or `/skyweave islands search 24000 water=springs`. A result describes planned terrain. An island with standing water need not have a Dynamic Waters river.
 
 Ocean ruins and buried treasure need continuous support under each piece on one island member before Minecraft projects them onto the ocean floor. This affects new starts only. Existing structures at the world floor stay in place. Sky Villages can float beside a main island. Their site check needs an eligible main and a supported elevation.
 
 Skyweave excludes ruined portals from placement and discovery. Compat closes the dimension routes. Keep Prison and Firelands independent of these checks.
 
-A retired generator can fail with `Expected regional generation revision 84` followed by `Overworld settings missing`. Restore the original pack and world together. Check the server log even if the process exited successfully.
+A retired generator can fail with `Expected regional generation revision 90` followed by `Overworld settings missing`. Restore the original pack and world together. Check the server log even if the process exited successfully.
 
 Resource Patches also copies the loader’s dimension type and changes only its sky effects key to `skyweave:islands`. This lets Compat adjust cloud height without changing the normal Overworld renderer. The same island type identifies the pressure curve for aircraft. At Y 508 the pressure is 1. At Y 680 it is 0.5.
 
@@ -46,7 +58,7 @@ A special Deep Dark island has a broken deepslate body, a sculk surface, and a l
 
 The habitat limits natural plants and passive spawns. Players can still farm and bring animals. An ordinary island can have the Deep Dark biome underground without inheriting these island rules.
 
-With shaders off, Nuit renders the Deep Dark sky. With shaders on, the patched BSL and Complementary recipes use the same transition weight. The server selects the island environment. A biome name alone cannot select the sky. Check a return to ordinary terrain on each render path.
+With shaders off, a supported Nuit client can draw the Deep Dark layer. With shaders on, the patched BSL and Complementary recipes read the island weight. Skyweave supplies the member bindings and the client resolves the camera. A biome name alone cannot select the sky. Check [Shader Lab's routes](../../tools/shader-lab/README.md#island-environment) on entry, exit and reload.
 
 ### Island ore placement
 
@@ -127,7 +139,7 @@ The mod's [terrain reference](https://github.com/inherent-design/skyweave-compat
 
 The marked preset uses Compat's cluster-family distribution defaults. Eligible terrain area and biome validity supply stable allowances; void relocation sources and variants cannot each claim another allowance. Fitted native starts retain layout and delivery checks. Multiple ordinary villages are allowed, with outposts checked against their final anchors. Sky Villages retains its separate zero-to-three allowance. [Structures](structures.md#cluster-discoveries) owns pack policy and the link to the mod's configurable rates. This changes saved generation identity; existing worlds require their recorded artifact/configuration or a separate fresh world.
 
-Use `/skyweave structures search <radius> family=villages` or `structure=<id|#tag>` for finite-radius operator searches, with `status`, `page`, and `cancel`. Unlike the island metadata locator, it may save early structure-start chunks. Native starts remain authoritative, and unsupported placements or incomplete coverage are reported explicitly. In marked worlds the default-on command policy redirects `/locate structure` to this guidance; biome/POI queries, map items, and direct synchronous callers retain their own behavior.
+Use `/skyweave structures search <radius> family=villages` or `structure=<id|#tag>` for finite-radius operator searches, with `status`, `page`, and `cancel`. Unlike the island metadata locator, it may save early structure-start chunks. Native starts remain authoritative, and unsupported placements or incomplete coverage are reported explicitly. On Skylands, leave both `terrain.structure_location` and `terrain.structure_command` enabled for `/locate structure` to suggest the bounded command. Run the suggestion to start the search. Biome and point-of-interest queries, map items, and direct synchronous callers retain their own behavior.
 
 Operational settings live in `config/skyweave/skyweave_compat-search.json`, outside terrain identity. The selected Compat admits membership batches of 16–65,536 entries, one or two concurrent chunk requests, and 1–10 milliseconds of per-tick bookkeeping. The pack’s legacy `candidateLimit=65536` maps to `membershipBatchSize=65536`; it is not a total candidate cap. Its legacy `timeLimitSeconds=600` is accepted but ignored. Parsing does not rewrite those authored bytes. Membership spills into job-owned temporary runs as needed; bounded batches do not truncate the finite search. Manual searches have no whole-job wall-time deadline. Delivery searches retain their separate admission policies.
 
@@ -165,7 +177,7 @@ Native random spacing selects one value for the whole world from its layout seed
 
 ## Biome compatibility and updates
 
-For the current [Skyweave Islands preset](#skyweave-islands-revision-84), use the [candidate checks](world-runtime.md#candidate-and-release-gates). The following compatibility notes apply to the earlier Archipelago profile.
+For the current [Skyweave Islands preset](#skylands-preset), use the [candidate checks](world-runtime.md#candidate-and-release-gates). The following compatibility notes apply to the earlier Archipelago profile.
 
 Zfastnoise is excluded because its biome redirect conflicts with Sky Archipelago's biome projection during dedicated-server startup. Reconsider it only after qualifying the exact artifact against the pack's client and dedicated-server paths; the former biome-mixin override is retired.
 

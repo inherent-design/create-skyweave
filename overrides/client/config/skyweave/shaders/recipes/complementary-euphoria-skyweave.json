@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "complementary-euphoria-skyweave",
-  "version": "0.4.6",
-  "output": "Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.6.zip",
+  "version": "0.4.7",
+  "output": "Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.7.zip",
   "base": "complementary",
   "inputs": {
     "complementary": {
@@ -29,7 +29,7 @@
       "path": "SKYWEAVE.txt",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "find": "",
-      "replace": "Skyweave 0.4.6: local recipient-generated shader adaptations.\nInputs: Complementary Unbound r5.10.1 and Euphoria Patches 1.11.8.\nMaterial correction: Skyweave Glass 0.1.0, texture-derived Create layers and opaque-frame handling.\nEnvironment correction: scoped Skyweave-world cave/void fades through Compat environment uniforms.\nNative shader shadow behavior is retained; no Skyweave DH shadow program is supplied.\nUpstream notices and licenses remain authoritative. Report adaptation issues to Skyweave.\n",
+      "replace": "Skyweave 0.4.7: local recipient-generated shader adaptations.\nInputs: Complementary Unbound r5.10.1 and Euphoria Patches 1.11.8.\nMaterial correction: Skyweave Glass 0.1.0, texture-derived Create layers and opaque-frame handling.\nEnvironment correction: scoped Skyweave-world cave/void fades through Compat environment uniforms.\nNative shader shadow behavior is retained; no Skyweave DH shadow program is supplied.\nUpstream notices and licenses remain authoritative. Report adaptation issues to Skyweave.\n",
       "count": 0
     },
     {
@@ -157,7 +157,7 @@
       "path": "shaders/lib/skyweaveEnvironment.glsl",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "find": "",
-      "replace": "#ifndef SKYWEAVE_ENVIRONMENT\n#define SKYWEAVE_ENVIRONMENT\nuniform bool skyweaveWorld;\nuniform bool skyweaveVoidVisuals;\nuniform bool skyweaveOpenSky;\nuniform float skyweaveDeepDark;\n#endif\n",
+      "replace": "#ifndef SKYWEAVE_ENVIRONMENT\n#define SKYWEAVE_ENVIRONMENT\nuniform bool skyweaveWorld;\nuniform bool skyweaveVoidVisuals;\nuniform bool skyweaveOpenSky;\nuniform float skyweaveDeepDark;\nuniform vec3 skyweaveAir;\nfloat skyweaveAirScale(float rise, float rangeBlocks) {\n    if (!skyweaveWorld) return 1.0;\n    float lower = smoothstep(8.0, 128.0, -rise);\n    float higher = smoothstep(8.0, 128.0, rise);\n    float localMist = 1.0 - smoothstep(36.0, 192.0, rangeBlocks);\n    return 1.0 + skyweaveAir.x + skyweaveAir.y * (lower - 0.4 * higher) + skyweaveAir.z * localMist;\n}\n#endif\n",
       "count": 0
     },
     {
@@ -199,6 +199,14 @@
       "find": "return finalSky;",
       "replace": "if (skyweaveWorld && skyweaveDeepDark > 0.0) {\n            float rim = 1.0 - abs(clamp(VdotU, -1.0, 1.0));\n            vec3 dusk = vec3(0.016, 0.012, 0.032) + vec3(0.006, 0.049, 0.069) * rim * rim;\n            finalSky = mix(finalSky, dusk + finalSky * 0.10, skyweaveDeepDark);\n        }\n        return finalSky;",
       "count": 2
+    },
+    {
+      "type": "text",
+      "path": "shaders/lib/atmospherics/fog/mainFog.glsl",
+      "sha256": "af7518e1fcab6708e41a540504a942eee6331ffdbfc2cd17196488460e1fc35a",
+      "find": "float cameraAltitudeFactor = GetAtmFogAltitudeFactor(",
+      "replace": "fog *= skyweaveAirScale(playerPos.y, lViewPos);\n            float cameraAltitudeFactor = GetAtmFogAltitudeFactor(",
+      "count": 1
     }
   ],
   "requires": {
@@ -217,5 +225,5 @@
       "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_7": "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_8"
     }
   },
-  "expected": "eae9519ece21ba4e09bc1d2e7ffd978ee1afbc9f08aafc9986aff7a80811ece1"
+  "expected": "adaf18cda4ab649da406168ef6e798b40a527df9c6f18b0ecf39cd3c076e24a1"
 }

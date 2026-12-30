@@ -4,7 +4,7 @@ Use this reference to identify the contract affected by an integration change. [
 
 ## Current scope
 
-This branch selects Skyweave Islands revision 84, Dynamic Waters 15.0.1, and a matched local Compat build. The [build guide](build.md#local-island-build) explains which artifacts a clean checkout needs. Keep the public re:form, Lootr: Styled, and Cooking: The Book inputs in the lock. FTB capabilities, construction adapters, and fractional Hoofprint zoom remain available. Loconautics and the general in-world workstation UI remain separate work.
+This branch selects Skyweave Islands revision 90, Dynamic Waters 15.0.1, and a matched local Compat build. The [build guide](build.md#local-island-build) explains which artifacts a clean checkout needs. Keep the public re:form, Lootr: Styled, and Cooking: The Book inputs in the lock. FTB capabilities, construction adapters, and fractional Hoofprint zoom remain available. Loconautics and the general in-world workstation UI remain separate work.
 
 | Integration | Review boundary | Primary owner |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ Player controls and operating procedures stay in the [player guides](../README.m
 
 ### Island water and environment
 
-[World runtime authoring](world-runtime.md) separates the generator, pack data, and integration settings. The [current preset](worldgen.md#skyweave-islands-revision-84) requires a fresh world. Keep the earlier generator and configuration with any existing Sky Archipelago save.
+[World runtime authoring](world-runtime.md) separates the generator, pack data, and integration settings. The [current preset](worldgen.md#skylands-preset) requires a fresh world. Keep the earlier generator and configuration with any existing Sky Archipelago save.
 
 Skyweave adapts Dynamic Waters to island terrain. Lowlands use `DYNAMIC`. An eligible body needs solid support for the channel and banks. A planned route alone cannot establish that a boat will meet water. Check the realized blocks, current, and landing in the same world, including after reopening. See [rivers and ships](worldgen.md#rivers-and-ships) for the available commands.
 
@@ -29,7 +29,9 @@ Skyweave publishes island-relative climate to the client. Check which layer owns
 
 ### World generation
 
-DH 3.5.0 uses `CHUNKS_ONLY` and `INTERNAL_SERVER` with two workers and a 50% duty cycle. Check the effective values on both sides. See [Distant Horizons defaults](../graphics.md#distant-horizons-defaults).
+Fresh installs pair DH 3.5.0 `SURFACE_THEN_CHUNKS` and `INTERNAL_SERVER` with Turbo 1.7.1, real chunks nearby, two workers, and a 50% duty cycle. Check the effective values on both sides. See [Distant Horizons defaults](../graphics.md#distant-horizons-defaults).
+
+At 12 chunks the automatic DH clip distance differs between the ordinary renderer and an active shader. The current preset selects 0.2 for both. Test first arrival and a fast return separately. Keep the same camera path, resolution, and shader when comparing clip settings. Measure the applied near plane and near mesh readiness on the same frame.
 
 Compare saved chunks against the actual Skyweave generator. A column may contain several islands, water, or a cave. Preserve air gaps and vertical biome changes. SeedGen’s vanilla noise reconstruction cannot supply this terrain.
 
@@ -45,7 +47,7 @@ Server LOD availability, client cache coverage and renderer visibility are separ
 
 #### Transfer tuning
 
-Authored endpoints use 2048 KB/s per-player bandwidth, 64 generation/download requests and 100 sync-on-load requests. DH uses the lower negotiated client/server limits. Two workers at 50% duty time, TWO_BLOCKS maximum horizontal detail, a 256-chunk render radius, and CHUNKS_ONLY / INTERNAL_SERVER are the current reduced-throughput playtest profile. This preserves horizon reach while trading detail and completion speed; no equivalent-performance or lower-heap claim is established. The progress overlay is a local preference. A world reset or shader change does not justify silently deleting caches. [Server operation](../server.md) owns pregen.
+Authored endpoints use 2048 KB/s per-player bandwidth, 64 generation/download requests and 100 sync-on-load requests. DH uses the lower negotiated client/server limits. Two workers at 50% duty time, TWO_BLOCKS maximum horizontal detail, a 256-chunk render radius, and progressive refinement are the current playtest profile. This preserves horizon reach while trading detail and completion speed; no equivalent-performance or lower-heap claim is established. The progress overlay is a local preference. A world reset or shader change does not justify silently deleting caches. [Server operation](../server.md) owns pregen.
 
 Island-aware request ordering remains a proposal. It would need conservative occupancy and fairness without changing generated terrain or starving empty-sky requests; no such DH scheduler is claimed here.
 
@@ -275,13 +277,13 @@ The [shader lab](../../tools/shader-lab/README.md) owns exact inputs, recipe and
 
 The BSL chain combines its shader input, Colorwheel Patcher payload, and Skyweave environment edits. Colorwheel's runtime remains installed; the patcher archive is build input. Complementary/Euphoria combines independently versioned Skyweave Glass material corrections and environment edits. Exact input/output versions belong to the recipe declarations. The glass policy uses texture alpha to distinguish cutout frames from partial-alpha glazing, preserving custom PBR and Create's connected-texture ownership. It does not fix coincident backfaces or pane intersections; those belong to Compat's renderer.
 
-Both supported recipes consume scoped world/void/open-sky signals. Foreign worlds, real enclosed rooms, underwater rendering and status effects retain their own paths. Unknown shaderpacks and Photon on unsupported Apple GPUs remain outside native qualification. Review exact historical captures through [verification](verification.md); shader compilation alone does not prove visible materials, occlusion, weather behavior or cross-platform performance.
+BSL and Complementary consume the world, void, and open-sky signals. The [Photon recipe](../../tools/shader-lab/README.md#island-environment) reads the shared world and Deep Dark uniforms. Foreign worlds, real enclosed rooms, underwater rendering and status effects retain their own paths. Unknown shaderpacks and Photon on unsupported Apple GPUs remain outside native qualification. Review exact historical captures through [verification](verification.md); shader compilation alone does not prove visible materials, occlusion, weather behavior or cross-platform performance.
 
 Compat groups configuration by gameplay system and mod page, with setting anchors and localized search. Rendering → Iris exposes independent text-display/nametag lighting and cast-shadow options; these stable adaptations default on when Iris qualifies. Neutral lighting uses Iris fallback programs for selected text batches; later color grading/exposure can still affect color. Entity-body shading, signs, item/block displays and other text keep their native paths. Custom nametags that bypass Minecraft's base renderer are outside coverage. Review the [rendering contracts](https://github.com/mannie-exe/skyweave-compat/blob/v0.19.0/docs/development/rendering.md#world-text-lighting) when updating Minecraft, Iris or shaders.
 
-The selected Complementary, Euphoria, and Photon sources support Colorwheel directly. The patcher's older Photon 1.3a patch must not be forced onto 1.4. Select the official Photon release rather than an older compatibility fork. Photon also provides DH shaders, but its author does not support Apple GPUs. Its stock settings exceeded this Mac's 16-sampler limit in `deferred4`; that is not evidence of a failure on supported GPUs. Further Photon runtime testing and macOS workarounds remain deferred.
+The selected Complementary, Euphoria, and Photon sources support Colorwheel directly. The patcher's older Photon 1.3a patch must not be forced onto 1.4. Select the official Photon release rather than an older compatibility fork. Photon also provides DH shaders, but its author does not support Apple GPUs. Its stock settings exceeded this Mac's 16-sampler limit in `deferred4`; that is not evidence of a failure on supported GPUs. Keep the stock GPU limit separate from the GLA and Slipstream path. Check the exact selected archive, sampler bindings, and rendered result after reload on each supported stack.
 
-The Photon preset retains native High lighting, adds block-entity shadows, uses 128-block shadows at 2048 resolution, and disables depth of field/motion blur. It does not override SH Skylight, colored shadows or colored-lighting controls to accommodate macOS. The options were checked against the exact 1.4 sources; the preset has not been GPU-tested on a supported platform. Complementary/Euphoria remains the default. No additional runtime adapter is introduced.
+The Photon preset retains native High lighting, adds block-entity shadows, uses 128-block shadows at 2048 resolution, and disables depth of field/motion blur. It does not override SH Skylight, colored shadows or colored-lighting controls to accommodate macOS. The options were checked against the exact 1.4 sources; the preset has not been GPU-tested on a supported platform. Complementary/Euphoria remains the default. The Photon sky edit leaves cloud type, cloud height, and the underwater and cave fades to Photon.
 
 The lab README owns acquisition, generation and dependency-update procedures. Recheck exact patch contents, output/preset names, Iris/Colorwheel startup, moving geometry and DH when updating either input. Euphoria retains its independent client-side generator; the lab does not replace it.
 

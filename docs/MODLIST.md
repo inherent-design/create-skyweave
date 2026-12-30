@@ -129,7 +129,6 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Grassrise (client only) | 2.0.0+mc1.21.1-neoforge | [Exact version](https://modrinth.com/mod/grassrise-mod/version/dCoBnf1L) |
 | Guard Villagers | 2.4.14 | [Exact version](https://modrinth.com/mod/guard-villagers/version/QsyeOCGv) |
 | Hands-On Fishing | 1.1.4 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/hands-on-fishing/files/10237359) |
-| Hands-On Furniture | 1.4.0 | [CurseForge file](https://www.curseforge.com/minecraft/mc-mods/hands-on-furniture/files/10270289) |
 | Hoofprint | 1.3.0+1.21 | [Exact version](https://modrinth.com/mod/hoofprint/version/YQxLELnA) |
 | HT's TreeChop | 0.19.3 | [Exact version](https://modrinth.com/mod/treechop/version/iLXWmfax) |
 | Illager Invasion | v21.1.6-1.21.1-NeoForge | [Exact version](https://modrinth.com/mod/illager-invasion/version/9bEpNrvK) |
@@ -149,7 +148,6 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | JamLib | 1.3.6+1.21.1 | [Exact version](https://modrinth.com/mod/jamlib/version/n6UM6TcS) |
 | Just Another Rotten Flesh to Leather Mod | 1.8.0 | [Exact version](https://modrinth.com/mod/jrftl/version/ZgbUilZH) |
 | Just Enough Items (JEI) | 19.76.1.484 | [Exact version](https://modrinth.com/mod/jei/version/Eynzc0hl) |
-| Just Enough Structures | 1.3.1 | [Exact version](https://modrinth.com/mod/just-enough-structures/version/8Vu713UG) |
 | Kaleidoscope Cookery | 1.7.0 | [Exact version](https://modrinth.com/mod/kaleidoscope-cookery/version/COtTVhOl) |
 | Kaleidoscope Tavern | 1.2.0 | [Exact version](https://modrinth.com/mod/kaleidoscopetavern/version/W9ILsQt7) |
 | Keybind Atlas (client only) | 3.0.0 | [Exact version](https://modrinth.com/mod/keybind-atlas/version/r5GwaT7L) |
@@ -171,12 +169,8 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Low On Fire | 26.3 | [Exact version](https://modrinth.com/version/yQdcUfnr) |
 | Low Shield | 3.0.0 | [Exact version](https://modrinth.com/version/AV6Mwfm5) |
 | Luminous Lanterns x Punchy! | 1.1.1 | [Exact version](https://modrinth.com/resourcepack/luminous-lanterns/version/nMwRUjoE) |
-| Macaw's Doors | 1.1.5 | [Exact version](https://modrinth.com/mod/macaws-doors/version/u7BRX44F) |
 | Macaw's Fences and Walls | 1.2.1 | [Exact version](https://modrinth.com/mod/macaws-fences-and-walls/version/jVdb0r4W) |
-| Macaw's Paths and Pavings | 1.1.1 | [Exact version](https://modrinth.com/mod/macaws-paths-and-pavings/version/tlymsxUG) |
 | Macaw's Stairs | 1.0.2 | [Exact version](https://modrinth.com/mod/macaws-stairs/version/4t8L0dGP) |
-| Macaw's Trapdoors | 1.1.5 | [Exact version](https://modrinth.com/mod/macaws-trapdoors/version/StnP0RNi) |
-| Macaw's Windows | 2.4.2 | [Exact version](https://modrinth.com/mod/macaws-windows/version/rQUE4LCz) |
 | McQoy | 0.4.1+neo-1.21 | [Exact version](https://modrinth.com/mod/mcqoy/version/nfqfeKsL) |
 | MezzConfig | 0.7.5 | [Exact version](https://modrinth.com/mod/mezzconfig/version/sCHar43R) |
 | MezzConfig GUI (client only) | 0.7.1 | [Exact version](https://modrinth.com/mod/mezzconfiggui/version/w3KJAJXs) |
@@ -222,7 +216,7 @@ The [terrain and structure guide](developers/worldgen-candidates.md) records sel
 | Simple Snowy Fix | 2.2.1 (NeoForge) | [Exact version](https://modrinth.com/mod/simple-snowy-fix-forge-fabric/version/UlwusT7e) |
 | Sinytra Connector | 2.0.0-beta.17+1.21.1 | [Exact version](https://modrinth.com/mod/connector/version/IITF0PRC) |
 | Sky Villages | 1.0.6 | [Exact version](https://modrinth.com/mod/sky-villages/version/3InSHTOp) |
-| Skyweave | 0.1.0-SNAPSHOT | [Local revision 84 generator](developers/worldgen.md#skyweave-islands-revision-84) |
+| Skyweave | 0.1.0-SNAPSHOT | [Local revision 90 generator](developers/worldgen.md#skylands-preset) |
 | Skyweave: Compatibility Patches | 0.59.1-worldgen-intake.17 | [Local build](developers/build.md#local-island-build) with Prison 0.2.2-prison-dev.26, Firelands 0.1.0, and re:form 0.9.1 selected by the pack |
 | Skyweave: Prison | 0.2.2-prison-dev.26 | Bundled with the matching Compat build. See [spatial-only contract and saved-world boundary](developers/prison.md) |
 | Skyweave: Resource Patches | 0.1.0 (local) | [Maintained sources](../resource-patches/) |

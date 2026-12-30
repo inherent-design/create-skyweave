@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "bsl-colorwheel",
-  "version": "0.3.4",
-  "output": "BSL_v10.1.10 + Clrwl_1.0.5 + Skyweave_0.3.4.zip",
+  "version": "0.3.6",
+  "output": "BSL_v10.1.10 + Clrwl_1.0.5 + Skyweave_0.3.6.zip",
   "base": "bsl",
   "inputs": {
     "bsl": {
@@ -23,10 +23,18 @@
     },
     {
       "type": "text",
+      "path": "shaders/colorwheel.properties",
+      "sha256": "3692258ba21087b87a50dcfac9e1dcf56e41817cfeccb3612f71ecb8b194154c",
+      "find": "oit.gbuffers.colortex8.format = RGBA86",
+      "replace": "oit.gbuffers.colortex8.format = RGBA8",
+      "count": 1
+    },
+    {
+      "type": "text",
       "path": "shaders/lib/skyweaveEnvironment.glsl",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "find": "",
-      "replace": "#ifndef SKYWEAVE_ENVIRONMENT\n#define SKYWEAVE_ENVIRONMENT\nuniform bool skyweaveWorld;\nuniform bool skyweaveVoidVisuals;\nuniform bool skyweaveOpenSky;\nuniform float skyweaveDeepDark;\n#endif\n",
+      "replace": "#ifndef SKYWEAVE_ENVIRONMENT\n#define SKYWEAVE_ENVIRONMENT\nuniform bool skyweaveWorld;\nuniform bool skyweaveVoidVisuals;\nuniform bool skyweaveOpenSky;\nuniform float skyweaveDeepDark;\nuniform vec3 skyweaveAir;\nfloat skyweaveAirScale(float rise, float rangeBlocks) {\n    if (!skyweaveWorld) return 1.0;\n    float lower = smoothstep(8.0, 128.0, -rise);\n    float higher = smoothstep(8.0, 128.0, rise);\n    float localMist = 1.0 - smoothstep(36.0, 192.0, rangeBlocks);\n    return 1.0 + skyweaveAir.x + skyweaveAir.y * (lower - 0.4 * higher) + skyweaveAir.z * localMist;\n}\n#endif\n",
       "count": 0
     },
     {
@@ -130,7 +138,7 @@
       "path": "SKYWEAVE.txt",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "find": "",
-      "replace": "Skyweave 0.3.4: local recipient-generated shader adaptations.\nInputs: BSL 10.1.10 and Colorwheel Patcher 1.0.5.\nEnvironment correction: scoped Skyweave-world cave/void fades through Compat environment uniforms.\nNative shader shadow behavior is retained; no Skyweave DH shadow program is supplied.\nUpstream notices and licenses remain authoritative. Report adaptation issues to Skyweave.\n",
+      "replace": "Skyweave 0.3.6: local recipient-generated shader adaptations.\nInputs: BSL 10.1.10 and Colorwheel Patcher 1.0.5.\nEnvironment correction: scoped Skyweave-world cave/void fades through Compat environment uniforms.\nNative shader shadow behavior is retained; no Skyweave DH shadow program is supplied.\nUpstream notices and licenses remain authoritative. Report adaptation issues to Skyweave.\n",
       "count": 0
     },
     {
@@ -139,6 +147,14 @@
       "sha256": "7ff2d08742b4bde3f0fe2c807071ada405bb650ce50e2b8ad808e91dad699e3d",
       "find": "return sky;",
       "replace": "if (skyweaveWorld && skyweaveDeepDark > 0.0) {\n            float rim = 1.0 - abs(clamp(VoU, -1.0, 1.0));\n            vec3 dusk = vec3(0.016, 0.012, 0.032) + vec3(0.006, 0.049, 0.069) * rim * rim;\n            sky = mix(sky, dusk + sky * 0.10, skyweaveDeepDark);\n        }\n        return sky;",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/lib/atmospherics/fog.glsl",
+      "sha256": "887bb39651bc288b6a3ed3d2cba4a351b62d9344b09c68bedb96e6b219b8dbd4",
+      "find": "fog *= fogDensityMult;",
+      "replace": "fog *= fogDensityMult * skyweaveAirScale(worldPos.y, viewLength);",
       "count": 1
     }
   ],
@@ -150,5 +166,5 @@
     "compatible": true,
     "seedSha256": "6f76fd65f400a54d9098ef031f8221ecb8ab1a73b7b1a16a7e505e1a046c809e"
   },
-  "expected": "712689f81904f766e19157322f38e7de3a63550f949d57cf678ffa3626ced187"
+  "expected": "928f251039feac323c5c3840c99c40eab86a5d2aef360943dd456172ce9e8232"
 }

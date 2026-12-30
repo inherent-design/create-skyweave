@@ -173,7 +173,7 @@ Compat's `tools/probe.py --ecology --fixed-biome minecraft:forest --seed 2026` e
 
 ## Oceans and water
 
-On revision 84, inspect the actual water surface, bed, bank, and owner at each sampled height. A biome can cross a shoreline. Use the water volume to decide whether a foundation is submerged.
+On revision 90, inspect the actual water surface, bed, bank, and owner at each sampled height. A biome can cross a shoreline. Use the water volume to decide whether a foundation is submerged.
 
 [Dynamic Waters 15.0.1](worldgen.md#rivers-and-ships) supplies routing and currents. Skyweave checks channel support, structure clearance, and spill paths. Falling water can reach a second island without creating a new river there.
 

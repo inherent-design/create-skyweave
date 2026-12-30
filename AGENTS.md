@@ -4,6 +4,8 @@ Use **Create: Skyweave** for the modpack; **Skyweave modpack** or **the Skyweave
 
 Create: Skyweave is the playable Create/Aeronautics island modpack. The local intake requires Skyweave for the Overworld and Skyweave: Compatibility Patches for pack integrations, including Prison and Firelands. Use fresh worlds for this profile. Start with `docs/README.md`; read only the documents relevant to the task. Runtime and dependency selections live in `empack.yml` and `empack.lock`.
 
+For a world, feature or rendering change, follow [Skylands intake](docs/developers/skylands-intake.md). Keep the preset choices, dependency selection, authored resources and exact shader recipes here. Use supported Skyweave data for world rules. Pack-specific executable adaptations belong in Compat. Skyweave owns reusable hooks and generation constraints. Verify what won in the assembled profile, then check the affected player action. A draft schema, a successful build and a playtest establish different things.
+
 ## Naming and artifact identity
 
 This table owns the shared naming policy. Canonical slugs apply to new or explicitly authorized renamed identities; they do not establish that existing files, mod IDs, or selections have already changed.
