@@ -2,11 +2,19 @@
 
 Use this page when a game, provider, datapack or shader update could change what someone can do in a Skylands world. Start with [content triage](content-triage.md). Compare ordinary Minecraft with Skyweave first, then add the exact pack. This guide covers the difference introduced by the pack.
 
+Build the playtest pack with generation 101. Use a fresh Skylands world. To reproduce the earlier control, pass `expected_revision=100`, `expected_revision=99` or `expected_revision=95` to `island_preset.configure` with the original loader preset. Verify both wrong-revision directions and check the packaged preset in Resource Patches.
+
 ## Establish the comparison
 
 Record the player action, current and proposed versions, dependency or resource that changed, world identity, physical side, and one unaffected case. Use [the patch map](patches.md#patch-source-and-delivery-map), the actual lock and the receiving profile. Check nested libraries, loader IDs, native switches and active mixins. A shared download directory alone does not establish whether a provider runs on the client or server.
 
 The paired Skyweave checkout's `docs/development/gameplay-intake.md` covers the Minecraft baseline. Its `docs/development/authoring.md` gives supported preset examples. See Compat's `docs/developers/integration-api.md` for the provider handoff. Use the worktrees that produced the candidate. A proposal in an engine spec is insufficient evidence of an available setting.
+
+## Separate terrain from presentation
+
+For a suspected gap, compare a natural column, the same generated blocks and a reopened save. Identify any intervening feature, structure or fluid change. If the gap appears only at distance, check which geometry actually drew before changing a placement rule.
+
+For an atmospheric mismatch, hold camera direction and time constant. Cross the volume boundary, turn back, then leave. Compare open sky, a cloud in front of rock, distant terrain and a water surface. Compare the generator weight, the Compat signal and the [shader pass](../../tools/shader-lab/README.md#island-environment). Record the first disagreement. A successful shader build proves the recipe can be applied. Only a rendered view can establish appearance.
 
 ## Find the effective writer
 

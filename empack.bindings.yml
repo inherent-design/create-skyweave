@@ -759,9 +759,9 @@ policies:
   config/yigd.json: seed
   icon.png: seed
   options.txt: seed
-  "shaderpacks/BSL_v10.1.10 + Clrwl_1.0.5 + Skyweave_0.3.6.zip.txt": seed
-  "shaderpacks/Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.7.zip.txt": seed
-  shaderpacks/Photon v1.4 + Skyweave 0.3.3.zip.txt: seed
+  "shaderpacks/BSL_v10.1.10 + Clrwl_1.0.5 + Skyweave_0.3.8.zip.txt": seed
+  "shaderpacks/Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.10.zip.txt": seed
+  shaderpacks/Photon v1.4 + Skyweave 0.3.6.zip.txt: seed
   config/guardvillagers-common.toml: managed
   config/guardvillagers-startup.toml: managed
   config/illagerinvasion-server.toml: managed

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "complementary-euphoria-skyweave",
-  "version": "0.4.7",
-  "output": "Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.7.zip",
+  "version": "0.4.10",
+  "output": "Complementary Unbound r5.10.1 + Euphoria 1.11.8 + Skyweave 0.4.10.zip",
   "base": "complementary",
   "inputs": {
     "complementary": {
@@ -157,7 +157,7 @@
       "path": "shaders/lib/skyweaveEnvironment.glsl",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "find": "",
-      "replace": "#ifndef SKYWEAVE_ENVIRONMENT\n#define SKYWEAVE_ENVIRONMENT\nuniform bool skyweaveWorld;\nuniform bool skyweaveVoidVisuals;\nuniform bool skyweaveOpenSky;\nuniform float skyweaveDeepDark;\nuniform vec3 skyweaveAir;\nfloat skyweaveAirScale(float rise, float rangeBlocks) {\n    if (!skyweaveWorld) return 1.0;\n    float lower = smoothstep(8.0, 128.0, -rise);\n    float higher = smoothstep(8.0, 128.0, rise);\n    float localMist = 1.0 - smoothstep(36.0, 192.0, rangeBlocks);\n    return 1.0 + skyweaveAir.x + skyweaveAir.y * (lower - 0.4 * higher) + skyweaveAir.z * localMist;\n}\n#endif\n",
+      "replace": "#ifndef SKYWEAVE_ENVIRONMENT\n#define SKYWEAVE_ENVIRONMENT\nuniform bool skyweaveWorld;\nuniform bool skyweaveVoidVisuals;\nuniform bool skyweaveOpenSky;\nuniform float skyweaveDeepDark;\nuniform vec3 skyweaveAir;\nfloat skyweaveAirScale(float rise, float rangeBlocks) {\n    if (!skyweaveWorld) return 1.0;\n    float lower = smoothstep(8.0, 128.0, -rise);\n    float higher = smoothstep(8.0, 128.0, rise);\n    float localMist = 1.0 - smoothstep(36.0, 192.0, rangeBlocks);\n    return 1.0 + skyweaveAir.x + skyweaveAir.y * (lower - 0.4 * higher) + skyweaveAir.z * localMist;\n}\n\n// The End texture is shared with the native sky. Blend world-space planes\n// instead of switching cube faces at the dominant axis.\nuniform sampler2D skyweaveEnd;\nvec3 skyweaveBackdrop(vec3 radiance, vec3 ray) {\n    if (!skyweaveWorld || skyweaveDeepDark <= 0.0) return radiance;\n    vec3 r = normalize(ray);\n    vec3 w = r * r;\n    vec3 texel = textureLod(skyweaveEnd, fract(r.xy * 6.0 + 0.5), 0.0).rgb * w.z\n               + textureLod(skyweaveEnd, fract(r.yz * 6.0 + 0.5), 0.0).rgb * w.x\n               + textureLod(skyweaveEnd, fract(r.zx * 6.0 + 0.5), 0.0).rgb * w.y;\n    vec3 night = vec3(0.0015, 0.0010, 0.0035) + texel * texel * 0.095;\n    return mix(radiance, night + min(radiance, vec3(0.12)) * 0.015, skyweaveDeepDark);\n}\nvec3 skyweaveScatter(vec3 radiance) {\n    if (!skyweaveWorld || skyweaveDeepDark <= 0.0) return radiance;\n    return mix(radiance, min(radiance, vec3(0.4)) * vec3(0.013, 0.012, 0.024), skyweaveDeepDark);\n}\n#endif\n",
       "count": 0
     },
     {
@@ -207,6 +207,78 @@
       "find": "float cameraAltitudeFactor = GetAtmFogAltitudeFactor(",
       "replace": "fog *= skyweaveAirScale(playerPos.y, lViewPos);\n            float cameraAltitudeFactor = GetAtmFogAltitudeFactor(",
       "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/shaders.properties",
+      "sha256": "dfcb541579a3906bb31f49dbd5dee9c7bcdbdf6238ec58db332ee9af18fc99d1",
+      "find": "# Profiles",
+      "replace": "customTexture.skyweaveEnd=minecraft:textures/environment/end_sky.png\n# Profiles",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/lib/atmospherics/sky.glsl",
+      "sha256": "e900ba4ae9cc53a3eb256a63acb4cc7663562e906587e4a072cba62fd51e118c",
+      "find": "dusk + finalSky * 0.10",
+      "replace": "dusk * 0.06 + min(finalSky, vec3(0.3)) * 0.015",
+      "count": 2
+    },
+    {
+      "type": "text",
+      "path": "shaders/lib/atmospherics/fog/mainFog.glsl",
+      "sha256": "73f1f13a0caceae22f0f38e60b79f9fcc23861e9446890fe101e903ffca1c208",
+      "find": "return atmFogColor * mix(",
+      "replace": "return skyweaveScatter(atmFogColor) * mix(",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/program/deferred1.glsl",
+      "sha256": "73b95ba77417580413063835571c9b740c78076e5526ecbb8eaa26a166ad1162",
+      "find": "#include \"/lib/common.glsl\"",
+      "replace": "#include \"/lib/common.glsl\"\n#include \"/lib/skyweaveEnvironment.glsl\"",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/program/deferred1.glsl",
+      "sha256": "aaf3bc5ae69a3de1da2233d5ef4ff378b7d44850754170f6fa5afb8ac8caa364",
+      "find": "                    color.rgb = mix(color.rgb, fogColor, 1.0 - smoothstep(0.02, 0.4, VdotU));\n                #endif",
+      "replace": "                    color.rgb = mix(color.rgb, fogColor, 1.0 - smoothstep(0.02, 0.4, VdotU));\n                #endif\n            if (isEyeInWater == 0) color.rgb = skyweaveBackdrop(color.rgb, playerPos);",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/program/deferred1.glsl",
+      "sha256": "8860f250bde5e0c88cf68ccfd37fd9153a6beede41955b8e18f91f80797e3f67",
+      "find": "color = mix(color, vec4(clouds.rgb, 0.0), clouds.a);",
+      "replace": "clouds.rgb = skyweaveScatter(clouds.rgb);\n        color = mix(color, vec4(clouds.rgb, 0.0), clouds.a);",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/program/composite1.glsl",
+      "sha256": "a8010aedbd461902a17034cee9b2d46ed022cd31a21f13cb6bdec69d754967c5",
+      "find": "z0, z1, z1lod, dither, entityLinearDepthM);",
+      "replace": "z0, z1, z1lod, dither, entityLinearDepthM);\n        if (isEyeInWater == 0) volumetricEffect.rgb = skyweaveScatter(volumetricEffect.rgb);",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/lib/atmospherics/fog/bloomFog.glsl",
+      "sha256": "6758e5af355ab45791d204e11ffe00649d6e377710eec63953969a5afb18842e",
+      "find": "bloomFogMult = (rainFactor2 * rainBloomAdd + nightBloomAdd * (1.0 - sunFactor)) * eyeBrightnessM;",
+      "replace": "bloomFogMult = (rainFactor2 * rainBloomAdd + nightBloomAdd * (1.0 - sunFactor)) * eyeBrightnessM;\n            if (skyweaveWorld && isEyeInWater == 0) bloomFogMult *= 1.0 - skyweaveDeepDark;",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/lib/skyweaveEnvironment.glsl",
+      "sha256": "5fd4891ba1bdb895829cb0e65557007d5484f528525939c1cc8ccf5c79d377ee",
+      "find": "vec3 night = vec3(0.0015, 0.0010, 0.0035) + texel * texel * 0.095;",
+      "replace": "vec3 night = vec3(0.0015, 0.0010, 0.0035) + texel * texel * 0.51;",
+      "count": 1
     }
   ],
   "requires": {
@@ -225,5 +297,5 @@
       "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_7": "AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_8"
     }
   },
-  "expected": "adaf18cda4ab649da406168ef6e798b40a527df9c6f18b0ecf39cd3c076e24a1"
+  "expected": "7c0975a7a31596c59e5d3526dc44fabf8c1edd4fc7032d9c09d77a18fb0d93c3"
 }

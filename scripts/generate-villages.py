@@ -13,6 +13,7 @@ SHARED_VILLAGE_DATA = (
     'data/minecraft/tags/worldgen/structure/village.json',
     'data/ctov/lithostitched/worldgen_modifier/advancedperipherals/*.json',
     'data/kaisyn/worldgen/template_pool/village/**/*.json',
+    'data/kaisyn/loot_table/village/village_birch_forest_house.json',
     'data/wares/loot_table/chests/village/*.json',
 )
 

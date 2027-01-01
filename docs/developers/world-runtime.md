@@ -1,6 +1,6 @@
 # World runtime authoring and adoption
 
-This branch builds a fresh-world candidate with Skyweave Islands revision 90 and Dynamic Waters 15.0.1. Use the [local build instructions](build.md#local-island-build) and the [current generation guide](worldgen.md#skylands-preset). Keep the original software, settings, and saved world together when returning to the previous release.
+This branch builds a fresh-world candidate with Skyweave Islands revision 95 and Dynamic Waters 15.0.1. Use the [local build instructions](build.md#local-island-build) and the [current generation guide](worldgen.md#skylands-preset). Keep the original software, settings, and saved world together when returning to the previous release.
 
 Use [Skylands intake](skylands-intake.md) to isolate the changed player action and choose a control. The table below assigns responsibility for delivery.
 

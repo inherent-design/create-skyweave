@@ -15,7 +15,7 @@ from island_preset import DIMENSION_TYPE, ISLANDS, PRESET, add_to, configure, is
 class IslandPresetTests(unittest.TestCase):
     def setUp(self):
         self.settings = json.loads((ROOT / 'authoring/island-settings.json').read_bytes())
-        self.generator = {'type': ISLANDS, 'generation_revision': 90,
+        self.generator = {'type': ISLANDS, 'generation_revision': 101,
                           'components': {'profiles': {
                               'skyweave:bowl': {'fringe': {'mode': 'NONE'}},
                               'skyweave:terrace': {'fringe': {'mode': 'MIXED', 'variation': {}}},
@@ -23,6 +23,18 @@ class IslandPresetTests(unittest.TestCase):
                                                   'fringe': {'mode': 'MIXED', 'variation': {}}}}},
                           'ground_support': {'max_gap': 3}, 'temperature': {'enabled': False}, 'layout': {'pitch': 2200, 'main_spacing': 0, 'habitat_scale': 1}}
         self.preset = {'dimensions': {'minecraft:overworld': {'type': ISLANDS, 'generator': self.generator}}}
+
+    def test_previous_control_requires_an_explicit_matching_revision(self):
+        with self.assertRaises(ValueError):
+            configure(copy.deepcopy(self.preset), self.settings, expected_revision=95)
+        self.generator['generation_revision'] = 95
+        with self.assertRaises(ValueError):
+            configure(copy.deepcopy(self.preset), self.settings)
+        for revision in (96, 95.0, '95', True, 97, 98, 100):
+            with self.assertRaises(ValueError):
+                configure(copy.deepcopy(self.preset), self.settings, expected_revision=revision)
+        result = json.loads(configure(copy.deepcopy(self.preset), self.settings, expected_revision=95))
+        self.assertEqual(result['dimensions']['minecraft:overworld']['generator']['generation_revision'], 95)
 
     def test_only_selected_values_change(self):
         for enabled in (False, True):
@@ -156,11 +168,11 @@ class IslandPresetTests(unittest.TestCase):
             configure(self.preset, self.settings)
 
     def test_drift_and_coercions_refused(self):
-        for bad in (21, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90.0, '90', 90.5, 4294967386, True):
+        for bad in (21, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101.0, '101', 101.5, 4294967391, True):
             self.generator['generation_revision'] = bad
             with self.assertRaises(ValueError):
                 configure(self.preset, self.settings)
-        self.generator['generation_revision'] = 90
+        self.generator['generation_revision'] = 101
         for change in (dict(relative_temperature=1), dict(river_program='off'), dict(river_program='catchments_14_v2'),
                        dict(river_program='catchments_14_v3'), dict(river_program='catchments_15_v1'),
                        dict(ore_program='reference'), dict(ore_program=False), dict(composed_villages=1),

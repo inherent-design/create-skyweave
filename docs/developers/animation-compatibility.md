@@ -63,10 +63,20 @@ Root, Replay Studio, and Shader Lab select the matching runtime. Published relea
 
 Use the item's native model and renderer unless an independently selected correction requires otherwise. Keep native Use/attack admission, inventory custody, ingredients, outputs, and animation clocks. Camera or pose presentation must not grant an action, duplicate an effect, or change hit timing.
 
-Review first/third person, both hands, GUI/ground/fixed contexts, armor/backpacks, and a real observing client where synchronization is claimed. FWA/Sable frame conversion and native item/culling corrections remain independent of the removed player-animation stack. Keep AP/Offgrid placement, block collision, and generation identity intact.
+Trace the affected item from use or placement to the view that shows the problem. Compare only the hands, camera views, display contexts, or equipment layers that share that path. Use a real observing client for a synchronization claim. Keep placement, collision, and generation identity intact.
+
+## Investigate an attachment
+
+For a misplaced headpiece, identify the actual entity type, equipped stack, renderer, model part, and resource that supplies the visible layer. A block name or texture theme can suggest a provider without establishing which model drew the item.
+
+Compare the same subject, equipment, pose, and camera with Fresh Animations enabled and disabled. Record dependent patches that change with it and check the effective EMF/ETF model. If the mismatch survives both selections, follow the native equipment layer before adjusting any resource. Use an unaffected attachment as a control, then repeat the failing view after a correction.
 
 ## Review and maintenance
 
-Follow [new-content triage](content-triage.md), [visual resources](visual-resources.md), and [input ownership](keybinds.md). Use the smallest unchanged/changed native fixture for the affected owner, then resource reload, interruption, and lifecycle controls where relevant. Source checks, automated assertions, rendered output, and owner acceptance remain distinct.
+Follow [new-content triage](content-triage.md), [visual resources](visual-resources.md), and [input ownership](keybinds.md). Start with a reported discrepancy or a change that can affect a specific action or effect. Reuse matching gameplay, placement, and movement results. For example, if a grapple releases correctly but a hand stays raised, check the release event and pose retirement before repeating any travel checks.
+
+For a missing or duplicate world effect, follow the winning resource and settings through the block event or packet to the sound, particle, or renderer. Check FWA and Sable frame conversion when the mismatch follows a moving build. A packet can establish delivery. Visible alignment and audible duplication require observation at the receiving end.
+
+The [pack feature settings](../../overrides/common/config/skyweave/skyweave_compat-features.properties) request FWA cauldrons and jukeboxes, Touch’n Motion cauldron contact, Subtle Effects cauldron particles, and the Amendments dye heat repair. Check actual activation on the affected side. The separate Redstone Tweaks reader is outside this selection.
 
 The preserved branch owns its former fitting, bone/overlay, nocking, hand-pass, grip, and gesture work. Reintroducing that stack requires a coherent source selection and qualification; do not copy individual stale resources into Main to suppress a missing-provider diagnostic.

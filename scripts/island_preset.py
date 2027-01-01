@@ -30,16 +30,19 @@ def _shape_updates(profiles, settings):
         fringe['variation']['inner_table_share'] = share
 
 
-def configure(preset, settings):
+def configure(preset, settings, *, expected_revision=101):
     """Fail closed when the producer changes the saved contract."""
+    # Replaying the earlier control requires an explicit revision.
+    if type(expected_revision) is not int or expected_revision not in (95, 99, 100, 101):
+        raise ValueError('Unsupported Skylands preset contract')
     stems = preset['dimensions']
     if set(stems) != {'minecraft:overworld'}:
         raise ValueError('Skyweave must supply only the Overworld before the Compat dimensions load')
     world = stems['minecraft:overworld']
     generator = world['generator']
     if (world['type'] != ISLANDS or generator['type'] != ISLANDS
-            or type(generator['generation_revision']) is not int or generator['generation_revision'] != 90):
-        raise ValueError('Expected revision 90 of the Skylands generator')
+            or type(generator['generation_revision']) is not int or generator['generation_revision'] != expected_revision):
+        raise ValueError(f'Expected revision {expected_revision} of the Skylands generator')
     support = generator.get('ground_support')
     layout = generator.get('layout')
     if (not isinstance(support, dict) or 'composed_villages' in support

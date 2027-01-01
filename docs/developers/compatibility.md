@@ -4,7 +4,7 @@ Use this reference to identify the contract affected by an integration change. [
 
 ## Current scope
 
-This branch selects Skyweave Islands revision 90, Dynamic Waters 15.0.1, and a matched local Compat build. The [build guide](build.md#local-island-build) explains which artifacts a clean checkout needs. Keep the public re:form, Lootr: Styled, and Cooking: The Book inputs in the lock. FTB capabilities, construction adapters, and fractional Hoofprint zoom remain available. Loconautics and the general in-world workstation UI remain separate work.
+This branch selects Skyweave Islands revision 95, Dynamic Waters 15.0.1, and a matched local Compat build. The [build guide](build.md#local-island-build) explains which artifacts a clean checkout needs. Keep the public re:form, Lootr: Styled, and Cooking: The Book inputs in the lock. FTB capabilities, construction adapters, and fractional Hoofprint zoom remain available. Loconautics and the general in-world workstation UI remain separate work.
 
 | Integration | Review boundary | Primary owner |
 | --- | --- | --- |
@@ -283,7 +283,7 @@ Compat groups configuration by gameplay system and mod page, with setting anchor
 
 The selected Complementary, Euphoria, and Photon sources support Colorwheel directly. The patcher's older Photon 1.3a patch must not be forced onto 1.4. Select the official Photon release rather than an older compatibility fork. Photon also provides DH shaders, but its author does not support Apple GPUs. Its stock settings exceeded this Mac's 16-sampler limit in `deferred4`; that is not evidence of a failure on supported GPUs. Keep the stock GPU limit separate from the GLA and Slipstream path. Check the exact selected archive, sampler bindings, and rendered result after reload on each supported stack.
 
-The Photon preset retains native High lighting, adds block-entity shadows, uses 128-block shadows at 2048 resolution, and disables depth of field/motion blur. It does not override SH Skylight, colored shadows or colored-lighting controls to accommodate macOS. The options were checked against the exact 1.4 sources; the preset has not been GPU-tested on a supported platform. Complementary/Euphoria remains the default. The Photon sky edit leaves cloud type, cloud height, and the underwater and cave fades to Photon.
+The Photon preset retains native High lighting, adds block-entity shadows, uses 128-block shadows at 2048 resolution, and disables depth of field/motion blur. It does not override SH Skylight, colored shadows or colored-lighting controls to accommodate macOS. The options were checked against the exact 1.4 sources; the preset has not been GPU-tested on a supported platform. Complementary/Euphoria remains the default. The Skylands recipe raises Photon cloud layers by 286 blocks while retaining the selected cloud type. Compare the [sky and atmospheric passes](../../tools/shader-lab/README.md#island-environment) with the same view in BSL and Complementary.
 
 The lab README owns acquisition, generation and dependency-update procedures. Recheck exact patch contents, output/preset names, Iris/Colorwheel startup, moving geometry and DH when updating either input. Euphoria retains its independent client-side generator; the lab does not replace it.
 

@@ -50,15 +50,21 @@ The pack selects the inputs and recipes. Shader Lab and the client run the same 
 
 | Recipe and inputs | What to verify in the assembled archive |
 | --- | --- |
-| [BSL 10.1.10 and Colorwheel 1.0.5](../../overrides/client/config/skyweave/shaders/recipes/bsl-colorwheel.json) · 0.3.6 | Confirm `RGBA8` for `oit.gbuffers.colortex8.format` in `shaders/colorwheel.properties`. One `skyweaveDeepDark` declaration in `shaders/lib/skyweaveEnvironment.glsl` and two references in `shaders/lib/atmospherics/sky.glsl` |
-| [Complementary Unbound r5.10.1 and Euphoria 1.11.8](../../overrides/client/config/skyweave/shaders/recipes/complementary-euphoria-skyweave.json) · 0.4.7 | Same declaration and four references in the sky file |
-| [Photon 1.4](../../overrides/client/config/skyweave/shaders/recipes/photon-skyweave.json) · 0.3.3 | One declaration in `shaders/lib/skyweaveEnvironment.glsl` and two uses in the Overworld branch of `shaders/include/sky/sky.glsl`. Apply the island color after clouds and before underground darkening. |
+| [BSL 10.1.10 and Colorwheel 1.0.5](../../overrides/client/config/skyweave/shaders/recipes/bsl-colorwheel.json) · 0.3.8 | Confirm `RGBA8` for `oit.gbuffers.colortex8.format` in `shaders/colorwheel.properties`. One `skyweaveDeepDark` declaration in `shaders/lib/skyweaveEnvironment.glsl` and two references in `shaders/lib/atmospherics/sky.glsl` |
+| [Complementary Unbound r5.10.1 and Euphoria 1.11.8](../../overrides/client/config/skyweave/shaders/recipes/complementary-euphoria-skyweave.json) · 0.4.10 | Verify the projected End texture in deferred1 before composite1 raises the result to 2.2. Compare texture contrast and brightness after reload with the same camera and native sky. |
+| [Photon 1.4](../../overrides/client/config/skyweave/shaders/recipes/photon-skyweave.json) · 0.3.6 | Share one Deep Dark blend between the sky, the atmosphere in border fog, and cloud light in front of terrain. The sky map already carries this color. Preserve cloud transmission, the underlying surface, and native cave darkening. |
 
 The same include supplies `skyweaveAir`. Its three values describe the change in density at the camera, the separation of vertical layers, and local mist. Zero preserves the pack's fog. BSL modifies air before its weather limit, Complementary before its altitude response, and Photon in analytic air mass and once per ray before volumetric integration. Check both terrain depths with the same camera. Preserve each pack's sky, cloud, weather, water, and status-effect paths. The render owner controls its own fog. Avoid adding a second full-screen pass.
+
+For Deep Dark glare, compare the same camera facing toward and away from the sun. Check BSL after the shaft blur in composite1. In Complementary, trace the atmospheric light after integration and the shared weather bloom factor through multiplication and division. Preserve underwater lighting, light from blocks, and the clear sky outside the region. Retest after a resource reload.
 
 On an update, verify the source hashes, operation counts and output first. Then check the selected archive, live uniform and visible result independently. Use [Skylands intake](../../docs/developers/skylands-intake.md) for the pack check. A valid shader without a hook keeps its own sky. If assembly fails for the selected output, Compat cancels that load. Preserve the diagnostic and selection.
 
 Complementary and BSL use `skyweaveWorld`, `skyweaveVoidVisuals` and `skyweaveOpenSky` to correct selected altitude-based cave and bedrock fades. Keep those signals separate from the island effect. Check foreign worlds, underwater rendering, enclosed rooms and status effects.
+
+The three island recipes project the End sky texture along world axes and blend the samples by squared view direction. Inspect the backdrop separately from the light added by clouds and fog. Preserve cloud transmission and terrain color. Check the texture binding after changing Iris and after a resource reload.
+
+In Skylands, Photon samples the cloud field 286 blocks lower relative to the camera, lifting the visible layers by that amount. Apply the same translation to reconstruction, shadows and rays. Leave the sea datum unchanged. BSL and Complementary use the game's cloud height in their selected modes.
 
 Photon 1.4 requests vanilla clouds off. Compare its cumulus and altocumulus settings individually before attributing a second layer to the game. Compat supplies the native cloud height. Shader clouds may have a separate height. Iris precipitation uses the reference-temperature policy for native island weather. Keep those mechanics independent of sky and air-fog appearance.
 

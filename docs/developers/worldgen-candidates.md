@@ -44,6 +44,8 @@ A **template** stores blocks, entities and connectors for a piece. A **pool** is
 
 `authoring/villages.json` pins source archives, selected donor references, size/style weights and shared role limits. `scripts/generate-villages.py` checks the exact archives and generates schedules, managed-family tags, Lithostitched modifiers and audit records. The Resource Patches builder invokes it; `--check` detects drift. Keep source NBT in its provider's artifact: Better Villages declares all-rights-reserved and the inspected CTOV/T&T artifacts declare BY-NC-ND. Do not infer redistribution permission from viewable source or copy templates into the pack.
 
+Towns and Towers 1.13.11 references `kaisyn:village/village_birch_forest_house` in `birch_forest_small_house_6` but omits the table. Resource Patches and the settlement fixture forward it once to the vanilla plains house table. On a donor update, check the chest key and remove the forwarding table if the provider supplies it or retires the reference. Check the resolved table on a fresh chest before opening it.
+
 The available source lineup has CTOV's 21 surface themes at three depths and 25 T&T regional profiles. The active ground-village schedule selects the seven owned profiles listed below through `enabledProfiles`. Underground CTOV villages and T&T ocean ships are excluded. No untouched vanilla settlement entry remains. Better Villages intentionally replaces `minecraft:` templates, so deleting that namespace would also remove its contribution. The shared outpost schedule retains CTOV, T&T and the iconic vanilla outpost; separate floating Sky Villages retain their own schedule.
 
 CTOV's four automatic injection switches are off. T&T town/tower toggles deliberately stay true: Cristel Lib otherwise reconstructs source sets from its JAR and overrides authored replacements. Exclude ships in unified data; only independent ocean wreckage is disabled through its toggle. The original T&T tower set is empty; its town set retains the inactive Wythers-specific Piglin profile. Preserve registered identities needed by saved references.
@@ -173,7 +175,7 @@ Compat's `tools/probe.py --ecology --fixed-biome minecraft:forest --seed 2026` e
 
 ## Oceans and water
 
-On revision 90, inspect the actual water surface, bed, bank, and owner at each sampled height. A biome can cross a shoreline. Use the water volume to decide whether a foundation is submerged.
+On revision 95, inspect the actual water surface, bed, bank, and owner at each sampled height. A biome can cross a shoreline. Use the water volume to decide whether a foundation is submerged.
 
 [Dynamic Waters 15.0.1](worldgen.md#rivers-and-ships) supplies routing and currents. Skyweave checks channel support, structure clearance, and spill paths. Falling water can reach a second island without creating a new river there.
 
@@ -198,3 +200,7 @@ Compat supplies the [Prison dimension](prison.md) independently of Skyweave’s 
 Tectonic changes vanilla density inputs. A future experiment should isolate a single ridge or height signal and measure how it changes island thickness, climate, water, and structure support.
 
 Dynamic Waters has Tectonic-specific integration that can disable its underground rivers. Any future experiment must select one hydrology owner and inspect that mutation. Keep Tectonic deferred; installing both is not an approved terrain composition.
+
+### Trace a missing feature
+
+Record a successful write, its support, and the first replacement at the same position. Compare the generation view with the loaded level before changing a placement rule. In particular, C2ME can remove a mushroom during chunk delivery when its survival check fails in the generation region. A later manual placement can survive on the same surface. Check the postprocessing list and `suppressGhostMushrooms` before attributing the loss to a later fluid or block update.

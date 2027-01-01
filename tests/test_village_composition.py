@@ -338,6 +338,20 @@ class VillageGenerationOwnershipTest(unittest.TestCase):
 
 
 class VillageFixtureArchiveTest(unittest.TestCase):
+    def test_birch_house_uses_the_same_vanilla_loot_in_the_fixture_and_pack(self):
+        name = 'data/kaisyn/loot_table/village/village_birch_forest_house.json'
+        pool = 'data/skyweave_compat/worldgen/template_pool/villages/birch_bellspire_court/houses.json'
+        source = generator.ROOT / 'resource-patches' / pool
+        self.assertIn('birch_forest_small_house_6', source.read_text())
+        blob = generator.fixture_archive(generator.ROOT, {'resource-patches/' + pool: source.read_text()})
+        with zipfile.ZipFile(io.BytesIO(blob)) as archive:
+            table = archive.read(name)
+            self.assertEqual(table, (generator.ROOT / 'resource-patches' / name).read_bytes())
+            self.assertEqual(json.loads(table)['pools'], [{
+                'rolls': 1,
+                'entries': [{'type': 'minecraft:loot_table', 'value': 'minecraft:chests/village/village_plains_house'}],
+            }])
+
     def test_original_template_export_is_deterministic_and_preserves_binary_provenance(self):
         definition = {'size': [3, 3, 3], 'fills': [{'from': [0, 0, 0], 'to': [2, 0, 2], 'block': 'minecraft:stone'}],
                       'jigsaws': [{'pos': [1, 1, 0], 'orientation': 'north_up', 'name': 'minecraft:street',

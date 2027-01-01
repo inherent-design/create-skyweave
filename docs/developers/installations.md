@@ -56,6 +56,6 @@ Use the original DEV/server pair for user playtests unless isolation is requeste
 
 ## Generation and renderer updates
 
-Both templates select `skyweave:islands` for new worlds and leave the seed blank. Use a fresh save for revision 90. Retain the original artifacts, settings, dimensions, and markers with older saves. Preserve `level.dat`, `skyweave-islands.json`, and the DH identity when copying a revision 90 world.
+Both templates select `skyweave:islands` for new worlds and leave the seed blank. Use a fresh save for revision 95. Retain the original artifacts, settings, dimensions, and markers with older saves. Preserve `level.dat`, `skyweave-islands.json`, and the DH identity when copying a revision 95 world.
 
 Keep DH, Compat, Iris, and shader inputs within their supported integration boundaries. DH 3.4 replaces the exact-3.3.3 Polygon Fix addon; remove that managed addon through empack. This update accepts native DH settings reset and LOD regeneration, without changing Minecraft worlds or generation identity. Preserve installation-specific identities and explicit cache-isolation choices; selecting a different key does not migrate old cache content. SeedGen is excluded from the distributed setup. [World-runtime adoption](world-runtime.md#candidate-and-release-gates) and [patch maintenance](patches.md) own the affected checks.

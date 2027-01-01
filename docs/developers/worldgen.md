@@ -8,7 +8,9 @@ The client selects **Skylands** for new worlds. The server template uses the sam
 
 [Pack settings](../../authoring/island-settings.json) select `catchments_15_v2` for Dynamic Waters 15.0.1, `island_ores_v1`, and `island_sites_v2`. The common [Dynamic Waters configuration](../../overrides/common/config/dynamicwaters-common.toml) selects dynamic lowland rivers and permits mountain tunnels. Terrain determines valley, gorge, or tunnel for a lowland. Check the [generator rules](worldgen-candidates.md) before changing a saved program. The current playtest profile uses a 2,000-block Voronoi pitch and a `habitat_scale` of 1.25. Pitch changes the layout. The shorter horizontal wavelength affects temperature and humidity independently of continentalness, erosion, and ridges. `relative_temperature` enables island-relative altitude for weather. To check a change, [build from the locked providers](build.md#local-island-build) and compare the settings in a fresh save and after reopening it.
 
-Revision 90 needs a fresh save. Keep older worlds with the pack that created them. The 2,000-block pitch still controls regional cells. `layout.main_spacing` reserves 2,500 blocks horizontally between eligible main centers after the existing clearance check. Larger gaps can remain. Joined seas follow a separate rule. Compare accepted members before attributing a change at one address to climate or shape.
+Revision 95 needs a fresh save. Keep older worlds with the pack that created them. The 2,000-block pitch still controls regional cells. `layout.main_spacing` reserves 2,500 blocks horizontally between eligible main centers after the existing clearance check. Larger gaps can remain. Joined seas follow a separate rule. Compare accepted members before attributing a change at one address to climate or shape.
+
+Spring valleys use four arms with three-block drops at narrow spillways. Native and distant views share the mineral bed and rim selection. Check new snow against the supporting habitat, including at cold biome boundaries. Compare the spill openings, dry lips, and receiving pools at block resolution. Equal water height alone does not establish flow. River tunnels follow the natural roof again.
 
 Use matching settings for the generator and Resource Patches. Revision 88 changes the interpolation of upper terrain, the ordinary main profiles, Crescent walls, and the grouping of cut pieces. For a surface comparison, hold the member and sampling stride fixed. Measure the exposed intervals before checking caves or placed blocks.
 
@@ -26,7 +28,7 @@ Ocean ruins and buried treasure need continuous support under each piece on one 
 
 Skyweave excludes ruined portals from placement and discovery. Compat closes the dimension routes. Keep Prison and Firelands independent of these checks.
 
-A retired generator can fail with `Expected regional generation revision 90` followed by `Overworld settings missing`. Restore the original pack and world together. Check the server log even if the process exited successfully.
+A retired generator can fail with `Expected regional generation revision 95` followed by `Overworld settings missing`. Restore the original pack and world together. Check the server log even if the process exited successfully.
 
 Resource Patches also copies the loader’s dimension type and changes only its sky effects key to `skyweave:islands`. This lets Compat adjust cloud height without changing the normal Overworld renderer. The same island type identifies the pressure curve for aircraft. At Y 508 the pressure is 1. At Y 680 it is 0.5.
 
@@ -37,6 +39,8 @@ Select **Customize** on the World tab to change island distribution, climate, un
 **Mods → Skyweave → Configure** changes ice-floe temperature after restart. Use Skyweave: Compatibility Patches for cloud height, fog, and rendering settings.
 
 ### Rivers and ships
+
+A standalone lowland course must connect a DW head through nonascending wet faces to an independent receiver or verified spill. Local channel depth alone cannot establish a destination.
 
 The generator can place a river above a deep mineshaft when the channel, banks, and waterfall have enough clearance for the tunnel and its supports. Active entrances and unrecognized pieces still block the reach. A buried mine with no planned exit keeps its underground pieces, but its unused entrance search area can overlap water. A river needs a verified outlet into water or a genuine fall. An inland pool must retain its bed and banks. Keep previous saves on their original generator and provider versions.
 

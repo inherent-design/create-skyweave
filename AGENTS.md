@@ -56,6 +56,8 @@ Keep the main checkout at `~/production/mc/create-skyweave/main`. When a task ne
 
 ## Work and evidence
 
+When a player reports a visual mismatch, preserve the seed, preset revision, camera, weather, active shader recipe and current player settings. Compare the same view with shaders off and on. Check the installed recipe and effective settings before changing a default. Keep reusable checks in the [intake guide](docs/developers/skylands-intake.md) and local observations in Moment.
+
 - Inspect before editing; preserve unrelated work. Default to one agent and the smallest complete change. Ask only consequential questions evidence cannot settle.
 - Coordinate sustained desktop focus when sharing the host. Builds, tests and headless runs need no per-command acknowledgments or reserved terminal windows; bound their resource use and respond to measured host pressure.
 - Use empack and the recorded lock; reference builds are the default. Preserve Minecraft pins. Verify provider metadata against exact artifacts when it conflicts.

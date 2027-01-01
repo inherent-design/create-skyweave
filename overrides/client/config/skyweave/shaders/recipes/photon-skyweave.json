@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "photon-skyweave",
-  "version": "0.3.3",
-  "output": "Photon v1.4 + Skyweave 0.3.3.zip",
+  "version": "0.3.6",
+  "output": "Photon v1.4 + Skyweave 0.3.6.zip",
   "base": "photon",
   "inputs": {
     "photon": {
@@ -16,7 +16,7 @@
       "path": "SKYWEAVE.txt",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "find": "",
-      "replace": "Skyweave 0.3.3 adds island skies and camera-relative air to Photon 1.4.\nThe pack preserves native Colorwheel, clouds, and shadows. It leaves DH shadow programs disabled.\nUpstream support limits for Apple GPUs still apply.\nKeep the original licenses and notices with this generated archive.\n",
+      "replace": "Skyweave 0.3.6 adds island skies, cloud color, border fog and camera-relative air to Photon 1.4.\nThe pack preserves native Colorwheel, clouds, and shadows. It leaves DH shadow programs disabled.\nUpstream support limits for Apple GPUs still apply.\nKeep the original licenses and notices with this generated archive.\n",
       "count": 0
     },
     {
@@ -24,7 +24,7 @@
       "path": "shaders/lib/skyweaveEnvironment.glsl",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "find": "",
-      "replace": "#ifndef SKYWEAVE_ENVIRONMENT\n#define SKYWEAVE_ENVIRONMENT\nuniform bool skyweaveWorld;\nuniform bool skyweaveVoidVisuals;\nuniform bool skyweaveOpenSky;\nuniform float skyweaveDeepDark;\nuniform vec3 skyweaveAir;\nfloat skyweaveAirScale(float rise, float rangeBlocks) {\n    if (!skyweaveWorld) return 1.0;\n    float lower = smoothstep(8.0, 128.0, -rise);\n    float higher = smoothstep(8.0, 128.0, rise);\n    float localMist = 1.0 - smoothstep(36.0, 192.0, rangeBlocks);\n    return 1.0 + skyweaveAir.x + skyweaveAir.y * (lower - 0.4 * higher) + skyweaveAir.z * localMist;\n}\n#endif\n",
+      "replace": "#ifndef SKYWEAVE_ENVIRONMENT\n#define SKYWEAVE_ENVIRONMENT\nuniform bool skyweaveWorld;\nuniform bool skyweaveVoidVisuals;\nuniform bool skyweaveOpenSky;\nuniform float skyweaveDeepDark;\nuniform vec3 skyweaveAir;\nfloat skyweaveAirScale(float rise, float rangeBlocks) {\n    if (!skyweaveWorld) return 1.0;\n    float lower = smoothstep(8.0, 128.0, -rise);\n    float higher = smoothstep(8.0, 128.0, rise);\n    float localMist = 1.0 - smoothstep(36.0, 192.0, rangeBlocks);\n    return 1.0 + skyweaveAir.x + skyweaveAir.y * (lower - 0.4 * higher) + skyweaveAir.z * localMist;\n}\n// Scale only the contributed light. Transparency and terrain stay unchanged.\nvec3 skyweaveDusk(vec3 light, float opacity, vec3 ray) {\n    if (!skyweaveWorld || skyweaveDeepDark <= 0.0) return light;\n    float rim = 1.0 - abs(clamp(ray.y, -1.0, 1.0));\n    vec3 dusk = vec3(0.016, 0.012, 0.032) + vec3(0.006, 0.049, 0.069) * rim * rim;\n    return mix(light, opacity * dusk * 0.055 + min(light, vec3(0.5)) * 0.012, skyweaveDeepDark);\n}\n\n// The End texture is shared with the native sky. Blend world-space planes\n// instead of switching cube faces at the dominant axis.\nuniform sampler2D skyweaveEnd;\nvec3 skyweaveBackdrop(vec3 radiance, vec3 ray) {\n    if (!skyweaveWorld || skyweaveDeepDark <= 0.0) return radiance;\n    vec3 r = normalize(ray);\n    vec3 w = r * r;\n    vec3 texel = textureLod(skyweaveEnd, fract(r.xy * 6.0 + 0.5), 0.0).rgb * w.z\n               + textureLod(skyweaveEnd, fract(r.yz * 6.0 + 0.5), 0.0).rgb * w.x\n               + textureLod(skyweaveEnd, fract(r.zx * 6.0 + 0.5), 0.0).rgb * w.y;\n    vec3 night = vec3(0.0015, 0.0010, 0.0035) + texel * texel * 0.052;\n    return mix(radiance, night + min(radiance, vec3(0.12)) * 0.015, skyweaveDeepDark);\n}\nvec3 skyweaveScatter(vec3 radiance) {\n    if (!skyweaveWorld || skyweaveDeepDark <= 0.0) return radiance;\n    return mix(radiance, min(radiance, vec3(0.4)) * vec3(0.013, 0.012, 0.024), skyweaveDeepDark);\n}\n#endif\n",
       "count": 0
     },
     {
@@ -40,7 +40,7 @@
       "path": "shaders/include/sky/sky.glsl",
       "sha256": "ec4c653b3957f84bd0dcb8be83d9b3e195b719297f14be25abc3ce0881f8b186",
       "find": "    // Cave sky fix\n",
-      "replace": "    if (skyweaveWorld && skyweaveDeepDark > 0.0) {\n        float rim = 1.0 - abs(clamp(ray_dir.y, -1.0, 1.0));\n        vec3 dusk = vec3(0.016, 0.012, 0.032) + vec3(0.006, 0.049, 0.069) * rim * rim;\n        sky = mix(sky, dusk + sky * 0.10, skyweaveDeepDark);\n    }\n\n    // Cave sky fix\n",
+      "replace": "    sky = skyweaveDusk(sky, 1.0, ray_dir);\n\n    // Cave sky fix\n",
       "count": 1
     },
     {
@@ -74,6 +74,118 @@
       "find": "air_fog_density(world_pos) * step_length;",
       "replace": "air_fog_density(world_pos) * (step_length * swAir);",
       "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/program/d4_deferred_shading.fsh",
+      "sha256": "6b436186251f012f73df467225665c2269fe39ae18123a3800392c041bfbb57f",
+      "find": "mix(atmosphere, horizon_color, sqr(horizon_factor))",
+      "replace": "skyweaveDusk(mix(atmosphere, horizon_color, sqr(horizon_factor)), 1.0, direction_world)",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/program/d4_deferred_shading.fsh",
+      "sha256": "e6bf39a6feb05389b32ddc47141fdabc7878c37646fd7a144662965e775fe5cf",
+      "find": "fragment_color * blocky_clouds.w + blocky_clouds.xyz;",
+      "replace": "fragment_color * blocky_clouds.w + skyweaveDusk(blocky_clouds.xyz, 1.0 - blocky_clouds.w, direction_world);",
+      "count": 2
+    },
+    {
+      "type": "text",
+      "path": "shaders/program/d4_deferred_shading.fsh",
+      "sha256": "3ea49f9a4af2aa2a9bcf6345f79fc41977cdc61a7655d1cb9f8808817530834c",
+      "find": "fragment_color * clouds_and_aurora.w + clouds_and_aurora.xyz;",
+      "replace": "fragment_color * clouds_and_aurora.w + skyweaveDusk(clouds_and_aurora.xyz, 1.0 - clouds_and_aurora.w, direction_world);",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/shaders.properties",
+      "sha256": "c08c43a575d0a949a7f2788dafc6f0b0a8c33b8a2fa7b5d19b42730d96e6342f",
+      "find": "profile.low    = INFO=0 shadowMapResolution=1024  SHADOW_PCF !SHADOW_COLOR !SHADOW_VPS !ENTITY_SHADOWS !BLOCK_ENTITY_SHADOWS !ENVIRONMENT_REFLECTIONS SHADER_AO=SHADER_AO_SSAO !VL !AIR_FOG_COLORED_LIGHT_SHAFTS !WATER_CAUSTICS !WATER_PARALLAX !COLORED_LIGHTS !SHADOW_SSRT",
+      "replace": "customTexture.skyweaveEnd=minecraft:textures/environment/end_sky.png\nprofile.low    = INFO=0 shadowMapResolution=1024  SHADOW_PCF !SHADOW_COLOR !SHADOW_VPS !ENTITY_SHADOWS !BLOCK_ENTITY_SHADOWS !ENVIRONMENT_REFLECTIONS SHADER_AO=SHADER_AO_SSAO !VL !AIR_FOG_COLORED_LIGHT_SHAFTS !WATER_CAUSTICS !WATER_PARALLAX !COLORED_LIGHTS !SHADOW_SSRT",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/include/lighting/cloud_shadows.glsl",
+      "sha256": "620705c13ea5e04e75079abc93cfdd6f8d03a6537ccc11a1edf53c09b05b3210",
+      "find": "#include \"/include/sky/clouds/constants.glsl\"",
+      "replace": "#include \"/include/sky/clouds/constants.glsl\"\n#include \"/lib/skyweaveEnvironment.glsl\"",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/include/lighting/cloud_shadows.glsl",
+      "sha256": "523c9f2cad5724b1cfa9022b6e1492b775ef9bdc4ce60935bacee33f7c76b689",
+      "find": "eyeAltitude - SEA_LEVEL",
+      "replace": "eyeAltitude - (skyweaveWorld ? 286.0 : 0.0) - SEA_LEVEL",
+      "count": 2
+    },
+    {
+      "type": "text",
+      "path": "shaders/program/d1_clouds.fsh",
+      "sha256": "a1e207034cfd825d7b93db49759bebc65a7bd3d4969c77b002afc1c302957842",
+      "find": "#include \"/include/global.glsl\"",
+      "replace": "#include \"/include/global.glsl\"\n#include \"/lib/skyweaveEnvironment.glsl\"",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/program/d1_clouds.fsh",
+      "sha256": "bcc690017bdc4f934c30f35d1ccb1a77c3cdc4257589d8cc21f0dd887608f207",
+      "find": "eyeAltitude - SEA_LEVEL",
+      "replace": "eyeAltitude - (skyweaveWorld ? 286.0 : 0.0) - SEA_LEVEL",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/program/d2_clouds_upscaling.fsh",
+      "sha256": "7f33b222aa74102df6d4ca66387c939a924988ed06eb4a3c6ae656c2fee2ed2b",
+      "find": "#include \"/include/global.glsl\"",
+      "replace": "#include \"/include/global.glsl\"\n#include \"/lib/skyweaveEnvironment.glsl\"",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/program/d2_clouds_upscaling.fsh",
+      "sha256": "5d42b9e3260a7a713ca73d56f851479f2ae4f3a9c4874ae196284dd55106819e",
+      "find": "eyeAltitude - SEA_LEVEL",
+      "replace": "eyeAltitude - (skyweaveWorld ? 286.0 : 0.0) - SEA_LEVEL",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/include/sky/crepuscular_rays.glsl",
+      "sha256": "9ef737963c1c55860e1381676056f2947ac06e8e915e0abf5ba4d14ab0301524",
+      "find": "eyeAltitude * CLOUDS_SCALE",
+      "replace": "(eyeAltitude - (skyweaveWorld ? 286.0 : 0.0)) * CLOUDS_SCALE",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/include/sky/sky.glsl",
+      "sha256": "5e5188ae6698bcec7ddc58d8cb7de95d2cf84274b525f2c99f50a2aac153dd40",
+      "find": "skyweaveDusk(sky, 1.0, ray_dir)",
+      "replace": "skyweaveBackdrop(sky, ray_dir)",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/program/c1_blend_layers.fsh",
+      "sha256": "d5bb88a139d9a0abc20becb9519c67dc61ab92d82cb8e9aa36214a8648a2f49e",
+      "find": "#include \"/include/global.glsl\"",
+      "replace": "#include \"/include/global.glsl\"\n#include \"/lib/skyweaveEnvironment.glsl\"",
+      "count": 1
+    },
+    {
+      "type": "text",
+      "path": "shaders/program/c1_blend_layers.fsh",
+      "sha256": "7df9c7782e1dde79d26ae236536eec61a7e2769c189b9a72b4f80cb86b8486aa",
+      "find": "+ fog_scattering;",
+      "replace": "+ (isEyeInWater == 0 ? skyweaveScatter(fog_scattering) : fog_scattering);",
+      "count": 1
     }
   ],
   "requires": {
@@ -84,5 +196,5 @@
     "fromInput": "photon",
     "seedSha256": "33fba6d833fc9cbba34398d3f8b4b25a605a8674e00ad6b00d6b5ea1cbd61a21"
   },
-  "expected": "541c0e2cc95b7da96f771cd0bee213559b00c5127f888cd53f737e895cd0fb98"
+  "expected": "56b470a7500781e0880b9a81b36910b5ae8f54974f5fcf46632da09707e5fec7"
 }
