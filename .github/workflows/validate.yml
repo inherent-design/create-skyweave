@@ -35,9 +35,20 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/skyweave-python"
           "$RUNNER_TEMP/skyweave-python/bin/python" -m pip install --disable-pip-version-check PyYAML==6.0.3
           echo "$RUNNER_TEMP/skyweave-python/bin" >> "$GITHUB_PATH"
+      - name: Check candidate identity and pack scripts
+        id: inputs
+        run: |
+          empack check --documents
+          python3 .github/scripts/check-candidate.py >> "$GITHUB_OUTPUT"
+          python3 -m unittest discover -s tests
+      - name: Report local build requirement
+        if: steps.inputs.outputs.local == 'true'
+        run: echo "Local JARs required. Hosted checks cover sources and pins only." >> "$GITHUB_STEP_SUMMARY"
       - name: Build selected profiles
+        if: steps.inputs.outputs.local == 'false'
         run: python3 .github/scripts/empack-ci.py validate
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: steps.inputs.outputs.local == 'false'
         with:
           name: verified-pack
           path: ${{ runner.temp }}/empack-artifacts/*

@@ -39,6 +39,8 @@ Prism's templates set a 512 MiB initial and 12 GiB maximum heap with Java 21 Gen
 
 ## Local candidate snapshots
 
+When the pack pins local Skyweave and Compat builds, hosted validation checks documents, script tests, and matching pins across the pack, Replay Studio, and Shader Lab. It cannot assemble the pack from a clean public checkout. Verify both digests against each local file before building locally. Replace local pins with available distribution inputs and require a complete reference build before release.
+
 For a separately authorized trial, freeze each reviewed candidate under the ignored `.local-artifacts/` directory. Put its content hash in the filename and declare a project-relative source:
 
 ```yaml
